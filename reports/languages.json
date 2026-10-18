@@ -2,8 +2,8 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Haxe",
-    "bytes": 2318286,
-    "percent": 82.5
+    "bytes": 2324031,
+    "percent": 82.3
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -14,8 +14,8 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Python",
-    "bytes": 116877,
-    "percent": 4.2
+    "bytes": 126248,
+    "percent": 4.5
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -662,7 +662,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 4873525,
+    "bytes": 4873239,
     "percent": 93.5
   },
   {
@@ -716,7 +716,7 @@
   {
     "repo": "AmIOnline",
     "language": "Kotlin",
-    "bytes": 17333,
+    "bytes": 19217,
     "percent": 100.0
   },
   {
@@ -2444,14 +2444,14 @@
   {
     "repo": "PWSV",
     "language": "C++",
-    "bytes": 38357,
-    "percent": 38.8
+    "bytes": 38603,
+    "percent": 39.0
   },
   {
     "repo": "PWSV",
     "language": "HTML",
     "bytes": 19935,
-    "percent": 20.2
+    "percent": 20.1
   },
   {
     "repo": "PWSV",
@@ -2667,13 +2667,13 @@
     "repo": "steamlogger",
     "language": "MDX",
     "bytes": 181352,
-    "percent": 65.0
+    "percent": 64.9
   },
   {
     "repo": "steamlogger",
     "language": "Rust",
-    "bytes": 73637,
-    "percent": 26.4
+    "bytes": 74256,
+    "percent": 26.6
   },
   {
     "repo": "steamlogger",

@@ -1,6 +1,1606 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "38a95dd70f3007e125525f7ada00041a7d94a1ad",
+    "sha_short": "38a95dd",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T00:13:56Z",
+    "message": "Keep mobile hitbox lanes held across multiple touches",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "a5da90551f4398954c4df815fd687525ba4e0ea3",
+    "sha_short": "a5da905",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T00:00:42Z",
+    "message": "Make widescreen opt-in by default",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "4ae818144a8849c08b0ce82deec7f82ee44be13c",
+    "sha_short": "4ae8181",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:57:01Z",
+    "message": "Merge branch 'main' into arena/4a14b170-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "fd3122c1c92ec6ce143e505e7b84b95eb180a780",
+    "sha_short": "fd3122c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:53:30Z",
+    "message": "Keep weekend Philly skies tiled across widened viewports",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fd3122c1c92ec6ce143e505e7b84b95eb180a780"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "e08a8b401f42ce0ed7e04c20559daf4ccd1dd817",
+    "sha_short": "e08a8b4",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:52:06Z",
+    "message": "Enhancement: register phoenix:// from a Misc \"Toggle Deeplink\" option, not at launch (#120)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e08a8b401f42ce0ed7e04c20559daf4ccd1dd817"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "b192643e320a874db0a638892d2aff6604d76ec0",
+    "sha_short": "b192643",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:50:27Z",
+    "message": "Add optional widescreen viewport and responsive visual layout",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b192643e320a874db0a638892d2aff6604d76ec0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "da8555cad9523dc6d335dfa7a11f7785e820bba5",
+    "sha_short": "da8555c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:49:44Z",
+    "message": "feat(achievements): add bad_mod badge and resize award icons to 150x150 (#119)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/da8555cad9523dc6d335dfa7a11f7785e820bba5"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "e8c8898c7751428e038be3c7f38109b2a32d801d",
+    "sha_short": "e8c8898",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:48:42Z",
+    "message": "feat: move phoenix:// registration into a Misc \"Toggle Deeplink\" option",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "d8540ebdc99d89f2bd086539c51decdb4913fb38",
+    "sha_short": "d8540eb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:48:33Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "888151fc5d5e6c4be9a6e7c7d31d586808e9a86c",
+    "sha_short": "888151f",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:47:09Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "8b9d25686f46b98e1c462879421dbb40cbef3d61",
+    "sha_short": "8b9d256",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T17:48:02Z",
+    "message": "Merge branch 'main' into arena/7ca2a31e-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8b9d25686f46b98e1c462879421dbb40cbef3d61"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "6023b1ce5f20288f8bfb3d907c53bcba7806cddf",
+    "sha_short": "6023b1c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T17:39:11Z",
+    "message": "Add persistent Android cutout fullscreen preference",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6023b1ce5f20288f8bfb3d907c53bcba7806cddf"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "026f604d8de532660ef659647983c2437ca3f773",
+    "sha_short": "026f604",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T17:34:31Z",
+    "message": "feat(android): add Media3 media session bridge (#109)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/026f604d8de532660ef659647983c2437ca3f773"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "bd10b85b0dc2c7328aa12641a9b224a51e43046e",
+    "sha_short": "bd10b85",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:39:19Z",
+    "message": "feat(debug): add Haxe + C/C++ frame profiler with debug/log export",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd10b85b0dc2c7328aa12641a9b224a51e43046e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "a41d72608f91388e4ec274a8a6f211b6f6006c7b",
+    "sha_short": "a41d726",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:29:19Z",
+    "message": "fix(android): harden Media3 service lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a41d72608f91388e4ec274a8a6f211b6f6006c7b"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "377440bc2b8ebfed4dd3d439b7d38e71373c9d0a",
+    "sha_short": "377440b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:09:55Z",
+    "message": "feat(android): add Media3 media session bridge",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/377440bc2b8ebfed4dd3d439b7d38e71373c9d0a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "22bc5197cdef567027e287f17e8a98f17da64c75",
+    "sha_short": "22bc519",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T19:00:34Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22bc5197cdef567027e287f17e8a98f17da64c75"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "2b9f5adb02b59bfcf6653f5e04400b7370cf31a0",
+    "sha_short": "2b9f5ad",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T19:00:14Z",
+    "message": "Create readme.txt",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b9f5adb02b59bfcf6653f5e04400b7370cf31a0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "a90d01544ae2c2fa1e98b83034d45b64dcc7959d",
+    "sha_short": "a90d015",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T18:47:40Z",
+    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup (#108)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a90d01544ae2c2fa1e98b83034d45b64dcc7959d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "43b98311f99b1a4d3d2290b5b3b9a45fa205f53e",
+    "sha_short": "43b9831",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T18:44:23Z",
+    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "3ba0860f265c4a034453a35cbd93deed05abbcae",
+    "sha_short": "3ba0860",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T16:28:28Z",
+    "message": "Merge branch 'main' into arena/b58d735b-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3ba0860f265c4a034453a35cbd93deed05abbcae"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "e361ca43cbc86aa057a417e79bded11ea1f98cf4",
+    "sha_short": "e361ca4",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T16:16:54Z",
+    "message": "fix(ci): compile hxcpp tools in mobile workflow",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e361ca43cbc86aa057a417e79bded11ea1f98cf4"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "3c8cc804816dd26c2e2f7e64c25caa3e7e17097a",
+    "sha_short": "3c8cc80",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T16:16:28Z",
+    "message": "docs: add Codename Engine parity backlog to TODO.md (#99)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3c8cc804816dd26c2e2f7e64c25caa3e7e17097a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "bd61cf1f56220b164d220cb65a9d66f554c78008",
+    "sha_short": "bd61cf1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T16:15:23Z",
+    "message": "docs: add Codename Engine parity backlog",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd61cf1f56220b164d220cb65a9d66f554c78008"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "963492abf21c06b7bb31749fd1b8d32ca101844e",
+    "sha_short": "963492a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:53:22Z",
+    "message": "docs: link TODO.md backlog items to their tracking issues (#63-#96) (#98)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/963492abf21c06b7bb31749fd1b8d32ca101844e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "6ee9f04247c8202a42b11407bc80f9a02621e2ce",
+    "sha_short": "6ee9f04",
+    "author": "Arena Agent",
+    "date": "2026-10-16T15:49:46Z",
+    "message": "docs: link TODO.md backlog items to their tracking issues",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ee9f04247c8202a42b11407bc80f9a02621e2ce"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "27ea5a605f1c0789d493231fd1e83d95045696ef",
+    "sha_short": "27ea5a6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:16:38Z",
+    "message": "Merge pull request #61 from havaianasdestruido/arena/68e4e694-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ea5a605f1c0789d493231fd1e83d95045696ef"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc",
+    "sha_short": "4caaaf2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:16:20Z",
+    "message": "Merge branch 'main' into arena/68e4e694-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "b43f763994c56bc9aad8ad6765bff1cffac80702",
+    "sha_short": "b43f763",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:15:09Z",
+    "message": "Update TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b43f763994c56bc9aad8ad6765bff1cffac80702"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "a2545785c08e6dca94457fa0d75de8905994c07e",
+    "sha_short": "a254578",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:55:30Z",
+    "message": "ci: remove temporary diagnostic workflow",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a2545785c08e6dca94457fa0d75de8905994c07e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "df208ede7b914077e460b4768a6d8e8483e824c4",
+    "sha_short": "df208ed",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T18:30:58Z",
+    "message": "compress images by ~19% + add tools/compress-images scripts (#30)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df208ede7b914077e460b4768a6d8e8483e824c4"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "3b71fc11040bb5feb1ecc15391328e2f632ed7ee",
+    "sha_short": "3b71fc1",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T18:01:29Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3b71fc11040bb5feb1ecc15391328e2f632ed7ee"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "b04c00ede10f8a789f712e7704e0768077d6774e",
+    "sha_short": "b04c00e",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T17:34:24Z",
+    "message": "build: add NO_BUILTIN_CONTENT content-stripped (copyright-safe) build flag (#29)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b04c00ede10f8a789f712e7704e0768077d6774e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "ce32df47153047fe0b5d34e8bedceafb6a7b0598",
+    "sha_short": "ce32df4",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T16:54:07Z",
+    "message": "compressed music a bit (.OGG & .MP3)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce32df47153047fe0b5d34e8bedceafb6a7b0598"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "eabf5be559724c950fd4f10d634056105c15ed38",
+    "sha_short": "eabf5be",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T16:42:02Z",
+    "message": "tools: fix audio compressor root default and the File.Replace() failure (#28)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/eabf5be559724c950fd4f10d634056105c15ed38"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "04c399f7185482b5a469a999d6c6b315de5a55c0",
+    "sha_short": "04c399f",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T15:28:04Z",
+    "message": "Add MP3 and OGG compression tools (#27)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/04c399f7185482b5a469a999d6c6b315de5a55c0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "e139c900a24da4a2f1321105f1b9cf3eaa56cb77",
+    "sha_short": "e139c90",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T15:00:42Z",
+    "message": "Create dependabot.yml",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e139c900a24da4a2f1321105f1b9cf3eaa56cb77"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "5503461e306d503d381d34dfcbdd9bcd29eb52b6",
+    "sha_short": "5503461",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T14:58:44Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5503461e306d503d381d34dfcbdd9bcd29eb52b6"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "7381cfac52c776bf3b8a2310dd06d009d7fd3c85",
+    "sha_short": "7381cfa",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T14:54:51Z",
+    "message": "feat: add Phoenix URI deep links for Android, iOS and Windows (#25)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7381cfac52c776bf3b8a2310dd06d009d7fd3c85"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/4a14b170-fnf-phoenix-engine",
+    "sha": "8496c7afe450c48a62f772269d614eb848c39cbd",
+    "sha_short": "8496c7a",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T14:52:46Z",
+    "message": "docs: expand every TBD section in CODESTYLE.md (#26)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8496c7afe450c48a62f772269d614eb848c39cbd"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "13aae99e804fb4796505d464bfd988121a4989a9",
+    "sha_short": "13aae99",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T00:22:56Z",
+    "message": "fix: stop freeplay's bogus \"no JSON/audio\" dialog blocking every song",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/13aae99e804fb4796505d464bfd988121a4989a9"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "5d5c17677cf9883309df3b434266f6e281129461",
+    "sha_short": "5d5c176",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T20:24:34Z",
+    "message": "fix: restore mobile hitbox note input (#116)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d5c17677cf9883309df3b434266f6e281129461"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4",
+    "sha_short": "9490e0d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T20:23:41Z",
+    "message": "fix: restore mobile hitbox note input",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "0f2cd1cfd139f1ec532a84f69a2ee824422dd519",
+    "sha_short": "0f2cd1c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:58:48Z",
+    "message": "fix(python): wire PythonScript callbacks, text objects, and bf-clicker mod (#115)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0f2cd1cfd139f1ec532a84f69a2ee824422dd519"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "95623ba6804358a5f771212120bf98a8a5e6c856",
+    "sha_short": "95623ba",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:25:13Z",
+    "message": "Merge branch 'main' into arena/89d91e8c-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "78bbd93dd87d265efef2635211f427b42e83be32",
+    "sha_short": "78bbd93",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T19:23:43Z",
+    "message": "fix(python): wire PythonScript callbacks, text objects, and bf-clicker mod",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "b0f3e4ab073890b182155a0514f41162ba433fcf",
+    "sha_short": "b0f3e4a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:16:48Z",
+    "message": "Add Mr. Robot profiler achievement (#114)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "1508796fd2e53820e22892846616c05a5e04bba6",
+    "sha_short": "1508796",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T19:15:22Z",
+    "message": "Add Mr. Robot profiler achievement",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "9d3586b7bff15337ba8ca7b63494c655f911f033",
+    "sha_short": "9d3586b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:06:46Z",
+    "message": "Add Get a Job playtime achievement (#113)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "56b13ef90b4567584d03022a63ae24732e644584",
+    "sha_short": "56b13ef",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T19:04:26Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/00a50a95-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "7db65bba910888229bcaa2a1754d7b6bac132a82",
+    "sha_short": "7db65bb",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:40:09Z",
+    "message": "fix(android): harden SAF provider integration and CI",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "d8e8e815755323b4c7f82decc272e014d7a3da9f",
+    "sha_short": "d8e8e81",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:25:56Z",
+    "message": "feat: add low-level native system utilities (#103)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8e8e815755323b4c7f82decc272e014d7a3da9f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "78537ea02c65876179259cac064ffdaac38d0561",
+    "sha_short": "78537ea",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:25:40Z",
+    "message": "Merge branch 'main' into arena/51740e85-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "27ed2f19dd440022000dfcbec688ef110b1d96a7",
+    "sha_short": "27ed2f1",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:22:43Z",
+    "message": "Move android/, source-haxelib-patches/, templates/ under source/ (#107)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ed2f19dd440022000dfcbec688ef110b1d96a7"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "df452953afdf91213c17e20b466dc37d1a5e7dc5",
+    "sha_short": "df45295",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:22:08Z",
+    "message": "Merge branch 'main' into arena/673b485f-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "785631fa5fce5318a36d5cb38f118f11bb2c28fe",
+    "sha_short": "785631f",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:21:25Z",
+    "message": "Fix BF Clicker mod gameplay (#105)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44",
+    "sha_short": "8812346",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:20:34Z",
+    "message": "Merge branch 'main' into arena/3bcc0d7b-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "047455b73054825c5d790de9d1ffe7f6b89fa2e8",
+    "sha_short": "047455b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:19:20Z",
+    "message": "Bug Fix: docs admonitions rendered as plain text (#106)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "df146cee28623da3985130a96457c7dc79c93dd3",
+    "sha_short": "df146ce",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:18:43Z",
+    "message": "Merge branch 'main' into arena/de139e13-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "b1a34a40009406482bce1c9df383315e28d7508c",
+    "sha_short": "b1a34a4",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:18:23Z",
+    "message": "Correct BF Clicker hitbox timer and lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299",
+    "sha_short": "be1cdc1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:44:11Z",
+    "message": "ci: fix temporary diagnostic permissions",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "548674dd8212df1a88f9b263a6c1961ede83bbf7",
+    "sha_short": "548674d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:41:18Z",
+    "message": "ci: trigger temporary diagnostic on branch push",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/548674dd8212df1a88f9b263a6c1961ede83bbf7"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "d748f4b1fd83dc653873e507d4d2749cb13dd091",
+    "sha_short": "d748f4b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:41:12Z",
+    "message": "ci: temporary diagnostic workflow (to be removed)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d748f4b1fd83dc653873e507d4d2749cb13dd091"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49",
+    "sha_short": "6bc657b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:33:29Z",
+    "message": "docs: clarify Android versionName/versionCode sources (#54)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67",
+    "sha_short": "f583f27",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:32:20Z",
+    "message": "test: add regression checks for Arena audit fixes (#42, #43, #44, #45, #46, #47, #48, #49, #50, #51, #52, #53, #54, #55, #57, #58, #59, #60)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "5f4645d96b596936d596d4d438176efcfe13d918",
+    "sha_short": "5f4645d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:33Z",
+    "message": "fix: repair NO_PRELOAD_ALL LoadingState constructor and sound check (#55)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf",
+    "sha_short": "32c8d6e",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:26Z",
+    "message": "fix: give Mods and ModsStub distinct type paths (#52)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "4a030d9da9f227bbb6ba47c39869e7bafe293a22",
+    "sha_short": "4a030d9",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:15Z",
+    "message": "fix: expose Function_StopLua global to Python scripts (#51)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "16aa28b04eb6cade28aa84c995465eb440e81744",
+    "sha_short": "16aa28b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:12Z",
+    "message": "fix: remove dead Prebuild/Postbuild build-hook config (#50)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "4f3053d7ae102e8353f4ec35026bd8acb9c9ecab",
+    "sha_short": "4f3053d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:30:46Z",
+    "message": "refactor: move vendored library patches to source-haxelib-patches (#46)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "60b961efc27acf5efe5f0bacf12808975a6ba78d",
+    "sha_short": "60b961e",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T02:02:20Z",
+    "message": "Atualizar o CODESTYLE.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/60b961efc27acf5efe5f0bacf12808975a6ba78d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "965fe980886c3648704263955fbee2e49b041f83",
+    "sha_short": "965fe98",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T01:55:35Z",
+    "message": "CODESTYLE.md: TBD in new programming languages",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/965fe980886c3648704263955fbee2e49b041f83"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "46c410aca350e381bb6994cddfe6589464850be4",
+    "sha_short": "46c410a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:20:17Z",
+    "message": "Create jekyll-gh-pages.yml",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/46c410aca350e381bb6994cddfe6589464850be4"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "308e960a227ac8c444058c1077f9154b0a8cd435",
+    "sha_short": "308e960",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:16:50Z",
+    "message": "TODO.md: add ANDROID specific tasks",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/308e960a227ac8c444058c1077f9154b0a8cd435"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "1126bab3b10b70db71fda757bf3cd23cedf0d05a",
+    "sha_short": "1126bab",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:14:02Z",
+    "message": "Atualizar o README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1126bab3b10b70db71fda757bf3cd23cedf0d05a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "a75d9b983f026a88e5a2a8744465b971a28d16bd",
+    "sha_short": "a75d9b9",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:04:51Z",
+    "message": "Atualizar o README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a75d9b983f026a88e5a2a8744465b971a28d16bd"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "53eddc6dffd55ef2817870b0422a23a4e2ff4e21",
+    "sha_short": "53eddc6",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-26T17:02:08Z",
+    "message": "Fix mobile hitboxes/buttons following the gameplay camera (#22)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/53eddc6dffd55ef2817870b0422a23a4e2ff4e21"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "a8c668abab9abb5e652b788b678682f81cfa2ac5",
+    "sha_short": "a8c668a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:01:38Z",
+    "message": "Merge pull request #21 from havaianasdestruido/arena/01a0de17-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a8c668abab9abb5e652b788b678682f81cfa2ac5"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "08d96678073622731fb3ce031b6ab506c78e813c",
+    "sha_short": "08d9667",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:00:53Z",
+    "message": "Merge pull request #23 from havaianasdestruido/arena/01a0de65-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/08d96678073622731fb3ce031b6ab506c78e813c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/76ade37d-fnf-phoenix-engine",
+    "sha": "bd0d04e5afcc79283929fcf7fe37692f81086b41",
+    "sha_short": "bd0d04e",
+    "author": "havaianasdestruido",
+    "date": "2026-09-26T16:58:25Z",
+    "message": "docs: explain how the source-haxelib-patches work, why they exist and what they fix",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd0d04e5afcc79283929fcf7fe37692f81086b41"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "e8c8898c7751428e038be3c7f38109b2a32d801d",
+    "sha_short": "e8c8898",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:48:42Z",
+    "message": "feat: move phoenix:// registration into a Misc \"Toggle Deeplink\" option",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "5d5c17677cf9883309df3b434266f6e281129461",
+    "sha_short": "5d5c176",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T20:24:34Z",
+    "message": "fix: restore mobile hitbox note input (#116)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d5c17677cf9883309df3b434266f6e281129461"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4",
+    "sha_short": "9490e0d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T20:23:41Z",
+    "message": "fix: restore mobile hitbox note input",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "0f2cd1cfd139f1ec532a84f69a2ee824422dd519",
+    "sha_short": "0f2cd1c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:58:48Z",
+    "message": "fix(python): wire PythonScript callbacks, text objects, and bf-clicker mod (#115)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0f2cd1cfd139f1ec532a84f69a2ee824422dd519"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "95623ba6804358a5f771212120bf98a8a5e6c856",
+    "sha_short": "95623ba",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:25:13Z",
+    "message": "Merge branch 'main' into arena/89d91e8c-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "78bbd93dd87d265efef2635211f427b42e83be32",
+    "sha_short": "78bbd93",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T19:23:43Z",
+    "message": "fix(python): wire PythonScript callbacks, text objects, and bf-clicker mod",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "b0f3e4ab073890b182155a0514f41162ba433fcf",
+    "sha_short": "b0f3e4a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:16:48Z",
+    "message": "Add Mr. Robot profiler achievement (#114)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "1508796fd2e53820e22892846616c05a5e04bba6",
+    "sha_short": "1508796",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T19:15:22Z",
+    "message": "Add Mr. Robot profiler achievement",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "9d3586b7bff15337ba8ca7b63494c655f911f033",
+    "sha_short": "9d3586b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T19:06:46Z",
+    "message": "Add Get a Job playtime achievement (#113)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "56b13ef90b4567584d03022a63ae24732e644584",
+    "sha_short": "56b13ef",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T19:04:26Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/00a50a95-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "7db65bba910888229bcaa2a1754d7b6bac132a82",
+    "sha_short": "7db65bb",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:40:09Z",
+    "message": "fix(android): harden SAF provider integration and CI",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "d8e8e815755323b4c7f82decc272e014d7a3da9f",
+    "sha_short": "d8e8e81",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:25:56Z",
+    "message": "feat: add low-level native system utilities (#103)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8e8e815755323b4c7f82decc272e014d7a3da9f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "78537ea02c65876179259cac064ffdaac38d0561",
+    "sha_short": "78537ea",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:25:40Z",
+    "message": "Merge branch 'main' into arena/51740e85-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "27ed2f19dd440022000dfcbec688ef110b1d96a7",
+    "sha_short": "27ed2f1",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:22:43Z",
+    "message": "Move android/, source-haxelib-patches/, templates/ under source/ (#107)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ed2f19dd440022000dfcbec688ef110b1d96a7"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "df452953afdf91213c17e20b466dc37d1a5e7dc5",
+    "sha_short": "df45295",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:22:08Z",
+    "message": "Merge branch 'main' into arena/673b485f-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "785631fa5fce5318a36d5cb38f118f11bb2c28fe",
+    "sha_short": "785631f",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:21:25Z",
+    "message": "Fix BF Clicker mod gameplay (#105)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44",
+    "sha_short": "8812346",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:20:34Z",
+    "message": "Merge branch 'main' into arena/3bcc0d7b-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "047455b73054825c5d790de9d1ffe7f6b89fa2e8",
+    "sha_short": "047455b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:19:20Z",
+    "message": "Bug Fix: docs admonitions rendered as plain text (#106)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "df146cee28623da3985130a96457c7dc79c93dd3",
+    "sha_short": "df146ce",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T17:18:43Z",
+    "message": "Merge branch 'main' into arena/de139e13-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "b1a34a40009406482bce1c9df383315e28d7508c",
+    "sha_short": "b1a34a4",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:18:23Z",
+    "message": "Correct BF Clicker hitbox timer and lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299",
+    "sha_short": "be1cdc1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:44:11Z",
+    "message": "ci: fix temporary diagnostic permissions",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "548674dd8212df1a88f9b263a6c1961ede83bbf7",
+    "sha_short": "548674d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:41:18Z",
+    "message": "ci: trigger temporary diagnostic on branch push",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/548674dd8212df1a88f9b263a6c1961ede83bbf7"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "d748f4b1fd83dc653873e507d4d2749cb13dd091",
+    "sha_short": "d748f4b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:41:12Z",
+    "message": "ci: temporary diagnostic workflow (to be removed)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d748f4b1fd83dc653873e507d4d2749cb13dd091"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49",
+    "sha_short": "6bc657b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:33:29Z",
+    "message": "docs: clarify Android versionName/versionCode sources (#54)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67",
+    "sha_short": "f583f27",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:32:20Z",
+    "message": "test: add regression checks for Arena audit fixes (#42, #43, #44, #45, #46, #47, #48, #49, #50, #51, #52, #53, #54, #55, #57, #58, #59, #60)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "5f4645d96b596936d596d4d438176efcfe13d918",
+    "sha_short": "5f4645d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:33Z",
+    "message": "fix: repair NO_PRELOAD_ALL LoadingState constructor and sound check (#55)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf",
+    "sha_short": "32c8d6e",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:26Z",
+    "message": "fix: give Mods and ModsStub distinct type paths (#52)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "4a030d9da9f227bbb6ba47c39869e7bafe293a22",
+    "sha_short": "4a030d9",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:15Z",
+    "message": "fix: expose Function_StopLua global to Python scripts (#51)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "16aa28b04eb6cade28aa84c995465eb440e81744",
+    "sha_short": "16aa28b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:31:12Z",
+    "message": "fix: remove dead Prebuild/Postbuild build-hook config (#50)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "4f3053d7ae102e8353f4ec35026bd8acb9c9ecab",
+    "sha_short": "4f3053d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:30:46Z",
+    "message": "refactor: move vendored library patches to source-haxelib-patches (#46)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "60b961efc27acf5efe5f0bacf12808975a6ba78d",
+    "sha_short": "60b961e",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T02:02:20Z",
+    "message": "Atualizar o CODESTYLE.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/60b961efc27acf5efe5f0bacf12808975a6ba78d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "965fe980886c3648704263955fbee2e49b041f83",
+    "sha_short": "965fe98",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T01:55:35Z",
+    "message": "CODESTYLE.md: TBD in new programming languages",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/965fe980886c3648704263955fbee2e49b041f83"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "46c410aca350e381bb6994cddfe6589464850be4",
+    "sha_short": "46c410a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:20:17Z",
+    "message": "Create jekyll-gh-pages.yml",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/46c410aca350e381bb6994cddfe6589464850be4"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "308e960a227ac8c444058c1077f9154b0a8cd435",
+    "sha_short": "308e960",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:16:50Z",
+    "message": "TODO.md: add ANDROID specific tasks",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/308e960a227ac8c444058c1077f9154b0a8cd435"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "1126bab3b10b70db71fda757bf3cd23cedf0d05a",
+    "sha_short": "1126bab",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:14:02Z",
+    "message": "Atualizar o README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1126bab3b10b70db71fda757bf3cd23cedf0d05a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "a75d9b983f026a88e5a2a8744465b971a28d16bd",
+    "sha_short": "a75d9b9",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:04:51Z",
+    "message": "Atualizar o README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a75d9b983f026a88e5a2a8744465b971a28d16bd"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "53eddc6dffd55ef2817870b0422a23a4e2ff4e21",
+    "sha_short": "53eddc6",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-26T17:02:08Z",
+    "message": "Fix mobile hitboxes/buttons following the gameplay camera (#22)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/53eddc6dffd55ef2817870b0422a23a4e2ff4e21"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "a8c668abab9abb5e652b788b678682f81cfa2ac5",
+    "sha_short": "a8c668a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:01:38Z",
+    "message": "Merge pull request #21 from havaianasdestruido/arena/01a0de17-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a8c668abab9abb5e652b788b678682f81cfa2ac5"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "08d96678073622731fb3ce031b6ab506c78e813c",
+    "sha_short": "08d9667",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-26T17:00:53Z",
+    "message": "Merge pull request #23 from havaianasdestruido/arena/01a0de65-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/08d96678073622731fb3ce031b6ab506c78e813c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/64585285-fnf-phoenix-engine",
+    "sha": "bd0d04e5afcc79283929fcf7fe37692f81086b41",
+    "sha_short": "bd0d04e",
+    "author": "havaianasdestruido",
+    "date": "2026-09-26T16:58:25Z",
+    "message": "docs: explain how the source-haxelib-patches work, why they exist and what they fix",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd0d04e5afcc79283929fcf7fe37692f81086b41"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "10af194022186dc652bb40108aa54840c8f35cef",
+    "sha_short": "10af194",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:56:41Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/10af194022186dc652bb40108aa54840c8f35cef"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "83ddccff64e72bf082f53bf32a1a37c8675208aa",
+    "sha_short": "83ddccf",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:55:29Z",
+    "message": "adding stuff from main to bleeding (#122)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/83ddccff64e72bf082f53bf32a1a37c8675208aa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "e08a8b401f42ce0ed7e04c20559daf4ccd1dd817",
+    "sha_short": "e08a8b4",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:52:06Z",
+    "message": "Enhancement: register phoenix:// from a Misc \"Toggle Deeplink\" option, not at launch (#120)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e08a8b401f42ce0ed7e04c20559daf4ccd1dd817"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "da8555cad9523dc6d335dfa7a11f7785e820bba5",
+    "sha_short": "da8555c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:49:44Z",
+    "message": "feat(achievements): add bad_mod badge and resize award icons to 150x150 (#119)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/da8555cad9523dc6d335dfa7a11f7785e820bba5"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "e8c8898c7751428e038be3c7f38109b2a32d801d",
+    "sha_short": "e8c8898",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:48:42Z",
+    "message": "feat: move phoenix:// registration into a Misc \"Toggle Deeplink\" option",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "d8540ebdc99d89f2bd086539c51decdb4913fb38",
+    "sha_short": "d8540eb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:48:33Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "888151fc5d5e6c4be9a6e7c7d31d586808e9a86c",
+    "sha_short": "888151f",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:47:09Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "5599839cc683bce3f6ed70a7650dce2aaf579b42",
+    "sha_short": "5599839",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:45:19Z",
+    "message": "feat: show Mobile Options only on android/ios builds (#118)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5599839cc683bce3f6ed70a7650dce2aaf579b42"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "fb5a36c8f6f75a52f78b3508e1753c43cd7eeb69",
+    "sha_short": "fb5a36c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:44:12Z",
+    "message": "Update TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fb5a36c8f6f75a52f78b3508e1753c43cd7eeb69"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "a5cfb484bec3300f2e219290005d3decda5168aa",
+    "sha_short": "a5cfb48",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:39:32Z",
+    "message": "feat(achievements): add bad_mod badge, resize award icons to 150x150",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5cfb484bec3300f2e219290005d3decda5168aa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "bd10b85b0dc2c7328aa12641a9b224a51e43046e",
+    "sha_short": "bd10b85",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:39:19Z",
+    "message": "feat(debug): add Haxe + C/C++ frame profiler with debug/log export",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd10b85b0dc2c7328aa12641a9b224a51e43046e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "a41d72608f91388e4ec274a8a6f211b6f6006c7b",
+    "sha_short": "a41d726",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:29:19Z",
+    "message": "fix(android): harden Media3 service lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a41d72608f91388e4ec274a8a6f211b6f6006c7b"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "377440bc2b8ebfed4dd3d439b7d38e71373c9d0a",
+    "sha_short": "377440b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:09:55Z",
+    "message": "feat(android): add Media3 media session bridge",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/377440bc2b8ebfed4dd3d439b7d38e71373c9d0a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "22bc5197cdef567027e287f17e8a98f17da64c75",
+    "sha_short": "22bc519",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T19:00:34Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22bc5197cdef567027e287f17e8a98f17da64c75"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "2b9f5adb02b59bfcf6653f5e04400b7370cf31a0",
+    "sha_short": "2b9f5ad",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T19:00:14Z",
+    "message": "Create readme.txt",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b9f5adb02b59bfcf6653f5e04400b7370cf31a0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "a90d01544ae2c2fa1e98b83034d45b64dcc7959d",
+    "sha_short": "a90d015",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T18:47:40Z",
+    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup (#108)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a90d01544ae2c2fa1e98b83034d45b64dcc7959d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "43b98311f99b1a4d3d2290b5b3b9a45fa205f53e",
+    "sha_short": "43b9831",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T18:44:23Z",
+    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "262adf6d98e587f3904d3c622600404b296789e4",
+    "sha_short": "262adf6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T18:07:42Z",
+    "message": "Add Android DocumentsProvider for crash logs and mods (#104)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/262adf6d98e587f3904d3c622600404b296789e4"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "bbb09c171f0d36491567c43de48e9a026312bd7f",
+    "sha_short": "bbb09c1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:48:20Z",
+    "message": "Merge origin/main into arena/22536d1a-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bbb09c171f0d36491567c43de48e9a026312bd7f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "72ba5118cfdc83392fdf1dd427b52a3122354ff2",
+    "sha_short": "72ba511",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:44:06Z",
+    "message": "fix(android): refresh partially deleted SAF directories",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/72ba5118cfdc83392fdf1dd427b52a3122354ff2"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "bd61cf1f56220b164d220cb65a9d66f554c78008",
+    "sha_short": "bd61cf1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T16:15:23Z",
+    "message": "docs: add Codename Engine parity backlog",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd61cf1f56220b164d220cb65a9d66f554c78008"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "963492abf21c06b7bb31749fd1b8d32ca101844e",
+    "sha_short": "963492a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:53:22Z",
+    "message": "docs: link TODO.md backlog items to their tracking issues (#63-#96) (#98)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/963492abf21c06b7bb31749fd1b8d32ca101844e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "6ee9f04247c8202a42b11407bc80f9a02621e2ce",
+    "sha_short": "6ee9f04",
+    "author": "Arena Agent",
+    "date": "2026-10-16T15:49:46Z",
+    "message": "docs: link TODO.md backlog items to their tracking issues",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ee9f04247c8202a42b11407bc80f9a02621e2ce"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "27ea5a605f1c0789d493231fd1e83d95045696ef",
+    "sha_short": "27ea5a6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:16:38Z",
+    "message": "Merge pull request #61 from havaianasdestruido/arena/68e4e694-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ea5a605f1c0789d493231fd1e83d95045696ef"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc",
+    "sha_short": "4caaaf2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:16:20Z",
+    "message": "Merge branch 'main' into arena/68e4e694-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "b43f763994c56bc9aad8ad6765bff1cffac80702",
+    "sha_short": "b43f763",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:15:09Z",
+    "message": "Update TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b43f763994c56bc9aad8ad6765bff1cffac80702"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "a2545785c08e6dca94457fa0d75de8905994c07e",
+    "sha_short": "a254578",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:55:30Z",
+    "message": "ci: remove temporary diagnostic workflow",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a2545785c08e6dca94457fa0d75de8905994c07e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "e3982ff829fbe948a5a9c2cf9b9848bbd8184c3c",
+    "sha_short": "e3982ff",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:52:16Z",
+    "message": "fix: import Conductor in GameplaySettingsSubState (#43)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e3982ff829fbe948a5a9c2cf9b9848bbd8184c3c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "03b38494f79c19feca187e591cf3f42d95245f3e",
+    "sha_short": "03b3849",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:48:57Z",
+    "message": "style: tidy imports in moved library patches (#46)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/03b38494f79c19feca187e591cf3f42d95245f3e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "b1bc97f015c638253743124ca3d061c6b00a0c1d",
+    "sha_short": "b1bc97f",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T14:48:40Z",
+    "message": "fix: add explicit imports to moved library patches (#46)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1bc97f015c638253743124ca3d061c6b00a0c1d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "ce32df47153047fe0b5d34e8bedceafb6a7b0598",
+    "sha_short": "ce32df4",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T16:54:07Z",
+    "message": "compressed music a bit (.OGG & .MP3)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce32df47153047fe0b5d34e8bedceafb6a7b0598"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "eabf5be559724c950fd4f10d634056105c15ed38",
+    "sha_short": "eabf5be",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T16:42:02Z",
+    "message": "tools: fix audio compressor root default and the File.Replace() failure (#28)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/eabf5be559724c950fd4f10d634056105c15ed38"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "04c399f7185482b5a469a999d6c6b315de5a55c0",
+    "sha_short": "04c399f",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T15:28:04Z",
+    "message": "Add MP3 and OGG compression tools (#27)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/04c399f7185482b5a469a999d6c6b315de5a55c0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "e139c900a24da4a2f1321105f1b9cf3eaa56cb77",
+    "sha_short": "e139c90",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T15:00:42Z",
+    "message": "Create dependabot.yml",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e139c900a24da4a2f1321105f1b9cf3eaa56cb77"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "5503461e306d503d381d34dfcbdd9bcd29eb52b6",
+    "sha_short": "5503461",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T14:58:44Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5503461e306d503d381d34dfcbdd9bcd29eb52b6"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "7381cfac52c776bf3b8a2310dd06d009d7fd3c85",
+    "sha_short": "7381cfa",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T14:54:51Z",
+    "message": "feat: add Phoenix URI deep links for Android, iOS and Windows (#25)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7381cfac52c776bf3b8a2310dd06d009d7fd3c85"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "8496c7afe450c48a62f772269d614eb848c39cbd",
+    "sha_short": "8496c7a",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T14:52:46Z",
+    "message": "docs: expand every TBD section in CODESTYLE.md (#26)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8496c7afe450c48a62f772269d614eb848c39cbd"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "55a15905f33b972390da39603148a5c0b1060e3a",
+    "sha_short": "55a1590",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T14:52:20Z",
+    "message": "Update TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/55a15905f33b972390da39603148a5c0b1060e3a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "40cadefa7d0d84abed2471eb08ecbbc12f42a372",
+    "sha_short": "40cadef",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T14:42:17Z",
+    "message": "Update TODO.md with new tasks for 4th wall features",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/40cadefa7d0d84abed2471eb08ecbbc12f42a372"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "bleeding",
+    "sha": "f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c",
+    "sha_short": "f85ba43",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T12:55:53Z",
+    "message": "Android platform layer + mobile editor support (TODO.md mobile P1/P2 tasks) (#24)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "branch": "bolt-nps-optimization-6990886896528488390",
     "sha": "a0e2db3d9b5a61af19e30c166fb92fee7d61dbaf",
     "sha_short": "a0e2db3",
@@ -402,402 +2002,402 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "5d5c17677cf9883309df3b434266f6e281129461",
-    "sha_short": "5d5c176",
+    "sha": "cfd712b45dc35b5f7e13ed71e48b80bf0bea2986",
+    "sha_short": "cfd712b",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T20:24:34Z",
-    "message": "fix: restore mobile hitbox note input (#116)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d5c17677cf9883309df3b434266f6e281129461"
+    "date": "2026-10-18T00:07:07Z",
+    "message": "ci: run Build, Mobile and Checks workflows on bleeding too (#123)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cfd712b45dc35b5f7e13ed71e48b80bf0bea2986"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4",
-    "sha_short": "9490e0d",
+    "sha": "b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc",
+    "sha_short": "b9632c9",
     "author": "havaianasdestruido",
-    "date": "2026-10-17T20:23:41Z",
-    "message": "fix: restore mobile hitbox note input",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4"
+    "date": "2026-10-18T00:04:29Z",
+    "message": "ci: run Build, Mobile and Checks workflows on bleeding too",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "0f2cd1cfd139f1ec532a84f69a2ee824422dd519",
-    "sha_short": "0f2cd1c",
+    "sha": "e08a8b401f42ce0ed7e04c20559daf4ccd1dd817",
+    "sha_short": "e08a8b4",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T19:58:48Z",
-    "message": "fix(python): wire PythonScript callbacks, text objects, and bf-clicker mod (#115)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0f2cd1cfd139f1ec532a84f69a2ee824422dd519"
+    "date": "2026-10-17T23:52:06Z",
+    "message": "Enhancement: register phoenix:// from a Misc \"Toggle Deeplink\" option, not at launch (#120)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e08a8b401f42ce0ed7e04c20559daf4ccd1dd817"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "95623ba6804358a5f771212120bf98a8a5e6c856",
-    "sha_short": "95623ba",
+    "sha": "da8555cad9523dc6d335dfa7a11f7785e820bba5",
+    "sha_short": "da8555c",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T19:25:13Z",
-    "message": "Merge branch 'main' into arena/89d91e8c-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856"
+    "date": "2026-10-17T23:49:44Z",
+    "message": "feat(achievements): add bad_mod badge and resize award icons to 150x150 (#119)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/da8555cad9523dc6d335dfa7a11f7785e820bba5"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "78bbd93dd87d265efef2635211f427b42e83be32",
-    "sha_short": "78bbd93",
+    "sha": "e8c8898c7751428e038be3c7f38109b2a32d801d",
+    "sha_short": "e8c8898",
     "author": "havaianasdestruido",
-    "date": "2026-10-17T19:23:43Z",
-    "message": "fix(python): wire PythonScript callbacks, text objects, and bf-clicker mod",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32"
+    "date": "2026-10-17T23:48:42Z",
+    "message": "feat: move phoenix:// registration into a Misc \"Toggle Deeplink\" option",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "b0f3e4ab073890b182155a0514f41162ba433fcf",
-    "sha_short": "b0f3e4a",
+    "sha": "d8540ebdc99d89f2bd086539c51decdb4913fb38",
+    "sha_short": "d8540eb",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T19:16:48Z",
-    "message": "Add Mr. Robot profiler achievement (#114)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf"
+    "date": "2026-10-17T23:48:33Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "1508796fd2e53820e22892846616c05a5e04bba6",
-    "sha_short": "1508796",
-    "author": "havaianasdestruido",
-    "date": "2026-10-17T19:15:22Z",
-    "message": "Add Mr. Robot profiler achievement",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "9d3586b7bff15337ba8ca7b63494c655f911f033",
-    "sha_short": "9d3586b",
+    "sha": "888151fc5d5e6c4be9a6e7c7d31d586808e9a86c",
+    "sha_short": "888151f",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T19:06:46Z",
-    "message": "Add Get a Job playtime achievement (#113)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033"
+    "date": "2026-10-17T23:47:09Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "56b13ef90b4567584d03022a63ae24732e644584",
-    "sha_short": "56b13ef",
-    "author": "havaianasdestruido",
-    "date": "2026-10-17T19:04:26Z",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/00a50a95-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "daf5d615e745fd1e964e2f4e9662549ade33c7cf",
-    "sha_short": "daf5d61",
-    "author": "havaianasdestruido",
-    "date": "2026-10-17T19:02:52Z",
-    "message": "Add Get a Job playtime achievement",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/daf5d615e745fd1e964e2f4e9662549ade33c7cf"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "d8e8e815755323b4c7f82decc272e014d7a3da9f",
-    "sha_short": "d8e8e81",
+    "sha": "5599839cc683bce3f6ed70a7650dce2aaf579b42",
+    "sha_short": "5599839",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:25:56Z",
-    "message": "feat: add low-level native system utilities (#103)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8e8e815755323b4c7f82decc272e014d7a3da9f"
+    "date": "2026-10-17T23:45:19Z",
+    "message": "feat: show Mobile Options only on android/ios builds (#118)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5599839cc683bce3f6ed70a7650dce2aaf579b42"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "78537ea02c65876179259cac064ffdaac38d0561",
-    "sha_short": "78537ea",
+    "sha": "fb5a36c8f6f75a52f78b3508e1753c43cd7eeb69",
+    "sha_short": "fb5a36c",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:25:40Z",
-    "message": "Merge branch 'main' into arena/51740e85-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561"
+    "date": "2026-10-17T23:44:12Z",
+    "message": "Update TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fb5a36c8f6f75a52f78b3508e1753c43cd7eeb69"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "27ed2f19dd440022000dfcbec688ef110b1d96a7",
-    "sha_short": "27ed2f1",
+    "sha": "a5cfb484bec3300f2e219290005d3decda5168aa",
+    "sha_short": "a5cfb48",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:39:32Z",
+    "message": "feat(achievements): add bad_mod badge, resize award icons to 150x150",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5cfb484bec3300f2e219290005d3decda5168aa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "bd10b85b0dc2c7328aa12641a9b224a51e43046e",
+    "sha_short": "bd10b85",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:39:19Z",
+    "message": "feat(debug): add Haxe + C/C++ frame profiler with debug/log export",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd10b85b0dc2c7328aa12641a9b224a51e43046e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "a41d72608f91388e4ec274a8a6f211b6f6006c7b",
+    "sha_short": "a41d726",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:29:19Z",
+    "message": "fix(android): harden Media3 service lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a41d72608f91388e4ec274a8a6f211b6f6006c7b"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "377440bc2b8ebfed4dd3d439b7d38e71373c9d0a",
+    "sha_short": "377440b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:09:55Z",
+    "message": "feat(android): add Media3 media session bridge",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/377440bc2b8ebfed4dd3d439b7d38e71373c9d0a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "22bc5197cdef567027e287f17e8a98f17da64c75",
+    "sha_short": "22bc519",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:22:43Z",
-    "message": "Move android/, source-haxelib-patches/, templates/ under source/ (#107)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ed2f19dd440022000dfcbec688ef110b1d96a7"
+    "date": "2026-10-16T19:00:34Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22bc5197cdef567027e287f17e8a98f17da64c75"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "df452953afdf91213c17e20b466dc37d1a5e7dc5",
-    "sha_short": "df45295",
+    "sha": "2b9f5adb02b59bfcf6653f5e04400b7370cf31a0",
+    "sha_short": "2b9f5ad",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:22:08Z",
-    "message": "Merge branch 'main' into arena/673b485f-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5"
+    "date": "2026-10-16T19:00:14Z",
+    "message": "Create readme.txt",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b9f5adb02b59bfcf6653f5e04400b7370cf31a0"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "785631fa5fce5318a36d5cb38f118f11bb2c28fe",
-    "sha_short": "785631f",
+    "sha": "a90d01544ae2c2fa1e98b83034d45b64dcc7959d",
+    "sha_short": "a90d015",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:21:25Z",
-    "message": "Fix BF Clicker mod gameplay (#105)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe"
+    "date": "2026-10-16T18:47:40Z",
+    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup (#108)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a90d01544ae2c2fa1e98b83034d45b64dcc7959d"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44",
-    "sha_short": "8812346",
+    "sha": "43b98311f99b1a4d3d2290b5b3b9a45fa205f53e",
+    "sha_short": "43b9831",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T18:44:23Z",
+    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "262adf6d98e587f3904d3c622600404b296789e4",
+    "sha_short": "262adf6",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:20:34Z",
-    "message": "Merge branch 'main' into arena/3bcc0d7b-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44"
+    "date": "2026-10-16T18:07:42Z",
+    "message": "Add Android DocumentsProvider for crash logs and mods (#104)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/262adf6d98e587f3904d3c622600404b296789e4"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "047455b73054825c5d790de9d1ffe7f6b89fa2e8",
-    "sha_short": "047455b",
+    "sha": "bbb09c171f0d36491567c43de48e9a026312bd7f",
+    "sha_short": "bbb09c1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:48:20Z",
+    "message": "Merge origin/main into arena/22536d1a-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bbb09c171f0d36491567c43de48e9a026312bd7f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "72ba5118cfdc83392fdf1dd427b52a3122354ff2",
+    "sha_short": "72ba511",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T17:44:06Z",
+    "message": "fix(android): refresh partially deleted SAF directories",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/72ba5118cfdc83392fdf1dd427b52a3122354ff2"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "bd61cf1f56220b164d220cb65a9d66f554c78008",
+    "sha_short": "bd61cf1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T16:15:23Z",
+    "message": "docs: add Codename Engine parity backlog",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd61cf1f56220b164d220cb65a9d66f554c78008"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "963492abf21c06b7bb31749fd1b8d32ca101844e",
+    "sha_short": "963492a",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:19:20Z",
-    "message": "Bug Fix: docs admonitions rendered as plain text (#106)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8"
+    "date": "2026-10-16T15:53:22Z",
+    "message": "docs: link TODO.md backlog items to their tracking issues (#63-#96) (#98)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/963492abf21c06b7bb31749fd1b8d32ca101844e"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "df146cee28623da3985130a96457c7dc79c93dd3",
-    "sha_short": "df146ce",
+    "sha": "6ee9f04247c8202a42b11407bc80f9a02621e2ce",
+    "sha_short": "6ee9f04",
+    "author": "Arena Agent",
+    "date": "2026-10-16T15:49:46Z",
+    "message": "docs: link TODO.md backlog items to their tracking issues",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ee9f04247c8202a42b11407bc80f9a02621e2ce"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "27ea5a605f1c0789d493231fd1e83d95045696ef",
+    "sha_short": "27ea5a6",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T17:18:43Z",
-    "message": "Merge branch 'main' into arena/de139e13-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3"
+    "date": "2026-10-16T15:16:38Z",
+    "message": "Merge pull request #61 from havaianasdestruido/arena/68e4e694-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ea5a605f1c0789d493231fd1e83d95045696ef"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "b1a34a40009406482bce1c9df383315e28d7508c",
-    "sha_short": "b1a34a4",
+    "sha": "4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc",
+    "sha_short": "4caaaf2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:16:20Z",
+    "message": "Merge branch 'main' into arena/68e4e694-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "b43f763994c56bc9aad8ad6765bff1cffac80702",
+    "sha_short": "b43f763",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T15:15:09Z",
+    "message": "Update TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b43f763994c56bc9aad8ad6765bff1cffac80702"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "a2545785c08e6dca94457fa0d75de8905994c07e",
+    "sha_short": "a254578",
     "author": "havaianasdestruido",
-    "date": "2026-10-16T17:18:23Z",
-    "message": "Correct BF Clicker hitbox timer and lifecycle",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c"
+    "date": "2026-10-16T14:55:30Z",
+    "message": "ci: remove temporary diagnostic workflow",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a2545785c08e6dca94457fa0d75de8905994c07e"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "4f98845da1e74164d8e5751abe57089e7ec20d4a",
-    "sha_short": "4f98845",
+    "sha": "e3982ff829fbe948a5a9c2cf9b9848bbd8184c3c",
+    "sha_short": "e3982ff",
     "author": "havaianasdestruido",
-    "date": "2026-10-16T17:05:07Z",
-    "message": "Move android/, source-haxelib-patches/, templates/ under source/",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a"
+    "date": "2026-10-16T14:52:16Z",
+    "message": "fix: import Conductor in GameplaySettingsSubState (#43)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e3982ff829fbe948a5a9c2cf9b9848bbd8184c3c"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "548674dd8212df1a88f9b263a6c1961ede83bbf7",
-    "sha_short": "548674d",
+    "sha": "03b38494f79c19feca187e591cf3f42d95245f3e",
+    "sha_short": "03b3849",
     "author": "havaianasdestruido",
-    "date": "2026-10-16T14:41:18Z",
-    "message": "ci: trigger temporary diagnostic on branch push",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/548674dd8212df1a88f9b263a6c1961ede83bbf7"
+    "date": "2026-10-16T14:48:57Z",
+    "message": "style: tidy imports in moved library patches (#46)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/03b38494f79c19feca187e591cf3f42d95245f3e"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "d748f4b1fd83dc653873e507d4d2749cb13dd091",
-    "sha_short": "d748f4b",
+    "sha": "b1bc97f015c638253743124ca3d061c6b00a0c1d",
+    "sha_short": "b1bc97f",
     "author": "havaianasdestruido",
-    "date": "2026-10-16T14:41:12Z",
-    "message": "ci: temporary diagnostic workflow (to be removed)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d748f4b1fd83dc653873e507d4d2749cb13dd091"
+    "date": "2026-10-16T14:48:40Z",
+    "message": "fix: add explicit imports to moved library patches (#46)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1bc97f015c638253743124ca3d061c6b00a0c1d"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49",
-    "sha_short": "6bc657b",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:33:29Z",
-    "message": "docs: clarify Android versionName/versionCode sources (#54)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67",
-    "sha_short": "f583f27",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:32:20Z",
-    "message": "test: add regression checks for Arena audit fixes (#42, #43, #44, #45, #46, #47, #48, #49, #50, #51, #52, #53, #54, #55, #57, #58, #59, #60)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "5f4645d96b596936d596d4d438176efcfe13d918",
-    "sha_short": "5f4645d",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:31:33Z",
-    "message": "fix: repair NO_PRELOAD_ALL LoadingState constructor and sound check (#55)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf",
-    "sha_short": "32c8d6e",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:31:26Z",
-    "message": "fix: give Mods and ModsStub distinct type paths (#52)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "4a030d9da9f227bbb6ba47c39869e7bafe293a22",
-    "sha_short": "4a030d9",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:31:15Z",
-    "message": "fix: expose Function_StopLua global to Python scripts (#51)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "16aa28b04eb6cade28aa84c995465eb440e81744",
-    "sha_short": "16aa28b",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:31:12Z",
-    "message": "fix: remove dead Prebuild/Postbuild build-hook config (#50)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "4f3053d7ae102e8353f4ec35026bd8acb9c9ecab",
-    "sha_short": "4f3053d",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:30:46Z",
-    "message": "refactor: move vendored library patches to source-haxelib-patches (#46)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "f1508fb58344f1127fdf19b3308d6a5c96caee45",
-    "sha_short": "f1508fb",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T14:30:33Z",
-    "message": "fix: make 'link' options work as press-to-run actions (#45)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1508fb58344f1127fdf19b3308d6a5c96caee45"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "965fe980886c3648704263955fbee2e49b041f83",
-    "sha_short": "965fe98",
+    "sha": "ce32df47153047fe0b5d34e8bedceafb6a7b0598",
+    "sha_short": "ce32df4",
     "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-27T01:55:35Z",
-    "message": "CODESTYLE.md: TBD in new programming languages",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/965fe980886c3648704263955fbee2e49b041f83"
+    "date": "2026-09-27T16:54:07Z",
+    "message": "compressed music a bit (.OGG & .MP3)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce32df47153047fe0b5d34e8bedceafb6a7b0598"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "46c410aca350e381bb6994cddfe6589464850be4",
-    "sha_short": "46c410a",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-26T17:20:17Z",
-    "message": "Create jekyll-gh-pages.yml",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/46c410aca350e381bb6994cddfe6589464850be4"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "308e960a227ac8c444058c1077f9154b0a8cd435",
-    "sha_short": "308e960",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-26T17:16:50Z",
-    "message": "TODO.md: add ANDROID specific tasks",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/308e960a227ac8c444058c1077f9154b0a8cd435"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "1126bab3b10b70db71fda757bf3cd23cedf0d05a",
-    "sha_short": "1126bab",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-26T17:14:02Z",
-    "message": "Atualizar o README.md",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1126bab3b10b70db71fda757bf3cd23cedf0d05a"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "a75d9b983f026a88e5a2a8744465b971a28d16bd",
-    "sha_short": "a75d9b9",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-26T17:04:51Z",
-    "message": "Atualizar o README.md",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a75d9b983f026a88e5a2a8744465b971a28d16bd"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "53eddc6dffd55ef2817870b0422a23a4e2ff4e21",
-    "sha_short": "53eddc6",
+    "sha": "eabf5be559724c950fd4f10d634056105c15ed38",
+    "sha_short": "eabf5be",
     "author": "arena-ai-coding-agent[bot]",
-    "date": "2026-09-26T17:02:08Z",
-    "message": "Fix mobile hitboxes/buttons following the gameplay camera (#22)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/53eddc6dffd55ef2817870b0422a23a4e2ff4e21"
+    "date": "2026-09-27T16:42:02Z",
+    "message": "tools: fix audio compressor root default and the File.Replace() failure (#28)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/eabf5be559724c950fd4f10d634056105c15ed38"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "a8c668abab9abb5e652b788b678682f81cfa2ac5",
-    "sha_short": "a8c668a",
+    "sha": "04c399f7185482b5a469a999d6c6b315de5a55c0",
+    "sha_short": "04c399f",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T15:28:04Z",
+    "message": "Add MP3 and OGG compression tools (#27)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/04c399f7185482b5a469a999d6c6b315de5a55c0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "e139c900a24da4a2f1321105f1b9cf3eaa56cb77",
+    "sha_short": "e139c90",
     "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-26T17:01:38Z",
-    "message": "Merge pull request #21 from havaianasdestruido/arena/01a0de17-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a8c668abab9abb5e652b788b678682f81cfa2ac5"
+    "date": "2026-09-27T15:00:42Z",
+    "message": "Create dependabot.yml",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e139c900a24da4a2f1321105f1b9cf3eaa56cb77"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "08d96678073622731fb3ce031b6ab506c78e813c",
-    "sha_short": "08d9667",
+    "sha": "5503461e306d503d381d34dfcbdd9bcd29eb52b6",
+    "sha_short": "5503461",
     "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-26T17:00:53Z",
-    "message": "Merge pull request #23 from havaianasdestruido/arena/01a0de65-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/08d96678073622731fb3ce031b6ab506c78e813c"
+    "date": "2026-09-27T14:58:44Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5503461e306d503d381d34dfcbdd9bcd29eb52b6"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "bd0d04e5afcc79283929fcf7fe37692f81086b41",
-    "sha_short": "bd0d04e",
-    "author": "havaianasdestruido",
-    "date": "2026-09-26T16:58:25Z",
-    "message": "docs: explain how the source-haxelib-patches work, why they exist and what they fix",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd0d04e5afcc79283929fcf7fe37692f81086b41"
+    "sha": "7381cfac52c776bf3b8a2310dd06d009d7fd3c85",
+    "sha_short": "7381cfa",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T14:54:51Z",
+    "message": "feat: add Phoenix URI deep links for Android, iOS and Windows (#25)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7381cfac52c776bf3b8a2310dd06d009d7fd3c85"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "7ad5eaf4791a0c7111d41425f09911b24323b5e3",
-    "sha_short": "7ad5eaf",
-    "author": "havaianasdestruido",
-    "date": "2026-09-26T15:03:51Z",
-    "message": "Address review: skip packaged fonts in CopyState, pad visibility around modals",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7ad5eaf4791a0c7111d41425f09911b24323b5e3"
+    "sha": "8496c7afe450c48a62f772269d614eb848c39cbd",
+    "sha_short": "8496c7a",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T14:52:46Z",
+    "message": "docs: expand every TBD section in CODESTYLE.md (#26)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8496c7afe450c48a62f772269d614eb848c39cbd"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "55a15905f33b972390da39603148a5c0b1060e3a",
+    "sha_short": "55a1590",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T14:52:20Z",
+    "message": "Update TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/55a15905f33b972390da39603148a5c0b1060e3a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "40cadefa7d0d84abed2471eb08ecbbc12f42a372",
+    "sha_short": "40cadef",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-27T14:42:17Z",
+    "message": "Update TODO.md with new tasks for 4th wall features",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/40cadefa7d0d84abed2471eb08ecbbc12f42a372"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c",
+    "sha_short": "f85ba43",
+    "author": "arena-ai-coding-agent[bot]",
+    "date": "2026-09-27T12:55:53Z",
+    "message": "Android platform layer + mobile editor support (TODO.md mobile P1/P2 tasks) (#24)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -9822,6 +11422,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "ebade1877b6106a3e38153dd51d27e4d3e940ecf",
+    "sha_short": "ebade18",
+    "author": "GitHub Action Bot",
+    "date": "2026-10-17T22:05:36Z",
+    "message": "📊 [2026-10-17 22:05:36 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/ebade1877b6106a3e38153dd51d27e4d3e940ecf"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "34bfc519b95b7757c36e0e5a9ab8bd4f69968715",
     "sha_short": "34bfc51",
     "author": "GitHub Action Bot",
@@ -9912,12 +11522,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "794958197dddfbbf97837c4e1e432228e3cb068e",
-    "sha_short": "7949581",
+    "sha": "00ade0924adf81fb8baaed8a15aa000b01f83676",
+    "sha_short": "00ade09",
     "author": "GitHub Action Bot",
-    "date": "2026-10-15T22:56:59Z",
-    "message": "📊 [2026-10-15 22:56:59 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/794958197dddfbbf97837c4e1e432228e3cb068e"
+    "date": "2026-10-09T11:10:08Z",
+    "message": "📊 [2026-10-09 11:10:08 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/00ade0924adf81fb8baaed8a15aa000b01f83676"
   },
   {
     "repo": "sitemapping",
@@ -10012,12 +11622,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "1c6e3995c52b825d4f703014a889d9428cf94486",
-    "sha_short": "1c6e399",
+    "sha": "e220b3be8bd72f2abdfc4e0882ee2c1fe32752c8",
+    "sha_short": "e220b3b",
     "author": "GitHub Action Bot",
-    "date": "2026-10-06T23:32:26Z",
-    "message": "📊 [2026-10-06 23:32:26 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/1c6e3995c52b825d4f703014a889d9428cf94486"
+    "date": "2026-09-30T03:07:36Z",
+    "message": "📊 [2026-09-30 03:07:36 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/e220b3be8bd72f2abdfc4e0882ee2c1fe32752c8"
   },
   {
     "repo": "sitemapping",
@@ -10112,12 +11722,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "3bd85f1c5ce5ad5384f3c6941636e2eabd2c20cc",
-    "sha_short": "3bd85f1",
+    "sha": "96fc96c90edae66820c49908317c1a02c28b23f9",
+    "sha_short": "96fc96c",
     "author": "GitHub Action Bot",
-    "date": "2026-09-27T09:42:42Z",
-    "message": "📊 [2026-09-27 09:42:42 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/3bd85f1c5ce5ad5384f3c6941636e2eabd2c20cc"
+    "date": "2026-09-21T22:59:31Z",
+    "message": "📊 [2026-09-21 22:59:31 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/96fc96c90edae66820c49908317c1a02c28b23f9"
   },
   {
     "repo": "sitemapping",
@@ -10208,16 +11818,6 @@
     "date": "2026-09-20T20:46:50Z",
     "message": "📊 [2026-09-20 20:46:50 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/ecdd6b7a1a940356aea4019a438490d4e44adcdf"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "317107fd6dbb0a8373147e97b36ebf7ac9af45f5",
-    "sha_short": "317107f",
-    "author": "GitHub Action Bot",
-    "date": "2026-09-20T20:16:46Z",
-    "message": "📊 [2026-09-20 20:16:46 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/317107fd6dbb0a8373147e97b36ebf7ac9af45f5"
   },
   {
     "repo": "top100",
@@ -10622,6 +12222,26 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "ff20a311eb2e94c328cd9e867f81937b92ac8613",
+    "sha_short": "ff20a31",
+    "author": "github-actions[bot]",
+    "date": "2026-10-18T01:46:24Z",
+    "message": "data: update top repos data (2026-10-18 01:46 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/ff20a311eb2e94c328cd9e867f81937b92ac8613"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
+    "sha": "bc7c2be76426698a0b05959a1849297e8a473cc5",
+    "sha_short": "bc7c2be",
+    "author": "github-actions[bot]",
+    "date": "2026-10-17T23:36:13Z",
+    "message": "data: update top repos data (2026-10-17 23:36 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/bc7c2be76426698a0b05959a1849297e8a473cc5"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "a07edbeef861992353ecbbe282c11c30f19f1fff",
     "sha_short": "a07edbe",
     "author": "github-actions[bot]",
@@ -10702,22 +12322,22 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "161db8c94a15ee86e637913c93aa448d5f18677b",
-    "sha_short": "161db8c",
+    "sha": "fac193b5a0176dde75f1801bf02c6b3b64e673da",
+    "sha_short": "fac193b",
     "author": "github-actions[bot]",
-    "date": "2026-10-16T19:10:44Z",
-    "message": "data: update top repos data (2026-10-16 19:10 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/161db8c94a15ee86e637913c93aa448d5f18677b"
+    "date": "2026-10-11T19:57:41Z",
+    "message": "data: update top repos data (2026-10-11 19:57 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/fac193b5a0176dde75f1801bf02c6b3b64e673da"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "0e7edce22a3ddbc20f18ca9af4d7c2dd76171b2e",
-    "sha_short": "0e7edce",
+    "sha": "a2d5c394868047f5cad1d7bbf041ef9b6c55deb5",
+    "sha_short": "a2d5c39",
     "author": "github-actions[bot]",
-    "date": "2026-10-16T15:59:09Z",
-    "message": "data: update top repos data (2026-10-16 15:59 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/0e7edce22a3ddbc20f18ca9af4d7c2dd76171b2e"
+    "date": "2026-10-11T16:01:59Z",
+    "message": "data: update top repos data (2026-10-11 16:01 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/a2d5c394868047f5cad1d7bbf041ef9b6c55deb5"
   },
   {
     "repo": "top100",
@@ -10802,22 +12422,22 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "20abff1334fbad6a217f38747f1e86c7ea036de0",
-    "sha_short": "20abff1",
+    "sha": "cae669576b3d14c6f7746dac80624a00ac3ea01a",
+    "sha_short": "cae6695",
     "author": "github-actions[bot]",
-    "date": "2026-10-09T19:09:33Z",
-    "message": "data: update top repos data (2026-10-09 19:09 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/20abff1334fbad6a217f38747f1e86c7ea036de0"
+    "date": "2026-10-04T18:53:16Z",
+    "message": "data: update top repos data (2026-10-04 18:53 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/cae669576b3d14c6f7746dac80624a00ac3ea01a"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "2ce745e7413c8139effce0b649bea661a593a7a8",
-    "sha_short": "2ce745e",
+    "sha": "5717a0f29d974f6dbd41a65a849be0cb8df7c963",
+    "sha_short": "5717a0f",
     "author": "github-actions[bot]",
-    "date": "2026-10-09T13:57:56Z",
-    "message": "data: update top repos data (2026-10-09 13:57 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/2ce745e7413c8139effce0b649bea661a593a7a8"
+    "date": "2026-10-04T15:33:33Z",
+    "message": "data: update top repos data (2026-10-04 15:33 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/5717a0f29d974f6dbd41a65a849be0cb8df7c963"
   },
   {
     "repo": "top100",
@@ -10902,22 +12522,22 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "77fe42b49c205f1f1a4dce6ed6538a972c218867",
-    "sha_short": "77fe42b",
+    "sha": "44bf32921ebd141af43523db7a7a210028cb998a",
+    "sha_short": "44bf329",
     "author": "github-actions[bot]",
-    "date": "2026-10-02T23:23:06Z",
-    "message": "data: update top repos data (2026-10-02 23:23 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/77fe42b49c205f1f1a4dce6ed6538a972c218867"
+    "date": "2026-09-28T06:01:56Z",
+    "message": "data: update top repos data (2026-09-28)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/44bf32921ebd141af43523db7a7a210028cb998a"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "5680b44bf62839073fc7a4cb821f3d9d95d17507",
-    "sha_short": "5680b44",
+    "sha": "b6a20d96e54e48f1b818450fe739699414d71970",
+    "sha_short": "b6a20d9",
     "author": "github-actions[bot]",
-    "date": "2026-10-02T19:38:23Z",
-    "message": "data: update top repos data (2026-10-02 19:38 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/5680b44bf62839073fc7a4cb821f3d9d95d17507"
+    "date": "2026-09-28T00:04:07Z",
+    "message": "data: update top repos data (2026-09-28)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/b6a20d96e54e48f1b818450fe739699414d71970"
   },
   {
     "repo": "top100",
@@ -10998,26 +12618,6 @@
     "date": "2026-09-26T18:08:15Z",
     "message": "data: update top repos data (2026-09-26)",
     "url": "https://github.com/havaianasdestruido/top100/commit/9c7cbef9ea46d4eed3b9fc73b08bed950c3eba14"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "e47d900d743469bdcae5c140007157d5954b56c5",
-    "sha_short": "e47d900",
-    "author": "github-actions[bot]",
-    "date": "2026-09-26T14:47:44Z",
-    "message": "data: update top repos data (2026-09-26)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/e47d900d743469bdcae5c140007157d5954b56c5"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "49c8d0c6701b03e26ba58deb865cedc440ea919a",
-    "sha_short": "49c8d0c",
-    "author": "github-actions[bot]",
-    "date": "2026-09-26T10:23:53Z",
-    "message": "data: update top repos data (2026-09-26)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/49c8d0c6701b03e26ba58deb865cedc440ea919a"
   },
   {
     "repo": "WAL-skill",
@@ -17542,6 +19142,26 @@
   {
     "repo": "eleicoes-data",
     "branch": "main",
+    "sha": "a6d243a1d432fb0958b2b2a6b8b77f5be7c439c0",
+    "sha_short": "a6d243a",
+    "author": "github-actions[bot]",
+    "date": "2026-10-18T00:29:53Z",
+    "message": "data: TSE presidente snapshot 2026-10-18 00:29:53Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/a6d243a1d432fb0958b2b2a6b8b77f5be7c439c0"
+  },
+  {
+    "repo": "eleicoes-data",
+    "branch": "main",
+    "sha": "52ef6f5d87af6f5b1026852a0ed6f34c0ab18e9d",
+    "sha_short": "52ef6f5",
+    "author": "github-actions[bot]",
+    "date": "2026-10-17T22:56:27Z",
+    "message": "data: TSE presidente snapshot 2026-10-17 22:56:27Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/52ef6f5d87af6f5b1026852a0ed6f34c0ab18e9d"
+  },
+  {
+    "repo": "eleicoes-data",
+    "branch": "main",
     "sha": "2af0111e13fc0caad403a4e9bac3843021076f1e",
     "sha_short": "2af0111",
     "author": "github-actions[bot]",
@@ -17622,22 +19242,22 @@
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "65f3512712a44fcd4d45ceb76ec13a781e20d011",
-    "sha_short": "65f3512",
+    "sha": "926cd0a232e198c9c3609256d51de9274d78a648",
+    "sha_short": "926cd0a",
     "author": "github-actions[bot]",
-    "date": "2026-10-16T21:47:23Z",
-    "message": "data: TSE presidente snapshot 2026-10-16 21:47:23Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/65f3512712a44fcd4d45ceb76ec13a781e20d011"
+    "date": "2026-10-13T10:26:03Z",
+    "message": "data: TSE presidente snapshot 2026-10-13 10:26:03Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/926cd0a232e198c9c3609256d51de9274d78a648"
   },
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "ab2ec545bc38d4e10413d3fe8d9c9f340025a311",
-    "sha_short": "ab2ec54",
+    "sha": "17a58abbef40dc142579220b5b0eebe275cd6e84",
+    "sha_short": "17a58ab",
     "author": "github-actions[bot]",
-    "date": "2026-10-16T18:54:28Z",
-    "message": "data: TSE presidente snapshot 2026-10-16 18:54:28Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/ab2ec545bc38d4e10413d3fe8d9c9f340025a311"
+    "date": "2026-10-13T03:07:23Z",
+    "message": "data: TSE presidente snapshot 2026-10-13 03:07:23Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/17a58abbef40dc142579220b5b0eebe275cd6e84"
   },
   {
     "repo": "eleicoes-data",
@@ -17722,22 +19342,22 @@
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "d19b8d3dcad40249f27489d6f783909a7cef19b0",
-    "sha_short": "d19b8d3",
-    "author": "github-actions[bot]",
-    "date": "2026-10-11T00:28:09Z",
-    "message": "data: TSE presidente snapshot 2026-10-11 00:28:09Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/d19b8d3dcad40249f27489d6f783909a7cef19b0"
+    "sha": "55295f63362d63b92b0762f7798e2d5113f68ff7",
+    "sha_short": "55295f6",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-05T13:10:57Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/01a10951-eleicoes-data",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/55295f63362d63b92b0762f7798e2d5113f68ff7"
   },
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "d6007d777abfcd159e91e66967f26c7e9756179a",
-    "sha_short": "d6007d7",
-    "author": "github-actions[bot]",
-    "date": "2026-10-10T21:41:55Z",
-    "message": "data: TSE presidente snapshot 2026-10-10 21:41:55Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/d6007d777abfcd159e91e66967f26c7e9756179a"
+    "sha": "b90f4e8d553e37a6caec61aa4b19cb981c4883ca",
+    "sha_short": "b90f4e8",
+    "author": "havaianasdestruido",
+    "date": "2026-10-05T00:02:57Z",
+    "message": "chore: add .gitignore, drop committed __pycache__ artifacts",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/b90f4e8d553e37a6caec61aa4b19cb981c4883ca"
   },
   {
     "repo": "eleicoes-data",
