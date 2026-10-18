@@ -267,7 +267,7 @@
   {
     "full_name": "google/ax",
     "url": "https://github.com/google/ax",
-    "description": "Google's open agentic orchestration runtime"
+    "description": "Agent Executor (AX) is Google's open agentic orchestration runtime"
   },
   {
     "full_name": "dream-num/univer",
