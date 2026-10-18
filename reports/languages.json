@@ -2,32 +2,32 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Haxe",
-    "bytes": 2324031,
-    "percent": 82.3
+    "bytes": 2403186,
+    "percent": 81.8
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "language": "Python",
+    "bytes": 161355,
+    "percent": 5.5
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Java",
     "bytes": 148977,
-    "percent": 5.3
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "language": "Python",
-    "bytes": 126248,
-    "percent": 4.5
+    "percent": 5.1
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "C",
     "bytes": 90711,
-    "percent": 3.2
+    "percent": 3.1
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "JavaScript",
     "bytes": 60080,
-    "percent": 2.1
+    "percent": 2.0
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -38,7 +38,7 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Shell",
-    "bytes": 25052,
+    "bytes": 25632,
     "percent": 0.9
   },
   {
@@ -662,7 +662,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 4873770,
+    "bytes": 4873340,
     "percent": 93.5
   },
   {
@@ -740,7 +740,7 @@
   {
     "repo": "BloodAndBacon-DnSpyEx",
     "language": "C#",
-    "bytes": 11560673,
+    "bytes": 11561012,
     "percent": 100.0
   },
   {

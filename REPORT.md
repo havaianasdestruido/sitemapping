@@ -4,7 +4,7 @@
 
 > fka\. PatoFlamejantetv\/UltimateQuack
 
-**Generated:** 2026-10-18 08:25:10 UTC
+**Generated:** 2026-10-18 15:06:03 UTC
 **Public Repositories:** 124
 
 ---
@@ -13,60 +13,24 @@
 
 - ## [FNF\-Phoenix\-Engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine>) `🍴 Fork | 🗃️ Template`
   > Phoenix Engine is an enhanced fork of JSE, which in turn is a fork of Psych but
-  > ⭐ 5 | 🍴 0 | 👀 5 | 🐛 34 open issues | 💻 Haxe | 📅 Created: 2026-04-23 | 🔄 Updated: 2026-10-18
+  > ⭐ 5 | 🍴 0 | 👀 5 | 🐛 39 open issues | 💻 Haxe | 📅 Created: 2026-04-23 | 🔄 Updated: 2026-10-18
 
   - 🔗 Forked from: [JordanSantiagoYT\/FNF\-JS\-Engine](<https://github.com/JordanSantiagoYT/FNF-JS-Engine>)
-    - ### 🌿 Branches (8)
-      - [arena\/4a14b170\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/4a14b170-fnf-phoenix-engine>) — HEAD: `38a95dd`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/4a14b170-fnf-phoenix-engine>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/4a14b170-fnf-phoenix-engine>)
-          - [38a95dd](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad>) Keep mobile hitbox lanes held across multiple touches — havaianasdestruido (2026\-10\-18)
-          - [a5da905](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3>) Make widescreen opt\-in by default — havaianasdestruido (2026\-10\-18)
-          - [4ae8181](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c>) Merge branch 'main' into arena\/4a14b170\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
-          - [fd3122c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fd3122c1c92ec6ce143e505e7b84b95eb180a780>) Keep weekend Philly skies tiled across widened viewports — havaianasdestruido (2026\-10\-17)
-          - [e08a8b4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e08a8b401f42ce0ed7e04c20559daf4ccd1dd817>) Enhancement\: register phoenix\:\/\/ from a Misc "Toggle Deeplink" option, n — PatoFlamejanteTV (2026\-10\-17)
-          - [b192643](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b192643e320a874db0a638892d2aff6604d76ec0>) Add optional widescreen viewport and responsive visual layout — havaianasdestruido (2026\-10\-17)
-          - [da8555c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/da8555cad9523dc6d335dfa7a11f7785e820bba5>) feat\(achievements\)\: add bad\_mod badge and resize award icons to 150x150 — PatoFlamejanteTV (2026\-10\-17)
-          - [e8c8898](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d>) feat\: move phoenix\:\/\/ registration into a Misc "Toggle Deeplink" option — havaianasdestruido (2026\-10\-17)
-          - [d8540eb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38>) Update README\.md — PatoFlamejanteTV (2026\-10\-17)
-          - [888151f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c>) Update README\.md — PatoFlamejanteTV (2026\-10\-17)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/4a14b170-fnf-phoenix-engine/?after=ca5ee4668f0581e945f82a389456f71c76f8df9a+34>)
-          - [8b9d256](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8b9d25686f46b98e1c462879421dbb40cbef3d61>) Merge branch 'main' into arena\/7ca2a31e\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
-          - [6023b1c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6023b1ce5f20288f8bfb3d907c53bcba7806cddf>) Add persistent Android cutout fullscreen preference — havaianasdestruido (2026\-10\-17)
-          - [026f604](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/026f604d8de532660ef659647983c2437ca3f773>) feat\(android\)\: add Media3 media session bridge \(\#109\) — PatoFlamejanteTV (2026\-10\-17)
-          - [bd10b85](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd10b85b0dc2c7328aa12641a9b224a51e43046e>) feat\(debug\)\: add Haxe \+ C\/C\+\+ frame profiler with debug\/log export — havaianasdestruido (2026\-10\-17)
-          - [a41d726](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a41d72608f91388e4ec274a8a6f211b6f6006c7b>) fix\(android\)\: harden Media3 service lifecycle — havaianasdestruido (2026\-10\-17)
-          - [377440b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/377440bc2b8ebfed4dd3d439b7d38e71373c9d0a>) feat\(android\)\: add Media3 media session bridge — havaianasdestruido (2026\-10\-17)
-          - [22bc519](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22bc5197cdef567027e287f17e8a98f17da64c75>) Add files via upload — PatoFlamejanteTV (2026\-10\-16)
-          - [2b9f5ad](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b9f5adb02b59bfcf6653f5e04400b7370cf31a0>) Create readme\.txt — PatoFlamejanteTV (2026\-10\-16)
-          - [a90d015](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a90d01544ae2c2fa1e98b83034d45b64dcc7959d>) Make Windows phoenix\:\/\/ registration check\-before\-write and auto\-registe — PatoFlamejanteTV (2026\-10\-16)
-          - [43b9831](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e>) Make Windows phoenix\:\/\/ registration check\-before\-write and auto\-registe — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/4a14b170-fnf-phoenix-engine/?after=bb04a99997cd077d81e01b3057cb8e2436b1cea1+34>)
-          - [3ba0860](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3ba0860f265c4a034453a35cbd93deed05abbcae>) Merge branch 'main' into arena\/b58d735b\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
-          - [e361ca4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e361ca43cbc86aa057a417e79bded11ea1f98cf4>) fix\(ci\)\: compile hxcpp tools in mobile workflow — havaianasdestruido (2026\-10\-16)
-          - [3c8cc80](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3c8cc804816dd26c2e2f7e64c25caa3e7e17097a>) docs\: add Codename Engine parity backlog to TODO\.md \(\#99\) — PatoFlamejanteTV (2026\-10\-16)
-          - [bd61cf1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd61cf1f56220b164d220cb65a9d66f554c78008>) docs\: add Codename Engine parity backlog — havaianasdestruido (2026\-10\-16)
-          - [963492a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/963492abf21c06b7bb31749fd1b8d32ca101844e>) docs\: link TODO\.md backlog items to their tracking issues \(\#63\-\#96\) \(\#98 — PatoFlamejanteTV (2026\-10\-16)
-          - [6ee9f04](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ee9f04247c8202a42b11407bc80f9a02621e2ce>) docs\: link TODO\.md backlog items to their tracking issues — Arena Agent (2026\-10\-16)
-          - [27ea5a6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ea5a605f1c0789d493231fd1e83d95045696ef>) Merge pull request \#61 from havaianasdestruido\/arena\/68e4e694\-fnf\-phoeni — PatoFlamejanteTV (2026\-10\-16)
-          - [4caaaf2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc>) Merge branch 'main' into arena\/68e4e694\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
-          - [b43f763](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b43f763994c56bc9aad8ad6765bff1cffac80702>) Update TODO\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [a254578](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a2545785c08e6dca94457fa0d75de8905994c07e>) ci\: remove temporary diagnostic workflow — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/4a14b170-fnf-phoenix-engine/?after=73ad58e3b76e02aac045ebeab23ebce168e9a63e+34>)
-          - [df208ed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df208ede7b914077e460b4768a6d8e8483e824c4>) compress images by \~19% \+ add tools\/compress\-images scripts \(\#30\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [3b71fc1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3b71fc11040bb5feb1ecc15391328e2f632ed7ee>) Update README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [b04c00e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b04c00ede10f8a789f712e7704e0768077d6774e>) build\: add NO\_BUILTIN\_CONTENT content\-stripped \(copyright\-safe\) build fl — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [ce32df4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce32df47153047fe0b5d34e8bedceafb6a7b0598>) compressed music a bit \(\.OGG &amp; \.MP3\) — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [eabf5be](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/eabf5be559724c950fd4f10d634056105c15ed38>) tools\: fix audio compressor root default and the File\.Replace\(\) failure — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [04c399f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/04c399f7185482b5a469a999d6c6b315de5a55c0>) Add MP3 and OGG compression tools \(\#27\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [e139c90](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e139c900a24da4a2f1321105f1b9cf3eaa56cb77>) Create dependabot\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [5503461](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5503461e306d503d381d34dfcbdd9bcd29eb52b6>) Update README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [7381cfa](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7381cfac52c776bf3b8a2310dd06d009d7fd3c85>) feat\: add Phoenix URI deep links for Android, iOS and Windows \(\#25\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [8496c7a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8496c7afe450c48a62f772269d614eb848c39cbd>) docs\: expand every TBD section in CODESTYLE\.md \(\#26\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-      - [arena\/76ade37d\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/76ade37d-fnf-phoenix-engine>) — HEAD: `13aae99`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/76ade37d-fnf-phoenix-engine>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/76ade37d-fnf-phoenix-engine>)
-          - [13aae99](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/13aae99e804fb4796505d464bfd988121a4989a9>) fix\: stop freeplay's bogus "no JSON\/audio" dialog blocking every song — havaianasdestruido (2026\-10\-18)
+    - ### 🌿 Branches (13)
+      - [arena\/a002f418\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/a002f418-fnf-phoenix-engine>) — HEAD: `6529ccc`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/a002f418-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/a002f418-fnf-phoenix-engine>)
+          - [6529ccc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6529ccc949ab98e1a2603d447b0a2cd6c7d9a8bf>) ci\: build the linux target on pull requests \(temporary, for compile vali — havaianasdestruido (2026\-10\-18)
+          - [dc915e9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dc915e996722dd2f88ecb340be88fa1f2a723609>) ci\: check out the psych\-scripts submodule — havaianasdestruido (2026\-10\-18)
+          - [f705bd9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f705bd921c182bb2ed529b3e352788b2619c0a33>) fix\(native\)\: include the hardware header through @\:cppFileCode — havaianasdestruido (2026\-10\-18)
+          - [c81c453](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c81c453632c9d9d56ab399a6e270605bb5461b4d>) feat\: detect GPU, driver, CPU and OS for mods and crash logs \(\#96\) — havaianasdestruido (2026\-10\-18)
+          - [18deaf6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/18deaf6180840d3a67b10527feb607d8c3321592>) Atualizar o TODO\.md — PatoFlamejanteTV (2026\-10\-18)
+          - [75e4686](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/75e468678cf7cde342944bca01f16302099ace08>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — PatoFlamejanteTV (2026\-10\-18)
+          - [a4fdf3d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4fdf3d3161d61d0238dcd2c411b4ea8ddac3b69>) Add opt\-in HARDWARE section to bind volume keys to note lanes \(\#81\) \(\#12 — PatoFlamejanteTV (2026\-10\-18)
+          - [0336683](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — havaianasdestruido (2026\-10\-18)
+          - [57988f9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/57988f9b851d1733e1938a010699e0224069442d>) feat\(android\)\: opt\-in HARDWARE section to bind volume keys to note lanes — Arena Agent (2026\-10\-18)
+          - [c002aed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c002aed1b0dcbdc619b5889a058798ced1a0f065>) Bleeding \(\#124\) — PatoFlamejanteTV (2026\-10\-18)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/a002f418-fnf-phoenix-engine/?after=3aecb9a26141f7c3cad5f5dd912648b25bce3dea+34>)
           - [5d5c176](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d5c17677cf9883309df3b434266f6e281129461>) fix\: restore mobile hitbox note input \(\#116\) — PatoFlamejanteTV (2026\-10\-17)
           - [9490e0d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4>) fix\: restore mobile hitbox note input — havaianasdestruido (2026\-10\-17)
           - [0f2cd1c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0f2cd1cfd139f1ec532a84f69a2ee824422dd519>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — PatoFlamejanteTV (2026\-10\-17)
@@ -76,8 +40,8 @@
           - [1508796](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6>) Add Mr\. Robot profiler achievement — havaianasdestruido (2026\-10\-17)
           - [9d3586b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033>) Add Get a Job playtime achievement \(\#113\) — PatoFlamejanteTV (2026\-10\-17)
           - [56b13ef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584>) Merge remote\-tracking branch 'origin\/main' into arena\/00a50a95\-fnf\-phoen — havaianasdestruido (2026\-10\-17)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/76ade37d-fnf-phoenix-engine/?after=72ba5118cfdc83392fdf1dd427b52a3122354ff2+34>)
-          - [7db65bb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82>) fix\(android\)\: harden SAF provider integration and CI — havaianasdestruido (2026\-10\-16)
+          - [daf5d61](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/daf5d615e745fd1e964e2f4e9662549ade33c7cf>) Add Get a Job playtime achievement — havaianasdestruido (2026\-10\-17)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/a002f418-fnf-phoenix-engine/?after=7db65bba910888229bcaa2a1754d7b6bac132a82+34>)
           - [d8e8e81](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8e8e815755323b4c7f82decc272e014d7a3da9f>) feat\: add low\-level native system utilities \(\#103\) — PatoFlamejanteTV (2026\-10\-16)
           - [78537ea](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561>) Merge branch 'main' into arena\/51740e85\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
           - [27ed2f1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ed2f19dd440022000dfcbec688ef110b1d96a7>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ \(\#107\) — PatoFlamejanteTV (2026\-10\-16)
@@ -87,8 +51,8 @@
           - [047455b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8>) Bug Fix\: docs admonitions rendered as plain text \(\#106\) — PatoFlamejanteTV (2026\-10\-16)
           - [df146ce](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3>) Merge branch 'main' into arena\/de139e13\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
           - [b1a34a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c>) Correct BF Clicker hitbox timer and lifecycle — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/76ade37d-fnf-phoenix-engine/?after=b1bc97f015c638253743124ca3d061c6b00a0c1d+34>)
-          - [be1cdc1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299>) ci\: fix temporary diagnostic permissions — havaianasdestruido (2026\-10\-16)
+          - [4f98845](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ — havaianasdestruido (2026\-10\-16)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/a002f418-fnf-phoenix-engine/?after=be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299+34>)
           - [548674d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/548674dd8212df1a88f9b263a6c1961ede83bbf7>) ci\: trigger temporary diagnostic on branch push — havaianasdestruido (2026\-10\-16)
           - [d748f4b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d748f4b1fd83dc653873e507d4d2749cb13dd091>) ci\: temporary diagnostic workflow \(to be removed\) — havaianasdestruido (2026\-10\-16)
           - [6bc657b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49>) docs\: clarify Android versionName\/versionCode sources \(\#54\) — havaianasdestruido (2026\-10\-16)
@@ -98,158 +62,195 @@
           - [4a030d9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22>) fix\: expose Function\_StopLua global to Python scripts \(\#51\) — havaianasdestruido (2026\-10\-16)
           - [16aa28b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744>) fix\: remove dead Prebuild\/Postbuild build\-hook config \(\#50\) — havaianasdestruido (2026\-10\-16)
           - [4f3053d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab>) refactor\: move vendored library patches to source\-haxelib\-patches \(\#46\) — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/76ade37d-fnf-phoenix-engine/?after=f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c+34>)
-          - [60b961e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/60b961efc27acf5efe5f0bacf12808975a6ba78d>) Atualizar o CODESTYLE\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [965fe98](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/965fe980886c3648704263955fbee2e49b041f83>) CODESTYLE\.md\: TBD in new programming languages — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [46c410a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/46c410aca350e381bb6994cddfe6589464850be4>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [308e960](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/308e960a227ac8c444058c1077f9154b0a8cd435>) TODO\.md\: add ANDROID specific tasks — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [1126bab](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1126bab3b10b70db71fda757bf3cd23cedf0d05a>) Atualizar o README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [a75d9b9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a75d9b983f026a88e5a2a8744465b971a28d16bd>) Atualizar o README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [53eddc6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/53eddc6dffd55ef2817870b0422a23a4e2ff4e21>) Fix mobile hitboxes\/buttons following the gameplay camera \(\#22\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-26)
-          - [a8c668a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a8c668abab9abb5e652b788b678682f81cfa2ac5>) Merge pull request \#21 from havaianasdestruido\/arena\/01a0de17\-fnf\-phoeni — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [08d9667](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/08d96678073622731fb3ce031b6ab506c78e813c>) Merge pull request \#23 from havaianasdestruido\/arena\/01a0de65\-fnf\-phoeni — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [bd0d04e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd0d04e5afcc79283929fcf7fe37692f81086b41>) docs\: explain how the source\-haxelib\-patches work, why they exist and wh — havaianasdestruido (2026\-09\-26)
-      - [arena\/64585285\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/64585285-fnf-phoenix-engine>) — HEAD: `e8c8898`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/64585285-fnf-phoenix-engine>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/64585285-fnf-phoenix-engine>)
-          - [e8c8898](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d>) feat\: move phoenix\:\/\/ registration into a Misc "Toggle Deeplink" option — havaianasdestruido (2026\-10\-17)
-          - [5d5c176](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d5c17677cf9883309df3b434266f6e281129461>) fix\: restore mobile hitbox note input \(\#116\) — PatoFlamejanteTV (2026\-10\-17)
-          - [9490e0d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4>) fix\: restore mobile hitbox note input — havaianasdestruido (2026\-10\-17)
-          - [0f2cd1c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0f2cd1cfd139f1ec532a84f69a2ee824422dd519>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — PatoFlamejanteTV (2026\-10\-17)
-          - [95623ba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856>) Merge branch 'main' into arena\/89d91e8c\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
-          - [78bbd93](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — havaianasdestruido (2026\-10\-17)
-          - [b0f3e4a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf>) Add Mr\. Robot profiler achievement \(\#114\) — PatoFlamejanteTV (2026\-10\-17)
-          - [1508796](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6>) Add Mr\. Robot profiler achievement — havaianasdestruido (2026\-10\-17)
-          - [9d3586b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033>) Add Get a Job playtime achievement \(\#113\) — PatoFlamejanteTV (2026\-10\-17)
-          - [56b13ef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584>) Merge remote\-tracking branch 'origin\/main' into arena\/00a50a95\-fnf\-phoen — havaianasdestruido (2026\-10\-17)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/64585285-fnf-phoenix-engine/?after=72ba5118cfdc83392fdf1dd427b52a3122354ff2+34>)
-          - [7db65bb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82>) fix\(android\)\: harden SAF provider integration and CI — havaianasdestruido (2026\-10\-16)
-          - [d8e8e81](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8e8e815755323b4c7f82decc272e014d7a3da9f>) feat\: add low\-level native system utilities \(\#103\) — PatoFlamejanteTV (2026\-10\-16)
-          - [78537ea](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561>) Merge branch 'main' into arena\/51740e85\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
-          - [27ed2f1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ed2f19dd440022000dfcbec688ef110b1d96a7>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ \(\#107\) — PatoFlamejanteTV (2026\-10\-16)
-          - [df45295](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5>) Merge branch 'main' into arena\/673b485f\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
-          - [785631f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe>) Fix BF Clicker mod gameplay \(\#105\) — PatoFlamejanteTV (2026\-10\-16)
-          - [8812346](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44>) Merge branch 'main' into arena\/3bcc0d7b\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
-          - [047455b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8>) Bug Fix\: docs admonitions rendered as plain text \(\#106\) — PatoFlamejanteTV (2026\-10\-16)
-          - [df146ce](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3>) Merge branch 'main' into arena\/de139e13\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
-          - [b1a34a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c>) Correct BF Clicker hitbox timer and lifecycle — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/64585285-fnf-phoenix-engine/?after=b1bc97f015c638253743124ca3d061c6b00a0c1d+34>)
-          - [be1cdc1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299>) ci\: fix temporary diagnostic permissions — havaianasdestruido (2026\-10\-16)
-          - [548674d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/548674dd8212df1a88f9b263a6c1961ede83bbf7>) ci\: trigger temporary diagnostic on branch push — havaianasdestruido (2026\-10\-16)
-          - [d748f4b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d748f4b1fd83dc653873e507d4d2749cb13dd091>) ci\: temporary diagnostic workflow \(to be removed\) — havaianasdestruido (2026\-10\-16)
-          - [6bc657b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49>) docs\: clarify Android versionName\/versionCode sources \(\#54\) — havaianasdestruido (2026\-10\-16)
-          - [f583f27](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67>) test\: add regression checks for Arena audit fixes \(\#42, \#43, \#44, \#45, \# — havaianasdestruido (2026\-10\-16)
-          - [5f4645d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918>) fix\: repair NO\_PRELOAD\_ALL LoadingState constructor and sound check \(\#55 — havaianasdestruido (2026\-10\-16)
-          - [32c8d6e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf>) fix\: give Mods and ModsStub distinct type paths \(\#52\) — havaianasdestruido (2026\-10\-16)
-          - [4a030d9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22>) fix\: expose Function\_StopLua global to Python scripts \(\#51\) — havaianasdestruido (2026\-10\-16)
-          - [16aa28b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744>) fix\: remove dead Prebuild\/Postbuild build\-hook config \(\#50\) — havaianasdestruido (2026\-10\-16)
-          - [4f3053d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab>) refactor\: move vendored library patches to source\-haxelib\-patches \(\#46\) — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/64585285-fnf-phoenix-engine/?after=f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c+34>)
-          - [60b961e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/60b961efc27acf5efe5f0bacf12808975a6ba78d>) Atualizar o CODESTYLE\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [965fe98](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/965fe980886c3648704263955fbee2e49b041f83>) CODESTYLE\.md\: TBD in new programming languages — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [46c410a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/46c410aca350e381bb6994cddfe6589464850be4>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [308e960](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/308e960a227ac8c444058c1077f9154b0a8cd435>) TODO\.md\: add ANDROID specific tasks — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [1126bab](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1126bab3b10b70db71fda757bf3cd23cedf0d05a>) Atualizar o README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [a75d9b9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a75d9b983f026a88e5a2a8744465b971a28d16bd>) Atualizar o README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [53eddc6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/53eddc6dffd55ef2817870b0422a23a4e2ff4e21>) Fix mobile hitboxes\/buttons following the gameplay camera \(\#22\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-26)
-          - [a8c668a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a8c668abab9abb5e652b788b678682f81cfa2ac5>) Merge pull request \#21 from havaianasdestruido\/arena\/01a0de17\-fnf\-phoeni — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [08d9667](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/08d96678073622731fb3ce031b6ab506c78e813c>) Merge pull request \#23 from havaianasdestruido\/arena\/01a0de65\-fnf\-phoeni — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [bd0d04e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd0d04e5afcc79283929fcf7fe37692f81086b41>) docs\: explain how the source\-haxelib\-patches work, why they exist and wh — havaianasdestruido (2026\-09\-26)
-      - [bleeding](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/bleeding>) — HEAD: `10af194`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bleeding>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bleeding>)
-          - [10af194](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/10af194022186dc652bb40108aa54840c8f35cef>) Update README\.md — PatoFlamejanteTV (2026\-10\-17)
-          - [83ddccf](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/83ddccff64e72bf082f53bf32a1a37c8675208aa>) adding stuff from main to bleeding \(\#122\) — PatoFlamejanteTV (2026\-10\-17)
-          - [e08a8b4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e08a8b401f42ce0ed7e04c20559daf4ccd1dd817>) Enhancement\: register phoenix\:\/\/ from a Misc "Toggle Deeplink" option, n — PatoFlamejanteTV (2026\-10\-17)
-          - [da8555c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/da8555cad9523dc6d335dfa7a11f7785e820bba5>) feat\(achievements\)\: add bad\_mod badge and resize award icons to 150x150 — PatoFlamejanteTV (2026\-10\-17)
-          - [e8c8898](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d>) feat\: move phoenix\:\/\/ registration into a Misc "Toggle Deeplink" option — havaianasdestruido (2026\-10\-17)
-          - [d8540eb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38>) Update README\.md — PatoFlamejanteTV (2026\-10\-17)
+          - [f1508fb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1508fb58344f1127fdf19b3308d6a5c96caee45>) fix\: make 'link' options work as press\-to\-run actions \(\#45\) — havaianasdestruido (2026\-10\-16)
+      - [arena\/b27d1b84\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/b27d1b84-fnf-phoenix-engine>) — HEAD: `7ae6d13`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b27d1b84-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b27d1b84-fnf-phoenix-engine>)
+          - [7ae6d13](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7ae6d13d53488cfb7354651e9b7ecd4f372ea3fa>) style\: align asset traversal block — havaianasdestruido (2026\-10\-18)
+          - [70dc9cd](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/70dc9cdab37ef89062382ea3453bd1a7e07bc586>) fix\: skip missing linked assets during project setup — havaianasdestruido (2026\-10\-18)
+          - [ef1571c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ef1571cfa133434132a06237d54c319bafa291bc>) fix\: resolve scripts against nearest mod root — havaianasdestruido (2026\-10\-18)
+          - [6c7e342](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6c7e342909d43ce6aa332f0182415fc71a8a2220>) fix\(android\)\: disambiguate unbound hardware key — havaianasdestruido (2026\-10\-18)
+          - [832e160](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/832e1605fc6b36da8779f72ddaed48ab644f453e>) ci\: bypass broken optional mod link for diagnosis — havaianasdestruido (2026\-10\-18)
+          - [cfeb870](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cfeb8708ab83292707c65641d5e3685e92173dca>) ci\: combine compiler output annotation — havaianasdestruido (2026\-10\-18)
+          - [5902aa0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5902aa00b248c9b37d99f4db2da04bc6cb2eb40c>) ci\: surface Haxe compiler diagnostics — havaianasdestruido (2026\-10\-18)
+          - [a03f577](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a03f57753918371de44f2281dcf679165a04ed75>) test\: compile mod security policy contract — havaianasdestruido (2026\-10\-18)
+          - [21aebba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/21aebba3dc081efa918e27adf76edae6bc377be9>) Merge remote\-tracking branch 'origin\/main' into arena\/b27d1b84\-fnf\-phoen — havaianasdestruido (2026\-10\-18)
+          - [d8c7973](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8c7973f3b880149ec83893156a018f3da205608>) feat\: sandbox Lua and Python softmod scripts — havaianasdestruido (2026\-10\-18)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b27d1b84-fnf-phoenix-engine/?after=d8540ebdc99d89f2bd086539c51decdb4913fb38+34>)
           - [888151f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c>) Update README\.md — PatoFlamejanteTV (2026\-10\-17)
           - [5599839](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5599839cc683bce3f6ed70a7650dce2aaf579b42>) feat\: show Mobile Options only on android\/ios builds \(\#118\) — PatoFlamejanteTV (2026\-10\-17)
           - [fb5a36c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fb5a36c8f6f75a52f78b3508e1753c43cd7eeb69>) Update TODO\.md — PatoFlamejanteTV (2026\-10\-17)
           - [a5cfb48](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5cfb484bec3300f2e219290005d3decda5168aa>) feat\(achievements\)\: add bad\_mod badge, resize award icons to 150x150 — havaianasdestruido (2026\-10\-17)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bleeding/?after=026f604d8de532660ef659647983c2437ca3f773+34>)
-          - [bd10b85](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd10b85b0dc2c7328aa12641a9b224a51e43046e>) feat\(debug\)\: add Haxe \+ C\/C\+\+ frame profiler with debug\/log export — havaianasdestruido (2026\-10\-17)
-          - [a41d726](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a41d72608f91388e4ec274a8a6f211b6f6006c7b>) fix\(android\)\: harden Media3 service lifecycle — havaianasdestruido (2026\-10\-17)
-          - [377440b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/377440bc2b8ebfed4dd3d439b7d38e71373c9d0a>) feat\(android\)\: add Media3 media session bridge — havaianasdestruido (2026\-10\-17)
-          - [22bc519](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22bc5197cdef567027e287f17e8a98f17da64c75>) Add files via upload — PatoFlamejanteTV (2026\-10\-16)
-          - [2b9f5ad](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b9f5adb02b59bfcf6653f5e04400b7370cf31a0>) Create readme\.txt — PatoFlamejanteTV (2026\-10\-16)
-          - [a90d015](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a90d01544ae2c2fa1e98b83034d45b64dcc7959d>) Make Windows phoenix\:\/\/ registration check\-before\-write and auto\-registe — PatoFlamejanteTV (2026\-10\-16)
+          - [3aecb9a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3aecb9a26141f7c3cad5f5dd912648b25bce3dea>) feat\: show Mobile Options only on android\/ios builds — havaianasdestruido (2026\-10\-17)
+          - [5d5c176](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d5c17677cf9883309df3b434266f6e281129461>) fix\: restore mobile hitbox note input \(\#116\) — PatoFlamejanteTV (2026\-10\-17)
+          - [9490e0d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4>) fix\: restore mobile hitbox note input — havaianasdestruido (2026\-10\-17)
+          - [0f2cd1c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0f2cd1cfd139f1ec532a84f69a2ee824422dd519>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — PatoFlamejanteTV (2026\-10\-17)
+          - [95623ba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856>) Merge branch 'main' into arena\/89d91e8c\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
+          - [78bbd93](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — havaianasdestruido (2026\-10\-17)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b27d1b84-fnf-phoenix-engine/?after=a90d01544ae2c2fa1e98b83034d45b64dcc7959d+34>)
           - [43b9831](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e>) Make Windows phoenix\:\/\/ registration check\-before\-write and auto\-registe — havaianasdestruido (2026\-10\-16)
           - [262adf6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/262adf6d98e587f3904d3c622600404b296789e4>) Add Android DocumentsProvider for crash logs and mods \(\#104\) — PatoFlamejanteTV (2026\-10\-16)
           - [bbb09c1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bbb09c171f0d36491567c43de48e9a026312bd7f>) Merge origin\/main into arena\/22536d1a\-fnf\-phoenix\-engine — havaianasdestruido (2026\-10\-16)
           - [72ba511](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/72ba5118cfdc83392fdf1dd427b52a3122354ff2>) fix\(android\)\: refresh partially deleted SAF directories — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bleeding/?after=3c8cc804816dd26c2e2f7e64c25caa3e7e17097a+34>)
-          - [bd61cf1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd61cf1f56220b164d220cb65a9d66f554c78008>) docs\: add Codename Engine parity backlog — havaianasdestruido (2026\-10\-16)
-          - [963492a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/963492abf21c06b7bb31749fd1b8d32ca101844e>) docs\: link TODO\.md backlog items to their tracking issues \(\#63\-\#96\) \(\#98 — PatoFlamejanteTV (2026\-10\-16)
-          - [6ee9f04](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ee9f04247c8202a42b11407bc80f9a02621e2ce>) docs\: link TODO\.md backlog items to their tracking issues — Arena Agent (2026\-10\-16)
-          - [27ea5a6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ea5a605f1c0789d493231fd1e83d95045696ef>) Merge pull request \#61 from havaianasdestruido\/arena\/68e4e694\-fnf\-phoeni — PatoFlamejanteTV (2026\-10\-16)
-          - [4caaaf2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4caaaf2fdf9286f2103cf0178a5c2b922a7d10fc>) Merge branch 'main' into arena\/68e4e694\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
-          - [b43f763](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b43f763994c56bc9aad8ad6765bff1cffac80702>) Update TODO\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [7db65bb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82>) fix\(android\)\: harden SAF provider integration and CI — havaianasdestruido (2026\-10\-16)
+          - [d8e8e81](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8e8e815755323b4c7f82decc272e014d7a3da9f>) feat\: add low\-level native system utilities \(\#103\) — PatoFlamejanteTV (2026\-10\-16)
+          - [78537ea](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561>) Merge branch 'main' into arena\/51740e85\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [27ed2f1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ed2f19dd440022000dfcbec688ef110b1d96a7>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ \(\#107\) — PatoFlamejanteTV (2026\-10\-16)
+          - [df45295](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5>) Merge branch 'main' into arena\/673b485f\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [785631f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe>) Fix BF Clicker mod gameplay \(\#105\) — PatoFlamejanteTV (2026\-10\-16)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b27d1b84-fnf-phoenix-engine/?after=b43f763994c56bc9aad8ad6765bff1cffac80702+34>)
           - [a254578](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a2545785c08e6dca94457fa0d75de8905994c07e>) ci\: remove temporary diagnostic workflow — havaianasdestruido (2026\-10\-16)
           - [e3982ff](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e3982ff829fbe948a5a9c2cf9b9848bbd8184c3c>) fix\: import Conductor in GameplaySettingsSubState \(\#43\) — havaianasdestruido (2026\-10\-16)
           - [03b3849](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/03b38494f79c19feca187e591cf3f42d95245f3e>) style\: tidy imports in moved library patches \(\#46\) — havaianasdestruido (2026\-10\-16)
           - [b1bc97f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1bc97f015c638253743124ca3d061c6b00a0c1d>) fix\: add explicit imports to moved library patches \(\#46\) — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bleeding/?after=b04c00ede10f8a789f712e7704e0768077d6774e+34>)
-          - [ce32df4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce32df47153047fe0b5d34e8bedceafb6a7b0598>) compressed music a bit \(\.OGG &amp; \.MP3\) — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [eabf5be](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/eabf5be559724c950fd4f10d634056105c15ed38>) tools\: fix audio compressor root default and the File\.Replace\(\) failure — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [04c399f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/04c399f7185482b5a469a999d6c6b315de5a55c0>) Add MP3 and OGG compression tools \(\#27\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [e139c90](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e139c900a24da4a2f1321105f1b9cf3eaa56cb77>) Create dependabot\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [5503461](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5503461e306d503d381d34dfcbdd9bcd29eb52b6>) Update README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [7381cfa](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7381cfac52c776bf3b8a2310dd06d009d7fd3c85>) feat\: add Phoenix URI deep links for Android, iOS and Windows \(\#25\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [8496c7a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8496c7afe450c48a62f772269d614eb848c39cbd>) docs\: expand every TBD section in CODESTYLE\.md \(\#26\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [55a1590](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/55a15905f33b972390da39603148a5c0b1060e3a>) Update TODO\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [40cadef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/40cadefa7d0d84abed2471eb08ecbbc12f42a372>) Update TODO\.md with new tasks for 4th wall features — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [f85ba43](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c>) Android platform layer \+ mobile editor support \(TODO\.md mobile P1\/P2 tas — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-      - [bolt\-nps\-optimization\-6990886896528488390](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/bolt-nps-optimization-6990886896528488390>) — HEAD: `a0e2db3`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bolt-nps-optimization-6990886896528488390>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bolt-nps-optimization-6990886896528488390>)
-          - [a0e2db3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a0e2db3d9b5a61af19e30c166fb92fee7d61dbaf>) ⚡ Bolt\: Optimize notesHitDateArray iteration logic in updateNps — google\-labs\-jules\[bot\] (2026\-10\-10)
-          - [5dec4eb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5dec4eb422d6142534587c27bca3747bd1c91da8>) ⚡ Bolt\: Optimize notesHitDateArray iteration logic in updateNps — google\-labs\-jules\[bot\] (2026\-10\-10)
-          - [73ad58e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/73ad58e3b76e02aac045ebeab23ebce168e9a63e>) docs\: full codebase documentation site \(Docusaurus\) \(\#31\) — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [df208ed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df208ede7b914077e460b4768a6d8e8483e824c4>) compress images by \~19% \+ add tools\/compress\-images scripts \(\#30\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [3b71fc1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3b71fc11040bb5feb1ecc15391328e2f632ed7ee>) Update README\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [b04c00e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b04c00ede10f8a789f712e7704e0768077d6774e>) build\: add NO\_BUILTIN\_CONTENT content\-stripped \(copyright\-safe\) build fl — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [ce32df4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce32df47153047fe0b5d34e8bedceafb6a7b0598>) compressed music a bit \(\.OGG &amp; \.MP3\) — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [eabf5be](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/eabf5be559724c950fd4f10d634056105c15ed38>) tools\: fix audio compressor root default and the File\.Replace\(\) failure — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [04c399f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/04c399f7185482b5a469a999d6c6b315de5a55c0>) Add MP3 and OGG compression tools \(\#27\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-          - [e139c90](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e139c900a24da4a2f1321105f1b9cf3eaa56cb77>) Create dependabot\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bolt-nps-optimization-6990886896528488390/?after=5ec5ba5432b7a1c76938c5331a9be6ddc4c40165+34>)
-          - [bda326f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bda326f0cefcf42206ca3773ae0b116692134a00>) Revise README\.md for Phoenix Engine updates — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [cd53ef6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cd53ef65316b3f4b7f5f595d1773464d804f8f8b>) Merge pull request \#19 from havaianasdestruido\/arena\/01a0d978\-fnf\-phoeni — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-26)
-          - [b86002c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b86002c7a1ca0b9ec8c7607ef16ffc3715637ffa>) fix\: point Android artifact uploads at the debug APK flavor — havaianasdestruido (2026\-09\-25)
-          - [e7bab58](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e7bab58afc41fa63b4d4370d86d9630283693f66>) Merge pull request \#18 from havaianasdestruido\/codex\/fix\-undefined\-symbo — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-24)
-          - [c603b00](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c603b0035227e6dfc0f18910b2623bbc63ac6fb1>) fix\(ci\)\: disable hxcpp LTO for Android — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [98baf4e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/98baf4edc004b7cc1b0693cd62462ef39c927493>) Merge pull request \#16 from havaianasdestruido\/codex\/fix\-windows\-builds\- — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [9bd823d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9bd823dad2063c1288cae53a3186dd36c4d4215f>) fix\: avoid TankmenBG reset signature conflict — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [d7b4de8](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d7b4de828255471fa72726c7f24d58ff58a477ba>) fix\(ci\)\: limit Windows C\+\+ build parallelism — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [105cc16](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/105cc16be8801bbaaef68310f5f09efc2e6ebd3e>) Merge pull request \#15 from havaianasdestruido\/codex\/remove\-obscene\-word — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [00139b4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/00139b4a6962e49172a2115b3fdf616187fed9dd>) refactor\: rename inappropriate identifiers — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bolt-nps-optimization-6990886896528488390/?after=b83f604b7007c88c36a8d87fe5ead519d2408221+34>)
-          - [62a07da](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/62a07dae3c1ba48d378b1b777fae1d3bc16d670e>) Update nightly\.yml — Pato \(new acc\) (2026\-08\-31)
-          - [662945b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/662945b94e9382fa1fab9da1826c9bf99853c817>) Update mobile\.yml — Pato \(new acc\) (2026\-08\-31)
-          - [181b9dd](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/181b9dd1792ba4850818e5df29902aa8f335a572>) Update mobile\-release\.yml — Pato \(new acc\) (2026\-08\-31)
-          - [31f39ab](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/31f39abd9c3997556de871d92b2a1dd48918e1ce>) Update nightly\.yml — Pato \(new acc\) (2026\-08\-31)
-          - [9aad3c7](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9aad3c7467837dd9e1a4e6a3eca159257e5fcf25>) Update mobile\.yml — Pato \(new acc\) (2026\-08\-31)
-          - [c9555e9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c9555e9167cd25382e7c787a08adb3e46b593614>) Update mobile\-release\.yml — Pato \(new acc\) (2026\-08\-31)
-          - [682639c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/682639c362a719cec04ec5341f9b305de1676436>) Update main\.yml — Pato \(new acc\) (2026\-08\-31)
-          - [a2180eb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a2180ebddf5d39f7ad6663acf011f9b30eb3ed84>) wtf — Pato \(new acc\) (2026\-08\-31)
-          - [6aa0104](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6aa01043a37ecc99dd16811ad10bac782b9b45c3>) asdagfd — Pato \(new acc\) (2026\-08\-31)
-          - [2056490](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/20564903272cca331b0b1ee150634428943442ae>) now the default "build only win \+ android" thing should work — Pato \(new acc\) (2026\-08\-31)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/bolt-nps-optimization-6990886896528488390/?after=b88410f0e50681c0d2ebad8cdf10adbfbe1c3b48+34>)
-          - [4e86b34](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4e86b3429b20cb3eeddf3828485508a12fe9bf86>) Fix mobile CI workflow paths, keystore handling, and null safety — google\-labs\-jules\[bot\] (2026\-08\-30)
-          - [adee2fe](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/adee2fec8cbd7d2f5f817d7fc563565fd413b630>) Fix Certificate type qualification in project\.hxp for HXP build — google\-labs\-jules\[bot\] (2026\-08\-30)
-          - [e18aa9c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e18aa9c3d85cf8c350f31bbc5c14665bd8c364e6>) Fix HXP certificate reference and update mobile CI workflows — google\-labs\-jules\[bot\] (2026\-08\-30)
-          - [b049c31](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b049c3172a677cf9b9ee456783a778a55f4d710c>) Add mobile and Android support with touch controls and CI workflows — google\-labs\-jules\[bot\] (2026\-08\-29)
-          - [b32e766](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b32e766873be17daf10731dba3e231e303ab26d4>) New readme and stuff — Pato \(new acc\) (2026\-08\-29)
-          - [1b0e64c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1b0e64c64e41558b541380b05b1292782049f211>) ci\: clear whole hxcpp cache to avoid stale PCH link errors — havaianasdestruido (2026\-08\-29)
-          - [aabd946](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/aabd946f1b4a7898e90083e88a7620e46c550cab>) refactor\: add headers package to categorize helper groups — havaianasdestruido (2026\-08\-28)
-          - [85ff843](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/85ff8436e3cb28d72d56de320d50fa900b94a3d7>) refactor\: extract remaining monoliths into helper classes — havaianasdestruido (2026\-08\-28)
-          - [4181d10](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4181d109d534da7874bc24beee64e44f2c30c43b>) yay\: new readme — Pato \(new acc\) (2026\-08\-28)
-          - [387269d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/387269d3c9879f53645b4c475e00d8dd6bb9935c>) ci\: drop stale precompiled headers from hxcpp cache — havaianasdestruido (2026\-08\-28)
-      - [main](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/main>) _(default)_ — HEAD: `cfd712b`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/main>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/main>)
+          - [be1cdc1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299>) ci\: fix temporary diagnostic permissions — havaianasdestruido (2026\-10\-16)
+          - [548674d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/548674dd8212df1a88f9b263a6c1961ede83bbf7>) ci\: trigger temporary diagnostic on branch push — havaianasdestruido (2026\-10\-16)
+          - [d748f4b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d748f4b1fd83dc653873e507d4d2749cb13dd091>) ci\: temporary diagnostic workflow \(to be removed\) — havaianasdestruido (2026\-10\-16)
+          - [6bc657b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49>) docs\: clarify Android versionName\/versionCode sources \(\#54\) — havaianasdestruido (2026\-10\-16)
+          - [f583f27](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67>) test\: add regression checks for Arena audit fixes \(\#42, \#43, \#44, \#45, \# — havaianasdestruido (2026\-10\-16)
+          - [5f4645d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918>) fix\: repair NO\_PRELOAD\_ALL LoadingState constructor and sound check \(\#55 — havaianasdestruido (2026\-10\-16)
+      - [arena\/f8fb6530\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/f8fb6530-fnf-phoenix-engine>) — HEAD: `3fc8d17`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/f8fb6530-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/f8fb6530-fnf-phoenix-engine>)
+          - [3fc8d17](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3fc8d171a432c0b74100cb4de29bedea11679a96>) chore\: keep python bytecode caches out of git — Arena Agent (2026\-10\-18)
+          - [d12abe0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d12abe0da09966e3dccff3089d9bdabe308edb9b>) fix\(android\)\: qualify FlxKey\.NONE in ControlsSubState — Arena Agent (2026\-10\-18)
+          - [352ec08](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/352ec0807b98151f24360ce9a4353afd5340b8d0>) ci\(debug\)\: show haxe error context — Arena Agent (2026\-10\-18)
+          - [52f8992](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/52f89924f33a278ce149c92d9a54ff7bbc255911>) ci\(debug\)\: dump the full build tail as annotations — Arena Agent (2026\-10\-18)
+          - [2b24fcc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b24fcca0e3d5b699e94392c43f02050c7f54066>) fix\(build\)\: don't let a dangling mod symlink kill every native build — Arena Agent (2026\-10\-18)
+          - [3b838a0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3b838a07b6a2d42713785ed38ea75c3c6b712063>) ci\(debug\)\: also run on pull requests — Arena Agent (2026\-10\-18)
+          - [a7436a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a7436a48b212bf405745797bfbafe801305e3b0a>) ci\(debug\)\: surface failing build output as annotations — Arena Agent (2026\-10\-18)
+          - [75e4686](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/75e468678cf7cde342944bca01f16302099ace08>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — PatoFlamejanteTV (2026\-10\-18)
+          - [a4fdf3d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4fdf3d3161d61d0238dcd2c411b4ea8ddac3b69>) Add opt\-in HARDWARE section to bind volume keys to note lanes \(\#81\) \(\#12 — PatoFlamejanteTV (2026\-10\-18)
+          - [0336683](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — havaianasdestruido (2026\-10\-18)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/f8fb6530-fnf-phoenix-engine/?after=fb5a36c8f6f75a52f78b3508e1753c43cd7eeb69+34>)
+          - [a5cfb48](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5cfb484bec3300f2e219290005d3decda5168aa>) feat\(achievements\)\: add bad\_mod badge, resize award icons to 150x150 — havaianasdestruido (2026\-10\-17)
+          - [3aecb9a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3aecb9a26141f7c3cad5f5dd912648b25bce3dea>) feat\: show Mobile Options only on android\/ios builds — havaianasdestruido (2026\-10\-17)
+          - [5d5c176](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d5c17677cf9883309df3b434266f6e281129461>) fix\: restore mobile hitbox note input \(\#116\) — PatoFlamejanteTV (2026\-10\-17)
+          - [9490e0d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9490e0d9e9a3bfd43ad9eb839787212a1d34d6b4>) fix\: restore mobile hitbox note input — havaianasdestruido (2026\-10\-17)
+          - [0f2cd1c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0f2cd1cfd139f1ec532a84f69a2ee824422dd519>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — PatoFlamejanteTV (2026\-10\-17)
+          - [95623ba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856>) Merge branch 'main' into arena\/89d91e8c\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
+          - [78bbd93](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — havaianasdestruido (2026\-10\-17)
+          - [b0f3e4a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf>) Add Mr\. Robot profiler achievement \(\#114\) — PatoFlamejanteTV (2026\-10\-17)
+          - [1508796](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6>) Add Mr\. Robot profiler achievement — havaianasdestruido (2026\-10\-17)
+          - [9d3586b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033>) Add Get a Job playtime achievement \(\#113\) — PatoFlamejanteTV (2026\-10\-17)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/f8fb6530-fnf-phoenix-engine/?after=bbb09c171f0d36491567c43de48e9a026312bd7f+34>)
+          - [72ba511](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/72ba5118cfdc83392fdf1dd427b52a3122354ff2>) fix\(android\)\: refresh partially deleted SAF directories — havaianasdestruido (2026\-10\-16)
+          - [7db65bb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82>) fix\(android\)\: harden SAF provider integration and CI — havaianasdestruido (2026\-10\-16)
+          - [d8e8e81](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8e8e815755323b4c7f82decc272e014d7a3da9f>) feat\: add low\-level native system utilities \(\#103\) — PatoFlamejanteTV (2026\-10\-16)
+          - [78537ea](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561>) Merge branch 'main' into arena\/51740e85\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [27ed2f1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/27ed2f19dd440022000dfcbec688ef110b1d96a7>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ \(\#107\) — PatoFlamejanteTV (2026\-10\-16)
+          - [df45295](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5>) Merge branch 'main' into arena\/673b485f\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [785631f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe>) Fix BF Clicker mod gameplay \(\#105\) — PatoFlamejanteTV (2026\-10\-16)
+          - [8812346](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44>) Merge branch 'main' into arena\/3bcc0d7b\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [047455b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8>) Bug Fix\: docs admonitions rendered as plain text \(\#106\) — PatoFlamejanteTV (2026\-10\-16)
+          - [df146ce](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3>) Merge branch 'main' into arena\/de139e13\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/f8fb6530-fnf-phoenix-engine/?after=03b38494f79c19feca187e591cf3f42d95245f3e+34>)
+          - [b1bc97f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1bc97f015c638253743124ca3d061c6b00a0c1d>) fix\: add explicit imports to moved library patches \(\#46\) — havaianasdestruido (2026\-10\-16)
+          - [be1cdc1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/be1cdc1cd9d62dc2b33ba9ff90e3adc4ce9d3299>) ci\: fix temporary diagnostic permissions — havaianasdestruido (2026\-10\-16)
+          - [548674d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/548674dd8212df1a88f9b263a6c1961ede83bbf7>) ci\: trigger temporary diagnostic on branch push — havaianasdestruido (2026\-10\-16)
+          - [d748f4b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d748f4b1fd83dc653873e507d4d2749cb13dd091>) ci\: temporary diagnostic workflow \(to be removed\) — havaianasdestruido (2026\-10\-16)
+          - [6bc657b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49>) docs\: clarify Android versionName\/versionCode sources \(\#54\) — havaianasdestruido (2026\-10\-16)
+          - [f583f27](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67>) test\: add regression checks for Arena audit fixes \(\#42, \#43, \#44, \#45, \# — havaianasdestruido (2026\-10\-16)
+          - [5f4645d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918>) fix\: repair NO\_PRELOAD\_ALL LoadingState constructor and sound check \(\#55 — havaianasdestruido (2026\-10\-16)
+          - [32c8d6e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf>) fix\: give Mods and ModsStub distinct type paths \(\#52\) — havaianasdestruido (2026\-10\-16)
+          - [4a030d9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22>) fix\: expose Function\_StopLua global to Python scripts \(\#51\) — havaianasdestruido (2026\-10\-16)
+          - [16aa28b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744>) fix\: remove dead Prebuild\/Postbuild build\-hook config \(\#50\) — havaianasdestruido (2026\-10\-16)
+      - [arena\/2c681fd2\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/2c681fd2-fnf-phoenix-engine>) — HEAD: `df1efbf`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/2c681fd2-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/2c681fd2-fnf-phoenix-engine>)
+          - [df1efbf](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df1efbf92cf67647df3f3476c92be1e22b8be3aa>) fix\: complete \#69 — audit neighbouring shader classes for leftover per\-c — havaianasdestruido (2026\-10\-18)
+          - [18deaf6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/18deaf6180840d3a67b10527feb607d8c3321592>) Atualizar o TODO\.md — PatoFlamejanteTV (2026\-10\-18)
+          - [75e4686](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/75e468678cf7cde342944bca01f16302099ace08>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — PatoFlamejanteTV (2026\-10\-18)
+          - [a4fdf3d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4fdf3d3161d61d0238dcd2c411b4ea8ddac3b69>) Add opt\-in HARDWARE section to bind volume keys to note lanes \(\#81\) \(\#12 — PatoFlamejanteTV (2026\-10\-18)
+          - [0336683](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — havaianasdestruido (2026\-10\-18)
+          - [57988f9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/57988f9b851d1733e1938a010699e0224069442d>) feat\(android\)\: opt\-in HARDWARE section to bind volume keys to note lanes — Arena Agent (2026\-10\-18)
+          - [c002aed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c002aed1b0dcbdc619b5889a058798ced1a0f065>) Bleeding \(\#124\) — PatoFlamejanteTV (2026\-10\-18)
+          - [d90b38c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d90b38c80ded9070b8d1440e2987e583fe0ac283>) Add fnf\_030\_ui modpack as sparse submodule in mods\/ \+ sparse\-clone workf — PatoFlamejanteTV (2026\-10\-18)
+          - [3bc7402](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3bc740237d6fe57f0c34a6388f9ec24ae5493172>) Bug Fix\: freeplay "Anti\-Crash Tool" blocked every song behind a modal di — PatoFlamejanteTV (2026\-10\-18)
+          - [e61394e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e61394ea8d0244087b474eedd527edf00774b532>) Add workflow to clone psych\-scripts submodule with sparse checkout — havaianasdestruido (2026\-10\-18)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/2c681fd2-fnf-phoenix-engine/?after=0f2cd1cfd139f1ec532a84f69a2ee824422dd519+34>)
+          - [95623ba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856>) Merge branch 'main' into arena\/89d91e8c\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
+          - [78bbd93](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — havaianasdestruido (2026\-10\-17)
+          - [b0f3e4a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf>) Add Mr\. Robot profiler achievement \(\#114\) — PatoFlamejanteTV (2026\-10\-17)
+          - [1508796](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6>) Add Mr\. Robot profiler achievement — havaianasdestruido (2026\-10\-17)
+          - [9d3586b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033>) Add Get a Job playtime achievement \(\#113\) — PatoFlamejanteTV (2026\-10\-17)
+          - [56b13ef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584>) Merge remote\-tracking branch 'origin\/main' into arena\/00a50a95\-fnf\-phoen — havaianasdestruido (2026\-10\-17)
+          - [daf5d61](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/daf5d615e745fd1e964e2f4e9662549ade33c7cf>) Add Get a Job playtime achievement — havaianasdestruido (2026\-10\-17)
+          - [1cfdef1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1cfdef1d4dcbdb5e83326f5c75c117acc031b808>) feat\: implement Wowza mod badge \(\#112\) — PatoFlamejanteTV (2026\-10\-17)
+          - [035f862](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/035f862ca3201e8285095d245e9739e0658d1bb7>) feat\: implement Wowza mod badge — havaianasdestruido (2026\-10\-17)
+          - [6af5bf1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6af5bf1cfc1ad9b7af30157e4ec61a386e195610>) add\: new achievement icons — PatoFlamejanteTV (2026\-10\-17)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/2c681fd2-fnf-phoenix-engine/?after=27ed2f19dd440022000dfcbec688ef110b1d96a7+34>)
+          - [df45295](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5>) Merge branch 'main' into arena\/673b485f\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [785631f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe>) Fix BF Clicker mod gameplay \(\#105\) — PatoFlamejanteTV (2026\-10\-16)
+          - [8812346](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44>) Merge branch 'main' into arena\/3bcc0d7b\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [047455b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8>) Bug Fix\: docs admonitions rendered as plain text \(\#106\) — PatoFlamejanteTV (2026\-10\-16)
+          - [df146ce](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3>) Merge branch 'main' into arena\/de139e13\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [b1a34a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c>) Correct BF Clicker hitbox timer and lifecycle — havaianasdestruido (2026\-10\-16)
+          - [4f98845](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ — havaianasdestruido (2026\-10\-16)
+          - [b64271e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b64271e0a3facf5844011f06849f906885cf21c5>) fix\(website\)\: use directive\-label admonition syntax so notices render — havaianasdestruido (2026\-10\-16)
+          - [1a70f06](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1a70f06037738da6794841270da782301b5addec>) feat\: add low\-level native system utilities — havaianasdestruido (2026\-10\-16)
+          - [6a29671](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6a296714498d5abdda12bcc8764ce258926bf5ab>) Fix BF Clicker mod gameplay state and input — havaianasdestruido (2026\-10\-16)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/2c681fd2-fnf-phoenix-engine/?after=6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49+34>)
+          - [f583f27](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67>) test\: add regression checks for Arena audit fixes \(\#42, \#43, \#44, \#45, \# — havaianasdestruido (2026\-10\-16)
+          - [5f4645d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918>) fix\: repair NO\_PRELOAD\_ALL LoadingState constructor and sound check \(\#55 — havaianasdestruido (2026\-10\-16)
+          - [32c8d6e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf>) fix\: give Mods and ModsStub distinct type paths \(\#52\) — havaianasdestruido (2026\-10\-16)
+          - [4a030d9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22>) fix\: expose Function\_StopLua global to Python scripts \(\#51\) — havaianasdestruido (2026\-10\-16)
+          - [16aa28b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744>) fix\: remove dead Prebuild\/Postbuild build\-hook config \(\#50\) — havaianasdestruido (2026\-10\-16)
+          - [4f3053d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab>) refactor\: move vendored library patches to source\-haxelib\-patches \(\#46\) — havaianasdestruido (2026\-10\-16)
+          - [f1508fb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1508fb58344f1127fdf19b3308d6a5c96caee45>) fix\: make 'link' options work as press\-to\-run actions \(\#45\) — havaianasdestruido (2026\-10\-16)
+          - [1ecbf7a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1ecbf7acf90bdf402a155653258ee93026f6486b>) fix\: align script hook argument lists with documentation \(\#44\) — havaianasdestruido (2026\-10\-16)
+          - [7cdc13e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cdc13e8eb06bb703e56ef649078e78ed7db6df1>) fix\: wire Safe Frames option to Conductor\.recalculateTimings \(\#43\) — havaianasdestruido (2026\-10\-16)
+          - [5066179](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50661795ca86c8b68c69c1a4d3a42bdcddce71d5>) fix\: derive Phoenix version from project version and fix update check \(\# — havaianasdestruido (2026\-10\-16)
+      - [arena\/21a081da\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/21a081da-fnf-phoenix-engine>) — HEAD: `7cefa78`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/21a081da-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/21a081da-fnf-phoenix-engine>)
+          - [7cefa78](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cefa789152915e21e99ff05096acd928f5fd65f>) feat\(window\)\: transparent window support \(FlxTransWindow port\) \(\#95\) — Arena Agent (2026\-10\-18)
+          - [c002aed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c002aed1b0dcbdc619b5889a058798ced1a0f065>) Bleeding \(\#124\) — PatoFlamejanteTV (2026\-10\-18)
+          - [d90b38c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d90b38c80ded9070b8d1440e2987e583fe0ac283>) Add fnf\_030\_ui modpack as sparse submodule in mods\/ \+ sparse\-clone workf — PatoFlamejanteTV (2026\-10\-18)
+          - [3bc7402](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3bc740237d6fe57f0c34a6388f9ec24ae5493172>) Bug Fix\: freeplay "Anti\-Crash Tool" blocked every song behind a modal di — PatoFlamejanteTV (2026\-10\-18)
+          - [e61394e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e61394ea8d0244087b474eedd527edf00774b532>) Add workflow to clone psych\-scripts submodule with sparse checkout — havaianasdestruido (2026\-10\-18)
+          - [6ed692b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ed692ba653ea367b0b2ed5fbf79d570d9218d51>) Add fnf\_030\_ui from psych\-scripts as sparse submodule in mods\/ — havaianasdestruido (2026\-10\-18)
+          - [6cc4a8a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6cc4a8a581f5f2bd496b659a1ef4e90e33fea2ae>) Add optional full\-width widescreen layout and resize\-safe rendering \(\#12 — PatoFlamejanteTV (2026\-10\-18)
+          - [879709b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/879709b8b18dfb05e5463630a9ea4bc36e573b01>) Merge branch 'bleeding' into arena\/4a14b170\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-18)
+          - [13aae99](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/13aae99e804fb4796505d464bfd988121a4989a9>) fix\: stop freeplay's bogus "no JSON\/audio" dialog blocking every song — havaianasdestruido (2026\-10\-18)
+          - [38a95dd](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad>) Keep mobile hitbox lanes held across multiple touches — havaianasdestruido (2026\-10\-18)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/21a081da-fnf-phoenix-engine/?after=9d3586b7bff15337ba8ca7b63494c655f911f033+34>)
+          - [56b13ef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584>) Merge remote\-tracking branch 'origin\/main' into arena\/00a50a95\-fnf\-phoen — havaianasdestruido (2026\-10\-17)
+          - [daf5d61](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/daf5d615e745fd1e964e2f4e9662549ade33c7cf>) Add Get a Job playtime achievement — havaianasdestruido (2026\-10\-17)
+          - [1cfdef1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1cfdef1d4dcbdb5e83326f5c75c117acc031b808>) feat\: implement Wowza mod badge \(\#112\) — PatoFlamejanteTV (2026\-10\-17)
+          - [035f862](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/035f862ca3201e8285095d245e9739e0658d1bb7>) feat\: implement Wowza mod badge — havaianasdestruido (2026\-10\-17)
+          - [6af5bf1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6af5bf1cfc1ad9b7af30157e4ec61a386e195610>) add\: new achievement icons — PatoFlamejanteTV (2026\-10\-17)
+          - [a0f6f6e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a0f6f6e7e5661af98afe0d3452be84dc8a8445c6>) feat\(debug\)\: add Haxe \+ C\/C\+\+ Frame Profiler with debug\/log export \(\#110 — PatoFlamejanteTV (2026\-10\-17)
+          - [6c551cf](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6c551cfb2538c7ca37ce247588b244ba7cc5bf39>) fix\(profiler\)\: restore relative buildXml path and harden lifecycle, incl — havaianasdestruido (2026\-10\-17)
+          - [a705e28](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a705e282d1bb893df3ae28fb705988dbe2c55290>) fix\(debug\)\: harden frame profiler metrics, phase stack, overhead, and CS — havaianasdestruido (2026\-10\-17)
+          - [091f3b7](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/091f3b7ddd23bd484659aed601037bc838a34ed2>) Merge branch 'main' into arena\/b0eafba3\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
+          - [0e1d418](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0e1d418bcdd8fbf1261de0d08be4a9fee624728a>) Add Android respect\-cutout \/ real fullscreen setting \(\#111\) — PatoFlamejanteTV (2026\-10\-17)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/21a081da-fnf-phoenix-engine/?after=df146cee28623da3985130a96457c7dc79c93dd3+34>)
+          - [b1a34a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c>) Correct BF Clicker hitbox timer and lifecycle — havaianasdestruido (2026\-10\-16)
+          - [4f98845](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ — havaianasdestruido (2026\-10\-16)
+          - [b64271e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b64271e0a3facf5844011f06849f906885cf21c5>) fix\(website\)\: use directive\-label admonition syntax so notices render — havaianasdestruido (2026\-10\-16)
+          - [1a70f06](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1a70f06037738da6794841270da782301b5addec>) feat\: add low\-level native system utilities — havaianasdestruido (2026\-10\-16)
+          - [6a29671](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6a296714498d5abdda12bcc8764ce258926bf5ab>) Fix BF Clicker mod gameplay state and input — havaianasdestruido (2026\-10\-16)
+          - [2f319f4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2f319f4a2b98d7af3be11a73a5a638103f27412a>) feat\(android\)\: expose crash logs and mods via SAF — havaianasdestruido (2026\-10\-16)
+          - [8562e0e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8562e0eaad17189b8884debf2feccdf86754bd06>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [a777e3d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a777e3df81fd752c7785336fbd6f8c16638c1a1b>) docs\: add Windows window API inventory \(\#102\) — PatoFlamejanteTV (2026\-10\-16)
+          - [2a15b23](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2a15b2388f005581cfd91217b771db77c049cd64>) fix\: remove noisy traces and guard Discord callback \(\#101\) — PatoFlamejanteTV (2026\-10\-16)
+          - [1ef526e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1ef526ecba28efb6f030f48362d488c7d31854b2>) Merge branch 'main' into arena\/03c182cc\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/21a081da-fnf-phoenix-engine/?after=16aa28b04eb6cade28aa84c995465eb440e81744+34>)
+          - [4f3053d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab>) refactor\: move vendored library patches to source\-haxelib\-patches \(\#46\) — havaianasdestruido (2026\-10\-16)
+          - [f1508fb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1508fb58344f1127fdf19b3308d6a5c96caee45>) fix\: make 'link' options work as press\-to\-run actions \(\#45\) — havaianasdestruido (2026\-10\-16)
+          - [1ecbf7a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1ecbf7acf90bdf402a155653258ee93026f6486b>) fix\: align script hook argument lists with documentation \(\#44\) — havaianasdestruido (2026\-10\-16)
+          - [7cdc13e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cdc13e8eb06bb703e56ef649078e78ed7db6df1>) fix\: wire Safe Frames option to Conductor\.recalculateTimings \(\#43\) — havaianasdestruido (2026\-10\-16)
+          - [5066179](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50661795ca86c8b68c69c1a4d3a42bdcddce71d5>) fix\: derive Phoenix version from project version and fix update check \(\# — havaianasdestruido (2026\-10\-16)
+          - [35aab05](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/35aab05920179a925026ea84b71728d1e555911b>) fix\: repair PR comment, Pages and triage workflows \(\#47, \#48, \#49, \#59\) — havaianasdestruido (2026\-10\-16)
+          - [ecd756b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ecd756b300c01ccf9dad2ab9fe1d66dfd5658f32>) fix\: align CI cache key, Haxe version and mobile deps \(\#57, \#60\) — havaianasdestruido (2026\-10\-16)
+          - [05fe9c1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/05fe9c1851b787677fd86a884a55bee249524290>) fix\: pin git dependencies to commits and unify hxcpp fork \(\#42, \#58\) — havaianasdestruido (2026\-10\-16)
+          - [cb93fe0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cb93fe044333dc74b386da9ba55e0873590fa6b9>) ⚡ Bolt\: Avoid O\(n\) indexOf when no scripts are active \(\#35\) — PatoFlamejanteTV (2026\-10\-13)
+          - [e938eb1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e938eb1ad9bbd94ccd917bd12c71c697ad4141e6>) ⚡ Bolt\: Avoid O\(n\) indexOf when no scripts are active \(\#34\) — PatoFlamejanteTV (2026\-10\-11)
+      - [arena\/46b47d80\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/46b47d80-fnf-phoenix-engine>) — HEAD: `36bb1a5`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/46b47d80-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/46b47d80-fnf-phoenix-engine>)
+          - [36bb1a5](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/36bb1a5658a332212a107ee2d9849d6d9937aa44>) feat\: port META\_HORROR 4th\-wall\-breaking effects with credits \(\#94\) — havaianasdestruido (2026\-10\-18)
           - [cfd712b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cfd712b45dc35b5f7e13ed71e48b80bf0bea2986>) ci\: run Build, Mobile and Checks workflows on bleeding too \(\#123\) — PatoFlamejanteTV (2026\-10\-18)
           - [b9632c9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc>) ci\: run Build, Mobile and Checks workflows on bleeding too — havaianasdestruido (2026\-10\-18)
           - [e08a8b4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e08a8b401f42ce0ed7e04c20559daf4ccd1dd817>) Enhancement\: register phoenix\:\/\/ from a Misc "Toggle Deeplink" option, n — PatoFlamejanteTV (2026\-10\-17)
@@ -259,8 +260,8 @@
           - [888151f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c>) Update README\.md — PatoFlamejanteTV (2026\-10\-17)
           - [5599839](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5599839cc683bce3f6ed70a7650dce2aaf579b42>) feat\: show Mobile Options only on android\/ios builds \(\#118\) — PatoFlamejanteTV (2026\-10\-17)
           - [fb5a36c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fb5a36c8f6f75a52f78b3508e1753c43cd7eeb69>) Update TODO\.md — PatoFlamejanteTV (2026\-10\-17)
-          - [a5cfb48](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5cfb484bec3300f2e219290005d3decda5168aa>) feat\(achievements\)\: add bad\_mod badge, resize award icons to 150x150 — havaianasdestruido (2026\-10\-17)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/main/?after=026f604d8de532660ef659647983c2437ca3f773+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/46b47d80-fnf-phoenix-engine/?after=6023b1ce5f20288f8bfb3d907c53bcba7806cddf+34>)
+          - [026f604](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/026f604d8de532660ef659647983c2437ca3f773>) feat\(android\)\: add Media3 media session bridge \(\#109\) — PatoFlamejanteTV (2026\-10\-17)
           - [bd10b85](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd10b85b0dc2c7328aa12641a9b224a51e43046e>) feat\(debug\)\: add Haxe \+ C\/C\+\+ frame profiler with debug\/log export — havaianasdestruido (2026\-10\-17)
           - [a41d726](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a41d72608f91388e4ec274a8a6f211b6f6006c7b>) fix\(android\)\: harden Media3 service lifecycle — havaianasdestruido (2026\-10\-17)
           - [377440b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/377440bc2b8ebfed4dd3d439b7d38e71373c9d0a>) feat\(android\)\: add Media3 media session bridge — havaianasdestruido (2026\-10\-17)
@@ -270,8 +271,8 @@
           - [43b9831](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e>) Make Windows phoenix\:\/\/ registration check\-before\-write and auto\-registe — havaianasdestruido (2026\-10\-16)
           - [262adf6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/262adf6d98e587f3904d3c622600404b296789e4>) Add Android DocumentsProvider for crash logs and mods \(\#104\) — PatoFlamejanteTV (2026\-10\-16)
           - [bbb09c1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bbb09c171f0d36491567c43de48e9a026312bd7f>) Merge origin\/main into arena\/22536d1a\-fnf\-phoenix\-engine — havaianasdestruido (2026\-10\-16)
-          - [72ba511](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/72ba5118cfdc83392fdf1dd427b52a3122354ff2>) fix\(android\)\: refresh partially deleted SAF directories — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/main/?after=3c8cc804816dd26c2e2f7e64c25caa3e7e17097a+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/46b47d80-fnf-phoenix-engine/?after=e361ca43cbc86aa057a417e79bded11ea1f98cf4+34>)
+          - [3c8cc80](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3c8cc804816dd26c2e2f7e64c25caa3e7e17097a>) docs\: add Codename Engine parity backlog to TODO\.md \(\#99\) — PatoFlamejanteTV (2026\-10\-16)
           - [bd61cf1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd61cf1f56220b164d220cb65a9d66f554c78008>) docs\: add Codename Engine parity backlog — havaianasdestruido (2026\-10\-16)
           - [963492a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/963492abf21c06b7bb31749fd1b8d32ca101844e>) docs\: link TODO\.md backlog items to their tracking issues \(\#63\-\#96\) \(\#98 — PatoFlamejanteTV (2026\-10\-16)
           - [6ee9f04](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ee9f04247c8202a42b11407bc80f9a02621e2ce>) docs\: link TODO\.md backlog items to their tracking issues — Arena Agent (2026\-10\-16)
@@ -281,8 +282,8 @@
           - [a254578](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a2545785c08e6dca94457fa0d75de8905994c07e>) ci\: remove temporary diagnostic workflow — havaianasdestruido (2026\-10\-16)
           - [e3982ff](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e3982ff829fbe948a5a9c2cf9b9848bbd8184c3c>) fix\: import Conductor in GameplaySettingsSubState \(\#43\) — havaianasdestruido (2026\-10\-16)
           - [03b3849](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/03b38494f79c19feca187e591cf3f42d95245f3e>) style\: tidy imports in moved library patches \(\#46\) — havaianasdestruido (2026\-10\-16)
-          - [b1bc97f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1bc97f015c638253743124ca3d061c6b00a0c1d>) fix\: add explicit imports to moved library patches \(\#46\) — havaianasdestruido (2026\-10\-16)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/main/?after=b04c00ede10f8a789f712e7704e0768077d6774e+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/46b47d80-fnf-phoenix-engine/?after=3b71fc11040bb5feb1ecc15391328e2f632ed7ee+34>)
+          - [b04c00e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b04c00ede10f8a789f712e7704e0768077d6774e>) build\: add NO\_BUILTIN\_CONTENT content\-stripped \(copyright\-safe\) build fl — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
           - [ce32df4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce32df47153047fe0b5d34e8bedceafb6a7b0598>) compressed music a bit \(\.OGG &amp; \.MP3\) — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
           - [eabf5be](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/eabf5be559724c950fd4f10d634056105c15ed38>) tools\: fix audio compressor root default and the File\.Replace\(\) failure — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
           - [04c399f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/04c399f7185482b5a469a999d6c6b315de5a55c0>) Add MP3 and OGG compression tools \(\#27\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
@@ -292,102 +293,102 @@
           - [8496c7a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8496c7afe450c48a62f772269d614eb848c39cbd>) docs\: expand every TBD section in CODESTYLE\.md \(\#26\) — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
           - [55a1590](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/55a15905f33b972390da39603148a5c0b1060e3a>) Update TODO\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
           - [40cadef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/40cadefa7d0d84abed2471eb08ecbbc12f42a372>) Update TODO\.md with new tasks for 4th wall features — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-27)
-          - [f85ba43](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f85ba4378a0a9ebe2d28d6bdc0e147c940888a3c>) Android platform layer \+ mobile editor support \(TODO\.md mobile P1\/P2 tas — arena\-ai\-coding\-agent\[bot\] (2026\-09\-27)
-      - [minify\-json](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/minify-json>) — HEAD: `006f204`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/minify-json>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/minify-json>)
-          - [006f204](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/006f204d2e08bb2aa24e529ed964b3bdabdecc48>) unchore\: beautify \.JSONs again due to requests — havaianasdestruido (2026\-08\-10)
-          - [6ab87cf](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ab87cfb2a3a054ac40dceb5ac6becc82edbfae7>) chore\: compressed \.OGG &amp; \.MP3 files from assets — havaianasdestruido (2026\-08\-10)
-          - [9133a46](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9133a46fdf112fb82f457dd782bc515d0ee95f01>) chore\: minified all \.JSON files — havaianasdestruido (2026\-08\-10)
-          - [458ddd3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/458ddd35dfb43d2daf0e81abbdd021e5e30dea7a>) Remove excluded images from assets — Flynn Waiver (2026\-08\-10)
-          - [510c422](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/510c4224cf503bc0474244dd409105809000c995>) run oxipng for good measure — Flynn Waiver (2026\-08\-10)
-          - [0ce69c0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0ce69c04cea04056f481b7d773b6ac8b4cccea20>) Merge pull request \#1575 from havaianasdestruido\/asset\-compression\-wip — Flynn Waiver (2026\-08\-10)
-          - [2d611b8](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2d611b8a04a8ff1fd6b180fb032f33167323acc2>) Merge branch 'JordanSantiagoYT\:main' into asset\-compression\-wip — Pato \(new acc\) (2026\-08\-10)
-          - [ee4ad74](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ee4ad745136495f4ea62e393079e3b9fa7c3ec8c>) fix MORE crashes related to defaultCamZoom — JordanSantiagoYT (2026\-08\-10)
-          - [dbc0687](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dbc0687f14a7d2bcfa4510b5df34bddc8ea75e43>) remove newline in project\.hxp — JordanSantiagoYT (2026\-08\-09)
-          - [5f027e2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f027e2f0527628dbd55454ec08eb7a45051d6c6>) compressed some more — UltimateQuack (2026\-08\-09)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/minify-json/?after=da66fc28821eeb25fc03e4dad432fee555aa3659+34>)
-          - [be0ed47](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/be0ed47653f963f216813e20530de850cc930de2>) more defaultCamZoom shit — JordanSantiagoYT (2026\-06\-19)
-          - [47df860](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/47df8601b46dccafa503c2ba961814bbfc840c60>) yeah i have no idea what's happening — Jordan Santiago (2026\-06\-19)
-          - [66ebe1b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/66ebe1bb73afb03d4e57591281b9249fc44084ce>) Add lime rebuild line — Jordan Santiago (2026\-06\-19)
-          - [490cc3a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/490cc3a6ddb0077bc12c2bf4bda6c696855eb16d>) wait whoops — JordanSantiagoYT (2026\-06\-19)
-          - [07361f3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/07361f3d8c8cba269620a0013585b66cd7c3eac5>) Bump JS version to 1\.51\.0\. — JordanSantiagoYT (2026\-06\-19)
-          - [ac5d66c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ac5d66c5470b48ecd4f3a60afaa646313a2a9a17>) Remake Set Camera Zoom function — JordanSantiagoYT (2026\-06\-19)
-          - [e276e12](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e276e12a84aa06db5afa1ea87462d5fc2e8febec>) whoops — JordanSantiagoYT (2026\-06\-17)
-          - [09eec51](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/09eec517307bd8c8152c7e522ef24546b2982cfb>) Change camera zooming to the V\-Slice system — JordanSantiagoYT (2026\-06\-17)
-          - [9bfef18](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9bfef182929d28152ce83cd31fb681ec8ac78255>) GC Optimization \(hopefully\) — Flynn Waiver (2026\-06\-14)
-          - [0a0ff0f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0a0ff0f7ac133b5e53fdb2af9b93193344e888e1>) Add HaxeUI preprocessor defines to project — Flynn Waiver (2026\-06\-03)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/minify-json/?after=42d4edffa14cb2ab12dd705a6a8934caa7059346+34>)
-          - [2a243af](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2a243af149e1608d7b46d500d8d850bc3dc53337>) fix\: scared anims forcing idle animations in Week 2 — Flynn Waiver (2026\-04\-05)
-          - [a151988](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a1519881c155261d21b3b8ab221fb3d21641cb4c>) Merge branch 'main' of https\:\/\/github\.com\/JordanSantiagoYT\/FNF\-JS\-Engine — Flynn Waiver (2026\-04\-05)
-          - [b540b26](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b540b2668c684985857ba8855e3e209733baeecf>) Repack note assets and refactor dialogue parsing — Flynn Waiver (2026\-04\-05)
-          - [306df5d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/306df5dcc405b50d807f7781af0fb8417fdf1d73>) Make CRM use the user\-specified render path\. — JordanSantiagoYT (2026\-04\-04)
-          - [4fe49ca](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4fe49cad0ccd57305f1eb81b55ca9c928e540363>) Simplify Map initialization in Highscore class — Flynn Waiver (2026\-04\-02)
-          - [cb7b635](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cb7b635defc8ec9bc63222fcc04dd87cee0da0b4>) use the fixed icons from Funkin — Flynn Waiver (2026\-03\-30)
-          - [b313203](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b313203446a3c247ffbd95019b311d73c7a63f36>) Use resolved 'skin' variable in initSplash — Flynn Waiver (2026\-03\-30)
-          - [8aac433](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8aac4334cecd28ec4dfc08ea15a7b0f134a0f5d4>) Merge branch 'main' of https\:\/\/github\.com\/JordanSantiagoYT\/FNF\-JS\-Engine — Flynn Waiver (2026\-03\-30)
-          - [3210fc0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3210fc0556d955859a719b35510748b7e834db67>) test\: Optimization from CNE — Flynn Waiver (2026\-03\-30)
-          - [4561d1c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4561d1c9464dc141350af5dbe59be6cbb693ac7e>) Remove Showcase Mode — JordanSantiagoYT (2026\-03\-28)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/minify-json/?after=6eddf4809d84c49bb28de95292e543bbc5d29b3f+34>)
-          - [0fbca03](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0fbca035e76f0bf865d7d0bd28f24c7ea44a2486>) WIP\: Mods rewrite — Vinegar \(Flynn Waiver\) (2026\-03\-14)
-          - [d121fb7](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d121fb7d79cdd4e785ee034b2ee584b89e8db41e>) Use DISCORD\_ALLOWED for Discord presence — Vinegar \(Flynn Waiver\) (2026\-03\-14)
-          - [61fca76](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/61fca764be0d5e6e67bfe399677d83f8f8370e64>) Remove mod\-install dead code and Neko GC support — Vinegar \(Flynn Waiver\) (2026\-03\-14)
-          - [dfee41f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dfee41f574a5a674c407b80bf6710d743ad9936f>) Set FlxSprite defaultAntialiasing on change — Vinegar \(Flynn Waiver\) (2026\-03\-14)
-          - [3bffd4b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3bffd4b3946d4fc4e8b40d77be12e2af3a388326>) update flixel things — Vinegar \(Flynn Waiver\) (2026\-03\-11)
-          - [61c9ff3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/61c9ff33965e31c366290a3b70596f702da77eb6>) Merge pull request \#1486 from bubxd\/patch\-1 — Vinegar \(Flynn Waiver\) (2026\-03\-09)
-          - [59e90f5](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/59e90f542753289bac6022bec8f01931c9e6f7a3>) what — bub (2026\-03\-09)
-          - [dca76cc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dca76cc2168dfdc6829041b8c9651fe790006608>) Merge pull request \#1476 from JordanSantiagoYT\/refactor\/safeGameovers — Vinegar \(Flynn Waiver\) (2026\-02\-27)
-          - [ce26055](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce260550abe507246612c5c3e689f44819e864c6>) Add generic game over &amp; refactor GameOverSubstate — Vinegar \(Flynn Waiver\) (2026\-02\-25)
-          - [b0c2165](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0c216549e9ba6ede17599c2aab7255e936d374b>) Sustain note angle fix \+ EditorPlayState fix — JordanSantiagoYT (2026\-02\-23)
-      - [mobile\-test](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/mobile-test>) — HEAD: `366e3a1`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/mobile-test>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/mobile-test>)
-          - [366e3a1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/366e3a1bb5b0a7fa7b3a8a90c86fb0307cd4686a>) Make locals final, add sound fallback &amp; logging — Flynn Waiver (2026\-08\-14)
-          - [73609fa](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/73609fa36c2ac888490e14d58c6eab8f19cfde8a>) Multiple fixes related to bottlenecks on the codebase \(Haxe &amp; Lua \(&amp; HSc — Pato \(new acc\) (2026\-08\-13)
-          - [541507e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/541507edcf8f47e37fa0bcb97d569f55b651a1af>) Delete source\/ImageOutline\.hx — Flynn Waiver (2026\-08\-12)
-          - [7f83bb2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7f83bb27886d281e018b8c7fdb113bb85e01162e>) Remove "Counter Border" — JordanSantiagoYT (2026\-08\-12)
-          - [2355cb0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2355cb08e0d2cdac00b174572835c42fb5d30f72>) Merge branch 'main' of https\:\/\/github\.com\/JordanSantiagoYT\/FNF\-JS\-Engine — JordanSantiagoYT (2026\-08\-11)
-          - [cf37b69](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cf37b69a69aec875ae10ce29b0ba02160734df18>) claps hands — JordanSantiagoYT (2026\-08\-11)
-          - [d8b7db1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8b7db17ac17c643f62103fc330fbd6d915f3a59>) Merge branch 'main' of https\:\/\/github\.com\/JordanSantiagoYT\/FNF\-JS\-Engine — Flynn Waiver (2026\-08\-11)
-          - [871323b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/871323b491662867ec1c227ddc37e1c5b24f268b>) fix\: HScript\-improved should now replace HScript — Flynn Waiver (2026\-08\-11)
-          - [1a434a2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1a434a28c4dbc6f5f5f604e56415f2b163f4b6c0>) Merge pull request \#1587 from havaianasdestruido\/git\-clone\-warning — Flynn Waiver (2026\-08\-11)
-          - [e82534b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e82534b865d26d45164e86ccdb7d3fc90908ff51>) Update README\.md — Pato \(new acc\) (2026\-08\-11)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/mobile-test/?after=6f3a6708dd50e7c63d97b5f42fc703feb42bab09+34>)
-          - [898bbed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/898bbeda0cb530fdf41718826127b95a8db2fe57>) Merge remote\-tracking branch 'origin\/main' into feat\/hxluau — Flynn Waiver (2026\-07\-10)
-          - [0ca7055](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0ca70551e0a90680f38b79465ea5a7f010bb2f3a>) Replace hxluajit with hxluau dependency — Flynn Waiver (2026\-07\-10)
-          - [3cb3bc6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3cb3bc6084092d2122911335acdcc2ec59db110d>) I hate this — Flynn Waiver (2026\-07\-10)
-          - [34060ed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/34060ed4d5a895c2a0cff4fbcbddfd634b537dd2>) Merge branch 'main' into feat\/hxluau — Flynn Waiver (2026\-07\-10)
-          - [43e236c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43e236c2888144550186750b946c0121af4bdfea>) Update URL for hxluajit repository — Flynn Waiver (2026\-07\-10)
-          - [f5b01a5](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f5b01a5455041aceed0bd19325199029d0d51567>) Migrate from hxluajit to hxluau library — Flynn Waiver (2026\-07\-08)
-          - [faad324](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/faad3243b19e4ade300fbc45ea62e59739c84fbf>) Merge branch 'main' of https\:\/\/github\.com\/JordanSantiagoYT\/FNF\-JS\-Engine — Flynn Waiver (2026\-06\-25)
-          - [8a3a6c2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8a3a6c2761c3dc604a6a7d15e17b2cc78802dc59>) Update PlayState\.hx — Flynn Waiver (2026\-06\-25)
-          - [6fdf24f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6fdf24fe3883faea8e8a027b76befeb54354247e>) Fix Dadbattle stage crash — JordanSantiagoYT (2026\-06\-21)
-          - [b07019e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b07019e9e373c5ec58bc4aa66bd82321cf93da72>) Update PlayState\.hx — Flynn Waiver (2026\-06\-21)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/mobile-test/?after=61d4155582b9c244559d6523c36193c02f80c74b+34>)
-          - [900638b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/900638bba1cf6d8409799d74c45bce3523420def>) \[FEATURE\] CrossFades \(\#1513\) — Joalor64 (2026\-05\-01)
-          - [4e64682](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4e6468224b87aea92bef61fa717d78384867e4dd>) videos can't be embedded — Flynn Waiver (2026\-04\-30)
-          - [6549b58](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6549b58095cedef8cbfc5368c895946984d6c232>) Update project\.hxp — Flynn Waiver (2026\-04\-30)
-          - [f7c358e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f7c358e70f67caa2c4208be6fb2eca45987e069d>) Refactor FlxGame to simplify pause logic — Flynn Waiver (2026\-04\-30)
-          - [fa3041a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fa3041a25b0cee2e1ff17cace3175918a757df72>) Merge branch 'main' of https\:\/\/github\.com\/JordanSantiagoYT\/FNF\-JS\-Engine — Flynn Waiver (2026\-04\-30)
-          - [1066671](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/10666712ccd1532f221856d580fd307748a479f6>) Update Note\.hx — Flynn Waiver (2026\-04\-30)
-          - [f1eeaab](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1eeaab9b80b054e0e7eb192772a89acd662c79f>) Remove FLX\_RECORD support, enable deprecation flag — Flynn Waiver (2026\-04\-30)
-          - [556c6fb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/556c6fba14700d3a8f32351391413b76fff462bb>) closes \#1516 — Jordan Santiago (2026\-04\-26)
-          - [26a2ec8](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/26a2ec8b95f4be32ff48936830ba7e9effe17ce7>) Add embed asset path and update catto load — Flynn Waivver (2026\-04\-26)
-          - [a82e447](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a82e4473115d899e2949518eba4a8483a48469d0>) feat\: Add shift\-step — Flynn Waiver (2026\-04\-18)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/mobile-test/?after=b56ac1788796daccca42c3b3892c41fcfa4514a1+34>)
-          - [c375bd2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c375bd242092286c2e2a76507dcf351930af37a7>) Remove commented\-out 'safeMode' line — Vinegar \(Flynn Waiver\) (2026\-03\-19)
-          - [54369e1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/54369e1b7edf0c8d2f69397c2c64023414da9f9a>) Merge pull request \#1491 from JordanSantiagoYT\/refactor\/mods\-rewrite — Vinegar \(Flynn Waiver\) (2026\-03\-18)
-          - [8c77ec1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8c77ec1557231ca61f6124aa8dade98b72dc73aa>) Merge branch 'main' into refactor\/mods\-rewrite — Vinegar \(Flynn Waiver\) (2026\-03\-18)
-          - [af4d71d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/af4d71dc0caa536bedfef2e1ef9fd502faa1b502>) fix\: timebar not updating properly — Vinegar \(Flynn Waiver\) (2026\-03\-18)
-          - [bb4a640](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bb4a64054d153c313713ab516080efaafcabf364>) Mods Menu Fix — Jordan Santiago (2026\-03\-18)
-          - [2cbcbd5](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2cbcbd5bc54a3ed27fb62e7aa95a67231998a63d>) Fix\: Lua scripts initialized from startLuasOnFolder no longer call their — JordanSantiagoYT (2026\-03\-18)
-          - [83f84e0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/83f84e07c617349473afc502215ba0b3bed2d4dd>) test\: update tinyfiledialogs — Vinegar \(Flynn Waiver\) (2026\-03\-16)
-          - [0705e29](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0705e2938d320a39097e147b08d426271b1fd907>) Merge branch 'main' into refactor\/mods\-rewrite — Vinegar \(Flynn Waiver\) (2026\-03\-16)
-          - [a84bd29](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a84bd29cbbeb604b6bf8ea7d7e078d01eb5ab21f>) Add FunkinGame and centralize fullscreen handling — Vinegar \(Flynn Waiver\) (2026\-03\-16)
-          - [2b44842](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b44842c8225e6149c7c20ea7df6dc1983138eab>) Merge branch 'main' into refactor\/mods\-rewrite — Vinegar \(Flynn Waiver\) (2026\-03\-14)
+      - [arena\/77f19292\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/77f19292-fnf-phoenix-engine>) — HEAD: `d89a300`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/77f19292-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/77f19292-fnf-phoenix-engine>)
+          - [d89a300](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d89a3005c386e4b944e6ca44d4bfb7942b808a44>) fix\: add Linux and macOS crash dialogs — havaianasdestruido (2026\-10\-18)
+          - [18deaf6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/18deaf6180840d3a67b10527feb607d8c3321592>) Atualizar o TODO\.md — PatoFlamejanteTV (2026\-10\-18)
+          - [75e4686](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/75e468678cf7cde342944bca01f16302099ace08>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — PatoFlamejanteTV (2026\-10\-18)
+          - [a4fdf3d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4fdf3d3161d61d0238dcd2c411b4ea8ddac3b69>) Add opt\-in HARDWARE section to bind volume keys to note lanes \(\#81\) \(\#12 — PatoFlamejanteTV (2026\-10\-18)
+          - [0336683](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — havaianasdestruido (2026\-10\-18)
+          - [57988f9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/57988f9b851d1733e1938a010699e0224069442d>) feat\(android\)\: opt\-in HARDWARE section to bind volume keys to note lanes — Arena Agent (2026\-10\-18)
+          - [c002aed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c002aed1b0dcbdc619b5889a058798ced1a0f065>) Bleeding \(\#124\) — PatoFlamejanteTV (2026\-10\-18)
+          - [d90b38c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d90b38c80ded9070b8d1440e2987e583fe0ac283>) Add fnf\_030\_ui modpack as sparse submodule in mods\/ \+ sparse\-clone workf — PatoFlamejanteTV (2026\-10\-18)
+          - [3bc7402](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3bc740237d6fe57f0c34a6388f9ec24ae5493172>) Bug Fix\: freeplay "Anti\-Crash Tool" blocked every song behind a modal di — PatoFlamejanteTV (2026\-10\-18)
+          - [e61394e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e61394ea8d0244087b474eedd527edf00774b532>) Add workflow to clone psych\-scripts submodule with sparse checkout — havaianasdestruido (2026\-10\-18)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/77f19292-fnf-phoenix-engine/?after=0f2cd1cfd139f1ec532a84f69a2ee824422dd519+34>)
+          - [95623ba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856>) Merge branch 'main' into arena\/89d91e8c\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
+          - [78bbd93](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — havaianasdestruido (2026\-10\-17)
+          - [b0f3e4a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf>) Add Mr\. Robot profiler achievement \(\#114\) — PatoFlamejanteTV (2026\-10\-17)
+          - [1508796](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6>) Add Mr\. Robot profiler achievement — havaianasdestruido (2026\-10\-17)
+          - [9d3586b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033>) Add Get a Job playtime achievement \(\#113\) — PatoFlamejanteTV (2026\-10\-17)
+          - [56b13ef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584>) Merge remote\-tracking branch 'origin\/main' into arena\/00a50a95\-fnf\-phoen — havaianasdestruido (2026\-10\-17)
+          - [daf5d61](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/daf5d615e745fd1e964e2f4e9662549ade33c7cf>) Add Get a Job playtime achievement — havaianasdestruido (2026\-10\-17)
+          - [1cfdef1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1cfdef1d4dcbdb5e83326f5c75c117acc031b808>) feat\: implement Wowza mod badge \(\#112\) — PatoFlamejanteTV (2026\-10\-17)
+          - [035f862](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/035f862ca3201e8285095d245e9739e0658d1bb7>) feat\: implement Wowza mod badge — havaianasdestruido (2026\-10\-17)
+          - [6af5bf1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6af5bf1cfc1ad9b7af30157e4ec61a386e195610>) add\: new achievement icons — PatoFlamejanteTV (2026\-10\-17)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/77f19292-fnf-phoenix-engine/?after=27ed2f19dd440022000dfcbec688ef110b1d96a7+34>)
+          - [df45295](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5>) Merge branch 'main' into arena\/673b485f\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [785631f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe>) Fix BF Clicker mod gameplay \(\#105\) — PatoFlamejanteTV (2026\-10\-16)
+          - [8812346](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44>) Merge branch 'main' into arena\/3bcc0d7b\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [047455b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8>) Bug Fix\: docs admonitions rendered as plain text \(\#106\) — PatoFlamejanteTV (2026\-10\-16)
+          - [df146ce](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3>) Merge branch 'main' into arena\/de139e13\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [b1a34a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c>) Correct BF Clicker hitbox timer and lifecycle — havaianasdestruido (2026\-10\-16)
+          - [4f98845](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ — havaianasdestruido (2026\-10\-16)
+          - [b64271e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b64271e0a3facf5844011f06849f906885cf21c5>) fix\(website\)\: use directive\-label admonition syntax so notices render — havaianasdestruido (2026\-10\-16)
+          - [1a70f06](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1a70f06037738da6794841270da782301b5addec>) feat\: add low\-level native system utilities — havaianasdestruido (2026\-10\-16)
+          - [6a29671](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6a296714498d5abdda12bcc8764ce258926bf5ab>) Fix BF Clicker mod gameplay state and input — havaianasdestruido (2026\-10\-16)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/77f19292-fnf-phoenix-engine/?after=6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49+34>)
+          - [f583f27](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67>) test\: add regression checks for Arena audit fixes \(\#42, \#43, \#44, \#45, \# — havaianasdestruido (2026\-10\-16)
+          - [5f4645d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918>) fix\: repair NO\_PRELOAD\_ALL LoadingState constructor and sound check \(\#55 — havaianasdestruido (2026\-10\-16)
+          - [32c8d6e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf>) fix\: give Mods and ModsStub distinct type paths \(\#52\) — havaianasdestruido (2026\-10\-16)
+          - [4a030d9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22>) fix\: expose Function\_StopLua global to Python scripts \(\#51\) — havaianasdestruido (2026\-10\-16)
+          - [16aa28b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744>) fix\: remove dead Prebuild\/Postbuild build\-hook config \(\#50\) — havaianasdestruido (2026\-10\-16)
+          - [4f3053d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab>) refactor\: move vendored library patches to source\-haxelib\-patches \(\#46\) — havaianasdestruido (2026\-10\-16)
+          - [f1508fb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1508fb58344f1127fdf19b3308d6a5c96caee45>) fix\: make 'link' options work as press\-to\-run actions \(\#45\) — havaianasdestruido (2026\-10\-16)
+          - [1ecbf7a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1ecbf7acf90bdf402a155653258ee93026f6486b>) fix\: align script hook argument lists with documentation \(\#44\) — havaianasdestruido (2026\-10\-16)
+          - [7cdc13e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cdc13e8eb06bb703e56ef649078e78ed7db6df1>) fix\: wire Safe Frames option to Conductor\.recalculateTimings \(\#43\) — havaianasdestruido (2026\-10\-16)
+          - [5066179](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50661795ca86c8b68c69c1a4d3a42bdcddce71d5>) fix\: derive Phoenix version from project version and fix update check \(\# — havaianasdestruido (2026\-10\-16)
+      - [arena\/931a4353\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/931a4353-fnf-phoenix-engine>) — HEAD: `1df96cc`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/931a4353-fnf-phoenix-engine>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/931a4353-fnf-phoenix-engine>)
+          - [1df96cc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1df96cc999d338dee2e5dd70526be39f48971d31>) fix\: gate Psych port code by target — havaianasdestruido (2026\-10\-18)
+          - [18deaf6](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/18deaf6180840d3a67b10527feb607d8c3321592>) Atualizar o TODO\.md — PatoFlamejanteTV (2026\-10\-18)
+          - [75e4686](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/75e468678cf7cde342944bca01f16302099ace08>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — PatoFlamejanteTV (2026\-10\-18)
+          - [a4fdf3d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4fdf3d3161d61d0238dcd2c411b4ea8ddac3b69>) Add opt\-in HARDWARE section to bind volume keys to note lanes \(\#81\) \(\#12 — PatoFlamejanteTV (2026\-10\-18)
+          - [0336683](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329>) Python \(hython\) scripting\: check every callback is actually wired \(\#87\) — havaianasdestruido (2026\-10\-18)
+          - [57988f9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/57988f9b851d1733e1938a010699e0224069442d>) feat\(android\)\: opt\-in HARDWARE section to bind volume keys to note lanes — Arena Agent (2026\-10\-18)
+          - [c002aed](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c002aed1b0dcbdc619b5889a058798ced1a0f065>) Bleeding \(\#124\) — PatoFlamejanteTV (2026\-10\-18)
+          - [d90b38c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d90b38c80ded9070b8d1440e2987e583fe0ac283>) Add fnf\_030\_ui modpack as sparse submodule in mods\/ \+ sparse\-clone workf — PatoFlamejanteTV (2026\-10\-18)
+          - [3bc7402](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3bc740237d6fe57f0c34a6388f9ec24ae5493172>) Bug Fix\: freeplay "Anti\-Crash Tool" blocked every song behind a modal di — PatoFlamejanteTV (2026\-10\-18)
+          - [e61394e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e61394ea8d0244087b474eedd527edf00774b532>) Add workflow to clone psych\-scripts submodule with sparse checkout — havaianasdestruido (2026\-10\-18)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/931a4353-fnf-phoenix-engine/?after=0f2cd1cfd139f1ec532a84f69a2ee824422dd519+34>)
+          - [95623ba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/95623ba6804358a5f771212120bf98a8a5e6c856>) Merge branch 'main' into arena\/89d91e8c\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-17)
+          - [78bbd93](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78bbd93dd87d265efef2635211f427b42e83be32>) fix\(python\)\: wire PythonScript callbacks, text objects, and bf\-clicker m — havaianasdestruido (2026\-10\-17)
+          - [b0f3e4a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b0f3e4ab073890b182155a0514f41162ba433fcf>) Add Mr\. Robot profiler achievement \(\#114\) — PatoFlamejanteTV (2026\-10\-17)
+          - [1508796](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1508796fd2e53820e22892846616c05a5e04bba6>) Add Mr\. Robot profiler achievement — havaianasdestruido (2026\-10\-17)
+          - [9d3586b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9d3586b7bff15337ba8ca7b63494c655f911f033>) Add Get a Job playtime achievement \(\#113\) — PatoFlamejanteTV (2026\-10\-17)
+          - [56b13ef](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/56b13ef90b4567584d03022a63ae24732e644584>) Merge remote\-tracking branch 'origin\/main' into arena\/00a50a95\-fnf\-phoen — havaianasdestruido (2026\-10\-17)
+          - [daf5d61](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/daf5d615e745fd1e964e2f4e9662549ade33c7cf>) Add Get a Job playtime achievement — havaianasdestruido (2026\-10\-17)
+          - [1cfdef1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1cfdef1d4dcbdb5e83326f5c75c117acc031b808>) feat\: implement Wowza mod badge \(\#112\) — PatoFlamejanteTV (2026\-10\-17)
+          - [035f862](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/035f862ca3201e8285095d245e9739e0658d1bb7>) feat\: implement Wowza mod badge — havaianasdestruido (2026\-10\-17)
+          - [6af5bf1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6af5bf1cfc1ad9b7af30157e4ec61a386e195610>) add\: new achievement icons — PatoFlamejanteTV (2026\-10\-17)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/931a4353-fnf-phoenix-engine/?after=27ed2f19dd440022000dfcbec688ef110b1d96a7+34>)
+          - [df45295](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5>) Merge branch 'main' into arena\/673b485f\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [785631f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/785631fa5fce5318a36d5cb38f118f11bb2c28fe>) Fix BF Clicker mod gameplay \(\#105\) — PatoFlamejanteTV (2026\-10\-16)
+          - [8812346](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44>) Merge branch 'main' into arena\/3bcc0d7b\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [047455b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/047455b73054825c5d790de9d1ffe7f6b89fa2e8>) Bug Fix\: docs admonitions rendered as plain text \(\#106\) — PatoFlamejanteTV (2026\-10\-16)
+          - [df146ce](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3>) Merge branch 'main' into arena\/de139e13\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-10\-16)
+          - [b1a34a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c>) Correct BF Clicker hitbox timer and lifecycle — havaianasdestruido (2026\-10\-16)
+          - [4f98845](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a>) Move android\/, source\-haxelib\-patches\/, templates\/ under source\/ — havaianasdestruido (2026\-10\-16)
+          - [b64271e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b64271e0a3facf5844011f06849f906885cf21c5>) fix\(website\)\: use directive\-label admonition syntax so notices render — havaianasdestruido (2026\-10\-16)
+          - [1a70f06](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1a70f06037738da6794841270da782301b5addec>) feat\: add low\-level native system utilities — havaianasdestruido (2026\-10\-16)
+          - [6a29671](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6a296714498d5abdda12bcc8764ce258926bf5ab>) Fix BF Clicker mod gameplay state and input — havaianasdestruido (2026\-10\-16)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/931a4353-fnf-phoenix-engine/?after=6bc657b9bf2ae0ecb6a43bb45adb44a6c1689a49+34>)
+          - [f583f27](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f583f27f63ce95e0cf1ac2b2255c7db1ec4d9f67>) test\: add regression checks for Arena audit fixes \(\#42, \#43, \#44, \#45, \# — havaianasdestruido (2026\-10\-16)
+          - [5f4645d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5f4645d96b596936d596d4d438176efcfe13d918>) fix\: repair NO\_PRELOAD\_ALL LoadingState constructor and sound check \(\#55 — havaianasdestruido (2026\-10\-16)
+          - [32c8d6e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/32c8d6e40cb5f5c5e9b4ce38fcfb5604cc4d8ebf>) fix\: give Mods and ModsStub distinct type paths \(\#52\) — havaianasdestruido (2026\-10\-16)
+          - [4a030d9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4a030d9da9f227bbb6ba47c39869e7bafe293a22>) fix\: expose Function\_StopLua global to Python scripts \(\#51\) — havaianasdestruido (2026\-10\-16)
+          - [16aa28b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/16aa28b04eb6cade28aa84c995465eb440e81744>) fix\: remove dead Prebuild\/Postbuild build\-hook config \(\#50\) — havaianasdestruido (2026\-10\-16)
+          - [4f3053d](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f3053d7ae102e8353f4ec35026bd8acb9c9ecab>) refactor\: move vendored library patches to source\-haxelib\-patches \(\#46\) — havaianasdestruido (2026\-10\-16)
+          - [f1508fb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1508fb58344f1127fdf19b3308d6a5c96caee45>) fix\: make 'link' options work as press\-to\-run actions \(\#45\) — havaianasdestruido (2026\-10\-16)
+          - [1ecbf7a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1ecbf7acf90bdf402a155653258ee93026f6486b>) fix\: align script hook argument lists with documentation \(\#44\) — havaianasdestruido (2026\-10\-16)
+          - [7cdc13e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cdc13e8eb06bb703e56ef649078e78ed7db6df1>) fix\: wire Safe Frames option to Conductor\.recalculateTimings \(\#43\) — havaianasdestruido (2026\-10\-16)
+          - [5066179](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50661795ca86c8b68c69c1a4d3a42bdcddce71d5>) fix\: derive Phoenix version from project version and fix update check \(\# — havaianasdestruido (2026\-10\-16)
+      - …and 5 more — [View all branches](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/branches>)
 
     - ### 🐛 Issues
-      - **Open Issues** (19)
+      - **Open Issues** (12)
         - [\#96 Port GPU\/CPU driver \+ manufacturer detection \(Psych Plus Nat](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/96>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
         - [\#95 Add Transparent Window support \(FlxTransWindow port\)](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/95>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
         - [\#94 4th wall breaking\: port META\_HORROR elements \(CoolUtil \/ Cpp](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/94>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
@@ -397,28 +398,69 @@
         - [\#90 Cache Reflect\.field \/ cast calls out of per\-frame paths \(Cha](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/90>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
         - [\#89 Verify FlxG\.watch usage in FPSCounter is debug\-only](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/89>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
         - [\#88 Alloc\-per\-frame in PlayState hot loops — no note\/sustain spr](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/88>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
-        - [\#87 Python \(hython\) scripting\: check every callback is actually](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/87>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
         - [\#85 DiscordClient\: guard \`request\[0\]\.username\` — null on AIR \(no](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/85>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
         - [\#84 Leftover stray traces\: MusicPlayer 'Time\:' on K, WeekEditorS](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/84>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
         - [\#83 Long\-session offsync\: Conductor\/MusicBeatState saved to the](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/83>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
-        - [\#82 Flash MP3 24\/48kHz embed warnings\: reconcile BUILDING\.md's '](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/82>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
-        - [\#81 Add an opt\-in menu for in\-game keybinds bound to hardware tr](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/81>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
-        - [\#80 iOS target\: audit \`\#if ios\` nuances \(video via hxvlc, fullsc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/80>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
-        - [\#79 Missing funkin\.vis cross\-target support — audit \`\#if desktop](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/79>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
-        - [\#78 Remove dead Flash\/AIR code paths \(officialBuild flag, render](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/78>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
-        - [\#77 Lua\/Python mod sandboxing\: block dangerous strings\/functions](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/77>) — havaianasdestruido (2026\-10\-16) `Arena.AI`
       - **Closed Issues** (0)
 
     - ### 🔀 Pull Requests
-      - **Open PRs** (1)
-        - 🟢 Open [\#121 Add optional full\-width widescreen layout and resize\-safe re](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/121>) — havaianasdestruido (2026\-10\-17) `arena/4a14b170-fnf-phoenix-engine` → `bleeding`
-          - 📝 5 commit(s) in this PR
+      - **Open PRs** (8)
+        - 🟢 Open [\#136 fix\: complete \#69 — audit neighbouring shader classes for le](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/136>) — havaianasdestruido (2026\-10\-18) `arena/2c681fd2-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [df1efbf](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df1efbf92cf67647df3f3476c92be1e22b8be3aa>) fix\: complete \#69 — audit neighbouring shader classes for le
+        - 🟢 Open [\#135 Fix Psych port target guards and imports](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/135>) — havaianasdestruido (2026\-10\-18) `arena/931a4353-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [1df96cc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1df96cc999d338dee2e5dd70526be39f48971d31>) fix\: gate Psych port code by target
+        - 🟢 Open [\#134 Port META\_HORROR 4th\-wall\-breaking effects with credits \(\#94](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/134>) — havaianasdestruido (2026\-10\-18) `arena/46b47d80-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [36bb1a5](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/36bb1a5658a332212a107ee2d9849d6d9937aa44>) feat\: port META\_HORROR 4th\-wall\-breaking effects with credit
+        - 🟢 Open [\#133 feat\: GPU\/driver\/CPU\/OS detection for mods and crash logs \(\#](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/133>) — havaianasdestruido (2026\-10\-18) `arena/a002f418-fnf-phoenix-engine` → `main`
+          - 📝 4 commit(s) in this PR
+            - [c81c453](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c81c453632c9d9d56ab399a6e270605bb5461b4d>) feat\: detect GPU, driver, CPU and OS for mods and crash logs
+            - [f705bd9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f705bd921c182bb2ed529b3e352788b2619c0a33>) fix\(native\)\: include the hardware header through @\:cppFileCo
+            - [dc915e9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dc915e996722dd2f88ecb340be88fa1f2a723609>) ci\: check out the psych\-scripts submodule
+            - [6529ccc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6529ccc949ab98e1a2603d447b0a2cd6c7d9a8bf>) ci\: build the linux target on pull requests \(temporary, for
+        - 🟢 Open [\#132 fix\: add Linux and macOS crash dialogs](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/132>) — havaianasdestruido (2026\-10\-18) `arena/77f19292-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [d89a300](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d89a3005c386e4b944e6ca44d4bfb7942b808a44>) fix\: add Linux and macOS crash dialogs
+        - 🟢 Open [\#131 feat\(window\)\: transparent window support \(FlxTransWindow por](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/131>) — havaianasdestruido (2026\-10\-18) `arena/21a081da-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [7cefa78](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cefa789152915e21e99ff05096acd928f5fd65f>) feat\(window\)\: transparent window support \(FlxTransWindow por
+        - 🟢 Open [\#130 feat\: sandbox Lua and Python softmod scripts](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/130>) — havaianasdestruido (2026\-10\-18) `arena/b27d1b84-fnf-phoenix-engine` → `main`
+          - 📝 10 commit(s) in this PR
+            - [d8c7973](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8c7973f3b880149ec83893156a018f3da205608>) feat\: sandbox Lua and Python softmod scripts
+            - [21aebba](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/21aebba3dc081efa918e27adf76edae6bc377be9>) Merge remote\-tracking branch 'origin\/main' into arena\/b27d1b
+            - [a03f577](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a03f57753918371de44f2281dcf679165a04ed75>) test\: compile mod security policy contract
+            - [5902aa0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5902aa00b248c9b37d99f4db2da04bc6cb2eb40c>) ci\: surface Haxe compiler diagnostics
+            - [cfeb870](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cfeb8708ab83292707c65641d5e3685e92173dca>) ci\: combine compiler output annotation
+        - 🟢 Open [\#129 Fix broken CI \(Windows \+ Android builds failing\)](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/129>) — havaianasdestruido (2026\-10\-18) `arena/f8fb6530-fnf-phoenix-engine` → `main`
+          - 📝 7 commit(s) in this PR
+            - [a7436a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a7436a48b212bf405745797bfbafe801305e3b0a>) ci\(debug\)\: surface failing build output as annotations
+            - [3b838a0](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3b838a07b6a2d42713785ed38ea75c3c6b712063>) ci\(debug\)\: also run on pull requests
+            - [2b24fcc](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b24fcca0e3d5b699e94392c43f02050c7f54066>) fix\(build\)\: don't let a dangling mod symlink kill every nati
+            - [52f8992](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/52f89924f33a278ce149c92d9a54ff7bbc255911>) ci\(debug\)\: dump the full build tail as annotations
+            - [352ec08](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/352ec0807b98151f24360ce9a4353afd5340b8d0>) ci\(debug\)\: show haxe error context
+      - **Closed PRs** (20)
+        - ✅ Merged [\#128 Python \(hython\) scripting\: check every callback is actually](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/128>) — havaianasdestruido (2026\-10\-18) `arena/8e16b308-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [0336683](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329>) Python \(hython\) scripting\: check every callback is actually
+        - ✅ Merged [\#127 Add opt\-in HARDWARE section to bind volume keys to note lane](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/127>) — havaianasdestruido (2026\-10\-18) `arena/1b03699e-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [57988f9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/57988f9b851d1733e1938a010699e0224069442d>) feat\(android\)\: opt\-in HARDWARE section to bind volume keys t
+        - ✅ Merged [\#126 Bug Fix\: freeplay "Anti\-Crash Tool" blocked every song behin](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/126>) — havaianasdestruido (2026\-10\-18) `arena/76ade37d-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [13aae99](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/13aae99e804fb4796505d464bfd988121a4989a9>) fix\: stop freeplay's bogus "no JSON\/audio" dialog blocking e
+        - ✅ Merged [\#125 Add fnf\_030\_ui modpack as sparse submodule in mods\/ \+ sparse](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/125>) — havaianasdestruido (2026\-10\-18) `arena/b6102ac4-fnf-phoenix-engine` → `bleeding`
+          - 📝 2 commit(s) in this PR
+            - [6ed692b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ed692ba653ea367b0b2ed5fbf79d570d9218d51>) Add fnf\_030\_ui from psych\-scripts as sparse submodule in mod
+            - [e61394e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e61394ea8d0244087b474eedd527edf00774b532>) Add workflow to clone psych\-scripts submodule with sparse ch
+        - ✅ Merged [\#124 Bleeding](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/124>) — havaianasdestruido (2026\-10\-18) `bleeding` → `main`
+          - 📝 12 commit(s) in this PR
             - [b192643](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b192643e320a874db0a638892d2aff6604d76ec0>) Add optional widescreen viewport and responsive visual layou
             - [fd3122c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fd3122c1c92ec6ce143e505e7b84b95eb180a780>) Keep weekend Philly skies tiled across widened viewports
+            - [83ddccf](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/83ddccff64e72bf082f53bf32a1a37c8675208aa>) adding stuff from main to bleeding \(\#122\)
+            - [10af194](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/10af194022186dc652bb40108aa54840c8f35cef>) Update README\.md
             - [4ae8181](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c>) Merge branch 'main' into arena\/4a14b170\-fnf\-phoenix\-engine
-            - [a5da905](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3>) Make widescreen opt\-in by default
-            - [38a95dd](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad>) Keep mobile hitbox lanes held across multiple touches
-      - **Closed PRs** (20)
         - ✅ Merged [\#123 ci\: run Build, Mobile and Checks workflows on bleeding too](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/123>) — havaianasdestruido (2026\-10\-18) `arena/be73dd52-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [b9632c9](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc>) ci\: run Build, Mobile and Checks workflows on bleeding too
@@ -429,6 +471,13 @@
             - [5599839](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5599839cc683bce3f6ed70a7650dce2aaf579b42>) feat\: show Mobile Options only on android\/ios builds \(\#118\)
             - [888151f](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c>) Update README\.md
             - [d8540eb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38>) Update README\.md
+        - ✅ Merged [\#121 Add optional full\-width widescreen layout and resize\-safe re](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/121>) — havaianasdestruido (2026\-10\-17) `arena/4a14b170-fnf-phoenix-engine` → `bleeding`
+          - 📝 6 commit(s) in this PR
+            - [b192643](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b192643e320a874db0a638892d2aff6604d76ec0>) Add optional widescreen viewport and responsive visual layou
+            - [fd3122c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fd3122c1c92ec6ce143e505e7b84b95eb180a780>) Keep weekend Philly skies tiled across widened viewports
+            - [4ae8181](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c>) Merge branch 'main' into arena\/4a14b170\-fnf\-phoenix\-engine
+            - [a5da905](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3>) Make widescreen opt\-in by default
+            - [38a95dd](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad>) Keep mobile hitbox lanes held across multiple touches
         - ✅ Merged [\#120 Enhancement\: register phoenix\:\/\/ from a Misc "Toggle Deeplin](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/120>) — havaianasdestruido (2026\-10\-17) `arena/64585285-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [e8c8898](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d>) feat\: move phoenix\:\/\/ registration into a Misc "Toggle Deepl
@@ -475,33 +524,6 @@
         - ✅ Merged [\#108 Make Windows phoenix\:\/\/ registration check\-before\-write and](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/108>) — havaianasdestruido (2026\-10\-16) `arena/7cedbca4-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [43b9831](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e>) Make Windows phoenix\:\/\/ registration check\-before\-write and
-        - ✅ Merged [\#107 Move android\/, source\-haxelib\-patches\/, templates\/ under sou](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/107>) — havaianasdestruido (2026\-10\-16) `arena/673b485f-fnf-phoenix-engine` → `main`
-          - 📝 2 commit(s) in this PR
-            - [4f98845](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a>) Move android\/, source\-haxelib\-patches\/, templates\/ under sou
-            - [df45295](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5>) Merge branch 'main' into arena\/673b485f\-fnf\-phoenix\-engine
-        - ✅ Merged [\#106 Bug Fix\: docs admonitions rendered as plain text](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/106>) — havaianasdestruido (2026\-10\-16) `arena/de139e13-fnf-phoenix-engine` → `main`
-          - 📝 2 commit(s) in this PR
-            - [b64271e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b64271e0a3facf5844011f06849f906885cf21c5>) fix\(website\)\: use directive\-label admonition syntax so notic
-            - [df146ce](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3>) Merge branch 'main' into arena\/de139e13\-fnf\-phoenix\-engine
-        - ✅ Merged [\#105 Fix BF Clicker mod gameplay](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/105>) — havaianasdestruido (2026\-10\-16) `arena/3bcc0d7b-fnf-phoenix-engine` → `main`
-          - 📝 3 commit(s) in this PR
-            - [6a29671](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6a296714498d5abdda12bcc8764ce258926bf5ab>) Fix BF Clicker mod gameplay state and input
-            - [b1a34a4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c>) Correct BF Clicker hitbox timer and lifecycle
-            - [8812346](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44>) Merge branch 'main' into arena\/3bcc0d7b\-fnf\-phoenix\-engine
-        - ✅ Merged [\#104 Add Android DocumentsProvider for crash logs and mods](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/104>) — havaianasdestruido (2026\-10\-16) `arena/22536d1a-fnf-phoenix-engine` → `main`
-          - 📝 4 commit(s) in this PR
-            - [2f319f4](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2f319f4a2b98d7af3be11a73a5a638103f27412a>) feat\(android\)\: expose crash logs and mods via SAF
-            - [7db65bb](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82>) fix\(android\)\: harden SAF provider integration and CI
-            - [72ba511](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/72ba5118cfdc83392fdf1dd427b52a3122354ff2>) fix\(android\)\: refresh partially deleted SAF directories
-            - [bbb09c1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bbb09c171f0d36491567c43de48e9a026312bd7f>) Merge origin\/main into arena\/22536d1a\-fnf\-phoenix\-engine
-        - ✅ Merged [\#103 feat\: add low\-level native system utilities](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/103>) — havaianasdestruido (2026\-10\-16) `arena/51740e85-fnf-phoenix-engine` → `main`
-          - 📝 2 commit(s) in this PR
-            - [1a70f06](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1a70f06037738da6794841270da782301b5addec>) feat\: add low\-level native system utilities
-            - [78537ea](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561>) Merge branch 'main' into arena\/51740e85\-fnf\-phoenix\-engine
-        - ✅ Merged [\#102 docs\: add Windows window API inventory](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/102>) — havaianasdestruido (2026\-10\-16) `arena/03c182cc-fnf-phoenix-engine` → `main`
-          - 📝 2 commit(s) in this PR
-            - [2060984](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/20609846b6d6a79d3a7239a6021228ce90dee08c>) docs\: add Windows window API inventory
-            - [1ef526e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1ef526ecba28efb6f030f48362d488c7d31854b2>) Merge branch 'main' into arena\/03c182cc\-fnf\-phoenix\-engine
 
     - ### 🍴 Forks (0)
 
@@ -513,7 +535,7 @@
       - [@JordanSantiagoYT](<https://github.com/JordanSantiagoYT>) — 1227 commit(s)
       - [@moxie\-coder](<https://github.com/moxie-coder>) — 487 commit(s)
       - [@ShadowMario](<https://github.com/ShadowMario>) — 363 commit(s)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 260 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 279 commit(s)
       - [@TheStinkern](<https://github.com/TheStinkern>) — 122 commit(s)
       - [@imavie](<https://github.com/imavie>) — 100 commit(s)
       - [@bbpanzu](<https://github.com/bbpanzu>) — 84 commit(s)
@@ -549,13 +571,13 @@
       - [First release hell yeah](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/pre-pre-pre-alpha>) — 2026\-09\-15
 
     - ### 💻 Languages
-      - `Haxe` — 82.3% (2,324,031 bytes)
-      - `Java` — 5.3% (148,977 bytes)
-      - `Python` — 4.5% (126,248 bytes)
-      - `C` — 3.2% (90,711 bytes)
-      - `JavaScript` — 2.1% (60,080 bytes)
+      - `Haxe` — 81.8% (2,403,186 bytes)
+      - `Python` — 5.5% (161,355 bytes)
+      - `Java` — 5.1% (148,977 bytes)
+      - `C` — 3.1% (90,711 bytes)
+      - `JavaScript` — 2.0% (60,080 bytes)
       - `PowerShell` — 1.3% (36,973 bytes)
-      - `Shell` — 0.9% (25,052 bytes)
+      - `Shell` — 0.9% (25,632 bytes)
       - `Batchfile` — 0.3% (8,527 bytes)
       - `CSS` — 0.1% (3,016 bytes)
 
@@ -563,7 +585,7 @@
 
 - ## [R2K16](<https://github.com/havaianasdestruido/R2K16>) `🍴 Fork | 🗃️ Template`
   > 2K16 RBLX
-  > ⭐ 2 | 🍴 0 | 👀 2 | 🐛 1 open issues | 💻 C\+\+ | 📅 Created: 2026-09-06 | 🔄 Updated: 2026-10-16
+  > ⭐ 2 | 🍴 1 | 👀 2 | 🐛 1 open issues | 💻 C\+\+ | 📅 Created: 2026-09-06 | 🔄 Updated: 2026-10-16
 
   - 🔗 Forked from: [Artifaqt\/ROBLOX2016](<https://github.com/Artifaqt/ROBLOX2016>)
     - ### 🌿 Branches (12)
@@ -791,7 +813,9 @@
           - 📝 1 commit(s) in this PR
             - [7868b75](<https://github.com/havaianasdestruido/R2K16/commit/7868b756bd7dc1cdcfe5292e0025046d640bdede>) Bump the npm\_and\_yarn group across 2 directories with 3 upda
 
-    - ### 🍴 Forks (0)
+    - ### 🍴 Forks (1)
+      - [tdort\/Zaplix\-Player](<https://github.com/tdort/Zaplix-Player>) — forked on 2026\-10\-18 ⭐ 0
+        - 🌿 Branch: `main`
 
     - ### ⭐ Stargazers (0)
 
@@ -2201,9 +2225,10 @@
           - [7490501](<https://github.com/havaianasdestruido/sitemapping/commit/74905013cec52ff6f220f129c172f9d7a5a0b006>) 📊 Update repository report \[2026\-09\-13 17\:31\:21 UTC\] — GitHub Action Bot (2026\-09\-13)
           - [b113a1a](<https://github.com/havaianasdestruido/sitemapping/commit/b113a1a7238707136a74b436700b150607d5a51c>) Create repo\-analyzer\.yml — Pato \(new acc\) (2026\-09\-13)
           - [a6ebe1d](<https://github.com/havaianasdestruido/sitemapping/commit/a6ebe1dd4f364ad874898f2a9a3628718a2b35f0>) Create generate\_report\.py — Pato \(new acc\) (2026\-09\-13)
-      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `7b11fef`
+      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `459ad47`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
+          - [459ad47](<https://github.com/havaianasdestruido/sitemapping/commit/459ad4731f3c6b0e0dfbb919d269f99f52b375fe>) 📊 \[2026\-10\-18 08\:33\:24 UTC\] — GitHub Action Bot (2026\-10\-18)
           - [7b11fef](<https://github.com/havaianasdestruido/sitemapping/commit/7b11fef76656e3b0e48e403745ff97bfe4a15b1e>) 📊 \[2026\-10\-18 02\:15\:55 UTC\] — GitHub Action Bot (2026\-10\-18)
           - [ebade18](<https://github.com/havaianasdestruido/sitemapping/commit/ebade1877b6106a3e38153dd51d27e4d3e940ecf>) 📊 \[2026\-10\-17 22\:05\:36 UTC\] — GitHub Action Bot (2026\-10\-17)
           - [34bfc51](<https://github.com/havaianasdestruido/sitemapping/commit/34bfc519b95b7757c36e0e5a9ab8bd4f69968715>) 📊 \[2026\-10\-17 18\:10\:47 UTC\] — GitHub Action Bot (2026\-10\-17)
@@ -2213,8 +2238,8 @@
           - [821006e](<https://github.com/havaianasdestruido/sitemapping/commit/821006e52cef6ff361addf2ad286ed2dda2ceb02>) 📊 \[2026\-10\-16 22\:30\:56 UTC\] — GitHub Action Bot (2026\-10\-16)
           - [693a41e](<https://github.com/havaianasdestruido/sitemapping/commit/693a41e09c60220482c3cfda96109b15c1439153>) 📊 \[2026\-10\-16 19\:19\:13 UTC\] — GitHub Action Bot (2026\-10\-16)
           - [b32fa68](<https://github.com/havaianasdestruido/sitemapping/commit/b32fa683257763934c5691c5f6f683b3ba266f02>) 📊 \[2026\-10\-16 15\:55\:43 UTC\] — GitHub Action Bot (2026\-10\-16)
-          - [125fc8f](<https://github.com/havaianasdestruido/sitemapping/commit/125fc8f6ab6d1666b2c9da7f0ab490bb9a66f167>) 📊 \[2026\-10\-16 08\:44\:45 UTC\] — GitHub Action Bot (2026\-10\-16)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=60a1f902b65000512b8d3537353e2dab5276e9da+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=5ef3ce43484f644b822119cc842575350f9dd4b0+34>)
+          - [60a1f90](<https://github.com/havaianasdestruido/sitemapping/commit/60a1f902b65000512b8d3537353e2dab5276e9da>) 📊 \[2026\-10\-09 23\:50\:04 UTC\] — GitHub Action Bot (2026\-10\-09)
           - [5926ab8](<https://github.com/havaianasdestruido/sitemapping/commit/5926ab8c5dcb4b0a186782255c2ef9e4f78a3090>) 📊 \[2026\-10\-09 17\:55\:00 UTC\] — GitHub Action Bot (2026\-10\-09)
           - [00ade09](<https://github.com/havaianasdestruido/sitemapping/commit/00ade0924adf81fb8baaed8a15aa000b01f83676>) 📊 \[2026\-10\-09 11\:10\:08 UTC\] — GitHub Action Bot (2026\-10\-09)
           - [d426b91](<https://github.com/havaianasdestruido/sitemapping/commit/d426b919374d8cf6000b15e149e2612f15462842>) 📊 \[2026\-10\-09 00\:10\:55 UTC\] — GitHub Action Bot (2026\-10\-09)
@@ -2224,8 +2249,8 @@
           - [57b03e8](<https://github.com/havaianasdestruido/sitemapping/commit/57b03e84f1b6c83b073d82732643d530a05e14ff>) 📊 \[2026\-10\-08 18\:19\:13 UTC\] — GitHub Action Bot (2026\-10\-08)
           - [0a791f6](<https://github.com/havaianasdestruido/sitemapping/commit/0a791f6e30cc6f4017dc588230ce1172439cfb79>) 📊 \[2026\-10\-08 03\:58\:56 UTC\] — GitHub Action Bot (2026\-10\-08)
           - [f2df8a2](<https://github.com/havaianasdestruido/sitemapping/commit/f2df8a26381e56cc2f411a871fe63e366fd8045b>) 📊 \[2026\-10\-08 00\:04\:00 UTC\] — GitHub Action Bot (2026\-10\-08)
-          - [2740b91](<https://github.com/havaianasdestruido/sitemapping/commit/2740b91f7ffeea3730ff8fccab4cbd356a2b6421>) 📊 \[2026\-10\-07 10\:48\:15 UTC\] — GitHub Action Bot (2026\-10\-07)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=b500c6d104ff01ca9275e465b0a90fff25bec2a1+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=84193355c6cfd1f9083dbc988f3abf077ecfc7d5+34>)
+          - [b500c6d](<https://github.com/havaianasdestruido/sitemapping/commit/b500c6d104ff01ca9275e465b0a90fff25bec2a1>) 📊 \[2026\-09\-30 17\:21\:01 UTC\] — GitHub Action Bot (2026\-09\-30)
           - [1e44d47](<https://github.com/havaianasdestruido/sitemapping/commit/1e44d471cddb8fe37676cf595053ac187c64f48a>) 📊 \[2026\-09\-30 10\:11\:23 UTC\] — GitHub Action Bot (2026\-09\-30)
           - [e220b3b](<https://github.com/havaianasdestruido/sitemapping/commit/e220b3be8bd72f2abdfc4e0882ee2c1fe32752c8>) 📊 \[2026\-09\-30 03\:07\:36 UTC\] — GitHub Action Bot (2026\-09\-30)
           - [c8eabd6](<https://github.com/havaianasdestruido/sitemapping/commit/c8eabd67db9ed31999c85bacd5dc98839f438f8f>) 📊 \[2026\-09\-29 23\:23\:31 UTC\] — GitHub Action Bot (2026\-09\-29)
@@ -2235,8 +2260,8 @@
           - [1cafda7](<https://github.com/havaianasdestruido/sitemapping/commit/1cafda728e4c10d10556283d3878e091f8421420>) 📊 \[2026\-09\-28 19\:04\:43 UTC\] — GitHub Action Bot (2026\-09\-28)
           - [b148e3d](<https://github.com/havaianasdestruido/sitemapping/commit/b148e3dc14c26c724320306ef442854f5806542b>) 📊 \[2026\-09\-28 10\:23\:32 UTC\] — GitHub Action Bot (2026\-09\-28)
           - [29923c3](<https://github.com/havaianasdestruido/sitemapping/commit/29923c344685eb2d61146b7feed8db215dd8ee14>) 📊 \[2026\-09\-28 02\:39\:07 UTC\] — GitHub Action Bot (2026\-09\-28)
-          - [65e5416](<https://github.com/havaianasdestruido/sitemapping/commit/65e5416144a4a97ce3703053cb6114d8a010c997>) 📊 \[2026\-09\-27 22\:46\:52 UTC\] — GitHub Action Bot (2026\-09\-27)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=52a4d116f0e35663e24145163fb1464d9e6f34c2+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=3cb0548354a1737c223002715994438a4a991cd0+34>)
+          - [52a4d11](<https://github.com/havaianasdestruido/sitemapping/commit/52a4d116f0e35663e24145163fb1464d9e6f34c2>) 📊 \[2026\-09\-22 08\:59\:46 UTC\] — GitHub Action Bot (2026\-09\-22)
           - [dd65ed4](<https://github.com/havaianasdestruido/sitemapping/commit/dd65ed4d9bf4b0aaac4f90c027096570b117ad2b>) 📊 \[2026\-09\-22 02\:31\:36 UTC\] — GitHub Action Bot (2026\-09\-22)
           - [96fc96c](<https://github.com/havaianasdestruido/sitemapping/commit/96fc96c90edae66820c49908317c1a02c28b23f9>) 📊 \[2026\-09\-21 22\:59\:31 UTC\] — GitHub Action Bot (2026\-09\-21)
           - [0dd7662](<https://github.com/havaianasdestruido/sitemapping/commit/0dd76621ed7678be15d93e1d4c94bbfb59c72a1b>) 📊 \[2026\-09\-21 17\:30\:15 UTC\] — GitHub Action Bot (2026\-09\-21)
@@ -2246,7 +2271,6 @@
           - [8113d82](<https://github.com/havaianasdestruido/sitemapping/commit/8113d8276f6f47b1930675e94df54e8a1d9be39b>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
           - [01fed62](<https://github.com/havaianasdestruido/sitemapping/commit/01fed62471bfa6aafca67bb77381f9ff2455e15e>) 📊 \[2026\-09\-21 00\:41\:43 UTC\] — GitHub Action Bot (2026\-09\-21)
           - [7a2bb03](<https://github.com/havaianasdestruido/sitemapping/commit/7a2bb03300ce1cf52c3b40bae66716bbea6de0d5>) Add \.imgbotconfig for aggressive image compression — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
-          - [812929d](<https://github.com/havaianasdestruido/sitemapping/commit/812929d457b9540199fdf30f4f0a5244922ec40f>) 📊 \[2026\-09\-20 22\:06\:43 UTC\] — GitHub Action Bot (2026\-09\-20)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -2267,7 +2291,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@actions\-user](<https://github.com/actions-user>) — 126 commit(s)
+      - [@actions\-user](<https://github.com/actions-user>) — 127 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 24 commit(s)
 
     - ### 🏷️ Releases (2)
@@ -2333,9 +2357,11 @@
           - [effc1ae](<https://github.com/havaianasdestruido/top100/commit/effc1ae74aef9001bba6e70f3b09c6387d64d460>) Include LISTS\.md in commit results step — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-20)
           - [e61227a](<https://github.com/havaianasdestruido/top100/commit/e61227aa541d6345d1d0864e843cb6dbce81b4e0>) data\: update top repos data \(2026\-09\-20\) — github\-actions\[bot\] (2026\-09\-20)
           - [941015e](<https://github.com/havaianasdestruido/top100/commit/941015ea6dd0be571c10ae5073d9dc005639dc6b>) Implement write\_lists\_md function for markdown indexing — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-20)
-      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `3c7a56e`
+      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `f6b8796`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/top100/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/top100/commits/main>)
+          - [f6b8796](<https://github.com/havaianasdestruido/top100/commit/f6b8796ff1df6d18b181612e2a2d05694acc9102>) data\: update top repos data \(2026\-10\-18 14\:59 UTC\) — github\-actions\[bot\] (2026\-10\-18)
+          - [217e3c0](<https://github.com/havaianasdestruido/top100/commit/217e3c0f28ccd20d6f2e2d0d3fa378b3ef0128eb>) data\: update top repos data \(2026\-10\-18 11\:51 UTC\) — github\-actions\[bot\] (2026\-10\-18)
           - [3c7a56e](<https://github.com/havaianasdestruido/top100/commit/3c7a56e9fe3351f1f7e45a060c3b788c0e9c29f5>) data\: update top repos data \(2026\-10\-18 06\:44 UTC\) — github\-actions\[bot\] (2026\-10\-18)
           - [ff20a31](<https://github.com/havaianasdestruido/top100/commit/ff20a311eb2e94c328cd9e867f81937b92ac8613>) data\: update top repos data \(2026\-10\-18 01\:46 UTC\) — github\-actions\[bot\] (2026\-10\-18)
           - [bc7c2be](<https://github.com/havaianasdestruido/top100/commit/bc7c2be76426698a0b05959a1849297e8a473cc5>) data\: update top repos data \(2026\-10\-17 23\:36 UTC\) — github\-actions\[bot\] (2026\-10\-17)
@@ -2344,9 +2370,9 @@
           - [544c91c](<https://github.com/havaianasdestruido/top100/commit/544c91c039901e40698c7ef3bcef18d8f8c63144>) data\: update top repos data \(2026\-10\-17 16\:44 UTC\) — github\-actions\[bot\] (2026\-10\-17)
           - [50f7ed0](<https://github.com/havaianasdestruido/top100/commit/50f7ed0ad28b192a803d998d229cfe09a7ed975d>) data\: update top repos data \(2026\-10\-17 13\:21 UTC\) — github\-actions\[bot\] (2026\-10\-17)
           - [966a8bf](<https://github.com/havaianasdestruido/top100/commit/966a8bf1c383c249a688ffedf09499aa3d523229>) data\: update top repos data \(2026\-10\-17 09\:50 UTC\) — github\-actions\[bot\] (2026\-10\-17)
-          - [c4aced1](<https://github.com/havaianasdestruido/top100/commit/c4aced1eb41a7d7004c5f07bd801c12a7d8da6df>) data\: update top repos data \(2026\-10\-17 05\:10 UTC\) — github\-actions\[bot\] (2026\-10\-17)
-          - [5112a06](<https://github.com/havaianasdestruido/top100/commit/5112a067946da693109831c099d2209afcb2c4be>) data\: update top repos data \(2026\-10\-17 00\:54 UTC\) — github\-actions\[bot\] (2026\-10\-17)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=74faaa0c06dbc450a2c49171f3359695165e94a0+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=64f0dfd43f159349920f2826c8ca974723f364c3+34>)
+          - [3651367](<https://github.com/havaianasdestruido/top100/commit/36513679c38f641f3113c088d55d4b6dcee7c3ca>) data\: update top repos data \(2026\-10\-12 09\:55 UTC\) — github\-actions\[bot\] (2026\-10\-12)
+          - [74faaa0](<https://github.com/havaianasdestruido/top100/commit/74faaa0c06dbc450a2c49171f3359695165e94a0>) data\: update top repos data \(2026\-10\-12 02\:53 UTC\) — github\-actions\[bot\] (2026\-10\-12)
           - [1f22fb9](<https://github.com/havaianasdestruido/top100/commit/1f22fb98ad4ade24d6b83dc865bb35a39e006cf8>) data\: update top repos data \(2026\-10\-11 23\:18 UTC\) — github\-actions\[bot\] (2026\-10\-11)
           - [fac193b](<https://github.com/havaianasdestruido/top100/commit/fac193b5a0176dde75f1801bf02c6b3b64e673da>) data\: update top repos data \(2026\-10\-11 19\:57 UTC\) — github\-actions\[bot\] (2026\-10\-11)
           - [a2d5c39](<https://github.com/havaianasdestruido/top100/commit/a2d5c394868047f5cad1d7bbf041ef9b6c55deb5>) data\: update top repos data \(2026\-10\-11 16\:01 UTC\) — github\-actions\[bot\] (2026\-10\-11)
@@ -2355,9 +2381,9 @@
           - [58cbe7a](<https://github.com/havaianasdestruido/top100/commit/58cbe7ad1e008f044df5e3ba650f2b8c5c9b7d3d>) data\: update top repos data \(2026\-10\-10 23\:02 UTC\) — github\-actions\[bot\] (2026\-10\-10)
           - [22a8d5a](<https://github.com/havaianasdestruido/top100/commit/22a8d5a1473a9e898cd74bcc9130bbaa4ab9fd14>) data\: update top repos data \(2026\-10\-10 19\:38 UTC\) — github\-actions\[bot\] (2026\-10\-10)
           - [e08470f](<https://github.com/havaianasdestruido/top100/commit/e08470fe622f44ee72f7bdabcc5a8afba9eeac6b>) data\: update top repos data \(2026\-10\-10 15\:39 UTC\) — github\-actions\[bot\] (2026\-10\-10)
-          - [2fe8183](<https://github.com/havaianasdestruido/top100/commit/2fe8183f2d70728649af3adc78490f64c61254bd>) data\: update top repos data \(2026\-10\-10 09\:17 UTC\) — github\-actions\[bot\] (2026\-10\-10)
-          - [02d3e04](<https://github.com/havaianasdestruido/top100/commit/02d3e0412dd22711d049ad29ae85cfd86613b091>) data\: update top repos data \(2026\-10\-10 02\:59 UTC\) — github\-actions\[bot\] (2026\-10\-10)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=c1710d817a15bf4301cb36ea0045c0a675af9dab+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=83d00e0b4f828dec5bfd1c164b995c710913ef2e+34>)
+          - [e9c6b6b](<https://github.com/havaianasdestruido/top100/commit/e9c6b6bcbfe2eb37b2d61a070a5423b0537fdec7>) data\: update top repos data \(2026\-10\-05 07\:49 UTC\) — github\-actions\[bot\] (2026\-10\-05)
+          - [c1710d8](<https://github.com/havaianasdestruido/top100/commit/c1710d817a15bf4301cb36ea0045c0a675af9dab>) data\: update top repos data \(2026\-10\-05 01\:23 UTC\) — github\-actions\[bot\] (2026\-10\-05)
           - [a3c11e3](<https://github.com/havaianasdestruido/top100/commit/a3c11e3e17a2374b66c6e2c490ba4b8e82f83813>) data\: update top repos data \(2026\-10\-04 22\:04 UTC\) — github\-actions\[bot\] (2026\-10\-04)
           - [cae6695](<https://github.com/havaianasdestruido/top100/commit/cae669576b3d14c6f7746dac80624a00ac3ea01a>) data\: update top repos data \(2026\-10\-04 18\:53 UTC\) — github\-actions\[bot\] (2026\-10\-04)
           - [5717a0f](<https://github.com/havaianasdestruido/top100/commit/5717a0f29d974f6dbd41a65a849be0cb8df7c963>) data\: update top repos data \(2026\-10\-04 15\:33 UTC\) — github\-actions\[bot\] (2026\-10\-04)
@@ -2366,9 +2392,9 @@
           - [6bdc48d](<https://github.com/havaianasdestruido/top100/commit/6bdc48d1de6eaf46615773697d0007c2795ac33e>) data\: update top repos data \(2026\-10\-03 23\:26 UTC\) — github\-actions\[bot\] (2026\-10\-03)
           - [2a14178](<https://github.com/havaianasdestruido/top100/commit/2a14178fa21c6f6f6c94c979472c5815020c3c54>) data\: update top repos data \(2026\-10\-03 20\:18 UTC\) — github\-actions\[bot\] (2026\-10\-03)
           - [891de91](<https://github.com/havaianasdestruido/top100/commit/891de91f24d010a2c8b0b00e48bfb721fc1c4356>) data\: update top repos data \(2026\-10\-03 17\:50 UTC\) — github\-actions\[bot\] (2026\-10\-03)
-          - [3842d5e](<https://github.com/havaianasdestruido/top100/commit/3842d5ef2a94383f5682218a24355f1704dd5fb8>) data\: update top repos data \(2026\-10\-03 14\:01 UTC\) — github\-actions\[bot\] (2026\-10\-03)
-          - [c1f147a](<https://github.com/havaianasdestruido/top100/commit/c1f147a92360dfeaf15aba5812df7b513df924ce>) data\: update top repos data \(2026\-10\-03 08\:39 UTC\) — github\-actions\[bot\] (2026\-10\-03)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=57aabb98925d9200f16f805c295fc63fc9f1a816+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=7621860dee31fb445b9a73b05797dea9ce9c5476+34>)
+          - [b258bcc](<https://github.com/havaianasdestruido/top100/commit/b258bcc566c3d3c11cf1cc1810342be4e1b21718>) data\: update top repos data \(2026\-09\-28\) — github\-actions\[bot\] (2026\-09\-28)
+          - [57aabb9](<https://github.com/havaianasdestruido/top100/commit/57aabb98925d9200f16f805c295fc63fc9f1a816>) review\: fix 17 verified issues found in the first pass — havaianasdestruido (2026\-09\-28)
           - [e314739](<https://github.com/havaianasdestruido/top100/commit/e3147393b4141b1d00ec9087e94d922160b0f150>) site\: turn the 117\-word page into a real content site for AI and search — havaianasdestruido (2026\-09\-28)
           - [44bf329](<https://github.com/havaianasdestruido/top100/commit/44bf32921ebd141af43523db7a7a210028cb998a>) data\: update top repos data \(2026\-09\-28\) — github\-actions\[bot\] (2026\-09\-28)
           - [b6a20d9](<https://github.com/havaianasdestruido/top100/commit/b6a20d96e54e48f1b818450fe739699414d71970>) data\: update top repos data \(2026\-09\-28\) — github\-actions\[bot\] (2026\-09\-28)
@@ -2377,8 +2403,6 @@
           - [3f60b27](<https://github.com/havaianasdestruido/top100/commit/3f60b27613749013bf809b0872e80b7a0927f60e>) data\: update top repos data \(2026\-09\-27\) — github\-actions\[bot\] (2026\-09\-27)
           - [f2ee0eb](<https://github.com/havaianasdestruido/top100/commit/f2ee0ebd527190d53aa1f67c93bb0997590ce769>) data\: update top repos data \(2026\-09\-27\) — github\-actions\[bot\] (2026\-09\-27)
           - [1d2ee2c](<https://github.com/havaianasdestruido/top100/commit/1d2ee2cdd5f0995906682913d339daf51c110005>) data\: update top repos data \(2026\-09\-27\) — github\-actions\[bot\] (2026\-09\-27)
-          - [ff24016](<https://github.com/havaianasdestruido/top100/commit/ff24016d9f46338d475a69f6652e536d72116a3b>) data\: update top repos data \(2026\-09\-26\) — github\-actions\[bot\] (2026\-09\-26)
-          - [e946c7f](<https://github.com/havaianasdestruido/top100/commit/e946c7f4652fde3688fc7e2316835b68254fa032>) data\: update top repos data \(2026\-09\-26\) — github\-actions\[bot\] (2026\-09\-26)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -2403,13 +2427,13 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 153 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 155 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 23 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `HTML` — 93.5% (4,873,770 bytes)
+      - `HTML` — 93.5% (4,873,340 bytes)
       - `Python` — 3.3% (170,108 bytes)
       - `JavaScript` — 3.1% (161,810 bytes)
       - `CSS` — 0.1% (6,452 bytes)
@@ -2900,9 +2924,9 @@
 
 - ## [BloodAndBacon\-DnSpyEx](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx>)
   > Decompile of Blood &amp; Bacon made using DnSpyEx\.
-  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 0 open issues | 💻 C\# | 📅 Created: 2026-08-12 | 🔄 Updated: 2026-10-17
+  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 0 open issues | 💻 C\# | 📅 Created: 2026-08-12 | 🔄 Updated: 2026-10-18
 
-    - ### 🌿 Branches (9)
+    - ### 🌿 Branches (10)
       - [bolt\/optimize\-vector3\-distance\-10827051003152385101](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/tree/bolt/optimize-vector3-distance-10827051003152385101>) — HEAD: `dfef88e`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt/optimize-vector3-distance-10827051003152385101>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt/optimize-vector3-distance-10827051003152385101>)
@@ -2913,6 +2937,19 @@
           - [58e3cd9](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/58e3cd9c16e0283b3c653a852d175c0e38f5fc7b>) Add \.imgbotconfig for aggressive image compression — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
           - [a3d6e8e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec>) Add MIT License — Pato \(new acc\) (2026\-09\-18)
           - [0813bc7](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0813bc7bffd7af5680e338235220396ab306964f>) init — havaianasdestruido (2026\-08\-12)
+      - [bolt\/optimize\-vector3\-distance\-14626169355613368204](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/tree/bolt/optimize-vector3-distance-14626169355613368204>) — HEAD: `41cf79c`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt/optimize-vector3-distance-14626169355613368204>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt/optimize-vector3-distance-14626169355613368204>)
+          - [41cf79c](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/41cf79c7fac46193e792682866624841a64e4f62>) Optimize Vector3\.Distance to DistanceSquared in BloodnBacon\.cs — google\-labs\-jules\[bot\] (2026\-10\-18)
+          - [7dc77d6](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/7dc77d6f8e0099315757a301b4c6b58bfb9fae25>) Merge pull request \#8 from havaianasdestruido\/bolt\-vector3\-distance\-opti — PatoFlamejanteTV (2026\-10\-17)
+          - [fc3ff07](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/fc3ff0740d086edfb43db88c6ae6f31a304504ae>) ⚡ Bolt\: Replace Vector3\.Distance with DistanceSquared for proximity chec — google\-labs\-jules\[bot\] (2026\-10\-17)
+          - [0b105fe](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b105fe11f43300e9826f0a46e17437232ee9f82>) Merge pull request \#7 from havaianasdestruido\/bolt\-optimize\-vector3\-dist — PatoFlamejanteTV (2026\-10\-16)
+          - [8237ce8](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/8237ce85c8ba08552919a4d2295ea4d6f833fe7d>) ⚡ Bolt\: Optimize Vector3\.Distance calls in game update loop — google\-labs\-jules\[bot\] (2026\-10\-16)
+          - [8807754](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/880775401366a18f870c621a67517b658b6c4f47>) Merge pull request \#6 from havaianasdestruido\/bolt\-optimize\-rockstruct\-d — PatoFlamejanteTV (2026\-10\-15)
+          - [71b716e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/71b716ec23a155a4bb15b29d4e6a9605bc8b03f7>) Optimize distance calculations in rock physics interaction — google\-labs\-jules\[bot\] (2026\-10\-15)
+          - [77599cd](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/77599cd2b261f18267090a3ac0666bd5a4a61fe1>) Merge pull request \#5 from havaianasdestruido\/bolt\-performance\-improveme — PatoFlamejanteTV (2026\-10\-14)
+          - [ec269c5](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ec269c552d6c693e0d29abba3578b77c7625beff>) ⚡ Bolt\: Optimize Vector3\.Distance to DistanceSquared — google\-labs\-jules\[bot\] (2026\-10\-14)
+          - [938ce3e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/938ce3ee69ba16faf81114b71b31f177315b34b2>) Merge pull request \#4 from havaianasdestruido\/bolt\-vector3\-distance\-squa — PatoFlamejanteTV (2026\-10\-13)
       - [bolt\-optimize\-rockstruct\-distance\-4449192366516837174](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/tree/bolt-optimize-rockstruct-distance-4449192366516837174>) — HEAD: `71b716e`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt-optimize-rockstruct-distance-4449192366516837174>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt-optimize-rockstruct-distance-4449192366516837174>)
@@ -2985,20 +3022,7 @@
           - [938ce3e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/938ce3ee69ba16faf81114b71b31f177315b34b2>) Merge pull request \#4 from havaianasdestruido\/bolt\-vector3\-distance\-squa — PatoFlamejanteTV (2026\-10\-13)
           - [0b2b939](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d>) ⚡ Bolt\: Optimize Vector3\.Distance to Vector3\.DistanceSquared in collisio — google\-labs\-jules\[bot\] (2026\-10\-13)
           - [91ab80e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb>) Merge pull request \#3 from havaianasdestruido\/bolt\-performance\-distance\- — PatoFlamejanteTV (2026\-10\-13)
-      - [bolt\-vector3\-distance\-squared\-optimization\-13924836998611377248](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/tree/bolt-vector3-distance-squared-optimization-13924836998611377248>) — HEAD: `0b2b939`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt-vector3-distance-squared-optimization-13924836998611377248>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commits/bolt-vector3-distance-squared-optimization-13924836998611377248>)
-          - [0b2b939](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d>) ⚡ Bolt\: Optimize Vector3\.Distance to Vector3\.DistanceSquared in collisio — google\-labs\-jules\[bot\] (2026\-10\-13)
-          - [91ab80e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb>) Merge pull request \#3 from havaianasdestruido\/bolt\-performance\-distance\- — PatoFlamejanteTV (2026\-10\-13)
-          - [6152c23](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb>) ⚡ Bolt\: Optimize Vector3\.Distance with DistanceSquared — google\-labs\-jules\[bot\] (2026\-10\-12)
-          - [ed57c50](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359>) Merge pull request \#2 from havaianasdestruido\/bolt\/optimize\-vector3\-dist — PatoFlamejanteTV (2026\-10\-11)
-          - [dfef88e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b>) Optimize Vector3\.Distance to Vector3\.DistanceSquared in debrisBlood — google\-labs\-jules\[bot\] (2026\-10\-11)
-          - [6ff4976](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec>) Merge pull request \#1 from havaianasdestruido\/bolt\-perf\-vector3\-40486174 — PatoFlamejanteTV (2026\-10\-10)
-          - [5cf7b85](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c>) ⚡ Bolt\: Optimize Vector3\.Distance to Vector3\.DistanceSquared — google\-labs\-jules\[bot\] (2026\-10\-10)
-          - [5ec8cce](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5ec8ccea7b86163a2fafe6e6be0c90955b1f345c>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
-          - [58e3cd9](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/58e3cd9c16e0283b3c653a852d175c0e38f5fc7b>) Add \.imgbotconfig for aggressive image compression — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
-          - [a3d6e8e](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec>) Add MIT License — Pato \(new acc\) (2026\-09\-18)
-      - …and 1 more — [View all branches](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/branches>)
+      - …and 2 more — [View all branches](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -3006,7 +3030,10 @@
 
     - ### 🔀 Pull Requests
       - **Open PRs** (0)
-      - **Closed PRs** (8)
+      - **Closed PRs** (9)
+        - ✅ Merged [\#9 ⚡ Bolt\: \[performance improvement\]](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/pull/9>) — havaianasdestruido (2026\-10\-18) `bolt/optimize-vector3-distance-14626169355613368204` → `main`
+          - 📝 1 commit(s) in this PR
+            - [41cf79c](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/41cf79c7fac46193e792682866624841a64e4f62>) Optimize Vector3\.Distance to DistanceSquared in BloodnBacon\.
         - ✅ Merged [\#8 ⚡ Bolt\: Optimize Vector3\.Distance for proximity checks](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/pull/8>) — havaianasdestruido (2026\-10\-17) `bolt-vector3-distance-optimization-2622079422542910366` → `main`
           - 📝 1 commit(s) in this PR
             - [fc3ff07](<https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/fc3ff0740d086edfb43db88c6ae6f31a304504ae>) ⚡ Bolt\: Replace Vector3\.Distance with DistanceSquared for pr
@@ -3039,13 +3066,13 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 12 commit(s)
-      - [@google\-labs\-jules\[bot\]](<https://github.com/apps/google-labs-jules>) — 8 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 13 commit(s)
+      - [@google\-labs\-jules\[bot\]](<https://github.com/apps/google-labs-jules>) — 9 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `C#` — 100.0% (11,560,673 bytes)
+      - `C#` — 100.0% (11,561,012 bytes)
 
 ---
 
@@ -4123,9 +4150,11 @@
           - [27fd914](<https://github.com/havaianasdestruido/eleicoes-data/commit/27fd9143c40a70550964938f8b1e0ef4b0cf93a6>) data\: TSE presidente snapshot 2026\-10\-05 21\:10\:48Z — github\-actions\[bot\] (2026\-10\-05)
           - [55295f6](<https://github.com/havaianasdestruido/eleicoes-data/commit/55295f63362d63b92b0762f7798e2d5113f68ff7>) Merge pull request \#1 from havaianasdestruido\/arena\/01a10951\-eleicoes\-da — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-05)
           - [b90f4e8](<https://github.com/havaianasdestruido/eleicoes-data/commit/b90f4e8d553e37a6caec61aa4b19cb981c4883ca>) chore\: add \.gitignore, drop committed \_\_pycache\_\_ artifacts — havaianasdestruido (2026\-10\-05)
-      - [main](<https://github.com/havaianasdestruido/eleicoes-data/tree/main>) _(default)_ — HEAD: `ab45ab4`
+      - [main](<https://github.com/havaianasdestruido/eleicoes-data/tree/main>) _(default)_ — HEAD: `27e57d2`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/eleicoes-data/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/eleicoes-data/commits/main>)
+          - [27e57d2](<https://github.com/havaianasdestruido/eleicoes-data/commit/27e57d2173cb5fbbc427fcad368cb63cbc2db8aa>) data\: TSE presidente snapshot 2026\-10\-18 13\:14\:02Z — github\-actions\[bot\] (2026\-10\-18)
+          - [6cded52](<https://github.com/havaianasdestruido/eleicoes-data/commit/6cded528a8bac4d9b0369feddf0c9ab681dc90d5>) data\: TSE presidente snapshot 2026\-10\-18 09\:11\:32Z — github\-actions\[bot\] (2026\-10\-18)
           - [ab45ab4](<https://github.com/havaianasdestruido/eleicoes-data/commit/ab45ab413bc013b534cc1892fc8bb5ead6191d79>) data\: TSE presidente snapshot 2026\-10\-18 04\:55\:35Z — github\-actions\[bot\] (2026\-10\-18)
           - [a6d243a](<https://github.com/havaianasdestruido/eleicoes-data/commit/a6d243a1d432fb0958b2b2a6b8b77f5be7c439c0>) data\: TSE presidente snapshot 2026\-10\-18 00\:29\:53Z — github\-actions\[bot\] (2026\-10\-18)
           - [52ef6f5](<https://github.com/havaianasdestruido/eleicoes-data/commit/52ef6f5d87af6f5b1026852a0ed6f34c0ab18e9d>) data\: TSE presidente snapshot 2026\-10\-17 22\:56\:27Z — github\-actions\[bot\] (2026\-10\-17)
@@ -4134,9 +4163,9 @@
           - [bb2b25f](<https://github.com/havaianasdestruido/eleicoes-data/commit/bb2b25f2fbc4ff8c616c9c20fddb20336337fd1d>) data\: TSE presidente snapshot 2026\-10\-17 16\:40\:30Z — github\-actions\[bot\] (2026\-10\-17)
           - [d8310e3](<https://github.com/havaianasdestruido/eleicoes-data/commit/d8310e31e869ec28505ef7a53d7ada7ab83c80aa>) data\: TSE presidente snapshot 2026\-10\-17 13\:54\:35Z — github\-actions\[bot\] (2026\-10\-17)
           - [fbde941](<https://github.com/havaianasdestruido/eleicoes-data/commit/fbde941947f3377c8d5a9de030c35e5cf727fd74>) data\: TSE presidente snapshot 2026\-10\-17 10\:40\:05Z — github\-actions\[bot\] (2026\-10\-17)
-          - [8157289](<https://github.com/havaianasdestruido/eleicoes-data/commit/8157289185b51399df1b5e0641655313cf0e1596>) data\: TSE presidente snapshot 2026\-10\-17 06\:13\:12Z — github\-actions\[bot\] (2026\-10\-17)
-          - [81752f7](<https://github.com/havaianasdestruido/eleicoes-data/commit/81752f72c02ba8e7b91a04dc3d0517643f9caf2d>) data\: TSE presidente snapshot 2026\-10\-17 01\:44\:39Z — github\-actions\[bot\] (2026\-10\-17)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/eleicoes-data/commits/main/?after=782b7cba755c63b1b422a87d40754fae63bbdb6c+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/eleicoes-data/commits/main/?after=cc262053a8b71db0a33fb72857b37f390a833f97+34>)
+          - [467fb9d](<https://github.com/havaianasdestruido/eleicoes-data/commit/467fb9d71863d5a3d9960cc57f43630a500f2035>) data\: TSE presidente snapshot 2026\-10\-14 00\:44\:58Z — github\-actions\[bot\] (2026\-10\-14)
+          - [782b7cb](<https://github.com/havaianasdestruido/eleicoes-data/commit/782b7cba755c63b1b422a87d40754fae63bbdb6c>) data\: TSE presidente snapshot 2026\-10\-13 21\:56\:46Z — github\-actions\[bot\] (2026\-10\-13)
           - [6962add](<https://github.com/havaianasdestruido/eleicoes-data/commit/6962add5c859e40b6278ed8beaa9234ec858ec27>) data\: TSE presidente snapshot 2026\-10\-13 17\:41\:09Z — github\-actions\[bot\] (2026\-10\-13)
           - [926cd0a](<https://github.com/havaianasdestruido/eleicoes-data/commit/926cd0a232e198c9c3609256d51de9274d78a648>) data\: TSE presidente snapshot 2026\-10\-13 10\:26\:03Z — github\-actions\[bot\] (2026\-10\-13)
           - [17a58ab](<https://github.com/havaianasdestruido/eleicoes-data/commit/17a58abbef40dc142579220b5b0eebe275cd6e84>) data\: TSE presidente snapshot 2026\-10\-13 03\:07\:23Z — github\-actions\[bot\] (2026\-10\-13)
@@ -4145,9 +4174,9 @@
           - [4ba5193](<https://github.com/havaianasdestruido/eleicoes-data/commit/4ba519375288743eed5d0f83406fe1bb9c56d16e>) data\: TSE presidente snapshot 2026\-10\-12 06\:13\:50Z — github\-actions\[bot\] (2026\-10\-12)
           - [816d90a](<https://github.com/havaianasdestruido/eleicoes-data/commit/816d90ac343691788c03a35cc6bebea4a96dcbeb>) data\: TSE presidente snapshot 2026\-10\-12 00\:26\:14Z — github\-actions\[bot\] (2026\-10\-12)
           - [783b39d](<https://github.com/havaianasdestruido/eleicoes-data/commit/783b39dff4cbbb0d67b7f8e4b6f301ecb0b48815>) data\: TSE presidente snapshot 2026\-10\-11 21\:04\:16Z — github\-actions\[bot\] (2026\-10\-11)
-          - [e41528d](<https://github.com/havaianasdestruido/eleicoes-data/commit/e41528d82743d93038f9e18f31156f6f27987900>) data\: TSE presidente snapshot 2026\-10\-11 17\:46\:33Z — github\-actions\[bot\] (2026\-10\-11)
-          - [f999373](<https://github.com/havaianasdestruido/eleicoes-data/commit/f9993733843203a4768a37e9f3158fe86485f7d1>) data\: TSE presidente snapshot 2026\-10\-11 12\:40\:14Z — github\-actions\[bot\] (2026\-10\-11)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/eleicoes-data/commits/main/?after=833101abc1e1cc9e0785cf5c2c520d48bb2ec6ef+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/eleicoes-data/commits/main/?after=89973db0f4c896d0148e15b6cebd84e0a9f0210e+34>)
+          - [bf2187e](<https://github.com/havaianasdestruido/eleicoes-data/commit/bf2187e711b46ded09e09c10a0ab81e596e93f85>) data\: TSE presidente snapshot 2026\-10\-06 08\:08\:19Z — github\-actions\[bot\] (2026\-10\-06)
+          - [833101a](<https://github.com/havaianasdestruido/eleicoes-data/commit/833101abc1e1cc9e0785cf5c2c520d48bb2ec6ef>) data\: TSE presidente snapshot 2026\-10\-06 01\:43\:43Z — github\-actions\[bot\] (2026\-10\-06)
           - [27fd914](<https://github.com/havaianasdestruido/eleicoes-data/commit/27fd9143c40a70550964938f8b1e0ef4b0cf93a6>) data\: TSE presidente snapshot 2026\-10\-05 21\:10\:48Z — github\-actions\[bot\] (2026\-10\-05)
           - [55295f6](<https://github.com/havaianasdestruido/eleicoes-data/commit/55295f63362d63b92b0762f7798e2d5113f68ff7>) Merge pull request \#1 from havaianasdestruido\/arena\/01a10951\-eleicoes\-da — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-05)
           - [b90f4e8](<https://github.com/havaianasdestruido/eleicoes-data/commit/b90f4e8d553e37a6caec61aa4b19cb981c4883ca>) chore\: add \.gitignore, drop committed \_\_pycache\_\_ artifacts — havaianasdestruido (2026\-10\-05)
@@ -4179,7 +4208,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 67 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 69 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 7 commit(s)
 
     - ### 🏷️ Releases (0)
@@ -6898,7 +6927,7 @@
 
 - ## [neo\-nt5](<https://github.com/havaianasdestruido/neo-nt5>) `🍴 Fork`
   > Windows NT5 fork\.
-  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 3 open issues | 💻 C\+\+ | 📅 Created: 2026-10-05 | 🔄 Updated: 2026-10-17
+  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 0 open issues | 💻 C\+\+ | 📅 Created: 2026-10-05 | 🔄 Updated: 2026-10-17
 
   - 🔗 Forked from: [cynegeirus\/windows\-nt5](<https://github.com/cynegeirus/windows-nt5>)
     - ### 🌿 Branches (13)
@@ -7001,17 +7030,17 @@
       - **Closed Issues** (0)
 
     - ### 🔀 Pull Requests
-      - **Open PRs** (3)
-        - 🟢 Open [\#12 🛡️ Sentinel\: Fix hardcoded product keys in README\.md](<https://github.com/havaianasdestruido/neo-nt5/pull/12>) — havaianasdestruido (2026\-10\-18) `jules-17907892412204558872-06183736` → `main`
+      - **Open PRs** (0)
+      - **Closed PRs** (12)
+        - 🔴 Closed [\#12 🛡️ Sentinel\: Fix hardcoded product keys in README\.md](<https://github.com/havaianasdestruido/neo-nt5/pull/12>) — havaianasdestruido (2026\-10\-18) `jules-17907892412204558872-06183736` → `main`
           - 📝 1 commit(s) in this PR
             - [edadbc6](<https://github.com/havaianasdestruido/neo-nt5/commit/edadbc68e82935170b8e6b7966e5679a326ef6b3>) 🛡️ Sentinel\: Fix hardcoded product keys in README\.md
-        - 🟢 Open [\#11 ⚡ Bolt\: Optimize documentation link verification in agents\/v](<https://github.com/havaianasdestruido/neo-nt5/pull/11>) — havaianasdestruido (2026\-10\-18) `bolt-optimize-verify-script-6714199171234415951` → `main`
+        - 🔴 Closed [\#11 ⚡ Bolt\: Optimize documentation link verification in agents\/v](<https://github.com/havaianasdestruido/neo-nt5/pull/11>) — havaianasdestruido (2026\-10\-18) `bolt-optimize-verify-script-6714199171234415951` → `main`
           - 📝 1 commit(s) in this PR
             - [18894c5](<https://github.com/havaianasdestruido/neo-nt5/commit/18894c57a688caf26105599a740619fe4b741606>) ⚡ Bolt\: Optimize agents\/verify\.py link verification
-        - 🟢 Open [\#10 🎨 Palette\: Add alt\="" to decorative help icons in User Accou](<https://github.com/havaianasdestruido/neo-nt5/pull/10>) — havaianasdestruido (2026\-10\-18) `jules-10577341501484101596-3b7f1144` → `main`
+        - 🔴 Closed [\#10 🎨 Palette\: Add alt\="" to decorative help icons in User Accou](<https://github.com/havaianasdestruido/neo-nt5/pull/10>) — havaianasdestruido (2026\-10\-18) `jules-10577341501484101596-3b7f1144` → `main`
           - 📝 1 commit(s) in this PR
             - [ac5fb7d](<https://github.com/havaianasdestruido/neo-nt5/commit/ac5fb7d9b1d6a072eb14e95f16ed73c0400f4b4e>) 🎨 Palette\: Add alt\="" to decorative help icons in User Accou
-      - **Closed PRs** (9)
         - 🔴 Closed [\#9 🛡️ Sentinel\: Fix plain\-text product key exposure in README](<https://github.com/havaianasdestruido/neo-nt5/pull/9>) — havaianasdestruido (2026\-10\-17) `jules-11716975060472001515-2e76202b` → `main`
           - 📝 1 commit(s) in this PR
             - [ca67fd9](<https://github.com/havaianasdestruido/neo-nt5/commit/ca67fd91e02ed569da0dc1aa0750dc0a219b7b45>) fix\(security\)\: remove plain\-text product keys from README
@@ -11007,7 +11036,7 @@
 ### Followers (8)
 
 - [@ishandutta2007](<https://github.com/ishandutta2007>)
-  - 📦 4909 public repos | 👥 follows 55782 people
+  - 📦 4909 public repos | 👥 follows 56533 people
 - [@moxie\-coder](<https://github.com/moxie-coder>)
   - 📦 221 public repos | 👥 follows 1651 people
 - [@Okafor\-twd](<https://github.com/Okafor-twd>)
@@ -11019,9 +11048,9 @@
 - [@andrewexec](<https://github.com/andrewexec>)
   - 📦 1 public repos | 👥 follows 2 people
 - [@ancaferro](<https://github.com/ancaferro>)
-  - 📦 4 public repos | 👥 follows 15604 people
+  - 📦 4 public repos | 👥 follows 15603 people
 - [@lxcadoza993](<https://github.com/lxcadoza993>)
-  - 📦 7 public repos | 👥 follows 179243 people
+  - 📦 7 public repos | 👥 follows 179241 people
 
 ### Following (35)
 
@@ -11248,4 +11277,4 @@
 - [opa334\/darksword\-kexploit](<https://github.com/opa334/darksword-kexploit>) — iOS &lt;\=26\.0\.1 DarkSword Kernel Exploit reimplemented in Objec
 
 ---
-Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-10\-18 08\:25\:10 UTC
+Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-10\-18 15\:06\:03 UTC

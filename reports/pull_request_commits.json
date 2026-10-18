@@ -1,7 +1,199 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 121,
+    "pr_number": 136,
+    "sha": "df1efbf92cf67647df3f3476c92be1e22b8be3aa",
+    "sha_short": "df1efbf",
+    "message": "fix: complete #69 — audit neighbouring shader classes for leftover per-call traces",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df1efbf92cf67647df3f3476c92be1e22b8be3aa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 135,
+    "sha": "1df96cc999d338dee2e5dd70526be39f48971d31",
+    "sha_short": "1df96cc",
+    "message": "fix: gate Psych port code by target",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1df96cc999d338dee2e5dd70526be39f48971d31"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 134,
+    "sha": "36bb1a5658a332212a107ee2d9849d6d9937aa44",
+    "sha_short": "36bb1a5",
+    "message": "feat: port META_HORROR 4th-wall-breaking effects with credits (#94)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/36bb1a5658a332212a107ee2d9849d6d9937aa44"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 133,
+    "sha": "c81c453632c9d9d56ab399a6e270605bb5461b4d",
+    "sha_short": "c81c453",
+    "message": "feat: detect GPU, driver, CPU and OS for mods and crash logs (#96)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/c81c453632c9d9d56ab399a6e270605bb5461b4d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 133,
+    "sha": "f705bd921c182bb2ed529b3e352788b2619c0a33",
+    "sha_short": "f705bd9",
+    "message": "fix(native): include the hardware header through @:cppFileCode",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f705bd921c182bb2ed529b3e352788b2619c0a33"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 133,
+    "sha": "dc915e996722dd2f88ecb340be88fa1f2a723609",
+    "sha_short": "dc915e9",
+    "message": "ci: check out the psych-scripts submodule",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dc915e996722dd2f88ecb340be88fa1f2a723609"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 133,
+    "sha": "6529ccc949ab98e1a2603d447b0a2cd6c7d9a8bf",
+    "sha_short": "6529ccc",
+    "message": "ci: build the linux target on pull requests (temporary, for compile validation)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6529ccc949ab98e1a2603d447b0a2cd6c7d9a8bf"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 132,
+    "sha": "d89a3005c386e4b944e6ca44d4bfb7942b808a44",
+    "sha_short": "d89a300",
+    "message": "fix: add Linux and macOS crash dialogs",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d89a3005c386e4b944e6ca44d4bfb7942b808a44"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 131,
+    "sha": "7cefa789152915e21e99ff05096acd928f5fd65f",
+    "sha_short": "7cefa78",
+    "message": "feat(window): transparent window support (FlxTransWindow port) (#95)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cefa789152915e21e99ff05096acd928f5fd65f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 130,
+    "sha": "d8c7973f3b880149ec83893156a018f3da205608",
+    "sha_short": "d8c7973",
+    "message": "feat: sandbox Lua and Python softmod scripts",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8c7973f3b880149ec83893156a018f3da205608"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 130,
+    "sha": "21aebba3dc081efa918e27adf76edae6bc377be9",
+    "sha_short": "21aebba",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/b27d1b84-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/21aebba3dc081efa918e27adf76edae6bc377be9"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 130,
+    "sha": "a03f57753918371de44f2281dcf679165a04ed75",
+    "sha_short": "a03f577",
+    "message": "test: compile mod security policy contract",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a03f57753918371de44f2281dcf679165a04ed75"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 130,
+    "sha": "5902aa00b248c9b37d99f4db2da04bc6cb2eb40c",
+    "sha_short": "5902aa0",
+    "message": "ci: surface Haxe compiler diagnostics",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5902aa00b248c9b37d99f4db2da04bc6cb2eb40c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 130,
+    "sha": "cfeb8708ab83292707c65641d5e3685e92173dca",
+    "sha_short": "cfeb870",
+    "message": "ci: combine compiler output annotation",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cfeb8708ab83292707c65641d5e3685e92173dca"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 129,
+    "sha": "a7436a48b212bf405745797bfbafe801305e3b0a",
+    "sha_short": "a7436a4",
+    "message": "ci(debug): surface failing build output as annotations",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a7436a48b212bf405745797bfbafe801305e3b0a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 129,
+    "sha": "3b838a07b6a2d42713785ed38ea75c3c6b712063",
+    "sha_short": "3b838a0",
+    "message": "ci(debug): also run on pull requests",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3b838a07b6a2d42713785ed38ea75c3c6b712063"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 129,
+    "sha": "2b24fcca0e3d5b699e94392c43f02050c7f54066",
+    "sha_short": "2b24fcc",
+    "message": "fix(build): don't let a dangling mod symlink kill every native build",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b24fcca0e3d5b699e94392c43f02050c7f54066"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 129,
+    "sha": "52f89924f33a278ce149c92d9a54ff7bbc255911",
+    "sha_short": "52f8992",
+    "message": "ci(debug): dump the full build tail as annotations",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/52f89924f33a278ce149c92d9a54ff7bbc255911"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 129,
+    "sha": "352ec0807b98151f24360ce9a4353afd5340b8d0",
+    "sha_short": "352ec08",
+    "message": "ci(debug): show haxe error context",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/352ec0807b98151f24360ce9a4353afd5340b8d0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 128,
+    "sha": "033668386090dea31552b578bebbbaa1ab398329",
+    "sha_short": "0336683",
+    "message": "Python (hython) scripting: check every callback is actually wired (#87)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 127,
+    "sha": "57988f9b851d1733e1938a010699e0224069442d",
+    "sha_short": "57988f9",
+    "message": "feat(android): opt-in HARDWARE section to bind volume keys to note lanes (#81)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/57988f9b851d1733e1938a010699e0224069442d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 126,
+    "sha": "13aae99e804fb4796505d464bfd988121a4989a9",
+    "sha_short": "13aae99",
+    "message": "fix: stop freeplay's bogus \"no JSON/audio\" dialog blocking every song",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/13aae99e804fb4796505d464bfd988121a4989a9"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 125,
+    "sha": "6ed692ba653ea367b0b2ed5fbf79d570d9218d51",
+    "sha_short": "6ed692b",
+    "message": "Add fnf_030_ui from psych-scripts as sparse submodule in mods/",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ed692ba653ea367b0b2ed5fbf79d570d9218d51"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 125,
+    "sha": "e61394ea8d0244087b474eedd527edf00774b532",
+    "sha_short": "e61394e",
+    "message": "Add workflow to clone psych-scripts submodule with sparse checkout",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e61394ea8d0244087b474eedd527edf00774b532"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 124,
     "sha": "b192643e320a874db0a638892d2aff6604d76ec0",
     "sha_short": "b192643",
     "message": "Add optional widescreen viewport and responsive visual layout",
@@ -9,7 +201,7 @@
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 121,
+    "pr_number": 124,
     "sha": "fd3122c1c92ec6ce143e505e7b84b95eb180a780",
     "sha_short": "fd3122c",
     "message": "Keep weekend Philly skies tiled across widened viewports",
@@ -17,27 +209,27 @@
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 121,
+    "pr_number": 124,
+    "sha": "83ddccff64e72bf082f53bf32a1a37c8675208aa",
+    "sha_short": "83ddccf",
+    "message": "adding stuff from main to bleeding (#122)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/83ddccff64e72bf082f53bf32a1a37c8675208aa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 124,
+    "sha": "10af194022186dc652bb40108aa54840c8f35cef",
+    "sha_short": "10af194",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/10af194022186dc652bb40108aa54840c8f35cef"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 124,
     "sha": "4ae818144a8849c08b0ce82deec7f82ee44be13c",
     "sha_short": "4ae8181",
     "message": "Merge branch 'main' into arena/4a14b170-fnf-phoenix-engine",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 121,
-    "sha": "a5da90551f4398954c4df815fd687525ba4e0ea3",
-    "sha_short": "a5da905",
-    "message": "Make widescreen opt-in by default",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 121,
-    "sha": "38a95dd70f3007e125525f7ada00041a7d94a1ad",
-    "sha_short": "38a95dd",
-    "message": "Keep mobile hitbox lanes held across multiple touches",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -86,6 +278,46 @@
     "sha_short": "d8540eb",
     "message": "Update README.md",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 121,
+    "sha": "b192643e320a874db0a638892d2aff6604d76ec0",
+    "sha_short": "b192643",
+    "message": "Add optional widescreen viewport and responsive visual layout",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b192643e320a874db0a638892d2aff6604d76ec0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 121,
+    "sha": "fd3122c1c92ec6ce143e505e7b84b95eb180a780",
+    "sha_short": "fd3122c",
+    "message": "Keep weekend Philly skies tiled across widened viewports",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fd3122c1c92ec6ce143e505e7b84b95eb180a780"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 121,
+    "sha": "4ae818144a8849c08b0ce82deec7f82ee44be13c",
+    "sha_short": "4ae8181",
+    "message": "Merge branch 'main' into arena/4a14b170-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 121,
+    "sha": "a5da90551f4398954c4df815fd687525ba4e0ea3",
+    "sha_short": "a5da905",
+    "message": "Make widescreen opt-in by default",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 121,
+    "sha": "38a95dd70f3007e125525f7ada00041a7d94a1ad",
+    "sha_short": "38a95dd",
+    "message": "Keep mobile hitbox lanes held across multiple touches",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -262,126 +494,6 @@
     "sha_short": "43b9831",
     "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 107,
-    "sha": "4f98845da1e74164d8e5751abe57089e7ec20d4a",
-    "sha_short": "4f98845",
-    "message": "Move android/, source-haxelib-patches/, templates/ under source/",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4f98845da1e74164d8e5751abe57089e7ec20d4a"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 107,
-    "sha": "df452953afdf91213c17e20b466dc37d1a5e7dc5",
-    "sha_short": "df45295",
-    "message": "Merge branch 'main' into arena/673b485f-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df452953afdf91213c17e20b466dc37d1a5e7dc5"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 106,
-    "sha": "b64271e0a3facf5844011f06849f906885cf21c5",
-    "sha_short": "b64271e",
-    "message": "fix(website): use directive-label admonition syntax so notices render",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b64271e0a3facf5844011f06849f906885cf21c5"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 106,
-    "sha": "df146cee28623da3985130a96457c7dc79c93dd3",
-    "sha_short": "df146ce",
-    "message": "Merge branch 'main' into arena/de139e13-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df146cee28623da3985130a96457c7dc79c93dd3"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 105,
-    "sha": "6a296714498d5abdda12bcc8764ce258926bf5ab",
-    "sha_short": "6a29671",
-    "message": "Fix BF Clicker mod gameplay state and input",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6a296714498d5abdda12bcc8764ce258926bf5ab"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 105,
-    "sha": "b1a34a40009406482bce1c9df383315e28d7508c",
-    "sha_short": "b1a34a4",
-    "message": "Correct BF Clicker hitbox timer and lifecycle",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b1a34a40009406482bce1c9df383315e28d7508c"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 105,
-    "sha": "8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44",
-    "sha_short": "8812346",
-    "message": "Merge branch 'main' into arena/3bcc0d7b-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8812346dd6bfba4b5fc946a4e7b8ab33aaea3f44"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 104,
-    "sha": "2f319f4a2b98d7af3be11a73a5a638103f27412a",
-    "sha_short": "2f319f4",
-    "message": "feat(android): expose crash logs and mods via SAF",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2f319f4a2b98d7af3be11a73a5a638103f27412a"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 104,
-    "sha": "7db65bba910888229bcaa2a1754d7b6bac132a82",
-    "sha_short": "7db65bb",
-    "message": "fix(android): harden SAF provider integration and CI",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7db65bba910888229bcaa2a1754d7b6bac132a82"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 104,
-    "sha": "72ba5118cfdc83392fdf1dd427b52a3122354ff2",
-    "sha_short": "72ba511",
-    "message": "fix(android): refresh partially deleted SAF directories",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/72ba5118cfdc83392fdf1dd427b52a3122354ff2"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 104,
-    "sha": "bbb09c171f0d36491567c43de48e9a026312bd7f",
-    "sha_short": "bbb09c1",
-    "message": "Merge origin/main into arena/22536d1a-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bbb09c171f0d36491567c43de48e9a026312bd7f"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 103,
-    "sha": "1a70f06037738da6794841270da782301b5addec",
-    "sha_short": "1a70f06",
-    "message": "feat: add low-level native system utilities",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1a70f06037738da6794841270da782301b5addec"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 103,
-    "sha": "78537ea02c65876179259cac064ffdaac38d0561",
-    "sha_short": "78537ea",
-    "message": "Merge branch 'main' into arena/51740e85-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78537ea02c65876179259cac064ffdaac38d0561"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 102,
-    "sha": "20609846b6d6a79d3a7239a6021228ce90dee08c",
-    "sha_short": "2060984",
-    "message": "docs: add Windows window API inventory",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/20609846b6d6a79d3a7239a6021228ce90dee08c"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 102,
-    "sha": "1ef526ecba28efb6f030f48362d488c7d31854b2",
-    "sha_short": "1ef526e",
-    "message": "Merge branch 'main' into arena/03c182cc-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1ef526ecba28efb6f030f48362d488c7d31854b2"
   },
   {
     "repo": "R2K16",
@@ -1390,6 +1502,14 @@
     "sha_short": "4e7ad01",
     "message": "Install Vercel Speed Insights with framework support",
     "url": "https://github.com/havaianasdestruido/AudioTaste/commit/4e7ad01509542836213e7125ccc4fb067bb78d9b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 9,
+    "sha": "41cf79c7fac46193e792682866624841a64e4f62",
+    "sha_short": "41cf79c",
+    "message": "Optimize Vector3.Distance to DistanceSquared in BloodnBacon.cs",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/41cf79c7fac46193e792682866624841a64e4f62"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
