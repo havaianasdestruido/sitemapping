@@ -1641,6 +1641,14 @@
   },
   {
     "repo": "CC",
+    "pr_number": 3,
+    "sha": "efed8cd5883399a8aa67b89f0c39f14d54429482",
+    "sha_short": "efed8cd",
+    "message": "Fix login frontend interaction and signup feedback",
+    "url": "https://github.com/havaianasdestruido/CC/commit/efed8cd5883399a8aa67b89f0c39f14d54429482"
+  },
+  {
+    "repo": "CC",
     "pr_number": 2,
     "sha": "6df6dd38f9807fc45428a357f99fe323be85067b",
     "sha_short": "6df6dd3",

@@ -73,7 +73,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-WindowsMovieMakerDecomp,C++,6403974,90.1
+WindowsMovieMakerDecomp,C++,6404495,90.1
 WindowsMovieMakerDecomp,Python,334710,4.7
 WindowsMovieMakerDecomp,C,174028,2.4
 WindowsMovieMakerDecomp,HTML,62364,0.9
@@ -110,7 +110,7 @@ sitemapping,JavaScript,61132,37.3
 sitemapping,Python,51362,31.3
 sitemapping,HTML,26709,16.3
 sitemapping,CSS,24836,15.1
-top100,HTML,4875031,93.5
+top100,HTML,4875027,93.5
 top100,Python,170108,3.3
 top100,JavaScript,161810,3.1
 top100,CSS,6452,0.1
@@ -139,8 +139,8 @@ calculator,PowerShell,6830,0.5
 calculator,Shell,4448,0.3
 calculator,TypeScript,1509,0.1
 calculator,HTML,1170,0.1
-CC,JavaScript,372658,49.9
-CC,HTML,319650,42.8
+CC,JavaScript,375380,50.1
+CC,HTML,319700,42.7
 CC,CSS,37436,5.0
 CC,PLpgSQL,16958,2.3
 CivilConection,HTML,1763010,86.2
@@ -205,7 +205,7 @@ global-sitemap,HTML,142,0.6
 havaianasdestruido.github.io,HTML,12591,68.5
 havaianasdestruido.github.io,JavaScript,3284,17.9
 havaianasdestruido.github.io,CSS,2510,13.7
-Hiphenatus,C#,103624,93.4
+Hiphenatus,C#,103813,93.4
 Hiphenatus,Visual Basic .NET,7278,6.6
 hscript-improved,Haxe,206716,99.7
 hscript-improved,Batchfile,519,0.3

@@ -446,7 +446,7 @@
   {
     "repo": "WindowsMovieMakerDecomp",
     "language": "C++",
-    "bytes": 6403974,
+    "bytes": 6404495,
     "percent": 90.1
   },
   {
@@ -668,7 +668,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 4875031,
+    "bytes": 4875027,
     "percent": 93.5
   },
   {
@@ -842,14 +842,14 @@
   {
     "repo": "CC",
     "language": "JavaScript",
-    "bytes": 372658,
-    "percent": 49.9
+    "bytes": 375380,
+    "percent": 50.1
   },
   {
     "repo": "CC",
     "language": "HTML",
-    "bytes": 319650,
-    "percent": 42.8
+    "bytes": 319700,
+    "percent": 42.7
   },
   {
     "repo": "CC",
@@ -1238,7 +1238,7 @@
   {
     "repo": "Hiphenatus",
     "language": "C#",
-    "bytes": 103624,
+    "bytes": 103813,
     "percent": 93.4
   },
   {
