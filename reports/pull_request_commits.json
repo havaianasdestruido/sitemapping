@@ -1,6 +1,14 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 139,
+    "sha": "8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83",
+    "sha_short": "8f60b7e",
+    "message": "fix(android): prevent startup crash after permission notice",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 138,
     "sha": "39a8942d9dc4b2b2df638f2a0cfa02b50c232c76",
     "sha_short": "39a8942",
@@ -422,14 +430,6 @@
     "sha_short": "e8c8898",
     "message": "feat: move phoenix:// registration into a Misc \"Toggle Deeplink\" option",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 119,
-    "sha": "a5cfb484bec3300f2e219290005d3decda5168aa",
-    "sha_short": "a5cfb48",
-    "message": "feat(achievements): add bad_mod badge, resize award icons to 150x150",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5cfb484bec3300f2e219290005d3decda5168aa"
   },
   {
     "repo": "R2K16",
@@ -3206,6 +3206,14 @@
     "sha_short": "b876165",
     "message": "[ImgBot] Optimize images",
     "url": "https://github.com/havaianasdestruido/Sonic4/commit/b8761650af88efeb084aa64d23a411cbb9d30987"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 11,
+    "sha": "9cb4f11eb7941790ebd15a126cae75f978fe9c9a",
+    "sha_short": "9cb4f11",
+    "message": "⚡ Bolt: Eliminate redundant Vec allocations in Steam API polling",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9cb4f11eb7941790ebd15a126cae75f978fe9c9a"
   },
   {
     "repo": "steamlogger",

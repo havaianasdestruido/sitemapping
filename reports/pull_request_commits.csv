@@ -1,4 +1,5 @@
 repo,pr_number,sha,sha_short,message,url
+FNF-Phoenix-Engine,139,8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83,8f60b7e,fix(android): prevent startup crash after permission notice,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83
 FNF-Phoenix-Engine,138,39a8942d9dc4b2b2df638f2a0cfa02b50c232c76,39a8942,perf: pool gameplay sprites and kill per-frame allocation in PlayState (#88),https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/39a8942d9dc4b2b2df638f2a0cfa02b50c232c76
 FNF-Phoenix-Engine,138,50c0b12c606d0d42c5029ffd15fe0dceb9ce44be,50c0b12,Merge remote-tracking branch 'origin/main' into arena/24fa8a50-fnf-phoenix-engine,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50c0b12c606d0d42c5029ffd15fe0dceb9ce44be
 FNF-Phoenix-Engine,137,22526a3a6e4f44632436362a7dd49504727c2576,22526a3,Fix BPM-aware chart editor timing (#67),https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22526a3a6e4f44632436362a7dd49504727c2576
@@ -52,7 +53,6 @@ FNF-Phoenix-Engine,121,4ae818144a8849c08b0ce82deec7f82ee44be13c,4ae8181,Merge br
 FNF-Phoenix-Engine,121,a5da90551f4398954c4df815fd687525ba4e0ea3,a5da905,Make widescreen opt-in by default,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3
 FNF-Phoenix-Engine,121,38a95dd70f3007e125525f7ada00041a7d94a1ad,38a95dd,Keep mobile hitbox lanes held across multiple touches,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad
 FNF-Phoenix-Engine,120,e8c8898c7751428e038be3c7f38109b2a32d801d,e8c8898,"feat: move phoenix:// registration into a Misc ""Toggle Deeplink"" option",https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d
-FNF-Phoenix-Engine,119,a5cfb484bec3300f2e219290005d3decda5168aa,a5cfb48,"feat(achievements): add bad_mod badge, resize award icons to 150x150",https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5cfb484bec3300f2e219290005d3decda5168aa
 R2K16,8,a2595db51a3ccac7bd9534b06db017100861d3e3,a2595db,Bump the npm_and_yarn group across 3 directories with 4 updates,https://github.com/havaianasdestruido/R2K16/commit/a2595db51a3ccac7bd9534b06db017100861d3e3
 R2K16,12,a381ef0085a361f909dcc18dbae9b8c67dfa6020,a381ef0,docs: add repository audit report,https://github.com/havaianasdestruido/R2K16/commit/a381ef0085a361f909dcc18dbae9b8c67dfa6020
 R2K16,11,ac7d0b58b139530b222498d4e2adc6ad11660578,ac7d0b5,⚡ Bolt: [performance improvement] Avoid atomic ref-count overhead in loops,https://github.com/havaianasdestruido/R2K16/commit/ac7d0b58b139530b222498d4e2adc6ad11660578
@@ -400,6 +400,7 @@ seohelper,2,ce1f740d52f3b643d4a441b187060fa7a9cefa80,ce1f740,Package the scan sk
 seohelper,2,4671b6df392b050968e4f9c392f3e78b81539648,4671b6d,Use the current action majors in CI,https://github.com/havaianasdestruido/seohelper/commit/4671b6df392b050968e4f9c392f3e78b81539648
 seohelper,1,0cf919c768ed72c83ad523229924c294187dac4d,0cf919c,Refocus scan skill on plain-text chat results,https://github.com/havaianasdestruido/seohelper/commit/0cf919c768ed72c83ad523229924c294187dac4d
 Sonic4,1,b8761650af88efeb084aa64d23a411cbb9d30987,b876165,[ImgBot] Optimize images,https://github.com/havaianasdestruido/Sonic4/commit/b8761650af88efeb084aa64d23a411cbb9d30987
+steamlogger,11,9cb4f11eb7941790ebd15a126cae75f978fe9c9a,9cb4f11,⚡ Bolt: Eliminate redundant Vec allocations in Steam API polling,https://github.com/havaianasdestruido/steamlogger/commit/9cb4f11eb7941790ebd15a126cae75f978fe9c9a
 steamlogger,4,4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53,4c39f23,⚡ Bolt: Stream JSON log to disk to avoid repeated allocations,https://github.com/havaianasdestruido/steamlogger/commit/4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53
 steamlogger,1,da63afce1905635b901bc16af104022937168df1,da63afc,Tolerate brief missing Steam game polls,https://github.com/havaianasdestruido/steamlogger/commit/da63afce1905635b901bc16af104022937168df1
 steamlogger,10,206c2961a6f943e8547bc0e80c935cdf4e0aabcd,206c296,⚡ Bolt: [zero-copy json deserialization for player summaries],https://github.com/havaianasdestruido/steamlogger/commit/206c2961a6f943e8547bc0e80c935cdf4e0aabcd

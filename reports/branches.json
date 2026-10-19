@@ -18,8 +18,8 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "name": "main",
-    "head_sha": "cf4af5044d22913eaee6d5ea71bb99f0194dd552",
-    "head_sha_short": "cf4af50",
+    "head_sha": "6989bebdf9942b944df5f084e53bb20287162b7f",
+    "head_sha_short": "6989beb",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/main"
   },
@@ -426,8 +426,8 @@
   {
     "repo": "sitemapping",
     "name": "main",
-    "head_sha": "3ff9652fb065bfd646aaff7a92e5a482f8183db3",
-    "head_sha_short": "3ff9652",
+    "head_sha": "df3a3357194d8eb5e8a4399166d29f6b83056ed4",
+    "head_sha_short": "df3a335",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/sitemapping/tree/main"
   },
@@ -442,8 +442,8 @@
   {
     "repo": "top100",
     "name": "main",
-    "head_sha": "3791974d9fdefbdb8c849bb18aef766c8c3fa44f",
-    "head_sha_short": "3791974",
+    "head_sha": "f97fff7cd376558c956eb6e0475fe38a198c0ce2",
+    "head_sha_short": "f97fff7",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/top100/tree/main"
   },
@@ -728,6 +728,38 @@
     "url": "https://github.com/havaianasdestruido/calculator/tree/uno"
   },
   {
+    "repo": "CC",
+    "name": "feat/desenvolvimento-backlog-completo-1515283645635129959",
+    "head_sha": "0c89900d297cca79690051be23b276b93ff90180",
+    "head_sha_short": "0c89900",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/CC/tree/feat/desenvolvimento-backlog-completo-1515283645635129959"
+  },
+  {
+    "repo": "CC",
+    "name": "feat/implementacao-civil-conection-7142828791871450663",
+    "head_sha": "b1142c4c6f5519f07eb6c4c095d3d8a43236c182",
+    "head_sha_short": "b1142c4",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/CC/tree/feat/implementacao-civil-conection-7142828791871450663"
+  },
+  {
+    "repo": "CC",
+    "name": "fix/supabase-auth-login-trigger-6119472795583159100",
+    "head_sha": "f60cf323e0d518ee130e3a0fd8a2ad86e67e8fbc",
+    "head_sha_short": "f60cf32",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/CC/tree/fix/supabase-auth-login-trigger-6119472795583159100"
+  },
+  {
+    "repo": "CC",
+    "name": "main",
+    "head_sha": "cdeeede0df902f6b8c325d11fdcc82e406092cc3",
+    "head_sha_short": "cdeeede",
+    "is_default": true,
+    "url": "https://github.com/havaianasdestruido/CC/tree/main"
+  },
+  {
     "repo": "CivilConection",
     "name": "CivilConectionV1",
     "head_sha": "0c4c285c84a55211f6e9b0b60c9f65f769a50777",
@@ -890,8 +922,8 @@
   {
     "repo": "eleicoes-data",
     "name": "main",
-    "head_sha": "c5ffaaba67ffc2fcd7dd6f2c0c68a9a498bf85d2",
-    "head_sha_short": "c5ffaab",
+    "head_sha": "830d070f50ee42365401576986e8cb4d5350452f",
+    "head_sha_short": "830d070",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/eleicoes-data/tree/main"
   },
@@ -1298,8 +1330,8 @@
   {
     "repo": "Hiphenatus",
     "name": "main",
-    "head_sha": "d3131b30d59c1f5af2d40a6036a54b8563c57d47",
-    "head_sha_short": "d3131b3",
+    "head_sha": "10d661c0c1aa86ca06c6d4a5547c7f75318cd9b5",
+    "head_sha_short": "10d661c",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/Hiphenatus/tree/main"
   },
@@ -2177,6 +2209,14 @@
   },
   {
     "repo": "steamlogger",
+    "name": "bolt-eliminate-vec-allocations-3794701421790098762",
+    "head_sha": "9cb4f11eb7941790ebd15a126cae75f978fe9c9a",
+    "head_sha_short": "9cb4f11",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/steamlogger/tree/bolt-eliminate-vec-allocations-3794701421790098762"
+  },
+  {
+    "repo": "steamlogger",
     "name": "bolt-optimize-json-stream-12627142233738284781",
     "head_sha": "4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53",
     "head_sha_short": "4c39f23",
@@ -2214,14 +2254,6 @@
     "head_sha_short": "4f7ea86",
     "is_default": false,
     "url": "https://github.com/havaianasdestruido/steamlogger/tree/bolt-stream-json-reads-13118641453970075006"
-  },
-  {
-    "repo": "steamlogger",
-    "name": "bolt-zero-copy-player-summaries-1320167675830965708",
-    "head_sha": "206c2961a6f943e8547bc0e80c935cdf4e0aabcd",
-    "head_sha_short": "206c296",
-    "is_default": false,
-    "url": "https://github.com/havaianasdestruido/steamlogger/tree/bolt-zero-copy-player-summaries-1320167675830965708"
   },
   {
     "repo": "terminal-win7",
