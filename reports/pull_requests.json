@@ -2302,6 +2302,45 @@
   },
   {
     "repo": "neo-nt5",
+    "state": "open",
+    "status": "open",
+    "number": 15,
+    "title": "🛡️ Sentinel: Fix transposed memset arguments in OVERLAPPED initializations",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T05:17:38Z",
+    "base_branch": "main",
+    "head_branch": "jules-10454311463737925686-806737fa",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/neo-nt5/pull/15"
+  },
+  {
+    "repo": "neo-nt5",
+    "state": "open",
+    "status": "open",
+    "number": 14,
+    "title": "🎨 Palette: Accessibility improvements for Indexing Service search form",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T05:13:39Z",
+    "base_branch": "main",
+    "head_branch": "palette/a11y-indexing-service-search-form-752780297964037301",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/neo-nt5/pull/14"
+  },
+  {
+    "repo": "neo-nt5",
+    "state": "open",
+    "status": "open",
+    "number": 13,
+    "title": "⚡ Bolt: optimize doc verification with memoized file existence checks",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T05:03:10Z",
+    "base_branch": "main",
+    "head_branch": "bolt/optimize-verify-script-13027079666380688906",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/neo-nt5/pull/13"
+  },
+  {
+    "repo": "neo-nt5",
     "state": "closed",
     "status": "closed",
     "number": 12,
@@ -2923,6 +2962,19 @@
     "head_branch": "arena/48f4ff36-projeto-tcc",
     "commit_count": 2,
     "url": "https://github.com/havaianasdestruido/Projeto-TCC/pull/1"
+  },
+  {
+    "repo": "PWSV",
+    "state": "open",
+    "status": "open",
+    "number": 9,
+    "title": "⚡ Bolt: [performance improvement] Reduce redundant recv() syscalls in WebSocketServer",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T09:09:26Z",
+    "base_branch": "main",
+    "head_branch": "bolt-optimize-recv-syscalls-3522964851632774882",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/PWSV/pull/9"
   },
   {
     "repo": "PWSV",
