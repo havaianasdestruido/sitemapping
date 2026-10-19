@@ -209,17 +209,6 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/71"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "open",
-    "number": 70,
-    "title": "CrashHandler writes logs via sys/Date without a target guard (Android)",
-    "user": "havaianasdestruido",
-    "created_at": "2026-10-16T15:43:39Z",
-    "labels": "Arena.AI",
-    "comments": 0,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/70"
-  },
-  {
     "repo": "WindowsMovieMakerDecomp",
     "state": "closed",
     "number": 32,

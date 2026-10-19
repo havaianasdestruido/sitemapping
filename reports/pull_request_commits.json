@@ -1,6 +1,22 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 141,
+    "sha": "4ab09c1ac876b98078380636d76ffe4ece0c7e95",
+    "sha_short": "4ab09c1",
+    "message": "auditoria: adiciona verificação de redução 2x de imagens grandes",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ab09c1ac876b98078380636d76ffe4ece0c7e95"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 140,
+    "sha": "2da5264eae3b9a1602b298185e027362dba99e71",
+    "sha_short": "2da5264",
+    "message": "Remove completed items from TODO roadmap",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2da5264eae3b9a1602b298185e027362dba99e71"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 139,
     "sha": "8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83",
     "sha_short": "8f60b7e",
@@ -424,14 +440,6 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/38a95dd70f3007e125525f7ada00041a7d94a1ad"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 120,
-    "sha": "e8c8898c7751428e038be3c7f38109b2a32d801d",
-    "sha_short": "e8c8898",
-    "message": "feat: move phoenix:// registration into a Misc \"Toggle Deeplink\" option",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e8c8898c7751428e038be3c7f38109b2a32d801d"
-  },
-  {
     "repo": "R2K16",
     "pr_number": 8,
     "sha": "a2595db51a3ccac7bd9534b06db017100861d3e3",
@@ -630,6 +638,14 @@
     "sha_short": "7868b75",
     "message": "Bump the npm_and_yarn group across 2 directories with 3 updates",
     "url": "https://github.com/havaianasdestruido/R2K16/commit/7868b756bd7dc1cdcfe5292e0025046d640bdede"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 35,
+    "sha": "cbc42391fe06f19320ae8b735e68049b121afadb",
+    "sha_short": "cbc4239",
+    "message": "⚡ Bolt: [performance improvement] Vector pre-allocation in IndexedFaceSetImpl",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cbc42391fe06f19320ae8b735e68049b121afadb"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -1449,6 +1465,14 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 10,
+    "sha": "8442f27d2786d9e57a97993573d472d23d9fc67c",
+    "sha_short": "8442f27",
+    "message": "⚡ Bolt: Optimize Vector3.Distance checking during jump/teleport to avoid square root math",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/8442f27d2786d9e57a97993573d472d23d9fc67c"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
     "pr_number": 9,
     "sha": "41cf79c7fac46193e792682866624841a64e4f62",
     "sha_short": "41cf79c",
@@ -1614,6 +1638,46 @@
     "sha_short": "2ec7688",
     "message": "[ImgBot] Optimize images",
     "url": "https://github.com/havaianasdestruido/calculator/commit/2ec7688d290121f4b17e28dec9da97486e5fef6c"
+  },
+  {
+    "repo": "CC",
+    "pr_number": 2,
+    "sha": "6df6dd38f9807fc45428a357f99fe323be85067b",
+    "sha_short": "6df6dd3",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/CC/commit/6df6dd38f9807fc45428a357f99fe323be85067b"
+  },
+  {
+    "repo": "CC",
+    "pr_number": 1,
+    "sha": "09b445aa0b8c29f99f61e90956b26ca094e2c51b",
+    "sha_short": "09b445a",
+    "message": "feat(design): hospedar fontes e compilar Tailwind localmente",
+    "url": "https://github.com/havaianasdestruido/CC/commit/09b445aa0b8c29f99f61e90956b26ca094e2c51b"
+  },
+  {
+    "repo": "CC",
+    "pr_number": 1,
+    "sha": "2bf188e43521086c986276f398af22fcdee42a7a",
+    "sha_short": "2bf188e",
+    "message": "feat(mobile): aplicar experiência mobile-first em todos os módulos",
+    "url": "https://github.com/havaianasdestruido/CC/commit/2bf188e43521086c986276f398af22fcdee42a7a"
+  },
+  {
+    "repo": "CC",
+    "pr_number": 1,
+    "sha": "5bbf27d24dff3ce92111742e405eaee38af561b1",
+    "sha_short": "5bbf27d",
+    "message": "test(interface): adicionar simulador Supabase e suíte Playwright",
+    "url": "https://github.com/havaianasdestruido/CC/commit/5bbf27d24dff3ce92111742e405eaee38af561b1"
+  },
+  {
+    "repo": "CC",
+    "pr_number": 1,
+    "sha": "b938534069d37b880531d05d49003cd9177fe8d6",
+    "sha_short": "b938534",
+    "message": "docs: documentar configuração, experiência mobile e testes",
+    "url": "https://github.com/havaianasdestruido/CC/commit/b938534069d37b880531d05d49003cd9177fe8d6"
   },
   {
     "repo": "CivilConection",
@@ -2265,6 +2329,14 @@
   },
   {
     "repo": "Hiphenatus",
+    "pr_number": 8,
+    "sha": "e22b9c0369cc1c1dea7db5ee386f137db0ee4d77",
+    "sha_short": "e22b9c0",
+    "message": "perf(Shader7): Bypass integer division in pixel loop using conditional shift",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/e22b9c0369cc1c1dea7db5ee386f137db0ee4d77"
+  },
+  {
+    "repo": "Hiphenatus",
     "pr_number": 7,
     "sha": "521f2050d27946188900ede748dedfd89167b5c3",
     "sha_short": "521f205",
@@ -2390,6 +2462,14 @@
     "sha_short": "3c2ae90",
     "message": "Cache payload computations in RAM to cut CPU usage",
     "url": "https://github.com/havaianasdestruido/memz-1/commit/3c2ae90a083f4ec411720e68c6d28547169a08d8"
+  },
+  {
+    "repo": "microsoft",
+    "pr_number": 5,
+    "sha": "f5ceef39700474612c32b39fc523e88f5d991d69",
+    "sha_short": "f5ceef3",
+    "message": "⚡ Bolt: Optimize divisions in readtoc.c",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/f5ceef39700474612c32b39fc523e88f5d991d69"
   },
   {
     "repo": "microsoft",
@@ -3017,6 +3097,14 @@
   },
   {
     "repo": "PWSV",
+    "pr_number": 10,
+    "sha": "32ba4b13339662d1e29736af4f2fc31cbcf585b3",
+    "sha_short": "32ba4b1",
+    "message": "⚡ Bolt: Reduce lock contention in WebSocketServer loop",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/32ba4b13339662d1e29736af4f2fc31cbcf585b3"
+  },
+  {
+    "repo": "PWSV",
     "pr_number": 9,
     "sha": "2886e4529e3d0a1a66e573188b7376a58d0f7b8f",
     "sha_short": "2886e45",
@@ -3241,11 +3329,11 @@
   },
   {
     "repo": "steamlogger",
-    "pr_number": 11,
-    "sha": "9cb4f11eb7941790ebd15a126cae75f978fe9c9a",
-    "sha_short": "9cb4f11",
-    "message": "⚡ Bolt: Eliminate redundant Vec allocations in Steam API polling",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9cb4f11eb7941790ebd15a126cae75f978fe9c9a"
+    "pr_number": 12,
+    "sha": "2034ec0e00a1b204e01aedebb0730cde23541ac6",
+    "sha_short": "2034ec0",
+    "message": "⚡ Bolt: Lazy evaluation for recurring timestamp generation",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/2034ec0e00a1b204e01aedebb0730cde23541ac6"
   },
   {
     "repo": "steamlogger",
@@ -3262,6 +3350,14 @@
     "sha_short": "da63afc",
     "message": "Tolerate brief missing Steam game polls",
     "url": "https://github.com/havaianasdestruido/steamlogger/commit/da63afce1905635b901bc16af104022937168df1"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 11,
+    "sha": "9cb4f11eb7941790ebd15a126cae75f978fe9c9a",
+    "sha_short": "9cb4f11",
+    "message": "⚡ Bolt: Eliminate redundant Vec allocations in Steam API polling",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9cb4f11eb7941790ebd15a126cae75f978fe9c9a"
   },
   {
     "repo": "steamlogger",

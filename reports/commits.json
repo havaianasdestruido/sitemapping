@@ -1,6 +1,406 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "4ab09c1ac876b98078380636d76ffe4ece0c7e95",
+    "sha_short": "4ab09c1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:49:09Z",
+    "message": "auditoria: adiciona verificação de redução 2x de imagens grandes",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ab09c1ac876b98078380636d76ffe4ece0c7e95"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "5ca9689e3ece9d5ef00621c34a746740f2d98163",
+    "sha_short": "5ca9689",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-19T14:39:39Z",
+    "message": "Remove completed items from TODO roadmap (#140)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5ca9689e3ece9d5ef00621c34a746740f2d98163"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "2da5264eae3b9a1602b298185e027362dba99e71",
+    "sha_short": "2da5264",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:39:25Z",
+    "message": "Remove completed items from TODO roadmap",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2da5264eae3b9a1602b298185e027362dba99e71"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "6989bebdf9942b944df5f084e53bb20287162b7f",
+    "sha_short": "6989beb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-19T01:22:59Z",
+    "message": "fix(android): prevent startup crash after permission notice (#139)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6989bebdf9942b944df5f084e53bb20287162b7f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83",
+    "sha_short": "8f60b7e",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T23:58:28Z",
+    "message": "fix(android): prevent startup crash after permission notice",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "cf4af5044d22913eaee6d5ea71bb99f0194dd552",
+    "sha_short": "cf4af50",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-18T18:15:23Z",
+    "message": "Port META_HORROR 4th-wall-breaking effects with credits (#94) (#134)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cf4af5044d22913eaee6d5ea71bb99f0194dd552"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "a04cb817a3e6234c22a7620e4b93c3c2dfb08107",
+    "sha_short": "a04cb81",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T18:15:00Z",
+    "message": "Merge origin/main into arena/46b47d80-fnf-phoenix-engine (sync before merging PR #134)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a04cb817a3e6234c22a7620e4b93c3c2dfb08107"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "39ccf00fbe4e63d0aa4081816b21c7eed994d74a",
+    "sha_short": "39ccf00",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-18T18:12:14Z",
+    "message": "feat(window): transparent window support (FlxTransWindow port) (#95) (#131)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/39ccf00fbe4e63d0aa4081816b21c7eed994d74a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "2d5becd8fa5621066ca6eac34b828cbabe5c831c",
+    "sha_short": "2d5becd",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T18:11:49Z",
+    "message": "Merge origin/main into arena/21a081da-fnf-phoenix-engine (sync before merging PR #131)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2d5becd8fa5621066ca6eac34b828cbabe5c831c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "2fe8f9b83f77d23393faf527764dffa1e60b81ac",
+    "sha_short": "2fe8f9b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-18T18:10:31Z",
+    "message": "feat: GPU/driver/CPU/OS detection for mods and crash logs (#96) (#133)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2fe8f9b83f77d23393faf527764dffa1e60b81ac"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "df1efbf92cf67647df3f3476c92be1e22b8be3aa",
+    "sha_short": "df1efbf",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:59:54Z",
+    "message": "fix: complete #69 — audit neighbouring shader classes for leftover per-call traces",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df1efbf92cf67647df3f3476c92be1e22b8be3aa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "1df96cc999d338dee2e5dd70526be39f48971d31",
+    "sha_short": "1df96cc",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:47:23Z",
+    "message": "fix: gate Psych port code by target",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1df96cc999d338dee2e5dd70526be39f48971d31"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "36bb1a5658a332212a107ee2d9849d6d9937aa44",
+    "sha_short": "36bb1a5",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:46:10Z",
+    "message": "feat: port META_HORROR 4th-wall-breaking effects with credits (#94)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/36bb1a5658a332212a107ee2d9849d6d9937aa44"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "3fc8d171a432c0b74100cb4de29bedea11679a96",
+    "sha_short": "3fc8d17",
+    "author": "Arena Agent",
+    "date": "2026-10-18T14:45:23Z",
+    "message": "chore: keep python bytecode caches out of git",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3fc8d171a432c0b74100cb4de29bedea11679a96"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "d89a3005c386e4b944e6ca44d4bfb7942b808a44",
+    "sha_short": "d89a300",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:42:20Z",
+    "message": "fix: add Linux and macOS crash dialogs",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d89a3005c386e4b944e6ca44d4bfb7942b808a44"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "7ae6d13d53488cfb7354651e9b7ecd4f372ea3fa",
+    "sha_short": "7ae6d13",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:38:01Z",
+    "message": "style: align asset traversal block",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7ae6d13d53488cfb7354651e9b7ecd4f372ea3fa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "70dc9cdab37ef89062382ea3453bd1a7e07bc586",
+    "sha_short": "70dc9cd",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:37:32Z",
+    "message": "fix: skip missing linked assets during project setup",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/70dc9cdab37ef89062382ea3453bd1a7e07bc586"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "ef1571cfa133434132a06237d54c319bafa291bc",
+    "sha_short": "ef1571c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:37:28Z",
+    "message": "fix: resolve scripts against nearest mod root",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ef1571cfa133434132a06237d54c319bafa291bc"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "18deaf6180840d3a67b10527feb607d8c3321592",
+    "sha_short": "18deaf6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-18T14:35:51Z",
+    "message": "Atualizar o TODO.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/18deaf6180840d3a67b10527feb607d8c3321592"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "6c7e342909d43ce6aa332f0182415fc71a8a2220",
+    "sha_short": "6c7e342",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:30:09Z",
+    "message": "fix(android): disambiguate unbound hardware key",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6c7e342909d43ce6aa332f0182415fc71a8a2220"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "cfd712b45dc35b5f7e13ed71e48b80bf0bea2986",
+    "sha_short": "cfd712b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-18T00:07:07Z",
+    "message": "ci: run Build, Mobile and Checks workflows on bleeding too (#123)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cfd712b45dc35b5f7e13ed71e48b80bf0bea2986"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc",
+    "sha_short": "b9632c9",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T00:04:29Z",
+    "message": "ci: run Build, Mobile and Checks workflows on bleeding too",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "a5da90551f4398954c4df815fd687525ba4e0ea3",
+    "sha_short": "a5da905",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T00:00:42Z",
+    "message": "Make widescreen opt-in by default",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "4ae818144a8849c08b0ce82deec7f82ee44be13c",
+    "sha_short": "4ae8181",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:57:01Z",
+    "message": "Merge branch 'main' into arena/4a14b170-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "10af194022186dc652bb40108aa54840c8f35cef",
+    "sha_short": "10af194",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:56:41Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/10af194022186dc652bb40108aa54840c8f35cef"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "83ddccff64e72bf082f53bf32a1a37c8675208aa",
+    "sha_short": "83ddccf",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:55:29Z",
+    "message": "adding stuff from main to bleeding (#122)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/83ddccff64e72bf082f53bf32a1a37c8675208aa"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "fd3122c1c92ec6ce143e505e7b84b95eb180a780",
+    "sha_short": "fd3122c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:53:30Z",
+    "message": "Keep weekend Philly skies tiled across widened viewports",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fd3122c1c92ec6ce143e505e7b84b95eb180a780"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "e08a8b401f42ce0ed7e04c20559daf4ccd1dd817",
+    "sha_short": "e08a8b4",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:52:06Z",
+    "message": "Enhancement: register phoenix:// from a Misc \"Toggle Deeplink\" option, not at launch (#120)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e08a8b401f42ce0ed7e04c20559daf4ccd1dd817"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "b192643e320a874db0a638892d2aff6604d76ec0",
+    "sha_short": "b192643",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T23:50:27Z",
+    "message": "Add optional widescreen viewport and responsive visual layout",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b192643e320a874db0a638892d2aff6604d76ec0"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "da8555cad9523dc6d335dfa7a11f7785e820bba5",
+    "sha_short": "da8555c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:49:44Z",
+    "message": "feat(achievements): add bad_mod badge and resize award icons to 150x150 (#119)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/da8555cad9523dc6d335dfa7a11f7785e820bba5"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "330e0e15b1c185e7f0ff3f63725ab07ffab9b104",
+    "sha_short": "330e0e1",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T17:52:06Z",
+    "message": "test: verify foreign padding survives cutout updates",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/330e0e15b1c185e7f0ff3f63725ab07ffab9b104"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "700cbecf8235e87851987563fe013bc884374723",
+    "sha_short": "700cbec",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T17:51:36Z",
+    "message": "test: cover cutout reapplication on active content replacement",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/700cbecf8235e87851987563fe013bc884374723"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "ca5ee4668f0581e945f82a389456f71c76f8df9a",
+    "sha_short": "ca5ee46",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T17:50:24Z",
+    "message": "fix: isolate Android cutout insets and reapply across activity lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ca5ee4668f0581e945f82a389456f71c76f8df9a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "8b9d25686f46b98e1c462879421dbb40cbef3d61",
+    "sha_short": "8b9d256",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T17:48:02Z",
+    "message": "Merge branch 'main' into arena/7ca2a31e-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8b9d25686f46b98e1c462879421dbb40cbef3d61"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "6023b1ce5f20288f8bfb3d907c53bcba7806cddf",
+    "sha_short": "6023b1c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T17:39:11Z",
+    "message": "Add persistent Android cutout fullscreen preference",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6023b1ce5f20288f8bfb3d907c53bcba7806cddf"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "026f604d8de532660ef659647983c2437ca3f773",
+    "sha_short": "026f604",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T17:34:31Z",
+    "message": "feat(android): add Media3 media session bridge (#109)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/026f604d8de532660ef659647983c2437ca3f773"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "bd10b85b0dc2c7328aa12641a9b224a51e43046e",
+    "sha_short": "bd10b85",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:39:19Z",
+    "message": "feat(debug): add Haxe + C/C++ frame profiler with debug/log export",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bd10b85b0dc2c7328aa12641a9b224a51e43046e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "a41d72608f91388e4ec274a8a6f211b6f6006c7b",
+    "sha_short": "a41d726",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:29:19Z",
+    "message": "fix(android): harden Media3 service lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a41d72608f91388e4ec274a8a6f211b6f6006c7b"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "377440bc2b8ebfed4dd3d439b7d38e71373c9d0a",
+    "sha_short": "377440b",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T14:09:55Z",
+    "message": "feat(android): add Media3 media session bridge",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/377440bc2b8ebfed4dd3d439b7d38e71373c9d0a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "arena/31763af3-fnf-phoenix-engine",
+    "sha": "22bc5197cdef567027e287f17e8a98f17da64c75",
+    "sha_short": "22bc519",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T19:00:34Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22bc5197cdef567027e287f17e8a98f17da64c75"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "branch": "arena/64585285-fnf-phoenix-engine",
     "sha": "e8c8898c7751428e038be3c7f38109b2a32d801d",
     "sha_short": "e8c8898",
@@ -802,6 +1202,26 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
+    "sha": "5ca9689e3ece9d5ef00621c34a746740f2d98163",
+    "sha_short": "5ca9689",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-19T14:39:39Z",
+    "message": "Remove completed items from TODO roadmap (#140)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5ca9689e3ece9d5ef00621c34a746740f2d98163"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
+    "sha": "2da5264eae3b9a1602b298185e027362dba99e71",
+    "sha_short": "2da5264",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:39:25Z",
+    "message": "Remove completed items from TODO roadmap",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2da5264eae3b9a1602b298185e027362dba99e71"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "branch": "main",
     "sha": "6989bebdf9942b944df5f084e53bb20287162b7f",
     "sha_short": "6989beb",
     "author": "PatoFlamejanteTV",
@@ -882,22 +1302,22 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "ecc733e8adc005fa3ef88afe5bac0a2aa6cd3626",
-    "sha_short": "ecc733e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-18T18:09:16Z",
-    "message": "feat: sandbox Lua and Python softmod scripts (#130)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ecc733e8adc005fa3ef88afe5bac0a2aa6cd3626"
+    "sha": "1df96cc999d338dee2e5dd70526be39f48971d31",
+    "sha_short": "1df96cc",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T14:47:23Z",
+    "message": "fix: gate Psych port code by target",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1df96cc999d338dee2e5dd70526be39f48971d31"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "5b0bba8555b0b5355a016932ccfb8414d1175454",
-    "sha_short": "5b0bba8",
+    "sha": "36bb1a5658a332212a107ee2d9849d6d9937aa44",
+    "sha_short": "36bb1a5",
     "author": "havaianasdestruido",
-    "date": "2026-10-18T18:08:56Z",
-    "message": "Merge origin/main into arena/b27d1b84-fnf-phoenix-engine (sync before merging PR #130)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5b0bba8555b0b5355a016932ccfb8414d1175454"
+    "date": "2026-10-18T14:46:10Z",
+    "message": "feat: port META_HORROR 4th-wall-breaking effects with credits (#94)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/36bb1a5658a332212a107ee2d9849d6d9937aa44"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -982,22 +1402,22 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "832e1605fc6b36da8779f72ddaed48ab644f453e",
-    "sha_short": "832e160",
+    "sha": "b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc",
+    "sha_short": "b9632c9",
     "author": "havaianasdestruido",
-    "date": "2026-10-18T14:28:05Z",
-    "message": "ci: bypass broken optional mod link for diagnosis",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/832e1605fc6b36da8779f72ddaed48ab644f453e"
+    "date": "2026-10-18T00:04:29Z",
+    "message": "ci: run Build, Mobile and Checks workflows on bleeding too",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b9632c9fe9c4bdf3ef243da5e67dfbc373f0e1cc"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "352ec0807b98151f24360ce9a4353afd5340b8d0",
-    "sha_short": "352ec08",
-    "author": "Arena Agent",
-    "date": "2026-10-18T14:27:15Z",
-    "message": "ci(debug): show haxe error context",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/352ec0807b98151f24360ce9a4353afd5340b8d0"
+    "sha": "a5da90551f4398954c4df815fd687525ba4e0ea3",
+    "sha_short": "a5da905",
+    "author": "havaianasdestruido",
+    "date": "2026-10-18T00:00:42Z",
+    "message": "Make widescreen opt-in by default",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a5da90551f4398954c4df815fd687525ba4e0ea3"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -1082,22 +1502,22 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "d8540ebdc99d89f2bd086539c51decdb4913fb38",
-    "sha_short": "d8540eb",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T23:48:33Z",
-    "message": "Update README.md",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8540ebdc99d89f2bd086539c51decdb4913fb38"
+    "sha": "700cbecf8235e87851987563fe013bc884374723",
+    "sha_short": "700cbec",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T17:51:36Z",
+    "message": "test: cover cutout reapplication on active content replacement",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/700cbecf8235e87851987563fe013bc884374723"
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "branch": "main",
-    "sha": "888151fc5d5e6c4be9a6e7c7d31d586808e9a86c",
-    "sha_short": "888151f",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T23:47:09Z",
-    "message": "Update README.md",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/888151fc5d5e6c4be9a6e7c7d31d586808e9a86c"
+    "sha": "ca5ee4668f0581e945f82a389456f71c76f8df9a",
+    "sha_short": "ca5ee46",
+    "author": "havaianasdestruido",
+    "date": "2026-10-17T17:50:24Z",
+    "message": "fix: isolate Android cutout insets and reapply across activity lifecycle",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ca5ee4668f0581e945f82a389456f71c76f8df9a"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -1178,26 +1598,6 @@
     "date": "2026-10-16T19:00:14Z",
     "message": "Create readme.txt",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b9f5adb02b59bfcf6653f5e04400b7370cf31a0"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "a90d01544ae2c2fa1e98b83034d45b64dcc7959d",
-    "sha_short": "a90d015",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-16T18:47:40Z",
-    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup (#108)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a90d01544ae2c2fa1e98b83034d45b64dcc7959d"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "branch": "main",
-    "sha": "43b98311f99b1a4d3d2290b5b3b9a45fa205f53e",
-    "sha_short": "43b9831",
-    "author": "havaianasdestruido",
-    "date": "2026-10-16T18:44:23Z",
-    "message": "Make Windows phoenix:// registration check-before-write and auto-register on startup",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/43b98311f99b1a4d3d2290b5b3b9a45fa205f53e"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -10222,6 +10622,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "8cb04447ae157480379ba8f6d28710cb898dc170",
+    "sha_short": "8cb0444",
+    "author": "GitHub Action Bot",
+    "date": "2026-10-19T09:40:26Z",
+    "message": "📊 [2026-10-19 09:40:26 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/8cb04447ae157480379ba8f6d28710cb898dc170"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "28937c1615592519d5d830284939ef4b3cef3259",
     "sha_short": "28937c1",
     "author": "GitHub Action Bot",
@@ -10312,12 +10722,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "45199d75eddb6dd047692b72ca5fbaad8bec162c",
-    "sha_short": "45199d7",
+    "sha": "5fe383f2257c66b53deae7a39c079c1b6d266d03",
+    "sha_short": "5fe383f",
     "author": "GitHub Action Bot",
-    "date": "2026-10-17T08:22:02Z",
-    "message": "📊 [2026-10-17 08:22:02 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/45199d75eddb6dd047692b72ca5fbaad8bec162c"
+    "date": "2026-10-11T03:04:35Z",
+    "message": "📊 [2026-10-11 03:04:35 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/5fe383f2257c66b53deae7a39c079c1b6d266d03"
   },
   {
     "repo": "sitemapping",
@@ -10412,12 +10822,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "2adbc6ee7117a82c375da2d71ca7d510d64ef47a",
-    "sha_short": "2adbc6e",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-08T19:14:17Z",
-    "message": "Merge pull request #1 from havaianasdestruido/arena/6a1ac155-sitemapping",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/2adbc6ee7117a82c375da2d71ca7d510d64ef47a"
+    "sha": "a7b95471b7cdf2d5070a27bb3fb7d802f67c071d",
+    "sha_short": "a7b9547",
+    "author": "GitHub Action Bot",
+    "date": "2026-10-01T23:39:16Z",
+    "message": "📊 [2026-10-01 23:39:16 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/a7b95471b7cdf2d5070a27bb3fb7d802f67c071d"
   },
   {
     "repo": "sitemapping",
@@ -10512,12 +10922,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "026ac8cc975a2e24a2885633842142d1ee516c05",
-    "sha_short": "026ac8c",
+    "sha": "33cee29c6afc831bd698a9f06b20fe5cca9d8736",
+    "sha_short": "33cee29",
     "author": "GitHub Action Bot",
-    "date": "2026-09-29T10:20:25Z",
-    "message": "📊 [2026-09-29 10:20:25 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/026ac8cc975a2e24a2885633842142d1ee516c05"
+    "date": "2026-09-23T08:59:36Z",
+    "message": "📊 [2026-09-23 08:59:36 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/33cee29c6afc831bd698a9f06b20fe5cca9d8736"
   },
   {
     "repo": "sitemapping",
@@ -10608,16 +11018,6 @@
     "date": "2026-09-21T09:28:41Z",
     "message": "📊 [2026-09-21 09:28:41 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/070563fb8247767751938e9402b98ccb80b9aa01"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "3c9b26a5127b7fe5160892d07673f12665f8dc0b",
-    "sha_short": "3c9b26a",
-    "author": "GitHub Action Bot",
-    "date": "2026-09-21T02:27:01Z",
-    "message": "📊 [2026-09-21 02:27:01 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/3c9b26a5127b7fe5160892d07673f12665f8dc0b"
   },
   {
     "repo": "top100",
@@ -11022,6 +11422,16 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "d3883e6f337a86fea643d7c74248de58be24bb1b",
+    "sha_short": "d3883e6",
+    "author": "github-actions[bot]",
+    "date": "2026-10-19T15:58:22Z",
+    "message": "data: update top repos data (2026-10-19 15:58 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/d3883e6f337a86fea643d7c74248de58be24bb1b"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "ee15d4cf3489827a40bd45c5a27254ee43575420",
     "sha_short": "ee15d4c",
     "author": "github-actions[bot]",
@@ -11112,12 +11522,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "ff20a311eb2e94c328cd9e867f81937b92ac8613",
-    "sha_short": "ff20a31",
+    "sha": "0fc9ba2e0ee272a40e5555dee34d8a4010778879",
+    "sha_short": "0fc9ba2",
     "author": "github-actions[bot]",
-    "date": "2026-10-18T01:46:24Z",
-    "message": "data: update top repos data (2026-10-18 01:46 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/ff20a311eb2e94c328cd9e867f81937b92ac8613"
+    "date": "2026-10-14T05:36:09Z",
+    "message": "data: update top repos data (2026-10-14 05:36 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/0fc9ba2e0ee272a40e5555dee34d8a4010778879"
   },
   {
     "repo": "top100",
@@ -11212,12 +11622,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "fac193b5a0176dde75f1801bf02c6b3b64e673da",
-    "sha_short": "fac193b",
+    "sha": "f1f0c040576480086a30c6fa3951606ef0eaac0a",
+    "sha_short": "f1f0c04",
     "author": "github-actions[bot]",
-    "date": "2026-10-11T19:57:41Z",
-    "message": "data: update top repos data (2026-10-11 19:57 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/fac193b5a0176dde75f1801bf02c6b3b64e673da"
+    "date": "2026-10-07T01:06:28Z",
+    "message": "data: update top repos data (2026-10-07 01:06 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/f1f0c040576480086a30c6fa3951606ef0eaac0a"
   },
   {
     "repo": "top100",
@@ -11312,12 +11722,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "cae669576b3d14c6f7746dac80624a00ac3ea01a",
-    "sha_short": "cae6695",
+    "sha": "6e7b82400e6b1e5c9467f3783865f06068ce0666",
+    "sha_short": "6e7b824",
     "author": "github-actions[bot]",
-    "date": "2026-10-04T18:53:16Z",
-    "message": "data: update top repos data (2026-10-04 18:53 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/cae669576b3d14c6f7746dac80624a00ac3ea01a"
+    "date": "2026-09-29T18:58:26Z",
+    "message": "data: update top repos data (2026-09-29 18:58 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/6e7b82400e6b1e5c9467f3783865f06068ce0666"
   },
   {
     "repo": "top100",
@@ -11408,16 +11818,6 @@
     "date": "2026-09-28T12:38:52Z",
     "message": "site: turn the 117-word page into a real content site for AI and search visibility",
     "url": "https://github.com/havaianasdestruido/top100/commit/e3147393b4141b1d00ec9087e94d922160b0f150"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "44bf32921ebd141af43523db7a7a210028cb998a",
-    "sha_short": "44bf329",
-    "author": "github-actions[bot]",
-    "date": "2026-09-28T06:01:56Z",
-    "message": "data: update top repos data (2026-09-28)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/44bf32921ebd141af43523db7a7a210028cb998a"
   },
   {
     "repo": "WAL-skill",
@@ -12951,447 +13351,47 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "71b716ec23a155a4bb15b29d4e6a9605bc8b03f7",
-    "sha_short": "71b716e",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
+    "sha": "8442f27d2786d9e57a97993573d472d23d9fc67c",
+    "sha_short": "8442f27",
     "author": "google-labs-jules[bot]",
-    "date": "2026-10-15T16:15:44Z",
-    "message": "Optimize distance calculations in rock physics interaction",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/71b716ec23a155a4bb15b29d4e6a9605bc8b03f7"
+    "date": "2026-10-19T13:22:54Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance checking during jump/teleport to avoid square root math",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/8442f27d2786d9e57a97993573d472d23d9fc67c"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "77599cd2b261f18267090a3ac0666bd5a4a61fe1",
-    "sha_short": "77599cd",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
+    "sha": "d79437aaa17ef404c5f2dd0d5522d0e8c9fa2cc9",
+    "sha_short": "d79437a",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-14T18:15:34Z",
-    "message": "Merge pull request #5 from havaianasdestruido/bolt-performance-improvement-distance-squared-10341522951947020872",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/77599cd2b261f18267090a3ac0666bd5a4a61fe1"
+    "date": "2026-10-18T13:26:59Z",
+    "message": "Merge pull request #9 from havaianasdestruido/bolt/optimize-vector3-distance-14626169355613368204",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/d79437aaa17ef404c5f2dd0d5522d0e8c9fa2cc9"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "ec269c552d6c693e0d29abba3578b77c7625beff",
-    "sha_short": "ec269c5",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
+    "sha": "41cf79c7fac46193e792682866624841a64e4f62",
+    "sha_short": "41cf79c",
     "author": "google-labs-jules[bot]",
-    "date": "2026-10-14T18:11:47Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ec269c552d6c693e0d29abba3578b77c7625beff"
+    "date": "2026-10-18T13:08:19Z",
+    "message": "Optimize Vector3.Distance to DistanceSquared in BloodnBacon.cs",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/41cf79c7fac46193e792682866624841a64e4f62"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "938ce3ee69ba16faf81114b71b31f177315b34b2",
-    "sha_short": "938ce3e",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
+    "sha": "7dc77d6f8e0099315757a301b4c6b58bfb9fae25",
+    "sha_short": "7dc77d6",
     "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T13:05:25Z",
-    "message": "Merge pull request #4 from havaianasdestruido/bolt-vector3-distance-squared-optimization-13924836998611377248",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/938ce3ee69ba16faf81114b71b31f177315b34b2"
+    "date": "2026-10-17T13:44:38Z",
+    "message": "Merge pull request #8 from havaianasdestruido/bolt-vector3-distance-optimization-2622079422542910366",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/7dc77d6f8e0099315757a301b4c6b58bfb9fae25"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "0b2b93958339271b74df2219669f04c1ba00552d",
-    "sha_short": "0b2b939",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-13T12:56:26Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared in collision loops",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "91ab80edb049f9ab320ba223bcc340638c896eeb",
-    "sha_short": "91ab80e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T00:45:11Z",
-    "message": "Merge pull request #3 from havaianasdestruido/bolt-performance-distance-squared-14347848413715180709",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
-    "sha_short": "6152c23",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T16:16:40Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "ed57c507718c79b28d606e182343fe530b128359",
-    "sha_short": "ed57c50",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-11T14:18:39Z",
-    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "dfef88e2a84714e9ecefba17fdcc62c22adeca1b",
-    "sha_short": "dfef88e",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-11T13:23:19Z",
-    "message": "Optimize Vector3.Distance to Vector3.DistanceSquared in debrisBlood",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
-    "sha": "6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec",
-    "sha_short": "6ff4976",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-10T19:39:22Z",
-    "message": "Merge pull request #1 from havaianasdestruido/bolt-perf-vector3-4048617450725827117",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "8237ce85c8ba08552919a4d2295ea4d6f833fe7d",
-    "sha_short": "8237ce8",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-16T15:20:24Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance calls in game update loop",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/8237ce85c8ba08552919a4d2295ea4d6f833fe7d"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "880775401366a18f870c621a67517b658b6c4f47",
-    "sha_short": "8807754",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-15T20:25:13Z",
-    "message": "Merge pull request #6 from havaianasdestruido/bolt-optimize-rockstruct-distance-4449192366516837174",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/880775401366a18f870c621a67517b658b6c4f47"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "71b716ec23a155a4bb15b29d4e6a9605bc8b03f7",
-    "sha_short": "71b716e",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-15T16:15:44Z",
-    "message": "Optimize distance calculations in rock physics interaction",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/71b716ec23a155a4bb15b29d4e6a9605bc8b03f7"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "77599cd2b261f18267090a3ac0666bd5a4a61fe1",
-    "sha_short": "77599cd",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-14T18:15:34Z",
-    "message": "Merge pull request #5 from havaianasdestruido/bolt-performance-improvement-distance-squared-10341522951947020872",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/77599cd2b261f18267090a3ac0666bd5a4a61fe1"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "ec269c552d6c693e0d29abba3578b77c7625beff",
-    "sha_short": "ec269c5",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-14T18:11:47Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ec269c552d6c693e0d29abba3578b77c7625beff"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "938ce3ee69ba16faf81114b71b31f177315b34b2",
-    "sha_short": "938ce3e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T13:05:25Z",
-    "message": "Merge pull request #4 from havaianasdestruido/bolt-vector3-distance-squared-optimization-13924836998611377248",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/938ce3ee69ba16faf81114b71b31f177315b34b2"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "0b2b93958339271b74df2219669f04c1ba00552d",
-    "sha_short": "0b2b939",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-13T12:56:26Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared in collision loops",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "91ab80edb049f9ab320ba223bcc340638c896eeb",
-    "sha_short": "91ab80e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T00:45:11Z",
-    "message": "Merge pull request #3 from havaianasdestruido/bolt-performance-distance-squared-14347848413715180709",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
-    "sha_short": "6152c23",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T16:16:40Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
-    "sha": "ed57c507718c79b28d606e182343fe530b128359",
-    "sha_short": "ed57c50",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-11T14:18:39Z",
-    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-perf-vector3-4048617450725827117",
-    "sha": "5cf7b856d6e7452e12ca1e501be5ee587fe2197c",
-    "sha_short": "5cf7b85",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-10T17:08:54Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-perf-vector3-4048617450725827117",
-    "sha": "5ec8ccea7b86163a2fafe6e6be0c90955b1f345c",
-    "sha_short": "5ec8cce",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-21T01:10:13Z",
-    "message": "Set imgbot schedule to weekly",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5ec8ccea7b86163a2fafe6e6be0c90955b1f345c"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-perf-vector3-4048617450725827117",
-    "sha": "58e3cd9c16e0283b3c653a852d175c0e38f5fc7b",
-    "sha_short": "58e3cd9",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-21T00:38:19Z",
-    "message": "Add .imgbotconfig for aggressive image compression",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/58e3cd9c16e0283b3c653a852d175c0e38f5fc7b"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-perf-vector3-4048617450725827117",
-    "sha": "a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec",
-    "sha_short": "a3d6e8e",
-    "author": "Pato (new acc)",
-    "date": "2026-09-18T00:47:39Z",
-    "message": "Add MIT License",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-perf-vector3-4048617450725827117",
-    "sha": "0813bc7bffd7af5680e338235220396ab306964f",
-    "sha_short": "0813bc7",
-    "author": "havaianasdestruido",
-    "date": "2026-08-12T23:51:45Z",
-    "message": "init",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0813bc7bffd7af5680e338235220396ab306964f"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
-    "sha_short": "6152c23",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T16:16:40Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "ed57c507718c79b28d606e182343fe530b128359",
-    "sha_short": "ed57c50",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-11T14:18:39Z",
-    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "dfef88e2a84714e9ecefba17fdcc62c22adeca1b",
-    "sha_short": "dfef88e",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-11T13:23:19Z",
-    "message": "Optimize Vector3.Distance to Vector3.DistanceSquared in debrisBlood",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec",
-    "sha_short": "6ff4976",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-10T19:39:22Z",
-    "message": "Merge pull request #1 from havaianasdestruido/bolt-perf-vector3-4048617450725827117",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "5cf7b856d6e7452e12ca1e501be5ee587fe2197c",
-    "sha_short": "5cf7b85",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-10T17:08:54Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "5ec8ccea7b86163a2fafe6e6be0c90955b1f345c",
-    "sha_short": "5ec8cce",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-21T01:10:13Z",
-    "message": "Set imgbot schedule to weekly",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5ec8ccea7b86163a2fafe6e6be0c90955b1f345c"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "58e3cd9c16e0283b3c653a852d175c0e38f5fc7b",
-    "sha_short": "58e3cd9",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-21T00:38:19Z",
-    "message": "Add .imgbotconfig for aggressive image compression",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/58e3cd9c16e0283b3c653a852d175c0e38f5fc7b"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec",
-    "sha_short": "a3d6e8e",
-    "author": "Pato (new acc)",
-    "date": "2026-09-18T00:47:39Z",
-    "message": "Add MIT License",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-distance-squared-14347848413715180709",
-    "sha": "0813bc7bffd7af5680e338235220396ab306964f",
-    "sha_short": "0813bc7",
-    "author": "havaianasdestruido",
-    "date": "2026-08-12T23:51:45Z",
-    "message": "init",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0813bc7bffd7af5680e338235220396ab306964f"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "ec269c552d6c693e0d29abba3578b77c7625beff",
-    "sha_short": "ec269c5",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-14T18:11:47Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ec269c552d6c693e0d29abba3578b77c7625beff"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "938ce3ee69ba16faf81114b71b31f177315b34b2",
-    "sha_short": "938ce3e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T13:05:25Z",
-    "message": "Merge pull request #4 from havaianasdestruido/bolt-vector3-distance-squared-optimization-13924836998611377248",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/938ce3ee69ba16faf81114b71b31f177315b34b2"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "0b2b93958339271b74df2219669f04c1ba00552d",
-    "sha_short": "0b2b939",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-13T12:56:26Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared in collision loops",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "91ab80edb049f9ab320ba223bcc340638c896eeb",
-    "sha_short": "91ab80e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T00:45:11Z",
-    "message": "Merge pull request #3 from havaianasdestruido/bolt-performance-distance-squared-14347848413715180709",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
-    "sha_short": "6152c23",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T16:16:40Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "ed57c507718c79b28d606e182343fe530b128359",
-    "sha_short": "ed57c50",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-11T14:18:39Z",
-    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "dfef88e2a84714e9ecefba17fdcc62c22adeca1b",
-    "sha_short": "dfef88e",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-11T13:23:19Z",
-    "message": "Optimize Vector3.Distance to Vector3.DistanceSquared in debrisBlood",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec",
-    "sha_short": "6ff4976",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-10T19:39:22Z",
-    "message": "Merge pull request #1 from havaianasdestruido/bolt-perf-vector3-4048617450725827117",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "5cf7b856d6e7452e12ca1e501be5ee587fe2197c",
-    "sha_short": "5cf7b85",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-10T17:08:54Z",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
-    "sha": "5ec8ccea7b86163a2fafe6e6be0c90955b1f345c",
-    "sha_short": "5ec8cce",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-21T01:10:13Z",
-    "message": "Set imgbot schedule to weekly",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5ec8ccea7b86163a2fafe6e6be0c90955b1f345c"
-  },
-  {
-    "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
     "sha": "fc3ff0740d086edfb43db88c6ae6f31a304504ae",
     "sha_short": "fc3ff07",
     "author": "google-labs-jules[bot]",
@@ -13401,7 +13401,7 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
     "sha": "0b105fe11f43300e9826f0a46e17437232ee9f82",
     "sha_short": "0b105fe",
     "author": "PatoFlamejanteTV",
@@ -13411,7 +13411,7 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
     "sha": "8237ce85c8ba08552919a4d2295ea4d6f833fe7d",
     "sha_short": "8237ce8",
     "author": "google-labs-jules[bot]",
@@ -13421,7 +13421,7 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
     "sha": "880775401366a18f870c621a67517b658b6c4f47",
     "sha_short": "8807754",
     "author": "PatoFlamejanteTV",
@@ -13431,7 +13431,7 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
     "sha": "71b716ec23a155a4bb15b29d4e6a9605bc8b03f7",
     "sha_short": "71b716e",
     "author": "google-labs-jules[bot]",
@@ -13441,7 +13441,7 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimization-teleport-distance-17852923272236525306",
     "sha": "77599cd2b261f18267090a3ac0666bd5a4a61fe1",
     "sha_short": "77599cd",
     "author": "PatoFlamejanteTV",
@@ -13451,7 +13451,27 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
+    "sha": "71b716ec23a155a4bb15b29d4e6a9605bc8b03f7",
+    "sha_short": "71b716e",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-15T16:15:44Z",
+    "message": "Optimize distance calculations in rock physics interaction",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/71b716ec23a155a4bb15b29d4e6a9605bc8b03f7"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
+    "sha": "77599cd2b261f18267090a3ac0666bd5a4a61fe1",
+    "sha_short": "77599cd",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-14T18:15:34Z",
+    "message": "Merge pull request #5 from havaianasdestruido/bolt-performance-improvement-distance-squared-10341522951947020872",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/77599cd2b261f18267090a3ac0666bd5a4a61fe1"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
     "sha": "ec269c552d6c693e0d29abba3578b77c7625beff",
     "sha_short": "ec269c5",
     "author": "google-labs-jules[bot]",
@@ -13461,7 +13481,7 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
     "sha": "938ce3ee69ba16faf81114b71b31f177315b34b2",
     "sha_short": "938ce3e",
     "author": "PatoFlamejanteTV",
@@ -13471,7 +13491,7 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
     "sha": "0b2b93958339271b74df2219669f04c1ba00552d",
     "sha_short": "0b2b939",
     "author": "google-labs-jules[bot]",
@@ -13481,13 +13501,393 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
-    "branch": "bolt-vector3-distance-optimization-2622079422542910366",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
     "sha": "91ab80edb049f9ab320ba223bcc340638c896eeb",
     "sha_short": "91ab80e",
     "author": "PatoFlamejanteTV",
     "date": "2026-10-13T00:45:11Z",
     "message": "Merge pull request #3 from havaianasdestruido/bolt-performance-distance-squared-14347848413715180709",
     "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
+    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
+    "sha_short": "6152c23",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-12T16:16:40Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
+    "sha": "ed57c507718c79b28d606e182343fe530b128359",
+    "sha_short": "ed57c50",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-11T14:18:39Z",
+    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
+    "sha": "dfef88e2a84714e9ecefba17fdcc62c22adeca1b",
+    "sha_short": "dfef88e",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-11T13:23:19Z",
+    "message": "Optimize Vector3.Distance to Vector3.DistanceSquared in debrisBlood",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-rockstruct-distance-4449192366516837174",
+    "sha": "6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec",
+    "sha_short": "6ff4976",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-10T19:39:22Z",
+    "message": "Merge pull request #1 from havaianasdestruido/bolt-perf-vector3-4048617450725827117",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "8237ce85c8ba08552919a4d2295ea4d6f833fe7d",
+    "sha_short": "8237ce8",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-16T15:20:24Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance calls in game update loop",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/8237ce85c8ba08552919a4d2295ea4d6f833fe7d"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "880775401366a18f870c621a67517b658b6c4f47",
+    "sha_short": "8807754",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-15T20:25:13Z",
+    "message": "Merge pull request #6 from havaianasdestruido/bolt-optimize-rockstruct-distance-4449192366516837174",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/880775401366a18f870c621a67517b658b6c4f47"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "71b716ec23a155a4bb15b29d4e6a9605bc8b03f7",
+    "sha_short": "71b716e",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-15T16:15:44Z",
+    "message": "Optimize distance calculations in rock physics interaction",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/71b716ec23a155a4bb15b29d4e6a9605bc8b03f7"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "77599cd2b261f18267090a3ac0666bd5a4a61fe1",
+    "sha_short": "77599cd",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-14T18:15:34Z",
+    "message": "Merge pull request #5 from havaianasdestruido/bolt-performance-improvement-distance-squared-10341522951947020872",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/77599cd2b261f18267090a3ac0666bd5a4a61fe1"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "ec269c552d6c693e0d29abba3578b77c7625beff",
+    "sha_short": "ec269c5",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-14T18:11:47Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance to DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ec269c552d6c693e0d29abba3578b77c7625beff"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "938ce3ee69ba16faf81114b71b31f177315b34b2",
+    "sha_short": "938ce3e",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T13:05:25Z",
+    "message": "Merge pull request #4 from havaianasdestruido/bolt-vector3-distance-squared-optimization-13924836998611377248",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/938ce3ee69ba16faf81114b71b31f177315b34b2"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "0b2b93958339271b74df2219669f04c1ba00552d",
+    "sha_short": "0b2b939",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-13T12:56:26Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared in collision loops",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "91ab80edb049f9ab320ba223bcc340638c896eeb",
+    "sha_short": "91ab80e",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T00:45:11Z",
+    "message": "Merge pull request #3 from havaianasdestruido/bolt-performance-distance-squared-14347848413715180709",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
+    "sha_short": "6152c23",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-12T16:16:40Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-optimize-vector3-distance-5512198552331133166",
+    "sha": "ed57c507718c79b28d606e182343fe530b128359",
+    "sha_short": "ed57c50",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-11T14:18:39Z",
+    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-perf-vector3-4048617450725827117",
+    "sha": "5cf7b856d6e7452e12ca1e501be5ee587fe2197c",
+    "sha_short": "5cf7b85",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-10T17:08:54Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-perf-vector3-4048617450725827117",
+    "sha": "5ec8ccea7b86163a2fafe6e6be0c90955b1f345c",
+    "sha_short": "5ec8cce",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T01:10:13Z",
+    "message": "Set imgbot schedule to weekly",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5ec8ccea7b86163a2fafe6e6be0c90955b1f345c"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-perf-vector3-4048617450725827117",
+    "sha": "58e3cd9c16e0283b3c653a852d175c0e38f5fc7b",
+    "sha_short": "58e3cd9",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T00:38:19Z",
+    "message": "Add .imgbotconfig for aggressive image compression",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/58e3cd9c16e0283b3c653a852d175c0e38f5fc7b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-perf-vector3-4048617450725827117",
+    "sha": "a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec",
+    "sha_short": "a3d6e8e",
+    "author": "Pato (new acc)",
+    "date": "2026-09-18T00:47:39Z",
+    "message": "Add MIT License",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-perf-vector3-4048617450725827117",
+    "sha": "0813bc7bffd7af5680e338235220396ab306964f",
+    "sha_short": "0813bc7",
+    "author": "havaianasdestruido",
+    "date": "2026-08-12T23:51:45Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0813bc7bffd7af5680e338235220396ab306964f"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
+    "sha_short": "6152c23",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-12T16:16:40Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "ed57c507718c79b28d606e182343fe530b128359",
+    "sha_short": "ed57c50",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-11T14:18:39Z",
+    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "dfef88e2a84714e9ecefba17fdcc62c22adeca1b",
+    "sha_short": "dfef88e",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-11T13:23:19Z",
+    "message": "Optimize Vector3.Distance to Vector3.DistanceSquared in debrisBlood",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec",
+    "sha_short": "6ff4976",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-10T19:39:22Z",
+    "message": "Merge pull request #1 from havaianasdestruido/bolt-perf-vector3-4048617450725827117",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "5cf7b856d6e7452e12ca1e501be5ee587fe2197c",
+    "sha_short": "5cf7b85",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-10T17:08:54Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "5ec8ccea7b86163a2fafe6e6be0c90955b1f345c",
+    "sha_short": "5ec8cce",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T01:10:13Z",
+    "message": "Set imgbot schedule to weekly",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5ec8ccea7b86163a2fafe6e6be0c90955b1f345c"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "58e3cd9c16e0283b3c653a852d175c0e38f5fc7b",
+    "sha_short": "58e3cd9",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T00:38:19Z",
+    "message": "Add .imgbotconfig for aggressive image compression",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/58e3cd9c16e0283b3c653a852d175c0e38f5fc7b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec",
+    "sha_short": "a3d6e8e",
+    "author": "Pato (new acc)",
+    "date": "2026-09-18T00:47:39Z",
+    "message": "Add MIT License",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/a3d6e8e0b015893a8a080e50cd6f5dc3353d48ec"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-distance-squared-14347848413715180709",
+    "sha": "0813bc7bffd7af5680e338235220396ab306964f",
+    "sha_short": "0813bc7",
+    "author": "havaianasdestruido",
+    "date": "2026-08-12T23:51:45Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0813bc7bffd7af5680e338235220396ab306964f"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "ec269c552d6c693e0d29abba3578b77c7625beff",
+    "sha_short": "ec269c5",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-14T18:11:47Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance to DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ec269c552d6c693e0d29abba3578b77c7625beff"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "938ce3ee69ba16faf81114b71b31f177315b34b2",
+    "sha_short": "938ce3e",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T13:05:25Z",
+    "message": "Merge pull request #4 from havaianasdestruido/bolt-vector3-distance-squared-optimization-13924836998611377248",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/938ce3ee69ba16faf81114b71b31f177315b34b2"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "0b2b93958339271b74df2219669f04c1ba00552d",
+    "sha_short": "0b2b939",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-13T12:56:26Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared in collision loops",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "91ab80edb049f9ab320ba223bcc340638c896eeb",
+    "sha_short": "91ab80e",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T00:45:11Z",
+    "message": "Merge pull request #3 from havaianasdestruido/bolt-performance-distance-squared-14347848413715180709",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/91ab80edb049f9ab320ba223bcc340638c896eeb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
+    "sha_short": "6152c23",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-12T16:16:40Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "ed57c507718c79b28d606e182343fe530b128359",
+    "sha_short": "ed57c50",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-11T14:18:39Z",
+    "message": "Merge pull request #2 from havaianasdestruido/bolt/optimize-vector3-distance-10827051003152385101",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/ed57c507718c79b28d606e182343fe530b128359"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "dfef88e2a84714e9ecefba17fdcc62c22adeca1b",
+    "sha_short": "dfef88e",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-11T13:23:19Z",
+    "message": "Optimize Vector3.Distance to Vector3.DistanceSquared in debrisBlood",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec",
+    "sha_short": "6ff4976",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-10T19:39:22Z",
+    "message": "Merge pull request #1 from havaianasdestruido/bolt-perf-vector3-4048617450725827117",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6ff4976cf9387aca968ddcb2ebbbc78b73fde4ec"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "5cf7b856d6e7452e12ca1e501be5ee587fe2197c",
+    "sha_short": "5cf7b85",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-10T17:08:54Z",
+    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "branch": "bolt-performance-improvement-distance-squared-10341522951947020872",
+    "sha": "5ec8ccea7b86163a2fafe6e6be0c90955b1f345c",
+    "sha_short": "5ec8cce",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T01:10:13Z",
+    "message": "Set imgbot schedule to weekly",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5ec8ccea7b86163a2fafe6e6be0c90955b1f345c"
   },
   {
     "repo": "bloxNES",
@@ -15291,6 +15691,106 @@
   },
   {
     "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "b938534069d37b880531d05d49003cd9177fe8d6",
+    "sha_short": "b938534",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:11Z",
+    "message": "docs: documentar configuração, experiência mobile e testes",
+    "url": "https://github.com/havaianasdestruido/CC/commit/b938534069d37b880531d05d49003cd9177fe8d6"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "5bbf27d24dff3ce92111742e405eaee38af561b1",
+    "sha_short": "5bbf27d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:11Z",
+    "message": "test(interface): adicionar simulador Supabase e suíte Playwright",
+    "url": "https://github.com/havaianasdestruido/CC/commit/5bbf27d24dff3ce92111742e405eaee38af561b1"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "2bf188e43521086c986276f398af22fcdee42a7a",
+    "sha_short": "2bf188e",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:08Z",
+    "message": "feat(mobile): aplicar experiência mobile-first em todos os módulos",
+    "url": "https://github.com/havaianasdestruido/CC/commit/2bf188e43521086c986276f398af22fcdee42a7a"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "09b445aa0b8c29f99f61e90956b26ca094e2c51b",
+    "sha_short": "09b445a",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:05Z",
+    "message": "feat(design): hospedar fontes e compilar Tailwind localmente",
+    "url": "https://github.com/havaianasdestruido/CC/commit/09b445aa0b8c29f99f61e90956b26ca094e2c51b"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "cdeeede0df902f6b8c325d11fdcc82e406092cc3",
+    "sha_short": "cdeeede",
+    "author": "fernandoalmeidadelima64-collab",
+    "date": "2026-10-18T20:36:09Z",
+    "message": "Merge pull request #4 from fernandoalmeidadelima64-collab/feat/desenvolvimento-backlog-completo-1515283645635129959",
+    "url": "https://github.com/havaianasdestruido/CC/commit/cdeeede0df902f6b8c325d11fdcc82e406092cc3"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "0c89900d297cca79690051be23b276b93ff90180",
+    "sha_short": "0c89900",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-18T20:26:43Z",
+    "message": "fix: adiciona fallback de imagem placeholder e sanitizacao de URLs de obras",
+    "url": "https://github.com/havaianasdestruido/CC/commit/0c89900d297cca79690051be23b276b93ff90180"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "0e52ffe8c83baca0544f4f4d5a6391b5bef178c9",
+    "sha_short": "0e52ffe",
+    "author": "fernandoalmeidadelima64-collab",
+    "date": "2026-10-18T19:33:44Z",
+    "message": "Merge pull request #3 from fernandoalmeidadelima64-collab/feat/desenvolvimento-backlog-completo-1515283645635129959",
+    "url": "https://github.com/havaianasdestruido/CC/commit/0e52ffe8c83baca0544f4f4d5a6391b5bef178c9"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "4147aba6ee65850eea9f1fe8aae1f9846941a153",
+    "sha_short": "4147aba",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-18T19:29:22Z",
+    "message": "feat: implementa backlog completo do Civil Connection (CC-01 a CC-10)",
+    "url": "https://github.com/havaianasdestruido/CC/commit/4147aba6ee65850eea9f1fe8aae1f9846941a153"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "0a9b673e6939a902b9ed471072246c66e81b5577",
+    "sha_short": "0a9b673",
+    "author": "fernandoalmeidadelima64-collab",
+    "date": "2026-10-15T19:44:22Z",
+    "message": "Merge pull request #2 from fernandoalmeidadelima64-collab/fix/supabase-auth-login-trigger-6119472795583159100",
+    "url": "https://github.com/havaianasdestruido/CC/commit/0a9b673e6939a902b9ed471072246c66e81b5577"
+  },
+  {
+    "repo": "CC",
+    "branch": "arena/cfd98898-cc",
+    "sha": "f60cf323e0d518ee130e3a0fd8a2ad86e67e8fbc",
+    "sha_short": "f60cf32",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-15T19:32:06Z",
+    "message": "fix: resolve Supabase login error and user profile trigger sync",
+    "url": "https://github.com/havaianasdestruido/CC/commit/f60cf323e0d518ee130e3a0fd8a2ad86e67e8fbc"
+  },
+  {
+    "repo": "CC",
     "branch": "feat/desenvolvimento-backlog-completo-1515283645635129959",
     "sha": "0c89900d297cca79690051be23b276b93ff90180",
     "sha_short": "0c89900",
@@ -15582,6 +16082,76 @@
   {
     "repo": "CC",
     "branch": "main",
+    "sha": "fd5ec453e7a2fd179daa64641aeaf4b4aa6f528c",
+    "sha_short": "fd5ec45",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-19T16:14:59Z",
+    "message": "Merge pull request #2 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/CC/commit/fd5ec453e7a2fd179daa64641aeaf4b4aa6f528c"
+  },
+  {
+    "repo": "CC",
+    "branch": "main",
+    "sha": "6df6dd38f9807fc45428a357f99fe323be85067b",
+    "sha_short": "6df6dd3",
+    "author": "ImgBotApp",
+    "date": "2026-10-19T14:57:42Z",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/CC/commit/6df6dd38f9807fc45428a357f99fe323be85067b"
+  },
+  {
+    "repo": "CC",
+    "branch": "main",
+    "sha": "92bdf663b1fdc422c8648a2d5c21d02f02a2788a",
+    "sha_short": "92bdf66",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-19T14:33:45Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/cfd98898-cc",
+    "url": "https://github.com/havaianasdestruido/CC/commit/92bdf663b1fdc422c8648a2d5c21d02f02a2788a"
+  },
+  {
+    "repo": "CC",
+    "branch": "main",
+    "sha": "b938534069d37b880531d05d49003cd9177fe8d6",
+    "sha_short": "b938534",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:11Z",
+    "message": "docs: documentar configuração, experiência mobile e testes",
+    "url": "https://github.com/havaianasdestruido/CC/commit/b938534069d37b880531d05d49003cd9177fe8d6"
+  },
+  {
+    "repo": "CC",
+    "branch": "main",
+    "sha": "5bbf27d24dff3ce92111742e405eaee38af561b1",
+    "sha_short": "5bbf27d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:11Z",
+    "message": "test(interface): adicionar simulador Supabase e suíte Playwright",
+    "url": "https://github.com/havaianasdestruido/CC/commit/5bbf27d24dff3ce92111742e405eaee38af561b1"
+  },
+  {
+    "repo": "CC",
+    "branch": "main",
+    "sha": "2bf188e43521086c986276f398af22fcdee42a7a",
+    "sha_short": "2bf188e",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:08Z",
+    "message": "feat(mobile): aplicar experiência mobile-first em todos os módulos",
+    "url": "https://github.com/havaianasdestruido/CC/commit/2bf188e43521086c986276f398af22fcdee42a7a"
+  },
+  {
+    "repo": "CC",
+    "branch": "main",
+    "sha": "09b445aa0b8c29f99f61e90956b26ca094e2c51b",
+    "sha_short": "09b445a",
+    "author": "havaianasdestruido",
+    "date": "2026-10-19T14:33:05Z",
+    "message": "feat(design): hospedar fontes e compilar Tailwind localmente",
+    "url": "https://github.com/havaianasdestruido/CC/commit/09b445aa0b8c29f99f61e90956b26ca094e2c51b"
+  },
+  {
+    "repo": "CC",
+    "branch": "main",
     "sha": "cdeeede0df902f6b8c325d11fdcc82e406092cc3",
     "sha_short": "cdeeede",
     "author": "fernandoalmeidadelima64-collab",
@@ -15608,76 +16178,6 @@
     "date": "2026-10-18T19:33:44Z",
     "message": "Merge pull request #3 from fernandoalmeidadelima64-collab/feat/desenvolvimento-backlog-completo-1515283645635129959",
     "url": "https://github.com/havaianasdestruido/CC/commit/0e52ffe8c83baca0544f4f4d5a6391b5bef178c9"
-  },
-  {
-    "repo": "CC",
-    "branch": "main",
-    "sha": "4147aba6ee65850eea9f1fe8aae1f9846941a153",
-    "sha_short": "4147aba",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-18T19:29:22Z",
-    "message": "feat: implementa backlog completo do Civil Connection (CC-01 a CC-10)",
-    "url": "https://github.com/havaianasdestruido/CC/commit/4147aba6ee65850eea9f1fe8aae1f9846941a153"
-  },
-  {
-    "repo": "CC",
-    "branch": "main",
-    "sha": "0a9b673e6939a902b9ed471072246c66e81b5577",
-    "sha_short": "0a9b673",
-    "author": "fernandoalmeidadelima64-collab",
-    "date": "2026-10-15T19:44:22Z",
-    "message": "Merge pull request #2 from fernandoalmeidadelima64-collab/fix/supabase-auth-login-trigger-6119472795583159100",
-    "url": "https://github.com/havaianasdestruido/CC/commit/0a9b673e6939a902b9ed471072246c66e81b5577"
-  },
-  {
-    "repo": "CC",
-    "branch": "main",
-    "sha": "f60cf323e0d518ee130e3a0fd8a2ad86e67e8fbc",
-    "sha_short": "f60cf32",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-15T19:32:06Z",
-    "message": "fix: resolve Supabase login error and user profile trigger sync",
-    "url": "https://github.com/havaianasdestruido/CC/commit/f60cf323e0d518ee130e3a0fd8a2ad86e67e8fbc"
-  },
-  {
-    "repo": "CC",
-    "branch": "main",
-    "sha": "c6d466e478f54c8744f9ed255de08f97a60da47a",
-    "sha_short": "c6d466e",
-    "author": "fernandoalmeidadelima64-collab",
-    "date": "2026-10-08T16:59:59Z",
-    "message": "Merge pull request #1 from fernandoalmeidadelima64-collab/feat/implementacao-civil-conection-7142828791871450663",
-    "url": "https://github.com/havaianasdestruido/CC/commit/c6d466e478f54c8744f9ed255de08f97a60da47a"
-  },
-  {
-    "repo": "CC",
-    "branch": "main",
-    "sha": "28244965569fe69fddbbe6952f82095b337d63ff",
-    "sha_short": "2824496",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-08T16:53:38Z",
-    "message": "feat: finalizacao da V1 conectada ao Supabase PostgreSQL",
-    "url": "https://github.com/havaianasdestruido/CC/commit/28244965569fe69fddbbe6952f82095b337d63ff"
-  },
-  {
-    "repo": "CC",
-    "branch": "main",
-    "sha": "5e7372985191671213e2453806fcade76a4377b1",
-    "sha_short": "5e73729",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-06T18:53:52Z",
-    "message": "feat: implementacao completa das telas e funcionalidades do Civil Conection",
-    "url": "https://github.com/havaianasdestruido/CC/commit/5e7372985191671213e2453806fcade76a4377b1"
-  },
-  {
-    "repo": "CC",
-    "branch": "main",
-    "sha": "869b1a3fae37807b0c7feffcbe19604f7673741d",
-    "sha_short": "869b1a3",
-    "author": "fernandoalmeidadelima64-collab",
-    "date": "2026-10-06T18:27:37Z",
-    "message": "Add files via upload",
-    "url": "https://github.com/havaianasdestruido/CC/commit/869b1a3fae37807b0c7feffcbe19604f7673741d"
   },
   {
     "repo": "CivilConection",
@@ -18332,6 +18832,26 @@
   {
     "repo": "eleicoes-data",
     "branch": "main",
+    "sha": "9640a8365b71438f14ca2ac80f942158b1354a02",
+    "sha_short": "9640a83",
+    "author": "github-actions[bot]",
+    "date": "2026-10-19T17:16:36Z",
+    "message": "data: TSE presidente snapshot 2026-10-19 17:16:36Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/9640a8365b71438f14ca2ac80f942158b1354a02"
+  },
+  {
+    "repo": "eleicoes-data",
+    "branch": "main",
+    "sha": "ba8a79ecd833aec8c10b4ef44fe34157fd2e1774",
+    "sha_short": "ba8a79e",
+    "author": "github-actions[bot]",
+    "date": "2026-10-19T10:57:12Z",
+    "message": "data: TSE presidente snapshot 2026-10-19 10:57:12Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/ba8a79ecd833aec8c10b4ef44fe34157fd2e1774"
+  },
+  {
+    "repo": "eleicoes-data",
+    "branch": "main",
     "sha": "982f7554948447e3e2985a3da4551795431a9c8b",
     "sha_short": "982f755",
     "author": "github-actions[bot]",
@@ -18412,22 +18932,22 @@
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "ab45ab413bc013b534cc1892fc8bb5ead6191d79",
-    "sha_short": "ab45ab4",
-    "author": "github-actions[bot]",
-    "date": "2026-10-18T04:55:35Z",
-    "message": "data: TSE presidente snapshot 2026-10-18 04:55:35Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/ab45ab413bc013b534cc1892fc8bb5ead6191d79"
+    "sha": "f3ebabf1b85dab5092332fbf2cf35128aeaa228b",
+    "sha_short": "f3ebabf",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-14T20:36:04Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/6ca28acd-eleicoes-data",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/f3ebabf1b85dab5092332fbf2cf35128aeaa228b"
   },
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "a6d243a1d432fb0958b2b2a6b8b77f5be7c439c0",
-    "sha_short": "a6d243a",
-    "author": "github-actions[bot]",
-    "date": "2026-10-18T00:29:53Z",
-    "message": "data: TSE presidente snapshot 2026-10-18 00:29:53Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/a6d243a1d432fb0958b2b2a6b8b77f5be7c439c0"
+    "sha": "80681c75f1d37e38954f6dd9d9060ed2d47b7f10",
+    "sha_short": "80681c7",
+    "author": "havaianasdestruido",
+    "date": "2026-10-14T20:33:05Z",
+    "message": "feat: add interactive Jupyter Notebooks in test/ with embedded output graphs",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/80681c75f1d37e38954f6dd9d9060ed2d47b7f10"
   },
   {
     "repo": "eleicoes-data",
@@ -18512,22 +19032,22 @@
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "6962add5c859e40b6278ed8beaa9234ec858ec27",
-    "sha_short": "6962add",
+    "sha": "4c87f6e05843a649c1971508f2f126ba6ee883aa",
+    "sha_short": "4c87f6e",
     "author": "github-actions[bot]",
-    "date": "2026-10-13T17:41:09Z",
-    "message": "data: TSE presidente snapshot 2026-10-13 17:41:09Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/6962add5c859e40b6278ed8beaa9234ec858ec27"
+    "date": "2026-10-08T01:07:58Z",
+    "message": "data: TSE presidente snapshot 2026-10-08 01:07:58Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/4c87f6e05843a649c1971508f2f126ba6ee883aa"
   },
   {
     "repo": "eleicoes-data",
     "branch": "main",
-    "sha": "926cd0a232e198c9c3609256d51de9274d78a648",
-    "sha_short": "926cd0a",
+    "sha": "a7511a0498ca695d38833c958aad85392e154448",
+    "sha_short": "a7511a0",
     "author": "github-actions[bot]",
-    "date": "2026-10-13T10:26:03Z",
-    "message": "data: TSE presidente snapshot 2026-10-13 10:26:03Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/926cd0a232e198c9c3609256d51de9274d78a648"
+    "date": "2026-10-07T21:26:51Z",
+    "message": "data: TSE presidente snapshot 2026-10-07 21:26:51Z",
+    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/a7511a0498ca695d38833c958aad85392e154448"
   },
   {
     "repo": "eleicoes-data",
@@ -18608,26 +19128,6 @@
     "date": "2026-10-06T01:43:43Z",
     "message": "data: TSE presidente snapshot 2026-10-06 01:43:43Z",
     "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/833101abc1e1cc9e0785cf5c2c520d48bb2ec6ef"
-  },
-  {
-    "repo": "eleicoes-data",
-    "branch": "main",
-    "sha": "27fd9143c40a70550964938f8b1e0ef4b0cf93a6",
-    "sha_short": "27fd914",
-    "author": "github-actions[bot]",
-    "date": "2026-10-05T21:10:48Z",
-    "message": "data: TSE presidente snapshot 2026-10-05 21:10:48Z",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/27fd9143c40a70550964938f8b1e0ef4b0cf93a6"
-  },
-  {
-    "repo": "eleicoes-data",
-    "branch": "main",
-    "sha": "55295f63362d63b92b0762f7798e2d5113f68ff7",
-    "sha_short": "55295f6",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-05T13:10:57Z",
-    "message": "Merge pull request #1 from havaianasdestruido/arena/01a10951-eleicoes-data",
-    "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/55295f63362d63b92b0762f7798e2d5113f68ff7"
   },
   {
     "repo": "EleLab_v2",
@@ -22312,6 +22812,16 @@
   {
     "repo": "gh-pages",
     "branch": "main",
+    "sha": "92fb7fb55ad1ac82b17edd047703ce5f829db2f8",
+    "sha_short": "92fb7fb",
+    "author": "github-actions[bot]",
+    "date": "2026-10-19T12:38:36Z",
+    "message": "chore: update URL.MD (repo website index)",
+    "url": "https://github.com/havaianasdestruido/gh-pages/commit/92fb7fb55ad1ac82b17edd047703ce5f829db2f8"
+  },
+  {
+    "repo": "gh-pages",
+    "branch": "main",
     "sha": "8d94eb2af2e26efd5c1a520c078b8a984489a450",
     "sha_short": "8d94eb2",
     "author": "github-actions[bot]",
@@ -22398,16 +22908,6 @@
     "date": "2026-10-01T16:28:18Z",
     "message": "Create jekyll-gh-pages.yml",
     "url": "https://github.com/havaianasdestruido/gh-pages/commit/44ae2c20e50341dbfa65cb9c953d3c4fc9552547"
-  },
-  {
-    "repo": "gh-pages",
-    "branch": "main",
-    "sha": "e4994f6047b852df8cfe841bb24e3da0b3007dff",
-    "sha_short": "e4994f6",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-01T16:27:59Z",
-    "message": "Create README.md",
-    "url": "https://github.com/havaianasdestruido/gh-pages/commit/e4994f6047b852df8cfe841bb24e3da0b3007dff"
   },
   {
     "repo": "GH7zMAGNET",
@@ -23218,6 +23718,16 @@
     "date": "2026-10-09T00:10:54Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/global-sitemap/commit/d000ae3cc6743d1ecba2fab1dd2cb5d8504217c0"
+  },
+  {
+    "repo": "global-sitemap",
+    "branch": "main",
+    "sha": "21c272973ef6a893ab594853356970f5a7c72f55",
+    "sha_short": "21c2729",
+    "author": "github-actions[bot]",
+    "date": "2026-10-19T13:46:38Z",
+    "message": "chore: update sitemap",
+    "url": "https://github.com/havaianasdestruido/global-sitemap/commit/21c272973ef6a893ab594853356970f5a7c72f55"
   },
   {
     "repo": "global-sitemap",
@@ -24821,7 +25331,17 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
+    "sha": "e22b9c0369cc1c1dea7db5ee386f137db0ee4d77",
+    "sha_short": "e22b9c0",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-19T16:25:03Z",
+    "message": "perf(Shader7): Bypass integer division in pixel loop using conditional shift",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/e22b9c0369cc1c1dea7db5ee386f137db0ee4d77"
+  },
+  {
+    "repo": "Hiphenatus",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "10d661c0c1aa86ca06c6d4a5547c7f75318cd9b5",
     "sha_short": "10d661c",
     "author": "PatoFlamejanteTV",
@@ -24831,7 +25351,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "521f2050d27946188900ede748dedfd89167b5c3",
     "sha_short": "521f205",
     "author": "google-labs-jules[bot]",
@@ -24841,7 +25361,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "d3131b30d59c1f5af2d40a6036a54b8563c57d47",
     "sha_short": "d3131b3",
     "author": "PatoFlamejanteTV",
@@ -24851,7 +25371,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "5f6cc03e990024f1139da3ed9ae2578eb84f623f",
     "sha_short": "5f6cc03",
     "author": "google-labs-jules[bot]",
@@ -24861,7 +25381,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "2bbe23075709aa3fb7a75fe9c232cd92248e5497",
     "sha_short": "2bbe230",
     "author": "PatoFlamejanteTV",
@@ -24871,7 +25391,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "c2d42222819bb61fc3c60d7d354398ca47febedc",
     "sha_short": "c2d4222",
     "author": "PatoFlamejanteTV",
@@ -24881,7 +25401,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "29659163e180b0c9a852bce7771b6c72e652ce87",
     "sha_short": "2965916",
     "author": "google-labs-jules[bot]",
@@ -24891,7 +25411,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "dcc049c53843daaac2726bd1f51d850a6e91147c",
     "sha_short": "dcc049c",
     "author": "google-labs-jules[bot]",
@@ -24901,7 +25421,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "4366f4be1c48de43647a970c022147d915b54cc8",
     "sha_short": "4366f4b",
     "author": "PatoFlamejanteTV",
@@ -24911,17 +25431,17 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
-    "sha": "97afb4d3174ee1d0246ca7535cafd9aadd1562e4",
-    "sha_short": "97afb4d",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T14:09:24Z",
-    "message": "⚡ Bolt: [performance improvement] optimize math and indexing in Shader7 and Shader8",
-    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/97afb4d3174ee1d0246ca7535cafd9aadd1562e4"
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
+    "sha": "e680ecb329c78e232ddaba847be53788403abaa4",
+    "sha_short": "e680ecb",
+    "author": "UltimateQuack",
+    "date": "2025-04-17T15:47:53Z",
+    "message": "kgfkgfhgfhgf",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/e680ecb329c78e232ddaba847be53788403abaa4"
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "31937c6d76f58d90a7a6a3ac3833b64cb552e922",
     "sha_short": "31937c6",
     "author": "UltimateQuack",
@@ -24931,7 +25451,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "849469013c370d733d78319a4a80eeaf964cb5bf",
     "sha_short": "8494690",
     "author": "UltimateQuack",
@@ -24941,7 +25461,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "46bfcaf295f754f2b224af0b30b84eca6fef2e42",
     "sha_short": "46bfcaf",
     "author": "UltimateQuack",
@@ -24951,7 +25471,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "b1c77945cad1c1783a2cbecad5aef165f505f014",
     "sha_short": "b1c7794",
     "author": "UltimateQuack",
@@ -24961,7 +25481,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "f1ac007c85a4e3d73baa16986fb7c0588461d6ce",
     "sha_short": "f1ac007",
     "author": "UltimateQuack",
@@ -24971,7 +25491,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "7e907ccdfbfb8e1e31b061088f282e7e2727d621",
     "sha_short": "7e907cc",
     "author": "UltimateQuack",
@@ -24981,7 +25501,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "e484a4e88710e8f4d3b199a612c53f0a7e16c320",
     "sha_short": "e484a4e",
     "author": "UltimateQuack",
@@ -24991,7 +25511,7 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "b1623e0952971ac7f590d56e115793ee793c0fb7",
     "sha_short": "b1623e0",
     "author": "UltimateQuack",
@@ -25001,23 +25521,13 @@
   },
   {
     "repo": "Hiphenatus",
-    "branch": "main",
+    "branch": "bolt-shader7-strength-reduction-5522419491483395432",
     "sha": "40e68edfa085eb9cdfba021207bf0fcf94332c4f",
     "sha_short": "40e68ed",
     "author": "UltimateQuack",
     "date": "2025-04-16T15:33:44Z",
     "message": "Added OpenHiphenatus - a way to test shaders without risk of running destructible payloads!",
     "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/40e68edfa085eb9cdfba021207bf0fcf94332c4f"
-  },
-  {
-    "repo": "Hiphenatus",
-    "branch": "main",
-    "sha": "40961aa99b87c497a9048ef96aacd8da8f402ff1",
-    "sha_short": "40961aa",
-    "author": "UltimateQuack",
-    "date": "2025-04-16T14:42:50Z",
-    "message": "new thingsggkjhgjhg",
-    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/40961aa99b87c497a9048ef96aacd8da8f402ff1"
   },
   {
     "repo": "hscript-improved",
@@ -27468,6 +27978,106 @@
     "date": "2026-10-05T14:40:50Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/microsoft/commit/e3b5af560040b19ccbf580f4f04eb6818cad3f06"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "f5ceef39700474612c32b39fc523e88f5d991d69",
+    "sha_short": "f5ceef3",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-19T13:58:06Z",
+    "message": "⚡ Bolt: Optimize divisions in readtoc.c",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/f5ceef39700474612c32b39fc523e88f5d991d69"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "3c24286248d03abd0d96c0bd868d088076631e3a",
+    "sha_short": "3c24286",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T17:31:26Z",
+    "message": "Merge pull request #4 from havaianasdestruido/bolt/optimize-calcsamplerate-1253783758359183558",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/3c24286248d03abd0d96c0bd868d088076631e3a"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "66eebf16089f2fed28ebdc7117ccbe788fdb9f92",
+    "sha_short": "66eebf1",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-17T14:58:29Z",
+    "message": "⚡ Bolt: Optimize CalcSampleRate loop division in HARDWARE.C",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/66eebf16089f2fed28ebdc7117ccbe788fdb9f92"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "f618d762b5aa811d038d8597820f58fe9a841e3b",
+    "sha_short": "f618d76",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T14:00:32Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/c6addc75-microsoft",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/f618d762b5aa811d038d8597820f58fe9a841e3b"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "d8105185a377840dd7be30c900347d9f53956daf",
+    "sha_short": "d810518",
+    "author": "Arena Agent",
+    "date": "2026-10-16T13:51:15Z",
+    "message": "docs: record the NT5 recurring-path performance audit",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/d8105185a377840dd7be30c900347d9f53956daf"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "67212bd0fc3484958a81228db115aeff859b9076",
+    "sha_short": "67212bd",
+    "author": "Arena Agent",
+    "date": "2026-10-16T13:49:16Z",
+    "message": "add: static worklist tooling for the recurring-path audit",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/67212bd0fc3484958a81228db115aeff859b9076"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "8f6ea1ce0f2ed82c36a184a1bfae14afc3487e8b",
+    "sha_short": "8f6ea1c",
+    "author": "Arena Agent",
+    "date": "2026-10-16T13:49:10Z",
+    "message": "test: add executable equivalence and cost harness for ASCII85 conversion",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/8f6ea1ce0f2ed82c36a184a1bfae14afc3487e8b"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "cea4531777591b0f7fc77608d7f957bcc7d162ac",
+    "sha_short": "cea4531",
+    "author": "Arena Agent",
+    "date": "2026-10-16T13:46:17Z",
+    "message": "perf: use constant divisors in ASCII85 encoding",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/cea4531777591b0f7fc77608d7f957bcc7d162ac"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "fecd92eeb904c2027f8ab13b93982652f23ff7c6",
+    "sha_short": "fecd92e",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T13:22:28Z",
+    "message": "Merge pull request #2 from havaianasdestruido/bolt-optimize-batch-io-9887507676551238579",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/fecd92eeb904c2027f8ab13b93982652f23ff7c6"
+  },
+  {
+    "repo": "microsoft",
+    "branch": "bolt-perf-readtoc-2448851725748046291",
+    "sha": "706056d9a8faddebd0ee27f880780206139f66dc",
+    "sha_short": "706056d",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-16T13:07:25Z",
+    "message": "⚡ Bolt: Suppress slow console I/O in batch extraction loops",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/706056d9a8faddebd0ee27f880780206139f66dc"
   },
   {
     "repo": "microsoft",
@@ -37191,6 +37801,186 @@
   },
   {
     "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "32ba4b13339662d1e29736af4f2fc31cbcf585b3",
+    "sha_short": "32ba4b1",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-19T12:25:41Z",
+    "message": "⚡ Bolt: Reduce lock contention in WebSocketServer loop",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/32ba4b13339662d1e29736af4f2fc31cbcf585b3"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "66c262dea0e1a9b324e74207d3e2d737d23304cd",
+    "sha_short": "66c262d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:26:00Z",
+    "message": "Merge pull request #8 from havaianasdestruido/bolt-websocket-optimization-11020706825635767741",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/66c262dea0e1a9b324e74207d3e2d737d23304cd"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "09dc3033a023a94b5af0953f84fb555f66fb05da",
+    "sha_short": "09dc303",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-17T20:44:44Z",
+    "message": "⚡ Bolt: Avoid heap allocations during WebSocket broadcast and guard MIDI buffer size",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/09dc3033a023a94b5af0953f84fb555f66fb05da"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "1494ad493f1b5bf0842293e90acd89bed811d005",
+    "sha_short": "1494ad4",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T13:47:01Z",
+    "message": "Merge pull request #7 from havaianasdestruido/bolt-tcp-nodelay-17223056997010881068",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/1494ad493f1b5bf0842293e90acd89bed811d005"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "bd7d474064e17d0c2e458199d2042edb7a962d1a",
+    "sha_short": "bd7d474",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-17T00:21:59Z",
+    "message": "Disable Nagle's Algorithm for WebSocket clients",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/bd7d474064e17d0c2e458199d2042edb7a962d1a"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "c8133c7dc7b54c268688145356231347082cfa44",
+    "sha_short": "c8133c7",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-15T20:25:17Z",
+    "message": "Merge pull request #6 from havaianasdestruido/bolt-cache-parameter-pointers-4448434025158655151",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/c8133c7dc7b54c268688145356231347082cfa44"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "b06460935d4dfe96b44003eaf5751c7ebe9b2694",
+    "sha_short": "b064609",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-15T19:28:10Z",
+    "message": "⚡ Bolt: Cache parameter pointers to avoid string lookups in audio thread",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/b06460935d4dfe96b44003eaf5751c7ebe9b2694"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "c39a676344137f3285e921188044d824e99fecde",
+    "sha_short": "c39a676",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-14T17:10:11Z",
+    "message": "Merge pull request #5 from havaianasdestruido/bolt-trylock-optimization-11752279283507187009",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/c39a676344137f3285e921188044d824e99fecde"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "cb1ee79aac417e7adfa8e3e6b6730033165b584f",
+    "sha_short": "cb1ee79",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-14T12:59:02Z",
+    "message": "Optimize WebSocketServer position update with try_lock",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/cb1ee79aac417e7adfa8e3e6b6730033165b584f"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "535fc37e8e2cf8733ec68dfe614653a49743f303",
+    "sha_short": "535fc37",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T21:34:26Z",
+    "message": "Merge pull request #4 from havaianasdestruido/bolt-performance-optimizations-15093875258518217056",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/535fc37e8e2cf8733ec68dfe614653a49743f303"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "ee7146f7017dfaf73158b9e4bbe99cb5618de735",
+    "sha_short": "ee7146f",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:24:38Z",
+    "message": "fix: add input bus to effect processor for audio pass-through (Source/WebSocketProcessorBase.cpp)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/ee7146f7017dfaf73158b9e4bbe99cb5618de735"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "ac4c1e27860f5f80831ff7ca78f7e7d71a3e890c",
+    "sha_short": "ac4c1e2",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:23:50Z",
+    "message": "add: plugin editor with mode-dependent rate slider and connection status (Source/PluginEditor.h, Source/PluginEditor.cpp)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/ac4c1e27860f5f80831ff7ca78f7e7d71a3e890c"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "9351d68005863c63d3f146e0b9deb9f5d3da3b8b",
+    "sha_short": "9351d68",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:23:09Z",
+    "message": "add: effect and generator processor variants (Source/EffectProcessor.h, Source/EffectProcessor.cpp, Source/GeneratorProcessor.h, Source/GeneratorProcessor.cpp)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/9351d68005863c63d3f146e0b9deb9f5d3da3b8b"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "3fa3c8ad05cf381474a864ea3cb1f090adda99fe",
+    "sha_short": "3fa3c8a",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:22:46Z",
+    "message": "add: base processor class with WebSocket integration and APVTS (Source/WebSocketProcessorBase.h, Source/WebSocketProcessorBase.cpp)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/3fa3c8ad05cf381474a864ea3cb1f090adda99fe"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "4e9668d9bd9e05a0da5ac94fc6bb081b00c488dd",
+    "sha_short": "4e9668d",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:22:14Z",
+    "message": "add: WebSocket server with rate limiting and beat sync (Source/WebSocketServer.h, Source/WebSocketServer.cpp)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/4e9668d9bd9e05a0da5ac94fc6bb081b00c488dd"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "c44dfa1643c9b40a1c4f5fc66ee9229f793a15f2",
+    "sha_short": "c44dfa1",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:21:15Z",
+    "message": "add: utility headers for WebSocket handshake and position data (Source/Sha1.h, Source/Base64.h, Source/PositionData.h)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/c44dfa1643c9b40a1c4f5fc66ee9229f793a15f2"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "8225a18e2fe93cbfecca73273f453ef93658e6a1",
+    "sha_short": "8225a18",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:20:41Z",
+    "message": "add: CMake build system with JUCE 8 + CLAP extensions (CMakeLists.txt)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/8225a18e2fe93cbfecca73273f453ef93658e6a1"
+  },
+  {
+    "repo": "PWSV",
+    "branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "sha": "dbc3f9e0ccc03d7e6dfbeab2fae4f1b89a29d843",
+    "sha_short": "dbc3f9e",
+    "author": "UltimateQuack",
+    "date": "2026-07-25T23:20:18Z",
+    "message": "add: initial project structure with .gitignore",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/dbc3f9e0ccc03d7e6dfbeab2fae4f1b89a29d843"
+  },
+  {
+    "repo": "PWSV",
     "branch": "bolt-performance-optimizations-15093875258518217056",
     "sha": "f6e547acb67ec553ea770357c9c08bd64cf85544",
     "sha_short": "f6e547a",
@@ -37528,166 +38318,6 @@
     "date": "2026-10-03T17:11:51Z",
     "message": "ci: separate build and deploy jobs for GitHub Pages workflow",
     "url": "https://github.com/havaianasdestruido/PWSV/commit/1eea800835125417437294fe20acc9d2e885676e"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "09dc3033a023a94b5af0953f84fb555f66fb05da",
-    "sha_short": "09dc303",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-17T20:44:44Z",
-    "message": "⚡ Bolt: Avoid heap allocations during WebSocket broadcast and guard MIDI buffer size",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/09dc3033a023a94b5af0953f84fb555f66fb05da"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "1494ad493f1b5bf0842293e90acd89bed811d005",
-    "sha_short": "1494ad4",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-17T13:47:01Z",
-    "message": "Merge pull request #7 from havaianasdestruido/bolt-tcp-nodelay-17223056997010881068",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/1494ad493f1b5bf0842293e90acd89bed811d005"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "bd7d474064e17d0c2e458199d2042edb7a962d1a",
-    "sha_short": "bd7d474",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-17T00:21:59Z",
-    "message": "Disable Nagle's Algorithm for WebSocket clients",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/bd7d474064e17d0c2e458199d2042edb7a962d1a"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "c8133c7dc7b54c268688145356231347082cfa44",
-    "sha_short": "c8133c7",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-15T20:25:17Z",
-    "message": "Merge pull request #6 from havaianasdestruido/bolt-cache-parameter-pointers-4448434025158655151",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/c8133c7dc7b54c268688145356231347082cfa44"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "b06460935d4dfe96b44003eaf5751c7ebe9b2694",
-    "sha_short": "b064609",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-15T19:28:10Z",
-    "message": "⚡ Bolt: Cache parameter pointers to avoid string lookups in audio thread",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/b06460935d4dfe96b44003eaf5751c7ebe9b2694"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "c39a676344137f3285e921188044d824e99fecde",
-    "sha_short": "c39a676",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-14T17:10:11Z",
-    "message": "Merge pull request #5 from havaianasdestruido/bolt-trylock-optimization-11752279283507187009",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/c39a676344137f3285e921188044d824e99fecde"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "cb1ee79aac417e7adfa8e3e6b6730033165b584f",
-    "sha_short": "cb1ee79",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-14T12:59:02Z",
-    "message": "Optimize WebSocketServer position update with try_lock",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/cb1ee79aac417e7adfa8e3e6b6730033165b584f"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "535fc37e8e2cf8733ec68dfe614653a49743f303",
-    "sha_short": "535fc37",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T21:34:26Z",
-    "message": "Merge pull request #4 from havaianasdestruido/bolt-performance-optimizations-15093875258518217056",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/535fc37e8e2cf8733ec68dfe614653a49743f303"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "f6e547acb67ec553ea770357c9c08bd64cf85544",
-    "sha_short": "f6e547a",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-13T21:02:54Z",
-    "message": "⚡ Bolt: Optimize tick loop and network framing for WebSocketServer",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/f6e547acb67ec553ea770357c9c08bd64cf85544"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "8c96cf167a6b3ce0f5c735e27dc619249a53f354",
-    "sha_short": "8c96cf1",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T00:44:47Z",
-    "message": "Merge pull request #3 from havaianasdestruido/bolt-json-optimization-2536688082538153751",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/8c96cf167a6b3ce0f5c735e27dc619249a53f354"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "9351d68005863c63d3f146e0b9deb9f5d3da3b8b",
-    "sha_short": "9351d68",
-    "author": "UltimateQuack",
-    "date": "2026-07-25T23:23:09Z",
-    "message": "add: effect and generator processor variants (Source/EffectProcessor.h, Source/EffectProcessor.cpp, Source/GeneratorProcessor.h, Source/GeneratorProcessor.cpp)",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/9351d68005863c63d3f146e0b9deb9f5d3da3b8b"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "3fa3c8ad05cf381474a864ea3cb1f090adda99fe",
-    "sha_short": "3fa3c8a",
-    "author": "UltimateQuack",
-    "date": "2026-07-25T23:22:46Z",
-    "message": "add: base processor class with WebSocket integration and APVTS (Source/WebSocketProcessorBase.h, Source/WebSocketProcessorBase.cpp)",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/3fa3c8ad05cf381474a864ea3cb1f090adda99fe"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "4e9668d9bd9e05a0da5ac94fc6bb081b00c488dd",
-    "sha_short": "4e9668d",
-    "author": "UltimateQuack",
-    "date": "2026-07-25T23:22:14Z",
-    "message": "add: WebSocket server with rate limiting and beat sync (Source/WebSocketServer.h, Source/WebSocketServer.cpp)",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/4e9668d9bd9e05a0da5ac94fc6bb081b00c488dd"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "c44dfa1643c9b40a1c4f5fc66ee9229f793a15f2",
-    "sha_short": "c44dfa1",
-    "author": "UltimateQuack",
-    "date": "2026-07-25T23:21:15Z",
-    "message": "add: utility headers for WebSocket handshake and position data (Source/Sha1.h, Source/Base64.h, Source/PositionData.h)",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/c44dfa1643c9b40a1c4f5fc66ee9229f793a15f2"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "8225a18e2fe93cbfecca73273f453ef93658e6a1",
-    "sha_short": "8225a18",
-    "author": "UltimateQuack",
-    "date": "2026-07-25T23:20:41Z",
-    "message": "add: CMake build system with JUCE 8 + CLAP extensions (CMakeLists.txt)",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/8225a18e2fe93cbfecca73273f453ef93658e6a1"
-  },
-  {
-    "repo": "PWSV",
-    "branch": "bolt-websocket-optimization-11020706825635767741",
-    "sha": "dbc3f9e0ccc03d7e6dfbeab2fae4f1b89a29d843",
-    "sha_short": "dbc3f9e",
-    "author": "UltimateQuack",
-    "date": "2026-07-25T23:20:18Z",
-    "message": "add: initial project structure with .gitignore",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/dbc3f9e0ccc03d7e6dfbeab2fae4f1b89a29d843"
   },
   {
     "repo": "Quack3DMM",
@@ -40191,6 +40821,106 @@
   },
   {
     "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "2034ec0e00a1b204e01aedebb0730cde23541ac6",
+    "sha_short": "2034ec0",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-19T14:39:01Z",
+    "message": "⚡ Bolt: Lazy evaluation for recurring timestamp generation",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/2034ec0e00a1b204e01aedebb0730cde23541ac6"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "dc7a47528935168eaf60d78d3c1b11fd6c0122e3",
+    "sha_short": "dc7a475",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-19T13:33:28Z",
+    "message": "Merge pull request #11 from havaianasdestruido/bolt-eliminate-vec-allocations-3794701421790098762",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/dc7a47528935168eaf60d78d3c1b11fd6c0122e3"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "9cb4f11eb7941790ebd15a126cae75f978fe9c9a",
+    "sha_short": "9cb4f11",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-19T00:42:56Z",
+    "message": "⚡ Bolt: Eliminate redundant Vec allocations in Steam API polling",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9cb4f11eb7941790ebd15a126cae75f978fe9c9a"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "99615b332c60eeb918ead77fb0aea00728e5de66",
+    "sha_short": "99615b3",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-17T23:25:51Z",
+    "message": "Merge pull request #10 from havaianasdestruido/bolt-zero-copy-player-summaries-1320167675830965708",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/99615b332c60eeb918ead77fb0aea00728e5de66"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "206c2961a6f943e8547bc0e80c935cdf4e0aabcd",
+    "sha_short": "206c296",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-17T18:20:55Z",
+    "message": "⚡ Bolt: [zero-copy json deserialization for player summaries]",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/206c2961a6f943e8547bc0e80c935cdf4e0aabcd"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "73ed678cf672e933fc68f8babf16df844bba80b6",
+    "sha_short": "73ed678",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T23:37:09Z",
+    "message": "Merge pull request #9 from havaianasdestruido/bolt/zero-copy-friend-deserialization-6029544257419597236",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/73ed678cf672e933fc68f8babf16df844bba80b6"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "ecfb54bad925d4709eb471846d064a9f1c693633",
+    "sha_short": "ecfb54b",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-16T23:13:12Z",
+    "message": "Performance: Zero-copy deserialization for FriendListResponse",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/ecfb54bad925d4709eb471846d064a9f1c693633"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "a6cffcdb574358815ef32e3b1abbc34ac7445383",
+    "sha_short": "a6cffcd",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-15T20:43:10Z",
+    "message": "Merge pull request #8 from havaianasdestruido/bolt-stream-json-reads-13118641453970075006",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/a6cffcdb574358815ef32e3b1abbc34ac7445383"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "4f7ea86d31819091f1db87b9c84d7ab8abe4c4f5",
+    "sha_short": "4f7ea86",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-15T20:40:58Z",
+    "message": "⚡ Bolt: Stream JSON log reads to reduce peak memory",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/4f7ea86d31819091f1db87b9c84d7ab8abe4c4f5"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "bolt-lazy-eval-now-15644206424541794567",
+    "sha": "3bf46c1d0fa03e20fe7761a2984e8a6da08b01b8",
+    "sha_short": "3bf46c1",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T15:44:24Z",
+    "message": "Merge pull request #7 from havaianasdestruido/bolt-optimize-url-allocations-17322043973033610492",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/3bf46c1d0fa03e20fe7761a2984e8a6da08b01b8"
+  },
+  {
+    "repo": "steamlogger",
     "branch": "bolt-optimize-json-stream-12627142233738284781",
     "sha": "4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53",
     "sha_short": "4c39f23",
@@ -40588,106 +41318,6 @@
     "date": "2026-09-18T00:47:31Z",
     "message": "Add MIT License",
     "url": "https://github.com/havaianasdestruido/steamlogger/commit/c87f09b961df51f76c3d70ef350615b309fa1f6f"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "4f7ea86d31819091f1db87b9c84d7ab8abe4c4f5",
-    "sha_short": "4f7ea86",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-15T20:40:58Z",
-    "message": "⚡ Bolt: Stream JSON log reads to reduce peak memory",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/4f7ea86d31819091f1db87b9c84d7ab8abe4c4f5"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "3bf46c1d0fa03e20fe7761a2984e8a6da08b01b8",
-    "sha_short": "3bf46c1",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T15:44:24Z",
-    "message": "Merge pull request #7 from havaianasdestruido/bolt-optimize-url-allocations-17322043973033610492",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/3bf46c1d0fa03e20fe7761a2984e8a6da08b01b8"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "27f21f58b4274da0fa0e705a0846f02051983672",
-    "sha_short": "27f21f5",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-13T15:08:06Z",
-    "message": "⚡ Bolt: Optimize player summaries URL string allocation",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/27f21f58b4274da0fa0e705a0846f02051983672"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "22339de8f45c558cf872b4520f38b8713fa0e55f",
-    "sha_short": "22339de",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T00:44:39Z",
-    "message": "Merge pull request #6 from havaianasdestruido/bolt-optimize-json-write-11022104096064710085",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/22339de8f45c558cf872b4520f38b8713fa0e55f"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "d5849d42aee66bc8312c44b7dcad39e65ba9a4b3",
-    "sha_short": "d5849d4",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T13:26:52Z",
-    "message": "perf: stream JSON directly to disk to avoid memory spike",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/d5849d42aee66bc8312c44b7dcad39e65ba9a4b3"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "cde1c413001d3184fb1e55704b29f479395abf4f",
-    "sha_short": "cde1c41",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-11T15:56:42Z",
-    "message": "Merge pull request #5 from havaianasdestruido/bolt-performance-optimizations-8403445024399752437",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/cde1c413001d3184fb1e55704b29f479395abf4f"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "fd65516359620b51becb7dd9e2c4a28ce635c728",
-    "sha_short": "fd65516",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-11T14:23:46Z",
-    "message": "Prevent unnecessary disk I/O and allocations",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/fd65516359620b51becb7dd9e2c4a28ce635c728"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "e3c708f8e083e804030d990e3f6569f4ea36556d",
-    "sha_short": "e3c708f",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-02T23:43:17Z",
-    "message": "Merge pull request #3 from havaianasdestruido/imgbot",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/e3c708f8e083e804030d990e3f6569f4ea36556d"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "d675d2e036341813334584f40cf43b5e50feea04",
-    "sha_short": "d675d2e",
-    "author": "ImgBotApp",
-    "date": "2026-10-02T19:40:17Z",
-    "message": "[ImgBot] Optimize images",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/d675d2e036341813334584f40cf43b5e50feea04"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-stream-json-reads-13118641453970075006",
-    "sha": "5f67195168a42c86a6114f030a77ed7851c33eae",
-    "sha_short": "5f67195",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-02T19:39:57Z",
-    "message": "Merge pull request #2 from havaianasdestruido/arena/01a0fd79-steamlogger",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/5f67195168a42c86a6114f030a77ed7851c33eae"
   },
   {
     "repo": "terminal-win7",

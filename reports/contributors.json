@@ -20,7 +20,7 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "login": "havaianasdestruido",
-    "contributions": 323,
+    "contributions": 325,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -290,7 +290,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 131,
+    "contributions": 132,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -302,7 +302,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 161,
+    "contributions": 162,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -374,13 +374,13 @@
   {
     "repo": "BloodAndBacon-DnSpyEx",
     "login": "havaianasdestruido",
-    "contributions": 13,
+    "contributions": 14,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
     "login": "google-labs-jules[bot]",
-    "contributions": 9,
+    "contributions": 10,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -775,9 +775,21 @@
   },
   {
     "repo": "CC",
+    "login": "havaianasdestruido",
+    "contributions": 6,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "CC",
     "login": "google-labs-jules[bot]",
     "contributions": 5,
     "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "CC",
+    "login": "ImgBotApp",
+    "contributions": 1,
+    "profile_url": "https://github.com/ImgBotApp"
   },
   {
     "repo": "CivilConection",
@@ -896,7 +908,7 @@
   {
     "repo": "eleicoes-data",
     "login": "github-actions[bot]",
-    "contributions": 75,
+    "contributions": 77,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1214,7 +1226,7 @@
   {
     "repo": "gh-pages",
     "login": "github-actions[bot]",
-    "contributions": 8,
+    "contributions": 9,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1262,7 +1274,7 @@
   {
     "repo": "global-sitemap",
     "login": "github-actions[bot]",
-    "contributions": 2,
+    "contributions": 3,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1616,13 +1628,13 @@
   {
     "repo": "neo-nt5",
     "login": "havaianasdestruido",
-    "contributions": 16,
+    "contributions": 19,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "neo-nt5",
     "login": "google-labs-jules[bot]",
-    "contributions": 4,
+    "contributions": 7,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -1892,13 +1904,13 @@
   {
     "repo": "PWSV",
     "login": "havaianasdestruido",
-    "contributions": 19,
+    "contributions": 20,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "PWSV",
     "login": "google-labs-jules[bot]",
-    "contributions": 7,
+    "contributions": 8,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -2060,13 +2072,13 @@
   {
     "repo": "steamlogger",
     "login": "havaianasdestruido",
-    "contributions": 15,
+    "contributions": 16,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "steamlogger",
     "login": "google-labs-jules[bot]",
-    "contributions": 6,
+    "contributions": 7,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {

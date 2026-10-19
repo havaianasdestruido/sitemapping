@@ -1,6 +1,32 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "state": "open",
+    "status": "open",
+    "number": 141,
+    "title": "otimiza: reduz imagens grandes e atualiza metadados dos spritesheets",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T14:49:19Z",
+    "base_branch": "main",
+    "head_branch": "arena/31763af3-fnf-phoenix-engine",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/141"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "state": "closed",
+    "status": "merged",
+    "number": 140,
+    "title": "Remove completed items from TODO roadmap",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T14:39:32Z",
+    "base_branch": "main",
+    "head_branch": "arena/ae6b2db4-fnf-phoenix-engine",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/140"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "state": "closed",
     "status": "merged",
     "number": 139,
@@ -247,19 +273,6 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/121"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "closed",
-    "status": "merged",
-    "number": 120,
-    "title": "Enhancement: register phoenix:// from a Misc \"Toggle Deeplink\" option, not at launch",
-    "user": "havaianasdestruido",
-    "created_at": "2026-10-17T23:50:33Z",
-    "base_branch": "main",
-    "head_branch": "arena/64585285-fnf-phoenix-engine",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/120"
-  },
-  {
     "repo": "R2K16",
     "state": "open",
     "status": "open",
@@ -414,6 +427,19 @@
     "head_branch": "dependabot/npm_and_yarn/RobloxHybrid/docs/jsdoc/npm_and_yarn-b258cd4ece",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/R2K16/pull/1"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "state": "open",
+    "status": "open",
+    "number": 35,
+    "title": "⚡ Bolt: [performance improvement] Vector pre-allocation in IndexedFaceSetImpl",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T17:47:42Z",
+    "base_branch": "main",
+    "head_branch": "bolt/optimize-indexedfaceset-triangulation-14883903517290725449",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/35"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -1199,6 +1225,19 @@
     "repo": "BloodAndBacon-DnSpyEx",
     "state": "closed",
     "status": "merged",
+    "number": 10,
+    "title": "⚡ Bolt: [performance improvement] Vector3.Distance optimization for teleport jumps",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T13:22:58Z",
+    "base_branch": "main",
+    "head_branch": "bolt-optimization-teleport-distance-17852923272236525306",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/pull/10"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "state": "closed",
+    "status": "merged",
     "number": 9,
     "title": "⚡ Bolt: [performance improvement]",
     "user": "havaianasdestruido",
@@ -1402,6 +1441,32 @@
     "head_branch": "imgbot",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/calculator/pull/1"
+  },
+  {
+    "repo": "CC",
+    "state": "closed",
+    "status": "merged",
+    "number": 2,
+    "title": "[ImgBot] Optimize images",
+    "user": "imgbot[bot]",
+    "created_at": "2026-10-19T14:58:22Z",
+    "base_branch": "main",
+    "head_branch": "imgbot",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/CC/pull/2"
+  },
+  {
+    "repo": "CC",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "feat: versão mobile completa, dados reais do Supabase e testes de interface",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T14:33:33Z",
+    "base_branch": "main",
+    "head_branch": "arena/cfd98898-cc",
+    "commit_count": 4,
+    "url": "https://github.com/havaianasdestruido/CC/pull/1"
   },
   {
     "repo": "CivilConection",
@@ -2068,6 +2133,19 @@
   },
   {
     "repo": "Hiphenatus",
+    "state": "open",
+    "status": "open",
+    "number": 8,
+    "title": "⚡ Bolt: Bypass expensive division in Shader7 pixel loop",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T16:25:06Z",
+    "base_branch": "main",
+    "head_branch": "bolt-shader7-strength-reduction-5522419491483395432",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/pull/8"
+  },
+  {
+    "repo": "Hiphenatus",
     "state": "closed",
     "status": "merged",
     "number": 7,
@@ -2224,6 +2302,19 @@
   },
   {
     "repo": "microsoft",
+    "state": "open",
+    "status": "open",
+    "number": 5,
+    "title": "⚡ Bolt: [performance improvement] Optimize repetitive loop divisions in readtoc.c",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T13:58:11Z",
+    "base_branch": "main",
+    "head_branch": "bolt-perf-readtoc-2448851725748046291",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/microsoft/pull/5"
+  },
+  {
+    "repo": "microsoft",
     "state": "closed",
     "status": "merged",
     "number": 4,
@@ -2302,8 +2393,8 @@
   },
   {
     "repo": "neo-nt5",
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "merged",
     "number": 15,
     "title": "🛡️ Sentinel: Fix transposed memset arguments in OVERLAPPED initializations",
     "user": "havaianasdestruido",
@@ -2315,8 +2406,8 @@
   },
   {
     "repo": "neo-nt5",
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "merged",
     "number": 14,
     "title": "🎨 Palette: Accessibility improvements for Indexing Service search form",
     "user": "havaianasdestruido",
@@ -2328,8 +2419,8 @@
   },
   {
     "repo": "neo-nt5",
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "merged",
     "number": 13,
     "title": "⚡ Bolt: optimize doc verification with memoized file existence checks",
     "user": "havaianasdestruido",
@@ -2965,8 +3056,21 @@
   },
   {
     "repo": "PWSV",
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "merged",
+    "number": 10,
+    "title": "⚡ Bolt: Reduce lock contention in WebSocketServer loop",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T12:25:46Z",
+    "base_branch": "main",
+    "head_branch": "bolt-perf-websocket-mutex-contention-3951303471237399863",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/PWSV/pull/10"
+  },
+  {
+    "repo": "PWSV",
+    "state": "closed",
+    "status": "closed",
     "number": 9,
     "title": "⚡ Bolt: [performance improvement] Reduce redundant recv() syscalls in WebSocketServer",
     "user": "havaianasdestruido",
@@ -3253,14 +3357,14 @@
     "repo": "steamlogger",
     "state": "open",
     "status": "open",
-    "number": 11,
-    "title": "⚡ Bolt: Eliminate redundant Vec allocations in Steam API polling",
+    "number": 12,
+    "title": "⚡ Bolt: Lazy evaluation for recurring timestamp generation",
     "user": "havaianasdestruido",
-    "created_at": "2026-10-19T00:43:00Z",
+    "created_at": "2026-10-19T14:39:05Z",
     "base_branch": "main",
-    "head_branch": "bolt-eliminate-vec-allocations-3794701421790098762",
+    "head_branch": "bolt-lazy-eval-now-15644206424541794567",
     "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/steamlogger/pull/11"
+    "url": "https://github.com/havaianasdestruido/steamlogger/pull/12"
   },
   {
     "repo": "steamlogger",
@@ -3287,6 +3391,19 @@
     "head_branch": "codex/investigar-problema-de-log",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/steamlogger/pull/1"
+  },
+  {
+    "repo": "steamlogger",
+    "state": "closed",
+    "status": "merged",
+    "number": 11,
+    "title": "⚡ Bolt: Eliminate redundant Vec allocations in Steam API polling",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-19T00:43:00Z",
+    "base_branch": "main",
+    "head_branch": "bolt-eliminate-vec-allocations-3794701421790098762",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/steamlogger/pull/11"
   },
   {
     "repo": "steamlogger",
