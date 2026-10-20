@@ -1465,6 +1465,14 @@
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 11,
+    "sha": "3874d5c286cce7138b5066e9e1f2cfa4d242c671",
+    "sha_short": "3874d5c",
+    "message": "⚡ Bolt: Optimize Vector3.Distance by using Vector3.DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/3874d5c286cce7138b5066e9e1f2cfa4d242c671"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
     "pr_number": 10,
     "sha": "8442f27d2786d9e57a97993573d472d23d9fc67c",
     "sha_short": "8442f27",
@@ -3137,6 +3145,14 @@
   },
   {
     "repo": "PWSV",
+    "pr_number": 11,
+    "sha": "450c34481dbc2d14b79adb581650b47151af9467",
+    "sha_short": "450c344",
+    "message": "⚡ Bolt: Optimize atomic stores in audio thread callbacks",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/450c34481dbc2d14b79adb581650b47151af9467"
+  },
+  {
+    "repo": "PWSV",
     "pr_number": 10,
     "sha": "32ba4b13339662d1e29736af4f2fc31cbcf585b3",
     "sha_short": "32ba4b1",
@@ -3246,6 +3262,14 @@
     "sha_short": "1eea800",
     "message": "ci: separate build and deploy jobs for GitHub Pages workflow",
     "url": "https://github.com/havaianasdestruido/PWSV/commit/1eea800835125417437294fe20acc9d2e885676e"
+  },
+  {
+    "repo": "Quack3DMM",
+    "pr_number": 8,
+    "sha": "36beead175de3c858ae6da56be1b9bc6ca580b9e",
+    "sha_short": "36beead",
+    "message": "⚡ Bolt: Use a hash map for O(1) color lookups instead of an O(N) array search in to_indexed.",
+    "url": "https://github.com/havaianasdestruido/Quack3DMM/commit/36beead175de3c858ae6da56be1b9bc6ca580b9e"
   },
   {
     "repo": "Quack3DMM",
@@ -3366,6 +3390,14 @@
     "sha_short": "b876165",
     "message": "[ImgBot] Optimize images",
     "url": "https://github.com/havaianasdestruido/Sonic4/commit/b8761650af88efeb084aa64d23a411cbb9d30987"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 13,
+    "sha": "40554ecceb526591ab4fd53c3fbb3a96158c496c",
+    "sha_short": "40554ec",
+    "message": "Refactor tracker update methods to use lazy timestamp evaluation",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/40554ecceb526591ab4fd53c3fbb3a96158c496c"
   },
   {
     "repo": "steamlogger",
