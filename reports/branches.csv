@@ -53,9 +53,9 @@ pong-pop,codex/create-pong-game-with-popup-windows,ebce1a99b0c8c9c21ffd5527c3b58
 pong-pop,main,b990a2b0aa98f321f656e80add22ea572c0d39e6,b990a2b,True,https://github.com/havaianasdestruido/pong-pop/tree/main
 PrintSpoolerAutoRun,main,2c118e7fe1cbbbc466ae66b77302e6c53458554b,2c118e7,True,https://github.com/havaianasdestruido/PrintSpoolerAutoRun/tree/main
 sitemapping,arena/6a1ac155-sitemapping,a63fb24f0350fb2099eaa99501410f1c43c9e5b2,a63fb24,False,https://github.com/havaianasdestruido/sitemapping/tree/arena/6a1ac155-sitemapping
-sitemapping,main,aebfd6b231122cbee151a2fdcc9e2b25af51eb21,aebfd6b,True,https://github.com/havaianasdestruido/sitemapping/tree/main
+sitemapping,main,aab065252cf3104a53b97cea5503d06e3bcbe05a,aab0652,True,https://github.com/havaianasdestruido/sitemapping/tree/main
 top100,arena/51c06a64-top100,19e156e42924dc25ea65de55606908d117b2b18c,19e156e,False,https://github.com/havaianasdestruido/top100/tree/arena/51c06a64-top100
-top100,main,ac4062c58a8d1d1c24a388af0a498fafafe7ad32,ac4062c,True,https://github.com/havaianasdestruido/top100/tree/main
+top100,main,296edc69357106b670ab72faa65bd5e184eb0344,296edc6,True,https://github.com/havaianasdestruido/top100/tree/main
 WAL-skill,arena/01a0fd83-wal-skill,905afbb4c2b065838bbad033a19c448c9733b7d8,905afbb,False,https://github.com/havaianasdestruido/WAL-skill/tree/arena/01a0fd83-wal-skill
 WAL-skill,main,60abcdc0ee5cd505ec7ca69317f337f2bc8b979d,60abcdc,True,https://github.com/havaianasdestruido/WAL-skill/tree/main
 Win7APIs,main,231896442cb7537a08cf5c7f23864854ac7a9247,2318964,True,https://github.com/havaianasdestruido/Win7APIs/tree/main
@@ -119,7 +119,7 @@ dadosabertos,main,c3b4cc64f9dc96adf6cbf262d5cdfad0cea1fe6a,c3b4cc6,True,https://
 eleicoes-data,arena/01a10951-eleicoes-data,b90f4e8d553e37a6caec61aa4b19cb981c4883ca,b90f4e8,False,https://github.com/havaianasdestruido/eleicoes-data/tree/arena/01a10951-eleicoes-data
 eleicoes-data,arena/6ca28acd-eleicoes-data,80681c75f1d37e38954f6dd9d9060ed2d47b7f10,80681c7,False,https://github.com/havaianasdestruido/eleicoes-data/tree/arena/6ca28acd-eleicoes-data
 eleicoes-data,arena/58e78c50-eleicoes-data,61d07d50a13bbc1709b91a56173a0eaa783f43bc,61d07d5,False,https://github.com/havaianasdestruido/eleicoes-data/tree/arena/58e78c50-eleicoes-data
-eleicoes-data,main,65a0973f83722d56c93f4cefa8f2eaa05b0c229b,65a0973,True,https://github.com/havaianasdestruido/eleicoes-data/tree/main
+eleicoes-data,main,f5751a0bd4d67adb3cf341aabd2fc6c7cb7c08e4,f5751a0,True,https://github.com/havaianasdestruido/eleicoes-data/tree/main
 EleLab_v2,master,9306cddca1e8b6b14c4f6a4f572579d2eedd44df,9306cdd,True,https://github.com/havaianasdestruido/EleLab_v2/tree/master
 estudos,main,0de4d659d3d1e7abd92dd5a69f19770aade214c1,0de4d65,True,https://github.com/havaianasdestruido/estudos/tree/main
 EZInfiniteYTLive,arena/01a0fd78-ezinfiniteytlive,299b72a11732fe88043029d28ce3634c6be31bb3,299b72a,False,https://github.com/havaianasdestruido/EZInfiniteYTLive/tree/arena/01a0fd78-ezinfiniteytlive
@@ -191,6 +191,7 @@ memz-1,master,e8a97fb0daddde1225a23bb6e48417757e202e7e,e8a97fb,True,https://gith
 metadata-editor,master,0d0f7147e91d6d2f1b0962b39a212b5b311cc6a5,0d0f714,True,https://github.com/havaianasdestruido/metadata-editor/tree/master
 microsoft,arena/c6addc75-microsoft,d8105185a377840dd7be30c900347d9f53956daf,d810518,False,https://github.com/havaianasdestruido/microsoft/tree/arena/c6addc75-microsoft
 microsoft,bolt/optimize-calcsamplerate-1253783758359183558,66eebf16089f2fed28ebdc7117ccbe788fdb9f92,66eebf1,False,https://github.com/havaianasdestruido/microsoft/tree/bolt/optimize-calcsamplerate-1253783758359183558
+microsoft,bolt/optimize-floppy-format-loop-15957133283581151329,fa94435ad680da76bccc7014ab5b0d6d1feb595f,fa94435,False,https://github.com/havaianasdestruido/microsoft/tree/bolt/optimize-floppy-format-loop-15957133283581151329
 microsoft,bolt-extract-isos-optimization-8097900334142576862,d5d384eef6b747371c3bd6621a91c02ef7f2e335,d5d384e,False,https://github.com/havaianasdestruido/microsoft/tree/bolt-extract-isos-optimization-8097900334142576862
 microsoft,bolt-optimize-batch-io-9887507676551238579,706056d9a8faddebd0ee27f880780206139f66dc,706056d,False,https://github.com/havaianasdestruido/microsoft/tree/bolt-optimize-batch-io-9887507676551238579
 microsoft,bolt-perf-readtoc-2448851725748046291,f5ceef39700474612c32b39fc523e88f5d991d69,f5ceef3,False,https://github.com/havaianasdestruido/microsoft/tree/bolt-perf-readtoc-2448851725748046291

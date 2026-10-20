@@ -641,6 +641,14 @@
   },
   {
     "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 36,
+    "sha": "bbdcbc69d67a95a76c78daa3edec41e5962b84fc",
+    "sha_short": "bbdcbc6",
+    "message": "⚡ Bolt: [performance improvement] Pre-allocate TextVertex vector in RebuildVertices",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bbdcbc69d67a95a76c78daa3edec41e5962b84fc"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
     "pr_number": 35,
     "sha": "cbc42391fe06f19320ae8b735e68049b121afadb",
     "sha_short": "cbc4239",
@@ -2486,6 +2494,14 @@
     "sha_short": "3c2ae90",
     "message": "Cache payload computations in RAM to cut CPU usage",
     "url": "https://github.com/havaianasdestruido/memz-1/commit/3c2ae90a083f4ec411720e68c6d28547169a08d8"
+  },
+  {
+    "repo": "microsoft",
+    "pr_number": 6,
+    "sha": "fa94435ad680da76bccc7014ab5b0d6d1feb595f",
+    "sha_short": "fa94435",
+    "message": "⚡ Bolt: [performance improvement] Hoist invariant division and modulo in FlFormat",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/fa94435ad680da76bccc7014ab5b0d6d1feb595f"
   },
   {
     "repo": "microsoft",

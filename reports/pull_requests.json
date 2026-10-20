@@ -430,6 +430,19 @@
   },
   {
     "repo": "WindowsMovieMakerDecomp",
+    "state": "open",
+    "status": "open",
+    "number": 36,
+    "title": "⚡ Bolt: [performance improvement] Pre-allocate TextVertex vector in RebuildVertices",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-20T16:37:51Z",
+    "base_branch": "main",
+    "head_branch": "bolt-optimization-textimpl-reserve-13248190531657754807",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/36"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
     "state": "closed",
     "status": "merged",
     "number": 35,
@@ -2338,6 +2351,19 @@
     "head_branch": "arena/7491ba89-memz-1",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/memz-1/pull/1"
+  },
+  {
+    "repo": "microsoft",
+    "state": "open",
+    "status": "open",
+    "number": 6,
+    "title": "⚡ Bolt: [performance improvement] Hoist invariant division and modulo in FlFormat",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-20T21:38:06Z",
+    "base_branch": "main",
+    "head_branch": "bolt/optimize-floppy-format-loop-15957133283581151329",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/microsoft/pull/6"
   },
   {
     "repo": "microsoft",
