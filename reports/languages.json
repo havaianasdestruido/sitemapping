@@ -668,7 +668,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 4875027,
+    "bytes": 4875246,
     "percent": 93.5
   },
   {
@@ -842,26 +842,26 @@
   {
     "repo": "CC",
     "language": "JavaScript",
-    "bytes": 375380,
-    "percent": 50.1
+    "bytes": 377036,
+    "percent": 49.8
   },
   {
     "repo": "CC",
     "language": "HTML",
-    "bytes": 319700,
-    "percent": 42.7
+    "bytes": 325375,
+    "percent": 43.0
   },
   {
     "repo": "CC",
     "language": "CSS",
-    "bytes": 37436,
+    "bytes": 37536,
     "percent": 5.0
   },
   {
     "repo": "CC",
     "language": "PLpgSQL",
     "bytes": 16958,
-    "percent": 2.3
+    "percent": 2.2
   },
   {
     "repo": "CivilConection",

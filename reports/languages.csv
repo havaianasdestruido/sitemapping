@@ -110,7 +110,7 @@ sitemapping,JavaScript,61132,37.3
 sitemapping,Python,51362,31.3
 sitemapping,HTML,26709,16.3
 sitemapping,CSS,24836,15.1
-top100,HTML,4875027,93.5
+top100,HTML,4875246,93.5
 top100,Python,170108,3.3
 top100,JavaScript,161810,3.1
 top100,CSS,6452,0.1
@@ -139,10 +139,10 @@ calculator,PowerShell,6830,0.5
 calculator,Shell,4448,0.3
 calculator,TypeScript,1509,0.1
 calculator,HTML,1170,0.1
-CC,JavaScript,375380,50.1
-CC,HTML,319700,42.7
-CC,CSS,37436,5.0
-CC,PLpgSQL,16958,2.3
+CC,JavaScript,377036,49.8
+CC,HTML,325375,43.0
+CC,CSS,37536,5.0
+CC,PLpgSQL,16958,2.2
 CivilConection,HTML,1763010,86.2
 CivilConection,JavaScript,127156,6.2
 CivilConection,Java,123882,6.1

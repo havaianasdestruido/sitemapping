@@ -1641,6 +1641,14 @@
   },
   {
     "repo": "CC",
+    "pr_number": 4,
+    "sha": "8306ce769c866c7609aeb7e5b2dcbcb3fad0c9b6",
+    "sha_short": "8306ce7",
+    "message": "perf/a11y: corrige CLS, LCP, contraste e SEO do dashboard",
+    "url": "https://github.com/havaianasdestruido/CC/commit/8306ce769c866c7609aeb7e5b2dcbcb3fad0c9b6"
+  },
+  {
+    "repo": "CC",
     "pr_number": 3,
     "sha": "efed8cd5883399a8aa67b89f0c39f14d54429482",
     "sha_short": "efed8cd",

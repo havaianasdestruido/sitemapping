@@ -110,6 +110,7 @@ brnews-db,closed,merged,2,docs: site Jekyll (raiz) + documentação Docusaurus e
 brnews-db,closed,merged,1,Coleta semanal automática de notícias em JSONL (append-only),havaianasdestruido,2026-10-03T13:11:40Z,main,arena/01a101c4-brnews-db,12,https://github.com/havaianasdestruido/brnews-db/pull/1
 BulkStarHistoryAdd,open,open,1,[ImgBot] Optimize images,imgbot[bot],2026-09-20T20:20:36Z,main,imgbot,1,https://github.com/havaianasdestruido/BulkStarHistoryAdd/pull/1
 calculator,closed,merged,1,[ImgBot] Optimize images,imgbot[bot],2026-09-19T20:02:44Z,uno,imgbot,1,https://github.com/havaianasdestruido/calculator/pull/1
+CC,closed,merged,4,"Corrige CLS, LCP, contraste e SEO apontados pelo Lighthouse",havaianasdestruido,2026-10-20T01:31:19Z,main,arena/96e6342a-cc,1,https://github.com/havaianasdestruido/CC/pull/4
 CC,closed,merged,3,Fix login frontend interactions and signup feedback,havaianasdestruido,2026-10-19T19:16:23Z,main,arena/61d4a26d-cc,1,https://github.com/havaianasdestruido/CC/pull/3
 CC,closed,merged,2,[ImgBot] Optimize images,imgbot[bot],2026-10-19T14:58:22Z,main,imgbot,1,https://github.com/havaianasdestruido/CC/pull/2
 CC,closed,merged,1,"feat: versão mobile completa, dados reais do Supabase e testes de interface",havaianasdestruido,2026-10-19T14:33:33Z,main,arena/cfd98898-cc,4,https://github.com/havaianasdestruido/CC/pull/1

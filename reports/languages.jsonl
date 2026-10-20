@@ -109,7 +109,7 @@
 {"repo": "sitemapping", "language": "Python", "bytes": 51362, "percent": 31.3}
 {"repo": "sitemapping", "language": "HTML", "bytes": 26709, "percent": 16.3}
 {"repo": "sitemapping", "language": "CSS", "bytes": 24836, "percent": 15.1}
-{"repo": "top100", "language": "HTML", "bytes": 4875027, "percent": 93.5}
+{"repo": "top100", "language": "HTML", "bytes": 4875246, "percent": 93.5}
 {"repo": "top100", "language": "Python", "bytes": 170108, "percent": 3.3}
 {"repo": "top100", "language": "JavaScript", "bytes": 161810, "percent": 3.1}
 {"repo": "top100", "language": "CSS", "bytes": 6452, "percent": 0.1}
@@ -138,10 +138,10 @@
 {"repo": "calculator", "language": "Shell", "bytes": 4448, "percent": 0.3}
 {"repo": "calculator", "language": "TypeScript", "bytes": 1509, "percent": 0.1}
 {"repo": "calculator", "language": "HTML", "bytes": 1170, "percent": 0.1}
-{"repo": "CC", "language": "JavaScript", "bytes": 375380, "percent": 50.1}
-{"repo": "CC", "language": "HTML", "bytes": 319700, "percent": 42.7}
-{"repo": "CC", "language": "CSS", "bytes": 37436, "percent": 5.0}
-{"repo": "CC", "language": "PLpgSQL", "bytes": 16958, "percent": 2.3}
+{"repo": "CC", "language": "JavaScript", "bytes": 377036, "percent": 49.8}
+{"repo": "CC", "language": "HTML", "bytes": 325375, "percent": 43.0}
+{"repo": "CC", "language": "CSS", "bytes": 37536, "percent": 5.0}
+{"repo": "CC", "language": "PLpgSQL", "bytes": 16958, "percent": 2.2}
 {"repo": "CivilConection", "language": "HTML", "bytes": 1763010, "percent": 86.2}
 {"repo": "CivilConection", "language": "JavaScript", "bytes": 127156, "percent": 6.2}
 {"repo": "CivilConection", "language": "Java", "bytes": 123882, "percent": 6.1}

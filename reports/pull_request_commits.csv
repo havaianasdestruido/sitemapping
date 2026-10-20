@@ -204,6 +204,7 @@ brnews-db,1,fa188c84eb3525dca77aef702c39e6bae1005565,fa188c8,temp: validar todos
 brnews-db,1,9c81e7681eb14d157028c945bca3582f72239ea2,9c81e76,"Fetcher: alterna User-Agent (navegador/leitor RSS), envia Referer e corrige espelhos",https://github.com/havaianasdestruido/brnews-db/commit/9c81e7681eb14d157028c945bca3582f72239ea2
 BulkStarHistoryAdd,1,0cdc36dad5cb32be088ac6afa40f2c6e8cb4ae01,0cdc36d,[ImgBot] Optimize images,https://github.com/havaianasdestruido/BulkStarHistoryAdd/commit/0cdc36dad5cb32be088ac6afa40f2c6e8cb4ae01
 calculator,1,2ec7688d290121f4b17e28dec9da97486e5fef6c,2ec7688,[ImgBot] Optimize images,https://github.com/havaianasdestruido/calculator/commit/2ec7688d290121f4b17e28dec9da97486e5fef6c
+CC,4,8306ce769c866c7609aeb7e5b2dcbcb3fad0c9b6,8306ce7,"perf/a11y: corrige CLS, LCP, contraste e SEO do dashboard",https://github.com/havaianasdestruido/CC/commit/8306ce769c866c7609aeb7e5b2dcbcb3fad0c9b6
 CC,3,efed8cd5883399a8aa67b89f0c39f14d54429482,efed8cd,Fix login frontend interaction and signup feedback,https://github.com/havaianasdestruido/CC/commit/efed8cd5883399a8aa67b89f0c39f14d54429482
 CC,2,6df6dd38f9807fc45428a357f99fe323be85067b,6df6dd3,[ImgBot] Optimize images,https://github.com/havaianasdestruido/CC/commit/6df6dd38f9807fc45428a357f99fe323be85067b
 CC,1,09b445aa0b8c29f99f61e90956b26ca094e2c51b,09b445a,feat(design): hospedar fontes e compilar Tailwind localmente,https://github.com/havaianasdestruido/CC/commit/09b445aa0b8c29f99f61e90956b26ca094e2c51b
