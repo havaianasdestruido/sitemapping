@@ -446,7 +446,7 @@
   {
     "repo": "WindowsMovieMakerDecomp",
     "language": "C++",
-    "bytes": 6404495,
+    "bytes": 6404663,
     "percent": 90.1
   },
   {
@@ -668,7 +668,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 4875402,
+    "bytes": 4875923,
     "percent": 93.5
   },
   {
@@ -722,7 +722,7 @@
   {
     "repo": "AmIOnline",
     "language": "Kotlin",
-    "bytes": 19446,
+    "bytes": 19614,
     "percent": 100.0
   },
   {
@@ -746,7 +746,7 @@
   {
     "repo": "BloodAndBacon-DnSpyEx",
     "language": "C#",
-    "bytes": 11561236,
+    "bytes": 11561575,
     "percent": 100.0
   },
   {
@@ -1460,7 +1460,7 @@
   {
     "repo": "microsoft",
     "language": "C",
-    "bytes": 100208162,
+    "bytes": 100208987,
     "percent": 63.9
   },
   {
@@ -1676,7 +1676,7 @@
   {
     "repo": "neo-nt5",
     "language": "C",
-    "bytes": 908186412,
+    "bytes": 908186592,
     "percent": 41.8
   },
   {
@@ -1694,7 +1694,7 @@
   {
     "repo": "neo-nt5",
     "language": "HTML",
-    "bytes": 25921520,
+    "bytes": 25921369,
     "percent": 1.2
   },
   {
@@ -1754,7 +1754,7 @@
   {
     "repo": "neo-nt5",
     "language": "Classic ASP",
-    "bytes": 2242469,
+    "bytes": 2242508,
     "percent": 0.1
   },
   {
@@ -2048,7 +2048,7 @@
   {
     "repo": "neo-nt5",
     "language": "Python",
-    "bytes": 20894,
+    "bytes": 21727,
     "percent": 0.0
   },
   {
@@ -2474,26 +2474,26 @@
   {
     "repo": "PWSV",
     "language": "C++",
-    "bytes": 38860,
-    "percent": 39.1
+    "bytes": 39822,
+    "percent": 39.7
   },
   {
     "repo": "PWSV",
     "language": "HTML",
     "bytes": 19935,
-    "percent": 20.1
+    "percent": 19.9
   },
   {
     "repo": "PWSV",
     "language": "JavaScript",
     "bytes": 16907,
-    "percent": 17.0
+    "percent": 16.9
   },
   {
     "repo": "PWSV",
     "language": "CSS",
     "bytes": 15731,
-    "percent": 15.8
+    "percent": 15.7
   },
   {
     "repo": "PWSV",
@@ -2505,7 +2505,7 @@
     "repo": "PWSV",
     "language": "CMake",
     "bytes": 3431,
-    "percent": 3.5
+    "percent": 3.4
   },
   {
     "repo": "PWSV",
@@ -2522,7 +2522,7 @@
   {
     "repo": "Quack3DMM",
     "language": "C++",
-    "bytes": 6862596,
+    "bytes": 6863043,
     "percent": 18.4
   },
   {
@@ -2697,13 +2697,13 @@
     "repo": "steamlogger",
     "language": "MDX",
     "bytes": 181352,
-    "percent": 65.2
+    "percent": 65.0
   },
   {
     "repo": "steamlogger",
     "language": "Rust",
-    "bytes": 72647,
-    "percent": 26.1
+    "bytes": 73507,
+    "percent": 26.4
   },
   {
     "repo": "steamlogger",

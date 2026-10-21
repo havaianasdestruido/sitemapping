@@ -73,7 +73,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-WindowsMovieMakerDecomp,C++,6404495,90.1
+WindowsMovieMakerDecomp,C++,6404663,90.1
 WindowsMovieMakerDecomp,Python,334710,4.7
 WindowsMovieMakerDecomp,C,174028,2.4
 WindowsMovieMakerDecomp,HTML,62364,0.9
@@ -110,7 +110,7 @@ sitemapping,JavaScript,61132,37.3
 sitemapping,Python,51362,31.3
 sitemapping,HTML,26709,16.3
 sitemapping,CSS,24836,15.1
-top100,HTML,4875402,93.5
+top100,HTML,4875923,93.5
 top100,Python,170108,3.3
 top100,JavaScript,161810,3.1
 top100,CSS,6452,0.1
@@ -119,11 +119,11 @@ abnt-skill,Python,14862,100.0
 aisearchhelpers,TypeScript,150428,99.0
 aisearchhelpers,CSS,1397,0.9
 aisearchhelpers,JavaScript,94,0.1
-AmIOnline,Kotlin,19446,100.0
+AmIOnline,Kotlin,19614,100.0
 AudioTaste,JavaScript,88551,79.3
 AudioTaste,CSS,15248,13.6
 AudioTaste,HTML,7933,7.1
-BloodAndBacon-DnSpyEx,C#,11561236,100.0
+BloodAndBacon-DnSpyEx,C#,11561575,100.0
 bloxNES,Lua,58862,99.8
 bloxNES,Luau,116,0.2
 brnews-db,Python,80372,84.6
@@ -242,7 +242,7 @@ mediapublisher,C#,50369,100.0
 memz-1,C,123351,96.6
 memz-1,Makefile,4293,3.4
 metadata-editor,C#,8775,100.0
-microsoft,C,100208162,63.9
+microsoft,C,100208987,63.9
 microsoft,C++,27465114,17.5
 microsoft,Assembly,20051507,12.8
 microsoft,PLSQL,3744507,2.4
@@ -278,10 +278,10 @@ moviemaker-launcher,C#,27368,100.0
 mshearts,C++,101390,99.1
 mshearts,C,951,0.9
 neo-nt5,C++,1001404687,46.0
-neo-nt5,C,908186412,41.8
+neo-nt5,C,908186592,41.8
 neo-nt5,Scheme,110598376,5.1
 neo-nt5,Assembly,36975414,1.7
-neo-nt5,HTML,25921520,1.2
+neo-nt5,HTML,25921369,1.2
 neo-nt5,CWeb,18594449,0.9
 neo-nt5,Makefile,10926920,0.5
 neo-nt5,Rich Text Format,10041756,0.5
@@ -291,7 +291,7 @@ neo-nt5,Visual Basic 6.0,5453618,0.3
 neo-nt5,JavaScript,3781053,0.2
 neo-nt5,VBScript,3757687,0.2
 neo-nt5,RPC,2946159,0.1
-neo-nt5,Classic ASP,2242469,0.1
+neo-nt5,Classic ASP,2242508,0.1
 neo-nt5,BitBake,2117064,0.1
 neo-nt5,C#,2079730,0.1
 neo-nt5,PostScript,1039575,0.0
@@ -340,7 +340,7 @@ neo-nt5,Prolog,56741,0.0
 neo-nt5,Shell,53182,0.0
 neo-nt5,IGOR Pro,39620,0.0
 neo-nt5,MATLAB,27667,0.0
-neo-nt5,Python,20894,0.0
+neo-nt5,Python,21727,0.0
 neo-nt5,IDL,20661,0.0
 neo-nt5,AGS Script,18071,0.0
 neo-nt5,Genero per,17941,0.0
@@ -411,15 +411,15 @@ Projeto-TCC,Python,166910,6.0
 Projeto-TCC,PLpgSQL,87638,3.1
 Projeto-TCC,TypeScript,17111,0.6
 pwn,HTML,415,100.0
-PWSV,C++,38860,39.1
-PWSV,HTML,19935,20.1
-PWSV,JavaScript,16907,17.0
-PWSV,CSS,15731,15.8
+PWSV,C++,39822,39.7
+PWSV,HTML,19935,19.9
+PWSV,JavaScript,16907,16.9
+PWSV,CSS,15731,15.7
 PWSV,Batchfile,4421,4.4
-PWSV,CMake,3431,3.5
+PWSV,CMake,3431,3.4
 PWSV,Ruby,78,0.1
 Quack3DMM,SWIG,28864788,77.3
-Quack3DMM,C++,6862596,18.4
+Quack3DMM,C++,6863043,18.4
 Quack3DMM,C,1495027,4.0
 Quack3DMM,Makefile,84917,0.2
 Quack3DMM,CMake,30766,0.1
@@ -448,8 +448,8 @@ Sonic4,Pawn,221311,1.0
 Sonic4,Objective-C++,146447,0.7
 Sonic4,Objective-C,119638,0.6
 Sonic4,CMake,153,0.0
-steamlogger,MDX,181352,65.2
-steamlogger,Rust,72647,26.1
+steamlogger,MDX,181352,65.0
+steamlogger,Rust,73507,26.4
 steamlogger,JavaScript,19864,7.1
 steamlogger,CSS,4098,1.5
 terminal-win7,C++,12582435,92.4

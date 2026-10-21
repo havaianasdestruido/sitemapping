@@ -1,11 +1,35 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 142,
+    "sha": "cc6c0858e4a4aeb0013f7ee3a7338e7b42849ac1",
+    "sha_short": "cc6c085",
+    "message": "feat(android): back the SAF mods root with a real directory at startup",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cc6c0858e4a4aeb0013f7ee3a7338e7b42849ac1"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 141,
     "sha": "4ab09c1ac876b98078380636d76ffe4ece0c7e95",
     "sha_short": "4ab09c1",
     "message": "auditoria: adiciona verificação de redução 2x de imagens grandes",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ab09c1ac876b98078380636d76ffe4ece0c7e95"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 141,
+    "sha": "29ccb25c35d11f9c6cd916637ba6da69bb3d80eb",
+    "sha_short": "29ccb25",
+    "message": "otimiza: reduz 2x as imagens avulsas de stages e compensa a escala",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/29ccb25c35d11f9c6cd916637ba6da69bb3d80eb"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 141,
+    "sha": "0b739cc3efe3c2253b8e32a9a9769128b8800414",
+    "sha_short": "0b739cc",
+    "message": "ferramenta: adiciona otimizador reproduzível, testes e relatório",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0b739cc3efe3c2253b8e32a9a9769128b8800414"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -1329,11 +1353,19 @@
   },
   {
     "repo": "AmIOnline",
-    "pr_number": 13,
-    "sha": "d8303683687f70800dda6bef70ce29766f87fa76",
-    "sha_short": "d830368",
-    "message": "⚡ Bolt: Fix process leak in ping fallback",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/d8303683687f70800dda6bef70ce29766f87fa76"
+    "pr_number": 15,
+    "sha": "ed8d6dbd7c4a3d9d7f0bd9205147546038b63f06",
+    "sha_short": "ed8d6db",
+    "message": "fix: resolve Kotlin compile errors from CI build",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/ed8d6dbd7c4a3d9d7f0bd9205147546038b63f06"
+  },
+  {
+    "repo": "AmIOnline",
+    "pr_number": 14,
+    "sha": "e2860c587a2a75c339e595bb78de7b03a8aad9a2",
+    "sha_short": "e2860c5",
+    "message": "fix: harden ping validation and console handling",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/e2860c587a2a75c339e595bb78de7b03a8aad9a2"
   },
   {
     "repo": "AmIOnline",
@@ -1382,6 +1414,14 @@
     "sha_short": "3ddfa97",
     "message": "Resolve hostname regex after base update",
     "url": "https://github.com/havaianasdestruido/AmIOnline/commit/3ddfa975b74b6ec0b9d8c22c12d2ab6ee1b36168"
+  },
+  {
+    "repo": "AmIOnline",
+    "pr_number": 13,
+    "sha": "d8303683687f70800dda6bef70ce29766f87fa76",
+    "sha_short": "d830368",
+    "message": "⚡ Bolt: Fix process leak in ping fallback",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/d8303683687f70800dda6bef70ce29766f87fa76"
   },
   {
     "repo": "AmIOnline",
@@ -1478,6 +1518,14 @@
     "sha_short": "4e7ad01",
     "message": "Install Vercel Speed Insights with framework support",
     "url": "https://github.com/havaianasdestruido/AudioTaste/commit/4e7ad01509542836213e7125ccc4fb067bb78d9b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 12,
+    "sha": "433e12e2493eec89db474fa61b3a988474192600",
+    "sha_short": "433e12e",
+    "message": "⚡ Bolt: [performance improvement] Vector3.Length Optimization",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/433e12e2493eec89db474fa61b3a988474192600"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
@@ -2505,19 +2553,19 @@
   },
   {
     "repo": "microsoft",
-    "pr_number": 6,
-    "sha": "fa94435ad680da76bccc7014ab5b0d6d1feb595f",
-    "sha_short": "fa94435",
-    "message": "⚡ Bolt: [performance improvement] Hoist invariant division and modulo in FlFormat",
-    "url": "https://github.com/havaianasdestruido/microsoft/commit/fa94435ad680da76bccc7014ab5b0d6d1feb595f"
-  },
-  {
-    "repo": "microsoft",
     "pr_number": 5,
     "sha": "f5ceef39700474612c32b39fc523e88f5d991d69",
     "sha_short": "f5ceef3",
     "message": "⚡ Bolt: Optimize divisions in readtoc.c",
     "url": "https://github.com/havaianasdestruido/microsoft/commit/f5ceef39700474612c32b39fc523e88f5d991d69"
+  },
+  {
+    "repo": "microsoft",
+    "pr_number": 6,
+    "sha": "fa94435ad680da76bccc7014ab5b0d6d1feb595f",
+    "sha_short": "fa94435",
+    "message": "⚡ Bolt: [performance improvement] Hoist invariant division and modulo in FlFormat",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/fa94435ad680da76bccc7014ab5b0d6d1feb595f"
   },
   {
     "repo": "microsoft",
@@ -2774,14 +2822,6 @@
     "sha_short": "a692878",
     "message": "Apply NEONT branding to additional system-exposed strings with build toggle",
     "url": "https://github.com/havaianasdestruido/neo-nt5/commit/a6928789ae4bdb2591b430d9086f8ca45faf3331"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 1,
-    "sha": "70712687c7cceef6d2b8899286700a3667284b95",
-    "sha_short": "7071268",
-    "message": "docs: map NT source tree for coding agents",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/70712687c7cceef6d2b8899286700a3667284b95"
   },
   {
     "repo": "Neo-Order-project",
@@ -3193,6 +3233,14 @@
   },
   {
     "repo": "PWSV",
+    "pr_number": 12,
+    "sha": "fa93a84202bbf88225094d5415b3952f003c1727",
+    "sha_short": "fa93a84",
+    "message": "⚡ Bolt: Optimize atomic stores on real-time audio thread",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/fa93a84202bbf88225094d5415b3952f003c1727"
+  },
+  {
+    "repo": "PWSV",
     "pr_number": 11,
     "sha": "450c34481dbc2d14b79adb581650b47151af9467",
     "sha_short": "450c344",
@@ -3441,19 +3489,11 @@
   },
   {
     "repo": "steamlogger",
-    "pr_number": 13,
-    "sha": "40554ecceb526591ab4fd53c3fbb3a96158c496c",
-    "sha_short": "40554ec",
-    "message": "Refactor tracker update methods to use lazy timestamp evaluation",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/40554ecceb526591ab4fd53c3fbb3a96158c496c"
-  },
-  {
-    "repo": "steamlogger",
-    "pr_number": 12,
-    "sha": "2034ec0e00a1b204e01aedebb0730cde23541ac6",
-    "sha_short": "2034ec0",
-    "message": "⚡ Bolt: Lazy evaluation for recurring timestamp generation",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/2034ec0e00a1b204e01aedebb0730cde23541ac6"
+    "pr_number": 14,
+    "sha": "9687b8880ea1dbe42b74c1d66b6533491d4e9547",
+    "sha_short": "9687b88",
+    "message": "⚡ Bolt: Lazily evaluate timestamps during polling loops",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9687b8880ea1dbe42b74c1d66b6533491d4e9547"
   },
   {
     "repo": "steamlogger",
@@ -3470,6 +3510,22 @@
     "sha_short": "da63afc",
     "message": "Tolerate brief missing Steam game polls",
     "url": "https://github.com/havaianasdestruido/steamlogger/commit/da63afce1905635b901bc16af104022937168df1"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 13,
+    "sha": "40554ecceb526591ab4fd53c3fbb3a96158c496c",
+    "sha_short": "40554ec",
+    "message": "Refactor tracker update methods to use lazy timestamp evaluation",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/40554ecceb526591ab4fd53c3fbb3a96158c496c"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 12,
+    "sha": "2034ec0e00a1b204e01aedebb0730cde23541ac6",
+    "sha_short": "2034ec0",
+    "message": "⚡ Bolt: Lazy evaluation for recurring timestamp generation",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/2034ec0e00a1b204e01aedebb0730cde23541ac6"
   },
   {
     "repo": "steamlogger",

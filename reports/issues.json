@@ -198,17 +198,6 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/72"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "open",
-    "number": 71,
-    "title": "Scripting API is unavailable on AIR/Flash: HSCRIPT_ALLOWED / LUA_ALLOWED gated to desktop+mobile C++ only",
-    "user": "havaianasdestruido",
-    "created_at": "2026-10-16T15:43:42Z",
-    "labels": "Arena.AI",
-    "comments": 0,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/issues/71"
-  },
-  {
     "repo": "WindowsMovieMakerDecomp",
     "state": "closed",
     "number": 32,
@@ -383,17 +372,6 @@
     "labels": "",
     "comments": 0,
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/17"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "state": "closed",
-    "number": 16,
-    "title": "security: WLXMP4Parser fixed-offset box field reads exceed bounds by up to 8 bytes (ParseTkhd/ParseMvhd/ParseMdhd/ParseStsd)",
-    "user": "havaianasdestruido",
-    "created_at": "2026-10-16T01:38:05Z",
-    "labels": "",
-    "comments": 0,
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/16"
   },
   {
     "repo": "mshearts",
