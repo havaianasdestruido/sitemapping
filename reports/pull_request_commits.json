@@ -1353,6 +1353,14 @@
   },
   {
     "repo": "AmIOnline",
+    "pr_number": 16,
+    "sha": "8ec69e44f0873e29587e4feaca651b39e5fa671f",
+    "sha_short": "8ec69e4",
+    "message": "⚡ Bolt: Optimize NetworkUtils execution and Regex",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/8ec69e44f0873e29587e4feaca651b39e5fa671f"
+  },
+  {
+    "repo": "AmIOnline",
     "pr_number": 15,
     "sha": "ed8d6dbd7c4a3d9d7f0bd9205147546038b63f06",
     "sha_short": "ed8d6db",
@@ -2550,6 +2558,14 @@
     "sha_short": "3c2ae90",
     "message": "Cache payload computations in RAM to cut CPU usage",
     "url": "https://github.com/havaianasdestruido/memz-1/commit/3c2ae90a083f4ec411720e68c6d28547169a08d8"
+  },
+  {
+    "repo": "microsoft",
+    "pr_number": 7,
+    "sha": "6f5bbd1388e1ca9ab1b3b7b359911e7e1d52240f",
+    "sha_short": "6f5bbd1",
+    "message": "⚡ Bolt: hoist division from FlReadWrite loop",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/6f5bbd1388e1ca9ab1b3b7b359911e7e1d52240f"
   },
   {
     "repo": "microsoft",

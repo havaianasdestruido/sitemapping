@@ -1082,6 +1082,19 @@
     "repo": "AmIOnline",
     "state": "open",
     "status": "open",
+    "number": 16,
+    "title": "⚡ Bolt: Optimize NetworkUtils execution and Regex",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-21T22:00:21Z",
+    "base_branch": "main",
+    "head_branch": "bolt/optimize-network-utils-1834140333463091235",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/AmIOnline/pull/16"
+  },
+  {
+    "repo": "AmIOnline",
+    "state": "open",
+    "status": "open",
     "number": 15,
     "title": "feat: add continuous server monitoring with persistent notifications",
     "user": "havaianasdestruido",
@@ -2416,6 +2429,19 @@
     "head_branch": "arena/7491ba89-memz-1",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/memz-1/pull/1"
+  },
+  {
+    "repo": "microsoft",
+    "state": "open",
+    "status": "open",
+    "number": 7,
+    "title": "⚡ Bolt: [performance improvement] Hoist division out of FlReadWrite loop",
+    "user": "havaianasdestruido",
+    "created_at": "2026-10-21T16:46:11Z",
+    "base_branch": "main",
+    "head_branch": "bolt-optimize-floppy-readwrite-4378381479671751752",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/microsoft/pull/7"
   },
   {
     "repo": "microsoft",
