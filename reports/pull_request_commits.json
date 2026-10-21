@@ -2593,6 +2593,30 @@
   },
   {
     "repo": "neo-nt5",
+    "pr_number": 21,
+    "sha": "ac23d576dc66593725ea6744263fc25d1b9c1cda",
+    "sha_short": "ac23d57",
+    "message": "🎨 Palette: Improve accessibility on HTTP error pages",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ac23d576dc66593725ea6744263fc25d1b9c1cda"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 20,
+    "sha": "b26e91e438ba07f25a9fcf0cb004ca95c03627f1",
+    "sha_short": "b26e91e",
+    "message": "⚡ Bolt: optimize source parsing and directory tree grouping in catalog generation",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b26e91e438ba07f25a9fcf0cb004ca95c03627f1"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 19,
+    "sha": "ccbf6f1ad295982422fb3042725b315c75e07e65",
+    "sha_short": "ccbf6f1",
+    "message": "Fix assignment operator bug in database insertion error check",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ccbf6f1ad295982422fb3042725b315c75e07e65"
+  },
+  {
+    "repo": "neo-nt5",
     "pr_number": 18,
     "sha": "30bb5676e81c45b28ffbd567965f2a96f51346f1",
     "sha_short": "30bb567",
