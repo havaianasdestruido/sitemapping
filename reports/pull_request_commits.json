@@ -1329,6 +1329,14 @@
   },
   {
     "repo": "AmIOnline",
+    "pr_number": 13,
+    "sha": "d8303683687f70800dda6bef70ce29766f87fa76",
+    "sha_short": "d830368",
+    "message": "⚡ Bolt: Fix process leak in ping fallback",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/d8303683687f70800dda6bef70ce29766f87fa76"
+  },
+  {
+    "repo": "AmIOnline",
     "pr_number": 5,
     "sha": "ec7e9ec44e042e30e02f62796c6b108c54a1e3a7",
     "sha_short": "ec7e9ec",

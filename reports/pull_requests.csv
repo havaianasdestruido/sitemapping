@@ -81,6 +81,7 @@ top100,closed,merged,2,Add full WebMCP support to every page,havaianasdestruido,
 top100,closed,merged,1,Publish the dataset as a real content site (AI/search visibility),arena-ai-coding-agent[bot],2026-09-28T12:39:16Z,main,arena/01a0e7f2-top100,2,https://github.com/havaianasdestruido/top100/pull/1
 WAL-skill,closed,merged,1,Add W3C WAI frontend accessibility Claude skill,havaianasdestruido,2026-10-02T17:01:30Z,main,arena/01a0fd83-wal-skill,1,https://github.com/havaianasdestruido/WAL-skill/pull/1
 abnt-skill,closed,merged,1,Transforma projeto na abnt-skill (/abnt sobre skills oficiais),arena-ai-coding-agent[bot],2026-09-30T00:24:05Z,main,arena/01a0ef9a-abnt-skill,2,https://github.com/havaianasdestruido/abnt-skill/pull/1
+AmIOnline,open,open,13,⚡ Bolt: Fix process leak in ping fallback,havaianasdestruido,2026-10-21T02:04:49Z,main,bolt-fix-process-leak-17458515113309362332,1,https://github.com/havaianasdestruido/AmIOnline/pull/13
 AmIOnline,open,open,5,⚡ Bolt: Extract Regex compilation in NetworkUtils,havaianasdestruido,2026-10-10T14:42:19Z,main,bolt-optimize-regex-12058775158933601535,2,https://github.com/havaianasdestruido/AmIOnline/pull/5
 AmIOnline,open,open,3,Improve ping console performance,havaianasdestruido,2026-10-10T14:25:23Z,main,arena/f627303f-amionline,4,https://github.com/havaianasdestruido/AmIOnline/pull/3
 AmIOnline,closed,merged,12,⚡ Bolt: Reduce GC pressure during console updates,havaianasdestruido,2026-10-18T17:10:15Z,main,perf/hoist-runnable-and-avoid-tostring-415617066634848795,1,https://github.com/havaianasdestruido/AmIOnline/pull/12
