@@ -1,4 +1,6 @@
 repo,pr_number,sha,sha_short,message,url
+FNF-Phoenix-Engine,143,a81f457ab7ad26b63a1eafb72d9445e0ebf83dca,a81f457,⚡ Bolt: Optimize Notes Per Second (NPS) calculation to O(1),https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a81f457ab7ad26b63a1eafb72d9445e0ebf83dca
+FNF-Phoenix-Engine,143,1935bd1016634f88748da1e57f43ce4d7dc01139,1935bd1,⚡ Bolt: Optimize Notes Per Second (NPS) calculation to O(1),https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1935bd1016634f88748da1e57f43ce4d7dc01139
 FNF-Phoenix-Engine,142,cc6c0858e4a4aeb0013f7ee3a7338e7b42849ac1,cc6c085,feat(android): back the SAF mods root with a real directory at startup,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cc6c0858e4a4aeb0013f7ee3a7338e7b42849ac1
 FNF-Phoenix-Engine,141,4ab09c1ac876b98078380636d76ffe4ece0c7e95,4ab09c1,auditoria: adiciona verificação de redução 2x de imagens grandes,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ab09c1ac876b98078380636d76ffe4ece0c7e95
 FNF-Phoenix-Engine,141,29ccb25c35d11f9c6cd916637ba6da69bb3d80eb,29ccb25,otimiza: reduz 2x as imagens avulsas de stages e compensa a escala,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/29ccb25c35d11f9c6cd916637ba6da69bb3d80eb
@@ -331,6 +333,9 @@ microsoft,2,706056d9a8faddebd0ee27f880780206139f66dc,706056d,⚡ Bolt: Suppress 
 microsoft,1,d5d384eef6b747371c3bd6621a91c02ef7f2e335,d5d384e,⚡ Bolt: Optimize `extract_isos.bat` to use native `for /R` loop,https://github.com/havaianasdestruido/microsoft/commit/d5d384eef6b747371c3bd6621a91c02ef7f2e335
 mshearts,14,789c3935826119871327b6af8961cedf3914a38a,789c393,docs: add audit report documenting 12 filed issues,https://github.com/havaianasdestruido/mshearts/commit/789c3935826119871327b6af8961cedf3914a38a
 mshearts,1,7407c0dc7c351deebf3932c35df3bb3136cee2e1,7407c0d,⚡ Bolt: Replace hand-rolled math/bit-twiddling with standard/intrinsic equivalents,https://github.com/havaianasdestruido/mshearts/commit/7407c0dc7c351deebf3932c35df3bb3136cee2e1
+neo-nt5,24,c952ddcdce699b2e1ee5d942e3ff2fcfebb9e096,c952ddc,⚡ Bolt: optimize agents/verify.py link validation loop,https://github.com/havaianasdestruido/neo-nt5/commit/c952ddcdce699b2e1ee5d942e3ff2fcfebb9e096
+neo-nt5,23,9323546305257b19547aad121eab200751309405,9323546,Fix assignment in conditional operator in GetResultHeader,https://github.com/havaianasdestruido/neo-nt5/commit/9323546305257b19547aad121eab200751309405
+neo-nt5,22,416bdb4f7165ab6fa0172afe095dfea8c2d52c7e,416bdb4,palette: improve screen reader accessibility on IE system error pages,https://github.com/havaianasdestruido/neo-nt5/commit/416bdb4f7165ab6fa0172afe095dfea8c2d52c7e
 neo-nt5,21,ac23d576dc66593725ea6744263fc25d1b9c1cda,ac23d57,🎨 Palette: Improve accessibility on HTTP error pages,https://github.com/havaianasdestruido/neo-nt5/commit/ac23d576dc66593725ea6744263fc25d1b9c1cda
 neo-nt5,20,b26e91e438ba07f25a9fcf0cb004ca95c03627f1,b26e91e,⚡ Bolt: optimize source parsing and directory tree grouping in catalog generation,https://github.com/havaianasdestruido/neo-nt5/commit/b26e91e438ba07f25a9fcf0cb004ca95c03627f1
 neo-nt5,19,ccbf6f1ad295982422fb3042725b315c75e07e65,ccbf6f1,Fix assignment operator bug in database insertion error check,https://github.com/havaianasdestruido/neo-nt5/commit/ccbf6f1ad295982422fb3042725b315c75e07e65

@@ -1,6 +1,22 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 143,
+    "sha": "a81f457ab7ad26b63a1eafb72d9445e0ebf83dca",
+    "sha_short": "a81f457",
+    "message": "⚡ Bolt: Optimize Notes Per Second (NPS) calculation to O(1)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a81f457ab7ad26b63a1eafb72d9445e0ebf83dca"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 143,
+    "sha": "1935bd1016634f88748da1e57f43ce4d7dc01139",
+    "sha_short": "1935bd1",
+    "message": "⚡ Bolt: Optimize Notes Per Second (NPS) calculation to O(1)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1935bd1016634f88748da1e57f43ce4d7dc01139"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 142,
     "sha": "cc6c0858e4a4aeb0013f7ee3a7338e7b42849ac1",
     "sha_short": "cc6c085",
@@ -2654,6 +2670,30 @@
     "sha_short": "7407c0d",
     "message": "⚡ Bolt: Replace hand-rolled math/bit-twiddling with standard/intrinsic equivalents",
     "url": "https://github.com/havaianasdestruido/mshearts/commit/7407c0dc7c351deebf3932c35df3bb3136cee2e1"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 24,
+    "sha": "c952ddcdce699b2e1ee5d942e3ff2fcfebb9e096",
+    "sha_short": "c952ddc",
+    "message": "⚡ Bolt: optimize agents/verify.py link validation loop",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/c952ddcdce699b2e1ee5d942e3ff2fcfebb9e096"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 23,
+    "sha": "9323546305257b19547aad121eab200751309405",
+    "sha_short": "9323546",
+    "message": "Fix assignment in conditional operator in GetResultHeader",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/9323546305257b19547aad121eab200751309405"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 22,
+    "sha": "416bdb4f7165ab6fa0172afe095dfea8c2d52c7e",
+    "sha_short": "416bdb4",
+    "message": "palette: improve screen reader accessibility on IE system error pages",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/416bdb4f7165ab6fa0172afe095dfea8c2d52c7e"
   },
   {
     "repo": "neo-nt5",
