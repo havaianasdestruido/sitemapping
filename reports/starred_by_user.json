@@ -1,5 +1,220 @@
 [
   {
+    "full_name": "Svxy/The-Simpsons-Hit-and-Run",
+    "url": "https://github.com/Svxy/The-Simpsons-Hit-and-Run",
+    "description": "Stolen (and slightly cleaned up) version of The Simpsons: Hit & Run original source code from 2003"
+  },
+  {
+    "full_name": "wdhdev/free-for-life",
+    "url": "https://github.com/wdhdev/free-for-life",
+    "description": "A huge list of great stuff you can get for free!"
+  },
+  {
+    "full_name": "carykh/Utopia",
+    "url": "https://github.com/carykh/Utopia",
+    "description": "Food chain simulator, as described in this video! https://www.youtube.com/watch?v=Zy9N48udcdc"
+  },
+  {
+    "full_name": "26F-Studio/Techmino",
+    "url": "https://github.com/26F-Studio/Techmino",
+    "description": "Techmino:方块研究所唯一官方仓库(Github)"
+  },
+  {
+    "full_name": "burnedpopcorn/SONIC.EXE-Decompilation",
+    "url": "https://github.com/burnedpopcorn/SONIC.EXE-Decompilation",
+    "description": "A Decompilation of the Original SONIC.EXE Game"
+  },
+  {
+    "full_name": "godotengine/godot",
+    "url": "https://github.com/godotengine/godot",
+    "description": "Godot Engine – Multi-platform 2D and 3D game engine"
+  },
+  {
+    "full_name": "is-not-cool/registration",
+    "url": "https://github.com/is-not-cool/registration",
+    "description": "Get your own 'is-not.cool' subdomain!"
+  },
+  {
+    "full_name": "havaianasdestruido/Kuack-1.8",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8",
+    "description": "EaglercraftX 1.8 fork, now with mods and new performance patches."
+  },
+  {
+    "full_name": "CaffeineMC/sodium",
+    "url": "https://github.com/CaffeineMC/sodium",
+    "description": "A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter"
+  },
+  {
+    "full_name": "3kh0/eaglercraft-1.8",
+    "url": "https://github.com/3kh0/eaglercraft-1.8",
+    "description": "EaglercraftX 1.8 - patch and source files, cloned from https://git.eaglercraft.rip/eaglercraft/eaglercraft-1.8"
+  },
+  {
+    "full_name": "anthropics/claude-plugins-official",
+    "url": "https://github.com/anthropics/claude-plugins-official",
+    "description": "Official, Anthropic-managed directory of high quality Claude Code Plugins."
+  },
+  {
+    "full_name": "p2r3/bareiron",
+    "url": "https://github.com/p2r3/bareiron",
+    "description": "Minimalist Minecraft server for memory-restrictive embedded systems"
+  },
+  {
+    "full_name": "vimpop/UCraft",
+    "url": "https://github.com/vimpop/UCraft",
+    "description": "A minecraft server implementation written in C for machines with limited resources. "
+  },
+  {
+    "full_name": "28Smiles/minesp",
+    "url": "https://github.com/28Smiles/minesp",
+    "description": "An ESP8266 minimal minecraft Server"
+  },
+  {
+    "full_name": "MicrosoftDocs/win32",
+    "url": "https://github.com/MicrosoftDocs/win32",
+    "description": "Public mirror for win32-pr"
+  },
+  {
+    "full_name": "huggingface/pybot",
+    "url": "https://github.com/huggingface/pybot",
+    "description": "PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules."
+  },
+  {
+    "full_name": "Chairshot215/Harmonia_Evo_V_Decompiled",
+    "url": "https://github.com/Chairshot215/Harmonia_Evo_V_Decompiled",
+    "description": ""
+  },
+  {
+    "full_name": "aaaa-zhen/glsl-playground",
+    "url": "https://github.com/aaaa-zhen/glsl-playground",
+    "description": "Apple's new Siri animation & Liquid Glass recreated in pure GLSL — single-file WebGL demos"
+  },
+  {
+    "full_name": "assafkip/fable-discipline",
+    "url": "https://github.com/assafkip/fable-discipline",
+    "description": "Make Claude Opus code like Fable 5: Fable's coding habits as a Claude Code plugin, with one habit (tests never touch live data) enforced by a hook."
+  },
+  {
+    "full_name": "havaianasdestruido/abnt-skill",
+    "url": "https://github.com/havaianasdestruido/abnt-skill",
+    "description": "Uma única skill pra dominar completamente o conjunto Office."
+  },
+  {
+    "full_name": "LeninAsto/FNF-PlusEngine",
+    "url": "https://github.com/LeninAsto/FNF-PlusEngine",
+    "description": "Engine based on Psych 1.0.4 with greater compatibility, more improved features, and availability for Mobile"
+  },
+  {
+    "full_name": "CodenameCrew/CodenameEngine",
+    "url": "https://github.com/CodenameCrew/CodenameEngine",
+    "description": "awesome fnf engine :D"
+  },
+  {
+    "full_name": "Dhaiwat10/retro-port",
+    "url": "https://github.com/Dhaiwat10/retro-port",
+    "description": "Claude Code skill: port old Windows PC games you own to the browser (static recompilation to WebAssembly, Direct3D 8 to WebGPU, online 1v1)"
+  },
+  {
+    "full_name": "troll-slaiyers/FNF-Troll-Engine",
+    "url": "https://github.com/troll-slaiyers/FNF-Troll-Engine",
+    "description": ""
+  },
+  {
+    "full_name": "bbpanzu/APOLOGY-101",
+    "url": "https://github.com/bbpanzu/APOLOGY-101",
+    "description": ""
+  },
+  {
+    "full_name": "Artifaqt/ROBLOX2016",
+    "url": "https://github.com/Artifaqt/ROBLOX2016",
+    "description": "ROBLOX + ROBLOX STUDIO PC & Mobile (ANDROID and IOS) leaked source code, from 2016. Untouched code."
+  },
+  {
+    "full_name": "raspberrypi/linux",
+    "url": "https://github.com/raspberrypi/linux",
+    "description": "Kernel source tree for Raspberry Pi-provided kernel builds. Issues unrelated to the linux kernel should be posted on the community forum at https://forums.raspberrypi.com/"
+  },
+  {
+    "full_name": "torvalds/linux",
+    "url": "https://github.com/torvalds/linux",
+    "description": "Linux kernel source tree"
+  },
+  {
+    "full_name": "OldUnreal/Unreal-PubSrc",
+    "url": "https://github.com/OldUnreal/Unreal-PubSrc",
+    "description": "Public UnrealScript source for 227"
+  },
+  {
+    "full_name": "addsumtech/topic-to-video",
+    "url": "https://github.com/addsumtech/topic-to-video",
+    "description": "One sentence in, a finished film out. A Claude Code / Codex skill that researches a topic, lets you hear the script, designs the film and builds it in code: real type, real data, real 3D (Three.js, Blender). Explainers and launch films with captions, every frame checked. Any language, free voice by default."
+  },
+  {
+    "full_name": "jjietay/clayducation",
+    "url": "https://github.com/jjietay/clayducation",
+    "description": "AI video engine built on Claude Code that makes narrated teaching videos in a soft 3D clay look with a silent mascot. One agent checks the script before the voice is made."
+  },
+  {
+    "full_name": "klsoen/opus-js-animations",
+    "url": "https://github.com/klsoen/opus-js-animations",
+    "description": "Claude Opus 5.5 directs and renders films in JavaScript: brief → sound (file, YouTube, generated, or AI voiceover) → director's treatment → frame-exact MP4. A Claude Code skill + plugin."
+  },
+  {
+    "full_name": "famfamfam/code-cartoon",
+    "url": "https://github.com/famfamfam/code-cartoon",
+    "description": "Claude Code skill that makes animated videos by writing code: cartoons, explainers, music clips. Every frame is drawn by a program (canvas, three.js) and rendered to MP4 on your machine — no AI video models."
+  },
+  {
+    "full_name": "ViniciusNoetzold/mine-blockreel-skill",
+    "url": "https://github.com/ViniciusNoetzold/mine-blockreel-skill",
+    "description": "Four open Agent Skills for Minecraft-style animation, construction timelapses, player skins, and resource-pack textures."
+  },
+  {
+    "full_name": "kjagsadvisors/keeran.ai",
+    "url": "https://github.com/kjagsadvisors/keeran.ai",
+    "description": "Free Claude Code skills by Keeran (Keeran Jagadesan, @keeran.ai) that make finished assets: video sales letters, lead magnets, reels and launch videos."
+  },
+  {
+    "full_name": "ozone10/win32-darkmodelib",
+    "url": "https://github.com/ozone10/win32-darkmodelib",
+    "description": "Library for custom colors and dark mode support for most common controls in applications using Win32 API"
+  },
+  {
+    "full_name": "ktock/qemu-wasm",
+    "url": "https://github.com/ktock/qemu-wasm",
+    "description": "QEMU on browser"
+  },
+  {
+    "full_name": "arduino/arduino-examples",
+    "url": "https://github.com/arduino/arduino-examples",
+    "description": "Arduino IDE bundled examples"
+  },
+  {
+    "full_name": "yexi-by/dsh-unrestricted",
+    "url": "https://github.com/yexi-by/dsh-unrestricted",
+    "description": "DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用"
+  },
+  {
+    "full_name": "cloudflare/doom-wasm",
+    "url": "https://github.com/cloudflare/doom-wasm",
+    "description": "Chocolate Doom WebAssembly port with WebSockets support"
+  },
+  {
+    "full_name": "HaxeFoundation/haxe",
+    "url": "https://github.com/HaxeFoundation/haxe",
+    "description": "Haxe - The Cross-Platform Toolkit"
+  },
+  {
+    "full_name": "gmh5225/awesome-game-security",
+    "url": "https://github.com/gmh5225/awesome-game-security",
+    "description": "awesome game security [Welcome to PR]"
+  },
+  {
+    "full_name": "Juude/droidReverse",
+    "url": "https://github.com/Juude/droidReverse",
+    "description": "reverse engineering tools for android（android 逆向工程工具集）"
+  },
+  {
     "full_name": "cryptax/androidre",
     "url": "https://github.com/cryptax/androidre",
     "description": "Reverse engineering Android"
@@ -17,7 +232,7 @@
   {
     "full_name": "davila7/claude-code-templates",
     "url": "https://github.com/davila7/claude-code-templates",
-    "description": "CLI tool for configuring and monitoring Claude Code"
+    "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods"
   },
   {
     "full_name": "mrexodia/ida-pro-mcp",
@@ -272,7 +487,7 @@
   {
     "full_name": "dream-num/univer",
     "url": "https://github.com/dream-num/univer",
-    "description": "The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime."
+    "description": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core."
   },
   {
     "full_name": "vectorize-io/hindsight",
@@ -322,7 +537,7 @@
   {
     "full_name": "asgeirtj/system_prompts_leaks",
     "url": "https://github.com/asgeirtj/system_prompts_leaks",
-    "description": "Documented system prompts from Anthropic - Claude Fable 5.1, Opus 5.5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigravity. xAI - Grok, Grok Bot, Cursor, Kimi and more! Updated regularly."
+    "description": "Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily."
   },
   {
     "full_name": "public-apis/public-apis",
@@ -602,7 +817,7 @@
   {
     "full_name": "Alishahryar1/free-claude-code",
     "url": "https://github.com/Alishahryar1/free-claude-code",
-    "description": "Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+    "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
   },
   {
     "full_name": "GorvGoyl/Clone-Wars",
@@ -618,11 +833,6 @@
     "full_name": "Julien-Rodot/Roblox-2016-",
     "url": "https://github.com/Julien-Rodot/Roblox-2016-",
     "description": "Roblox 2016 source"
-  },
-  {
-    "full_name": "anorrl/client",
-    "url": "https://github.com/anorrl/client",
-    "description": "client source for ANORRL."
   },
   {
     "full_name": "Playerr10/The-Funnel-Method-Archive",
@@ -652,7 +862,7 @@
   {
     "full_name": "tashfeenahmed/freellmapi",
     "url": "https://github.com/tashfeenahmed/freellmapi",
-    "description": "7.4 billion tokens per month. 34 free LLM providers. 635 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
+    "description": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
   },
   {
     "full_name": "google/snappy",
@@ -888,11 +1098,6 @@
     "full_name": "7x11x13/hidden-bandcamp-tracks",
     "url": "https://github.com/7x11x13/hidden-bandcamp-tracks",
     "description": "Browser extension to show how many hidden tracks an album on Bandcamp has"
-  },
-  {
-    "full_name": "msx2plus/msx_iti_collection",
-    "url": "https://github.com/msx2plus/msx_iti_collection",
-    "description": "collection of ITI instruments for openMPT + impulse tracker created to be reasonably high fidelity and highly optimized"
   },
   {
     "full_name": "michaelwillis/dragonfly-reverb",

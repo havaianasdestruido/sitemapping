@@ -8,12 +8,24 @@
     "profile_url": "https://github.com/metabrainz"
   },
   {
+    "login": "arduino",
+    "profile_url": "https://github.com/arduino"
+  },
+  {
     "login": "google",
     "profile_url": "https://github.com/google"
   },
   {
+    "login": "Kizoky",
+    "profile_url": "https://github.com/Kizoky"
+  },
+  {
     "login": "henrygd",
     "profile_url": "https://github.com/henrygd"
+  },
+  {
+    "login": "WamWooWam",
+    "profile_url": "https://github.com/WamWooWam"
   },
   {
     "login": "cheat-engine",
@@ -26,6 +38,10 @@
   {
     "login": "microsoftarchive",
     "profile_url": "https://github.com/microsoftarchive"
+  },
+  {
+    "login": "pakieFNF",
+    "profile_url": "https://github.com/pakieFNF"
   },
   {
     "login": "android",
@@ -42,6 +58,10 @@
   {
     "login": "actions",
     "profile_url": "https://github.com/actions"
+  },
+  {
+    "login": "kerlenton",
+    "profile_url": "https://github.com/kerlenton"
   },
   {
     "login": "0x5bfa",

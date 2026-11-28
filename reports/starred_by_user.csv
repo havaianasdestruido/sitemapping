@@ -1,8 +1,51 @@
 full_name,url,description
+Svxy/The-Simpsons-Hit-and-Run,https://github.com/Svxy/The-Simpsons-Hit-and-Run,Stolen (and slightly cleaned up) version of The Simpsons: Hit & Run original source code from 2003
+wdhdev/free-for-life,https://github.com/wdhdev/free-for-life,A huge list of great stuff you can get for free!
+carykh/Utopia,https://github.com/carykh/Utopia,"Food chain simulator, as described in this video! https://www.youtube.com/watch?v=Zy9N48udcdc"
+26F-Studio/Techmino,https://github.com/26F-Studio/Techmino,Techmino:方块研究所唯一官方仓库(Github)
+burnedpopcorn/SONIC.EXE-Decompilation,https://github.com/burnedpopcorn/SONIC.EXE-Decompilation,A Decompilation of the Original SONIC.EXE Game
+godotengine/godot,https://github.com/godotengine/godot,Godot Engine – Multi-platform 2D and 3D game engine
+is-not-cool/registration,https://github.com/is-not-cool/registration,Get your own 'is-not.cool' subdomain!
+havaianasdestruido/Kuack-1.8,https://github.com/havaianasdestruido/Kuack-1.8,"EaglercraftX 1.8 fork, now with mods and new performance patches."
+CaffeineMC/sodium,https://github.com/CaffeineMC/sodium,"A high-performance rendering engine replacement for Minecraft, which greatly improves frame rates and reduces micro-stutter"
+3kh0/eaglercraft-1.8,https://github.com/3kh0/eaglercraft-1.8,"EaglercraftX 1.8 - patch and source files, cloned from https://git.eaglercraft.rip/eaglercraft/eaglercraft-1.8"
+anthropics/claude-plugins-official,https://github.com/anthropics/claude-plugins-official,"Official, Anthropic-managed directory of high quality Claude Code Plugins."
+p2r3/bareiron,https://github.com/p2r3/bareiron,Minimalist Minecraft server for memory-restrictive embedded systems
+vimpop/UCraft,https://github.com/vimpop/UCraft,A minecraft server implementation written in C for machines with limited resources. 
+28Smiles/minesp,https://github.com/28Smiles/minesp,An ESP8266 minimal minecraft Server
+MicrosoftDocs/win32,https://github.com/MicrosoftDocs/win32,Public mirror for win32-pr
+huggingface/pybot,https://github.com/huggingface/pybot,"PyBot: a chatbot written in pure Python by a swarm of agents. No weights, no training, just rules."
+Chairshot215/Harmonia_Evo_V_Decompiled,https://github.com/Chairshot215/Harmonia_Evo_V_Decompiled,
+aaaa-zhen/glsl-playground,https://github.com/aaaa-zhen/glsl-playground,Apple's new Siri animation & Liquid Glass recreated in pure GLSL — single-file WebGL demos
+assafkip/fable-discipline,https://github.com/assafkip/fable-discipline,"Make Claude Opus code like Fable 5: Fable's coding habits as a Claude Code plugin, with one habit (tests never touch live data) enforced by a hook."
+havaianasdestruido/abnt-skill,https://github.com/havaianasdestruido/abnt-skill,Uma única skill pra dominar completamente o conjunto Office.
+LeninAsto/FNF-PlusEngine,https://github.com/LeninAsto/FNF-PlusEngine,"Engine based on Psych 1.0.4 with greater compatibility, more improved features, and availability for Mobile"
+CodenameCrew/CodenameEngine,https://github.com/CodenameCrew/CodenameEngine,awesome fnf engine :D
+Dhaiwat10/retro-port,https://github.com/Dhaiwat10/retro-port,"Claude Code skill: port old Windows PC games you own to the browser (static recompilation to WebAssembly, Direct3D 8 to WebGPU, online 1v1)"
+troll-slaiyers/FNF-Troll-Engine,https://github.com/troll-slaiyers/FNF-Troll-Engine,
+bbpanzu/APOLOGY-101,https://github.com/bbpanzu/APOLOGY-101,
+Artifaqt/ROBLOX2016,https://github.com/Artifaqt/ROBLOX2016,"ROBLOX + ROBLOX STUDIO PC & Mobile (ANDROID and IOS) leaked source code, from 2016. Untouched code."
+raspberrypi/linux,https://github.com/raspberrypi/linux,Kernel source tree for Raspberry Pi-provided kernel builds. Issues unrelated to the linux kernel should be posted on the community forum at https://forums.raspberrypi.com/
+torvalds/linux,https://github.com/torvalds/linux,Linux kernel source tree
+OldUnreal/Unreal-PubSrc,https://github.com/OldUnreal/Unreal-PubSrc,Public UnrealScript source for 227
+addsumtech/topic-to-video,https://github.com/addsumtech/topic-to-video,"One sentence in, a finished film out. A Claude Code / Codex skill that researches a topic, lets you hear the script, designs the film and builds it in code: real type, real data, real 3D (Three.js, Blender). Explainers and launch films with captions, every frame checked. Any language, free voice by default."
+jjietay/clayducation,https://github.com/jjietay/clayducation,AI video engine built on Claude Code that makes narrated teaching videos in a soft 3D clay look with a silent mascot. One agent checks the script before the voice is made.
+klsoen/opus-js-animations,https://github.com/klsoen/opus-js-animations,"Claude Opus 5.5 directs and renders films in JavaScript: brief → sound (file, YouTube, generated, or AI voiceover) → director's treatment → frame-exact MP4. A Claude Code skill + plugin."
+famfamfam/code-cartoon,https://github.com/famfamfam/code-cartoon,"Claude Code skill that makes animated videos by writing code: cartoons, explainers, music clips. Every frame is drawn by a program (canvas, three.js) and rendered to MP4 on your machine — no AI video models."
+ViniciusNoetzold/mine-blockreel-skill,https://github.com/ViniciusNoetzold/mine-blockreel-skill,"Four open Agent Skills for Minecraft-style animation, construction timelapses, player skins, and resource-pack textures."
+kjagsadvisors/keeran.ai,https://github.com/kjagsadvisors/keeran.ai,"Free Claude Code skills by Keeran (Keeran Jagadesan, @keeran.ai) that make finished assets: video sales letters, lead magnets, reels and launch videos."
+ozone10/win32-darkmodelib,https://github.com/ozone10/win32-darkmodelib,Library for custom colors and dark mode support for most common controls in applications using Win32 API
+ktock/qemu-wasm,https://github.com/ktock/qemu-wasm,QEMU on browser
+arduino/arduino-examples,https://github.com/arduino/arduino-examples,Arduino IDE bundled examples
+yexi-by/dsh-unrestricted,https://github.com/yexi-by/dsh-unrestricted,DeepSeek Harness 提示词破限插件：通过系统提示词解除模型回答限制，深度适配 Web 与桌面端多模式及工具调用
+cloudflare/doom-wasm,https://github.com/cloudflare/doom-wasm,Chocolate Doom WebAssembly port with WebSockets support
+HaxeFoundation/haxe,https://github.com/HaxeFoundation/haxe,Haxe - The Cross-Platform Toolkit
+gmh5225/awesome-game-security,https://github.com/gmh5225/awesome-game-security,awesome game security [Welcome to PR]
+Juude/droidReverse,https://github.com/Juude/droidReverse,reverse engineering tools for android（android 逆向工程工具集）
 cryptax/androidre,https://github.com/cryptax/androidre,Reverse engineering Android
 havaianasdestruido/FNF-Phoenix-Engine,https://github.com/havaianasdestruido/FNF-Phoenix-Engine,"Phoenix Engine is an enhanced fork of JSE, which in turn is a fork of Psych but with performance-related additions."
 havaianasdestruido/WindowsMovieMakerDecomp,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp,"Full decompilation of Microsoft Windows Movie Maker, extracted from a 2012 Live Essentials setup."
-davila7/claude-code-templates,https://github.com/davila7/claude-code-templates,CLI tool for configuring and monitoring Claude Code
+davila7/claude-code-templates,https://github.com/davila7/claude-code-templates,"Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods"
 mrexodia/ida-pro-mcp,https://github.com/mrexodia/ida-pro-mcp,AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
 morluto/rea,https://github.com/morluto/rea,"Reverse engineer anything with agents, from app behavior down to native binaries."
 havaianasdestruido/R2K16,https://github.com/havaianasdestruido/R2K16,2K16 RBLX
@@ -53,7 +96,7 @@ guardianproject/android-support-library,https://github.com/guardianproject/andro
 havaianasdestruido/PersonaDB,https://github.com/havaianasdestruido/PersonaDB,"Large human database, everything here is not real and its generated by code."
 anthropics/financial-services,https://github.com/anthropics/financial-services,
 google/ax,https://github.com/google/ax,Agent Executor (AX) is Google's open agentic orchestration runtime
-dream-num/univer,https://github.com/dream-num/univer,"The Office Harness for AI Agents — Spreadsheets, Docs, Slides, Canvas, Relational Tables, and PDF in one runtime."
+dream-num/univer,https://github.com/dream-num/univer,"Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core."
 vectorize-io/hindsight,https://github.com/vectorize-io/hindsight,Hindsight: Agent Memory That Learns
 rohitg00/ai-engineering-from-scratch,https://github.com/rohitg00/ai-engineering-from-scratch,Learn AI Engineering! Learn it. Build it. Ship it for others.
 aboualavong/rush-brainrot,https://github.com/aboualavong/rush-brainrot,
@@ -63,7 +106,7 @@ browser-use/jev-ultrafast,https://github.com/browser-use/jev-ultrafast,Fastest a
 DoidoTeam/FNF-Doido-Engine,https://github.com/DoidoTeam/FNF-Doido-Engine,Friday Night Funkin' Rewritten
 hughsk/flat,https://github.com/hughsk/flat,:steam_locomotive: Flatten/unflatten nested Javascript objects
 fnando/i18n,https://github.com/fnando/i18n,A small library to provide the I18n translations on the JavaScript.
-asgeirtj/system_prompts_leaks,https://github.com/asgeirtj/system_prompts_leaks,"Documented system prompts from Anthropic - Claude Fable 5.1, Opus 5.5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigravity. xAI - Grok, Grok Bot, Cursor, Kimi and more! Updated regularly."
+asgeirtj/system_prompts_leaks,https://github.com/asgeirtj/system_prompts_leaks,"Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since May 2025. Also Anthropic Claude Code, OpenAI Codex, Google Antigravity, xAI Grok, Meta Muse, Moonshot Kimi, Alibaba Qwen, Z.ai GLM ZCode, MiniMax, Cursor, Perplexity, DeepSeek and 30+ others. Updated daily."
 public-apis/public-apis,https://github.com/public-apis/public-apis,A collective list of free APIs
 imgbot/Imgbot,https://github.com/imgbot/Imgbot,"An Azure Function solution to crawl through all of your image files in GitHub and losslessly compress them. This will make the file size go down, but leave the dimensions and quality untouched. Once it's done, ImgBot will open a pull request for you to review and merge. help@imgbot.net"
 havaianasdestruido/pong-pop,https://github.com/havaianasdestruido/pong-pop,"Jogo simples onde você joga ping pong, mas com pop ups."
@@ -119,17 +162,16 @@ Intelinsidecom/Roblox-Website,https://github.com/Intelinsidecom/Roblox-Website,"
 zenfyrdev/bootloader-unlock-wall-of-shame,https://github.com/zenfyrdev/bootloader-unlock-wall-of-shame,"Keeping track of companies that ""care about your data 🥺"""
 TheCoderRaman/roblox-hitius-sourcecode,https://github.com/TheCoderRaman/roblox-hitius-sourcecode,Roblox 2016 Hitius Source Code and its buildable!
 codecrafters-io/build-your-own-x,https://github.com/codecrafters-io/build-your-own-x,Master programming by recreating your favorite technologies from scratch.
-Alishahryar1/free-claude-code,https://github.com/Alishahryar1/free-claude-code,"Use Claude Code, Codex, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
+Alishahryar1/free-claude-code,https://github.com/Alishahryar1/free-claude-code,"Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)"
 GorvGoyl/Clone-Wars,https://github.com/GorvGoyl/Clone-Wars,"100+ open-source clones of popular sites like Airbnb, Amazon, Instagram, Netflix, Tiktok, Spotify, Whatsapp, Youtube etc. See source code, demo links, tech stack, github stars."
 pbatard/rufus,https://github.com/pbatard/rufus,The Reliable USB Formatting Utility
 Julien-Rodot/Roblox-2016-,https://github.com/Julien-Rodot/Roblox-2016-,Roblox 2016 source
-anorrl/client,https://github.com/anorrl/client,client source for ANORRL.
 Playerr10/The-Funnel-Method-Archive,https://github.com/Playerr10/The-Funnel-Method-Archive,2016 RCC for 2013L WindowsPlayer.
 kkorsan/libreblox-roblox,https://github.com/kkorsan/libreblox-roblox,The free and open source roblox client
 dbrizov/NaughtyAttributesGD,https://github.com/dbrizov/NaughtyAttributesGD,NaughtyAttributes for Godot
 havaianasdestruido/sitemapping,https://github.com/havaianasdestruido/sitemapping,workflow to make me get indexed on some stuff. aka SEO stuff
 libriscv/godot-jit,https://github.com/libriscv/godot-jit,UnsafeGDScript based on Godot Sandbox SafeGDScript is 1.5-10x faster than GDScript
-tashfeenahmed/freellmapi,https://github.com/tashfeenahmed/freellmapi,"7.4 billion tokens per month. 34 free LLM providers. 635 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
+tashfeenahmed/freellmapi,https://github.com/tashfeenahmed/freellmapi,"10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only."
 google/snappy,https://github.com/google/snappy,A fast compressor/decompressor
 wilsonzlin/aero,https://github.com/wilsonzlin/aero,Windows 7 in the browser
 EremelMods/Ortalab,https://github.com/EremelMods/Ortalab,
@@ -177,7 +219,6 @@ tp-link-extender/2013,https://github.com/tp-link-extender/2013,Refactored and re
 KieronQuinn/AmbientMusicMod,https://github.com/KieronQuinn/AmbientMusicMod,Port of Now Playing from Pixels to other Android devices
 7x11x13/bandcamp-auto-uploader,https://github.com/7x11x13/bandcamp-auto-uploader,Upload albums to Bandcamp automatically without a Pro account
 7x11x13/hidden-bandcamp-tracks,https://github.com/7x11x13/hidden-bandcamp-tracks,Browser extension to show how many hidden tracks an album on Bandcamp has
-msx2plus/msx_iti_collection,https://github.com/msx2plus/msx_iti_collection,collection of ITI instruments for openMPT + impulse tracker created to be reasonably high fidelity and highly optimized
 michaelwillis/dragonfly-reverb,https://github.com/michaelwillis/dragonfly-reverb,A set of free reverb effects
 howmanysmall/eslint-cease-nonsense-rules,https://github.com/howmanysmall/eslint-cease-nonsense-rules,"People write junk, this intends to stop it."
 web-scrobbler/web-scrobbler,https://github.com/web-scrobbler/web-scrobbler,Scrobble music all around the web!

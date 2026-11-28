@@ -1,15 +1,9 @@
 [
   {
-    "login": "ishandutta2007",
-    "profile_url": "https://github.com/ishandutta2007",
-    "public_repos": 5076,
-    "following_count": 61034
-  },
-  {
     "login": "moxie-coder",
     "profile_url": "https://github.com/moxie-coder",
-    "public_repos": 221,
-    "following_count": 1653
+    "public_repos": 222,
+    "following_count": 1647
   },
   {
     "login": "Okafor-twd",
@@ -20,31 +14,13 @@
   {
     "login": "cavaleiro-olimpioo",
     "profile_url": "https://github.com/cavaleiro-olimpioo",
-    "public_repos": 28,
+    "public_repos": 30,
     "following_count": 9
   },
   {
     "login": "zuzu181192-z13z",
     "profile_url": "https://github.com/zuzu181192-z13z",
-    "public_repos": 0,
-    "following_count": 74
-  },
-  {
-    "login": "andrewexec",
-    "profile_url": "https://github.com/andrewexec",
     "public_repos": 1,
-    "following_count": 2
-  },
-  {
-    "login": "ancaferro",
-    "profile_url": "https://github.com/ancaferro",
-    "public_repos": 4,
-    "following_count": 15599
-  },
-  {
-    "login": "lxcadoza993",
-    "profile_url": "https://github.com/lxcadoza993",
-    "public_repos": 7,
-    "following_count": 180251
+    "following_count": 74
   }
 ]

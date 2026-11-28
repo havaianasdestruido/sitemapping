@@ -1,435 +1,395 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 143,
-    "sha": "a81f457ab7ad26b63a1eafb72d9445e0ebf83dca",
-    "sha_short": "a81f457",
-    "message": "⚡ Bolt: Optimize Notes Per Second (NPS) calculation to O(1)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a81f457ab7ad26b63a1eafb72d9445e0ebf83dca"
+    "pr_number": 410,
+    "sha": "0c20bb1e973801a47d4582db2831cac705f2c242",
+    "sha_short": "0c20bb1",
+    "message": "docs: generate the screenshot gallery from the README",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0c20bb1e973801a47d4582db2831cac705f2c242"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 143,
-    "sha": "1935bd1016634f88748da1e57f43ce4d7dc01139",
-    "sha_short": "1935bd1",
-    "message": "⚡ Bolt: Optimize Notes Per Second (NPS) calculation to O(1)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1935bd1016634f88748da1e57f43ce4d7dc01139"
+    "pr_number": 409,
+    "sha": "b721f7b146705ddfec3e2cdb8cec95a3a91edb72",
+    "sha_short": "b721f7b",
+    "message": "docs: correct stale repo tree and package counts",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b721f7b146705ddfec3e2cdb8cec95a3a91edb72"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 144,
-    "sha": "21a97d222494b798dd3a213d8840217b6265570f",
-    "sha_short": "21a97d2",
-    "message": "docs: adiciona seções 13-20 ao TODO.md (save, replays, input, acessibilidade, tooling, perf, diagnóstico, testes)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/21a97d222494b798dd3a213d8840217b6265570f"
+    "pr_number": 408,
+    "sha": "74c63e38595635eee49695430a37e515e3ba92d5",
+    "sha_short": "74c63e3",
+    "message": "Automatically confirm Flash dependency installs",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/74c63e38595635eee49695430a37e515e3ba92d5"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 142,
-    "sha": "cc6c0858e4a4aeb0013f7ee3a7338e7b42849ac1",
-    "sha_short": "cc6c085",
-    "message": "feat(android): back the SAF mods root with a real directory at startup",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cc6c0858e4a4aeb0013f7ee3a7338e7b42849ac1"
+    "pr_number": 407,
+    "sha": "ce489d3fe1ab7b167653beb4f3b7249481a1b357",
+    "sha_short": "ce489d3",
+    "message": "Prepare Flash builds across platforms",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce489d3fe1ab7b167653beb4f3b7249481a1b357"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 142,
-    "sha": "e652b6cf388bd49b32bbb61468e19ef4c9beeaf3",
-    "sha_short": "e652b6c",
-    "message": "test: stop pinning #88's deleted roadmap entry",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e652b6cf388bd49b32bbb61468e19ef4c9beeaf3"
+    "pr_number": 406,
+    "sha": "f3a1e28d082ddc2e91178364d865f8c6b7f8d142",
+    "sha_short": "f3a1e28",
+    "message": "Add screenshot gallery to README",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f3a1e28d082ddc2e91178364d865f8c6b7f8d142"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 141,
-    "sha": "4ab09c1ac876b98078380636d76ffe4ece0c7e95",
-    "sha_short": "4ab09c1",
-    "message": "auditoria: adiciona verificação de redução 2x de imagens grandes",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ab09c1ac876b98078380636d76ffe4ece0c7e95"
+    "pr_number": 405,
+    "sha": "5d43d48e3c3b000a28f83b245b8240cfa7c7ec3f",
+    "sha_short": "5d43d48",
+    "message": "Fix Haxelib cache configuration in CI",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d43d48e3c3b000a28f83b245b8240cfa7c7ec3f"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 141,
-    "sha": "29ccb25c35d11f9c6cd916637ba6da69bb3d80eb",
-    "sha_short": "29ccb25",
-    "message": "otimiza: reduz 2x as imagens avulsas de stages e compensa a escala",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/29ccb25c35d11f9c6cd916637ba6da69bb3d80eb"
+    "pr_number": 405,
+    "sha": "666d7794b9d48db073520c99149cf00632e7df35",
+    "sha_short": "666d779",
+    "message": "Expose CI build diagnostics on failures",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/666d7794b9d48db073520c99149cf00632e7df35"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 141,
-    "sha": "0b739cc3efe3c2253b8e32a9a9769128b8800414",
-    "sha_short": "0b739cc",
-    "message": "ferramenta: adiciona otimizador reproduzível, testes e relatório",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0b739cc3efe3c2253b8e32a9a9769128b8800414"
+    "pr_number": 405,
+    "sha": "6d6e4289bab7f7e211e70c689aec57d933d6bea6",
+    "sha_short": "6d6e428",
+    "message": "Expand CI compiler failure diagnostics",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6d6e4289bab7f7e211e70c689aec57d933d6bea6"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 141,
-    "sha": "a36eba7674c41f0fa60bb67258b85521adceb053",
-    "sha_short": "a36eba7",
-    "message": "fix: corrige testes que quebram o CI (Regression tests)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a36eba7674c41f0fa60bb67258b85521adceb053"
+    "pr_number": 405,
+    "sha": "7a1c555e590539ccf0c959b935a3a938b46cc9d7",
+    "sha_short": "7a1c555",
+    "message": "Surface complete CI failure context",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7a1c555e590539ccf0c959b935a3a938b46cc9d7"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 141,
-    "sha": "58e5b429fce4f5c90efc4290576a18cd0ad1621d",
-    "sha_short": "58e5b42",
-    "message": "merge: incorpora main (#142) na PR #141",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/58e5b429fce4f5c90efc4290576a18cd0ad1621d"
+    "pr_number": 405,
+    "sha": "1b1ea47174bd38c691ed312a297881c07c04c8f5",
+    "sha_short": "1b1ea47",
+    "message": "Invalidate incomplete Haxelib cache entries",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1b1ea47174bd38c691ed312a297881c07c04c8f5"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 140,
-    "sha": "2da5264eae3b9a1602b298185e027362dba99e71",
-    "sha_short": "2da5264",
-    "message": "Remove completed items from TODO roadmap",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2da5264eae3b9a1602b298185e027362dba99e71"
+    "pr_number": 404,
+    "sha": "281e7f8b7b4c6b53e432fe2344ed9b1947dc6083",
+    "sha_short": "281e7f8",
+    "message": "feat(mods): add WIN32MODCHART GDI modchart test song",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/281e7f8b7b4c6b53e432fe2344ed9b1947dc6083"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 139,
-    "sha": "8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83",
-    "sha_short": "8f60b7e",
-    "message": "fix(android): prevent startup crash after permission notice",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8f60b7eff27991c4ddf9c84a4077c7e5cebe8c83"
+    "pr_number": 404,
+    "sha": "161c539154847f0ae93221920d1d4dad35deec86",
+    "sha_short": "161c539",
+    "message": "win32modchart: add five companion Lua scripts",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/161c539154847f0ae93221920d1d4dad35deec86"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 138,
-    "sha": "39a8942d9dc4b2b2df638f2a0cfa02b50c232c76",
-    "sha_short": "39a8942",
-    "message": "perf: pool gameplay sprites and kill per-frame allocation in PlayState (#88)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/39a8942d9dc4b2b2df638f2a0cfa02b50c232c76"
+    "pr_number": 403,
+    "sha": "7cde295e6ae793cea9bca434fddc9a637bf1e691",
+    "sha_short": "7cde295",
+    "message": "fix: allow Erect-only difficulties in story and freeplay menus",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cde295e6ae793cea9bca434fddc9a637bf1e691"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 138,
-    "sha": "50c0b12c606d0d42c5029ffd15fe0dceb9ce44be",
-    "sha_short": "50c0b12",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/24fa8a50-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50c0b12c606d0d42c5029ffd15fe0dceb9ce44be"
+    "pr_number": 402,
+    "sha": "5c3ad8cfe245d2346cddd9ee3e2b99f8807242cf",
+    "sha_short": "5c3ad8c",
+    "message": "softmodding: expose debug.system.SystemInfo queries across Lua, Python, and HScript",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5c3ad8cfe245d2346cddd9ee3e2b99f8807242cf"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 137,
-    "sha": "22526a3a6e4f44632436362a7dd49504727c2576",
-    "sha_short": "22526a3",
-    "message": "Fix BPM-aware chart editor timing (#67)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22526a3a6e4f44632436362a7dd49504727c2576"
+    "pr_number": 401,
+    "sha": "62ab8029a8677cdc950d83b900e14ada9255a150",
+    "sha_short": "62ab802",
+    "message": "feat(debug): add stdfire self-test page to the Super Secret Debug Menu",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/62ab8029a8677cdc950d83b900e14ada9255a150"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 137,
-    "sha": "48699b6349bed22d6ca5b422b11ab3a80576fdc2",
-    "sha_short": "48699b6",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/d8d2c1f8-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/48699b6349bed22d6ca5b422b11ab3a80576fdc2"
+    "pr_number": 400,
+    "sha": "a4331a0adf997258cb3a55763dbd25ce34914f3b",
+    "sha_short": "a4331a0",
+    "message": "fix: conditionally import openfl.utils.AssetType in Mods.hx",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4331a0adf997258cb3a55763dbd25ce34914f3b"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 137,
-    "sha": "aa0305f198b3af7d153d0dd45f1f87f53c091201",
-    "sha_short": "aa0305f",
-    "message": "Merge origin/main into arena/d8d2c1f8-fnf-phoenix-engine (sync before merging PR #137)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/aa0305f198b3af7d153d0dd45f1f87f53c091201"
+    "pr_number": 398,
+    "sha": "3caec934f58119e0071ae5da4dbdc3e7f97e103b",
+    "sha_short": "3caec93",
+    "message": "Clarify Etterna WIFE3 variable names",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3caec934f58119e0071ae5da4dbdc3e7f97e103b"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 136,
-    "sha": "df1efbf92cf67647df3f3476c92be1e22b8be3aa",
-    "sha_short": "df1efbf",
-    "message": "fix: complete #69 — audit neighbouring shader classes for leftover per-call traces",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/df1efbf92cf67647df3f3476c92be1e22b8be3aa"
+    "pr_number": 397,
+    "sha": "8a9640aa96e9086ea1ac957557fe67e7f8b3631a",
+    "sha_short": "8a9640a",
+    "message": "fix(ci): update cache policy test for HAXELIB_CACHE_SCHEMA and tolerate tool compile failures",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8a9640aa96e9086ea1ac957557fe67e7f8b3631a"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 136,
-    "sha": "08543250ef8787b4490e834f3e13ff5d4bf1bf95",
-    "sha_short": "0854325",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/2c681fd2-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/08543250ef8787b4490e834f3e13ff5d4bf1bf95"
+    "pr_number": 396,
+    "sha": "4edd5941a23af3ee675617b0e26209528eb93a24",
+    "sha_short": "4edd594",
+    "message": "fix(html5): fix web black-screen freeze, NoteSplash crash, and WebGL/XHR errors",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4edd5941a23af3ee675617b0e26209528eb93a24"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 136,
-    "sha": "b74be1ec53f43a0322f6119b2f20ae57fbae4a03",
-    "sha_short": "b74be1e",
-    "message": "Merge origin/main into arena/2c681fd2-fnf-phoenix-engine (sync before merging PR #136)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b74be1ec53f43a0322f6119b2f20ae57fbae4a03"
+    "pr_number": 396,
+    "sha": "2f968d3a782021a8fcb2f56afed6d986fa8f72cc",
+    "sha_short": "2f968d3",
+    "message": "Merge branch 'main' into arena/f45a489a-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2f968d3a782021a8fcb2f56afed6d986fa8f72cc"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 135,
-    "sha": "1df96cc999d338dee2e5dd70526be39f48971d31",
-    "sha_short": "1df96cc",
-    "message": "fix: gate Psych port code by target",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1df96cc999d338dee2e5dd70526be39f48971d31"
+    "pr_number": 395,
+    "sha": "880827315de5f667ba21e75c141f0cd664c355e4",
+    "sha_short": "8808273",
+    "message": "flash: fit the SWF under neko's 256 MB limit and fix the boot/runtime crashes",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/880827315de5f667ba21e75c141f0cd664c355e4"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 135,
-    "sha": "9a5d201aa7b9a21fb257335a837dd9e031596890",
-    "sha_short": "9a5d201",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/931a4353-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/9a5d201aa7b9a21fb257335a837dd9e031596890"
+    "pr_number": 395,
+    "sha": "70f964adbafccc2a47623d8293c4ae14b2275bdd",
+    "sha_short": "70f964a",
+    "message": "Merge origin/main into arena/c4e4d790-fnf-phoenix-engine",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/70f964adbafccc2a47623d8293c4ae14b2275bdd"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 135,
-    "sha": "bc168645a698d54a5e2ed15fa72a0395bec63986",
-    "sha_short": "bc16864",
-    "message": "Merge origin/main into arena/931a4353-fnf-phoenix-engine (sync before merging PR #135)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/bc168645a698d54a5e2ed15fa72a0395bec63986"
+    "pr_number": 395,
+    "sha": "0a1a847070c8e98e7f98967188e3a64247aad63d",
+    "sha_short": "0a1a847",
+    "message": "fix(mods): restore the Flash asset-library probe in directoriesWithFile",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0a1a847070c8e98e7f98967188e3a64247aad63d"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 134,
-    "sha": "36bb1a5658a332212a107ee2d9849d6d9937aa44",
-    "sha_short": "36bb1a5",
-    "message": "feat: port META_HORROR 4th-wall-breaking effects with credits (#94)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/36bb1a5658a332212a107ee2d9849d6d9937aa44"
+    "pr_number": 394,
+    "sha": "7046872e7108a8528b0122cdb78714a05bb69d84",
+    "sha_short": "7046872",
+    "message": "docs: drop fake screen reconstructions from the wiki mirror",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7046872e7108a8528b0122cdb78714a05bb69d84"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 134,
-    "sha": "80bfdddae223c39fa3a0d7b646ed969a3c3da1b1",
-    "sha_short": "80bfddd",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/46b47d80-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/80bfdddae223c39fa3a0d7b646ed969a3c3da1b1"
+    "pr_number": 393,
+    "sha": "a05ab56ebf19580ad29e317e15ff98ee48cb681c",
+    "sha_short": "a05ab56",
+    "message": "fix: repair pre-existing Haxe compile errors breaking Build and Documentation CI",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a05ab56ebf19580ad29e317e15ff98ee48cb681c"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 134,
-    "sha": "2f952b38914e6759f90be0f97d7aae04c4c2e27e",
-    "sha_short": "2f952b3",
-    "message": "fix: read video frame size via bitmapData on the pinned hxvlc",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2f952b38914e6759f90be0f97d7aae04c4c2e27e"
+    "pr_number": 393,
+    "sha": "78a0087e83c611eadecafb4b06c3d9f8d2cd84e2",
+    "sha_short": "78a0087",
+    "message": "ci(main): invalidate stale haxelib caches that fail the Compile step in ~1 minute",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78a0087e83c611eadecafb4b06c3d9f8d2cd84e2"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 134,
-    "sha": "a04cb817a3e6234c22a7620e4b93c3c2dfb08107",
-    "sha_short": "a04cb81",
-    "message": "Merge origin/main into arena/46b47d80-fnf-phoenix-engine (sync before merging PR #134)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a04cb817a3e6234c22a7620e4b93c3c2dfb08107"
+    "pr_number": 392,
+    "sha": "ffcf3ba67efc0b2a75adc71671e2a615e1da565c",
+    "sha_short": "ffcf3ba",
+    "message": "docs(modding): add cookbook/example sections across the scripting pages",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ffcf3ba67efc0b2a75adc71671e2a615e1da565c"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 133,
-    "sha": "b02c0a6bc5b030be868d72060305b52aea78acae",
-    "sha_short": "b02c0a6",
-    "message": "feat: detect GPU, driver, CPU and OS for mods and crash logs (#96)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b02c0a6bc5b030be868d72060305b52aea78acae"
+    "pr_number": 392,
+    "sha": "5b161840cc3a1adff85c1fa545284099ac98e2dd",
+    "sha_short": "5b16184",
+    "message": "docs(modding): correct camera, health and score-text details",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5b161840cc3a1adff85c1fa545284099ac98e2dd"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 133,
-    "sha": "29097e7b57f32b1bf798d21cdf758bf6bd234015",
-    "sha_short": "29097e7",
-    "message": "fix(native): include the hardware header through @:cppFileCode",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/29097e7b57f32b1bf798d21cdf758bf6bd234015"
+    "pr_number": 391,
+    "sha": "35e2a4d83c9ec8bcb7bb6d7354862bc60927ffdd",
+    "sha_short": "35e2a4d",
+    "message": "feat(shaders): add ourple example shaders to mods/shaders",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/35e2a4d83c9ec8bcb7bb6d7354862bc60927ffdd"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 133,
-    "sha": "d718b6aa78e947905331e4d4c1ee1be884c0dad4",
-    "sha_short": "d718b6a",
-    "message": "Merge origin/main into arena/a002f418-fnf-phoenix-engine (sync before merging PR #133)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d718b6aa78e947905331e4d4c1ee1be884c0dad4"
+    "pr_number": 391,
+    "sha": "117b6c3d34036e2ef3234be941039370ea826e16",
+    "sha_short": "117b6c3",
+    "message": "fix(shaders): remove uniform initializers from vignetteGlitch",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/117b6c3d34036e2ef3234be941039370ea826e16"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 132,
-    "sha": "d89a3005c386e4b944e6ca44d4bfb7942b808a44",
-    "sha_short": "d89a300",
-    "message": "fix: add Linux and macOS crash dialogs",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d89a3005c386e4b944e6ca44d4bfb7942b808a44"
+    "pr_number": 390,
+    "sha": "020686bdfcc6af6d397d43fb95867aea0a4b5330",
+    "sha_short": "020686b",
+    "message": "docs: add per-screen pages with layout reconstructions",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/020686bdfcc6af6d397d43fb95867aea0a4b5330"
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "pr_number": 131,
-    "sha": "90316c1a066abf33b81baeba0cd1193f7a63ec10",
-    "sha_short": "90316c1",
-    "message": "feat(window): transparent window support (FlxTransWindow port) (#95)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/90316c1a066abf33b81baeba0cd1193f7a63ec10"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 131,
-    "sha": "2d5becd8fa5621066ca6eac34b828cbabe5c831c",
-    "sha_short": "2d5becd",
-    "message": "Merge origin/main into arena/21a081da-fnf-phoenix-engine (sync before merging PR #131)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2d5becd8fa5621066ca6eac34b828cbabe5c831c"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 130,
-    "sha": "d8c7973f3b880149ec83893156a018f3da205608",
-    "sha_short": "d8c7973",
-    "message": "feat: sandbox Lua and Python softmod scripts",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/d8c7973f3b880149ec83893156a018f3da205608"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 130,
-    "sha": "21aebba3dc081efa918e27adf76edae6bc377be9",
-    "sha_short": "21aebba",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/b27d1b84-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/21aebba3dc081efa918e27adf76edae6bc377be9"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 130,
-    "sha": "a03f57753918371de44f2281dcf679165a04ed75",
-    "sha_short": "a03f577",
-    "message": "test: compile mod security policy contract",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a03f57753918371de44f2281dcf679165a04ed75"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 130,
-    "sha": "5902aa00b248c9b37d99f4db2da04bc6cb2eb40c",
-    "sha_short": "5902aa0",
-    "message": "ci: surface Haxe compiler diagnostics",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5902aa00b248c9b37d99f4db2da04bc6cb2eb40c"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 130,
-    "sha": "cfeb8708ab83292707c65641d5e3685e92173dca",
-    "sha_short": "cfeb870",
-    "message": "ci: combine compiler output annotation",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/cfeb8708ab83292707c65641d5e3685e92173dca"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 129,
-    "sha": "a7436a48b212bf405745797bfbafe801305e3b0a",
-    "sha_short": "a7436a4",
-    "message": "ci(debug): surface failing build output as annotations",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a7436a48b212bf405745797bfbafe801305e3b0a"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 129,
-    "sha": "3b838a07b6a2d42713785ed38ea75c3c6b712063",
-    "sha_short": "3b838a0",
-    "message": "ci(debug): also run on pull requests",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3b838a07b6a2d42713785ed38ea75c3c6b712063"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 129,
-    "sha": "2b24fcca0e3d5b699e94392c43f02050c7f54066",
-    "sha_short": "2b24fcc",
-    "message": "fix(build): don't let a dangling mod symlink kill every native build",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2b24fcca0e3d5b699e94392c43f02050c7f54066"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 129,
-    "sha": "52f89924f33a278ce149c92d9a54ff7bbc255911",
-    "sha_short": "52f8992",
-    "message": "ci(debug): dump the full build tail as annotations",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/52f89924f33a278ce149c92d9a54ff7bbc255911"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 129,
-    "sha": "352ec0807b98151f24360ce9a4353afd5340b8d0",
-    "sha_short": "352ec08",
-    "message": "ci(debug): show haxe error context",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/352ec0807b98151f24360ce9a4353afd5340b8d0"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 128,
-    "sha": "033668386090dea31552b578bebbbaa1ab398329",
-    "sha_short": "0336683",
-    "message": "Python (hython) scripting: check every callback is actually wired (#87)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/033668386090dea31552b578bebbbaa1ab398329"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 127,
-    "sha": "57988f9b851d1733e1938a010699e0224069442d",
-    "sha_short": "57988f9",
-    "message": "feat(android): opt-in HARDWARE section to bind volume keys to note lanes (#81)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/57988f9b851d1733e1938a010699e0224069442d"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 126,
-    "sha": "13aae99e804fb4796505d464bfd988121a4989a9",
-    "sha_short": "13aae99",
-    "message": "fix: stop freeplay's bogus \"no JSON/audio\" dialog blocking every song",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/13aae99e804fb4796505d464bfd988121a4989a9"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 125,
-    "sha": "6ed692ba653ea367b0b2ed5fbf79d570d9218d51",
-    "sha_short": "6ed692b",
-    "message": "Add fnf_030_ui from psych-scripts as sparse submodule in mods/",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6ed692ba653ea367b0b2ed5fbf79d570d9218d51"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 125,
-    "sha": "e61394ea8d0244087b474eedd527edf00774b532",
-    "sha_short": "e61394e",
-    "message": "Add workflow to clone psych-scripts submodule with sparse checkout",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/e61394ea8d0244087b474eedd527edf00774b532"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 124,
-    "sha": "b192643e320a874db0a638892d2aff6604d76ec0",
-    "sha_short": "b192643",
-    "message": "Add optional widescreen viewport and responsive visual layout",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b192643e320a874db0a638892d2aff6604d76ec0"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 124,
-    "sha": "fd3122c1c92ec6ce143e505e7b84b95eb180a780",
-    "sha_short": "fd3122c",
-    "message": "Keep weekend Philly skies tiled across widened viewports",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fd3122c1c92ec6ce143e505e7b84b95eb180a780"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 124,
-    "sha": "83ddccff64e72bf082f53bf32a1a37c8675208aa",
-    "sha_short": "83ddccf",
-    "message": "adding stuff from main to bleeding (#122)",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/83ddccff64e72bf082f53bf32a1a37c8675208aa"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 124,
-    "sha": "10af194022186dc652bb40108aa54840c8f35cef",
-    "sha_short": "10af194",
-    "message": "Update README.md",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/10af194022186dc652bb40108aa54840c8f35cef"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 124,
-    "sha": "4ae818144a8849c08b0ce82deec7f82ee44be13c",
-    "sha_short": "4ae8181",
-    "message": "Merge branch 'main' into arena/4a14b170-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4ae818144a8849c08b0ce82deec7f82ee44be13c"
+    "pr_number": 389,
+    "sha": "22fa5bb201224ee88d5036fdb95a2a4599d4224b",
+    "sha_short": "22fa5bb",
+    "message": "build(deps): bump actions/cache from 4 to 6",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22fa5bb201224ee88d5036fdb95a2a4599d4224b"
   },
   {
     "repo": "R2K16",
-    "pr_number": 8,
-    "sha": "a2595db51a3ccac7bd9534b06db017100861d3e3",
-    "sha_short": "a2595db",
-    "message": "Bump the npm_and_yarn group across 3 directories with 4 updates",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/a2595db51a3ccac7bd9534b06db017100861d3e3"
+    "pr_number": 28,
+    "sha": "64ca4e80f2015ed5f85e7bc7534782e4930dc12b",
+    "sha_short": "64ca4e8",
+    "message": "Add page-specific documentation FAQs",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/64ca4e80f2015ed5f85e7bc7534782e4930dc12b"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 27,
+    "sha": "bc61118e1d5168f710750e27007299e801fbb21c",
+    "sha_short": "bc61118",
+    "message": "⚡ Bolt: Use const auto& to prevent expensive COM AddRef/Release on each iteration",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/bc61118e1d5168f710750e27007299e801fbb21c"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 26,
+    "sha": "53873706212bc7c88f2f53823dfda75a0f2a0540",
+    "sha_short": "5387370",
+    "message": "⚡ Bolt: Reduce C++/CX WinRT reference counting overhead",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/53873706212bc7c88f2f53823dfda75a0f2a0540"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 25,
+    "sha": "5a319beab57c7cdb511aa4eaf5117e11b6528422",
+    "sha_short": "5a319be",
+    "message": "Fix setup-python pin in Pages deployment",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/5a319beab57c7cdb511aa4eaf5117e11b6528422"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 24,
+    "sha": "6466eb33bd027ff6e6fd0a1b7baf7b30a13a0222",
+    "sha_short": "6466eb3",
+    "message": "Add automated Python codebase doc generator, function/test reference, and GitHub Pages deployment workflow",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/6466eb33bd027ff6e6fd0a1b7baf7b30a13a0222"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 22,
+    "sha": "ea420ae55fa38eb7db5623ecac7cbf9bf418e4e2",
+    "sha_short": "ea420ae",
+    "message": "Implement Instance:GetPropertyChangedSignal",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/ea420ae55fa38eb7db5623ecac7cbf9bf418e4e2"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 21,
+    "sha": "eb40c5ddbebcfba4d6e3565b691ca6d34ba52947",
+    "sha_short": "eb40c5d",
+    "message": "security: harden first-party code and clear website CVEs",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/eb40c5ddbebcfba4d6e3565b691ca6d34ba52947"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 20,
+    "sha": "f6c6e41d984d3746dc80c125d0b074ce6b3582dd",
+    "sha_short": "f6c6e41",
+    "message": "⚡ Bolt: Avoid atomic ref-count overhead in range-based for loops",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/f6c6e41d984d3746dc80c125d0b074ce6b3582dd"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 19,
+    "sha": "6aeab279c086d8d9fd5b49c406608e491fe32064",
+    "sha_short": "6aeab27",
+    "message": "Backport Color3uint8 as a Lua-exposed data type",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/6aeab279c086d8d9fd5b49c406608e491fe32064"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 18,
+    "sha": "df08e1dd76700026d1472129f742fbe0d054ef12",
+    "sha_short": "df08e1d",
+    "message": "Implement BlurEffect (and PostEffect base class)",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/df08e1dd76700026d1472129f742fbe0d054ef12"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 17,
+    "sha": "07ce2b03871d8d1647b7527bebfa5e25c9ab1e5b",
+    "sha_short": "07ce2b0",
+    "message": "Add distortion sound effect",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/07ce2b03871d8d1647b7527bebfa5e25c9ab1e5b"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 16,
+    "sha": "f0ec1cce1d534ed5a9d5dcaf88e1dd445d88fcfe",
+    "sha_short": "f0ec1cc",
+    "message": "Implement LayerCollector ResetOnSpawn",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/f0ec1cce1d534ed5a9d5dcaf88e1dd445d88fcfe"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 15,
+    "sha": "2b8e8bdf994a27bd37651d46cfb9933c36889b57",
+    "sha_short": "2b8e8bd",
+    "message": "Reduce quadratic work in streaming and joint detection",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/2b8e8bdf994a27bd37651d46cfb9933c36889b57"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 13,
+    "sha": "fa92b460c9d6f54f4b22255019c10ee305aa98b1",
+    "sha_short": "fa92b46",
+    "message": "Avoid passing shared_ptr by value in hot loops",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/fa92b460c9d6f54f4b22255019c10ee305aa98b1"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 13,
+    "sha": "7c9684eaeb60dd0e27d7a6710641d46b1059db6f",
+    "sha_short": "7c9684e",
+    "message": "Avoid passing shared_ptr by value in hot loops",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/7c9684eaeb60dd0e27d7a6710641d46b1059db6f"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 13,
+    "sha": "2dc3e86c4f4e36f289e0f22f2bd164a1e236a941",
+    "sha_short": "2dc3e86",
+    "message": "Avoid passing shared_ptr by value in hot loops and fix CI",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/2dc3e86c4f4e36f289e0f22f2bd164a1e236a941"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 13,
+    "sha": "a10f6053b1eeec54707f54638fab1e87e0f5e0ab",
+    "sha_short": "a10f605",
+    "message": "Avoid passing shared_ptr by value in hot loops and fix CI",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/a10f6053b1eeec54707f54638fab1e87e0f5e0ab"
   },
   {
     "repo": "R2K16",
@@ -537,6 +497,14 @@
   },
   {
     "repo": "R2K16",
+    "pr_number": 8,
+    "sha": "a2595db51a3ccac7bd9534b06db017100861d3e3",
+    "sha_short": "a2595db",
+    "message": "Bump the npm_and_yarn group across 3 directories with 4 updates",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/a2595db51a3ccac7bd9534b06db017100861d3e3"
+  },
+  {
+    "repo": "R2K16",
     "pr_number": 7,
     "sha": "1c9f3f2b1eebfc8609c7a80fbb81647ae5be0fce",
     "sha_short": "1c9f3f2",
@@ -568,60 +536,124 @@
     "url": "https://github.com/havaianasdestruido/R2K16/commit/22e2eb133569af00f4ff40a70298cd75b916d72e"
   },
   {
-    "repo": "R2K16",
-    "pr_number": 6,
-    "sha": "f547fe1ad4d78778579b9ce801c70853dc5101cf",
-    "sha_short": "f547fe1",
-    "message": "⚡ Bolt: Optimize range-based for loops to avoid copies",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/f547fe1ad4d78778579b9ce801c70853dc5101cf"
-  },
-  {
-    "repo": "R2K16",
-    "pr_number": 5,
-    "sha": "171f482b00b181f471ff4f4a5204e300b8201dea",
-    "sha_short": "171f482",
-    "message": "Optimize network packet processing loop",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/171f482b00b181f471ff4f4a5204e300b8201dea"
-  },
-  {
-    "repo": "R2K16",
+    "repo": "top100",
     "pr_number": 4,
-    "sha": "0659d3dbafd42c0b8dfd9d32ca03391508e3c8c0",
-    "sha_short": "0659d3d",
-    "message": "Split website: Jekyll primary page at /, Docusaurus docs at /docs",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/0659d3dbafd42c0b8dfd9d32ca03391508e3c8c0"
+    "sha": "b83e179efa6edb11086764265e6187b084b7fd1a",
+    "sha_short": "b83e179",
+    "message": "Add eight programming languages to Top100",
+    "url": "https://github.com/havaianasdestruido/top100/commit/b83e179efa6edb11086764265e6187b084b7fd1a"
   },
   {
-    "repo": "R2K16",
+    "repo": "top100",
     "pr_number": 3,
-    "sha": "3770f5a54ca9ad7f4bf7639e6ec4e461205400fb",
-    "sha_short": "3770f5a",
-    "message": "Add full codebase documentation site (Docusaurus 3)",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/3770f5a54ca9ad7f4bf7639e6ec4e461205400fb"
+    "sha": "fcf8ae6a066b1bac378d52c77da67482d11c1f13",
+    "sha_short": "fcf8ae6",
+    "message": "Add eight languages to Top100 tracker",
+    "url": "https://github.com/havaianasdestruido/top100/commit/fcf8ae6a066b1bac378d52c77da67482d11c1f13"
   },
   {
-    "repo": "R2K16",
+    "repo": "top100",
     "pr_number": 3,
-    "sha": "2a104c133273cc655775d759af4bb1abcf434d73",
-    "sha_short": "2a104c1",
-    "message": "Apply review fixes to docs site and deploy workflow",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/2a104c133273cc655775d759af4bb1abcf434d73"
+    "sha": "3488fb427acb9589d424b7936efc8fe92406642b",
+    "sha_short": "3488fb4",
+    "message": "Fix tracker review findings",
+    "url": "https://github.com/havaianasdestruido/top100/commit/3488fb427acb9589d424b7936efc8fe92406642b"
   },
   {
-    "repo": "R2K16",
+    "repo": "top100",
     "pr_number": 2,
-    "sha": "d7f519da3b8d2c4b6b201c655273292229b4619d",
-    "sha_short": "d7f519d",
-    "message": "Bump the npm_and_yarn group across 2 directories with 3 updates",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/d7f519da3b8d2c4b6b201c655273292229b4619d"
+    "sha": "d605050886d748354b1bea2d6739f671db2754a3",
+    "sha_short": "d605050",
+    "message": "Add full WebMCP support to every page",
+    "url": "https://github.com/havaianasdestruido/top100/commit/d605050886d748354b1bea2d6739f671db2754a3"
   },
   {
-    "repo": "R2K16",
+    "repo": "top100",
+    "pr_number": 2,
+    "sha": "19e156e42924dc25ea65de55606908d117b2b18c",
+    "sha_short": "19e156e",
+    "message": "docs: describe the WebMCP layer and gate the workflow on its tests",
+    "url": "https://github.com/havaianasdestruido/top100/commit/19e156e42924dc25ea65de55606908d117b2b18c"
+  },
+  {
+    "repo": "top100",
     "pr_number": 1,
-    "sha": "7868b756bd7dc1cdcfe5292e0025046d640bdede",
-    "sha_short": "7868b75",
-    "message": "Bump the npm_and_yarn group across 2 directories with 3 updates",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/7868b756bd7dc1cdcfe5292e0025046d640bdede"
+    "sha": "e3147393b4141b1d00ec9087e94d922160b0f150",
+    "sha_short": "e314739",
+    "message": "site: turn the 117-word page into a real content site for AI and search visibility",
+    "url": "https://github.com/havaianasdestruido/top100/commit/e3147393b4141b1d00ec9087e94d922160b0f150"
+  },
+  {
+    "repo": "top100",
+    "pr_number": 1,
+    "sha": "57aabb98925d9200f16f805c295fc63fc9f1a816",
+    "sha_short": "57aabb9",
+    "message": "review: fix 17 verified issues found in the first pass",
+    "url": "https://github.com/havaianasdestruido/top100/commit/57aabb98925d9200f16f805c295fc63fc9f1a816"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 44,
+    "sha": "0160532c270b6dbda6cf84ac1657fbc96dee2ce6",
+    "sha_short": "0160532",
+    "message": "Optimize X3DReader string allocations in parsing hot-paths",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0160532c270b6dbda6cf84ac1657fbc96dee2ce6"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 43,
+    "sha": "79c02d2749dec05968005bcf3105ed56abd757ff",
+    "sha_short": "79c02d2",
+    "message": "⚡ Bolt: [performance improvement] X3DReader zero-allocation scalar parsing",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/79c02d2749dec05968005bcf3105ed56abd757ff"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 42,
+    "sha": "4adf32eac81b5a8b8d6ed7a21efa154d19f10cbf",
+    "sha_short": "4adf32e",
+    "message": "⚡ Bolt: [performance improvement]",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4adf32eac81b5a8b8d6ed7a21efa154d19f10cbf"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 41,
+    "sha": "b219593cf51ea1b2a05fd0f06fe6aa02c53d7a8a",
+    "sha_short": "b219593",
+    "message": "Optimize `ConvLine` via loop unswitching",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b219593cf51ea1b2a05fd0f06fe6aa02c53d7a8a"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 40,
+    "sha": "52be77259344f025b2a595af26c414de3115e514",
+    "sha_short": "52be772",
+    "message": "⚡ Bolt: [performance improvement] Pre-allocate std::vector in MediaCatalog::ImportFiles",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/52be77259344f025b2a595af26c414de3115e514"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 39,
+    "sha": "1d6d5367cbdba0d32985495ebdb773b891d8ed77",
+    "sha_short": "1d6d536",
+    "message": "⚡ Bolt: AudioBoost Performance Optimizations",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1d6d5367cbdba0d32985495ebdb773b891d8ed77"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 38,
+    "sha": "32fcdfd90a8f1040ddb9ed50b08af6637b8c48d9",
+    "sha_short": "32fcdfd",
+    "message": "⚡ Bolt: [performance improvement] AudioFadeProcessor early return",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/32fcdfd90a8f1040ddb9ed50b08af6637b8c48d9"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 37,
+    "sha": "5b823cbb0d6373ff885a586393ce0184d8ff129d",
+    "sha_short": "5b823cb",
+    "message": "⚡ Bolt: [Audio Processing Optimization]",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5b823cbb0d6373ff885a586393ce0184d8ff129d"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -768,76 +800,20 @@
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57aec6abcdf206569dcbe76464e9982fcc667cf"
   },
   {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 6,
-    "sha": "06026d0ee57fb99ba35f075d22ac782348ae92fe",
-    "sha_short": "06026d0",
-    "message": "Resolve all 14 TODO(reconstruction) audit annotations",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 5,
-    "sha": "1bf19ea8727360b9dd4e8cb515a6b4af12938b50",
-    "sha_short": "1bf19ea",
-    "message": "website: use Jekyll for primary webpage and Docusaurus for /docs",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1bf19ea8727360b9dd4e8cb515a6b4af12938b50"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 5,
-    "sha": "43f5c57d5e3da1810664f846afa2630859a9a6e5",
-    "sha_short": "43f5c57",
-    "message": "fix(website): address review feedback on workflow permissions, reduced motion, snippet syntax, and docs links",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 4,
-    "sha": "b575d5a7e88392d7228b9c33bc7a17caf3d63eb5",
-    "sha_short": "b575d5a",
-    "message": "website: redesign docs homepage and theme tokens (taste-skill pass)",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 3,
-    "sha": "66f7a725e8010b29ca8e312b82b6f4a32628fdea",
-    "sha_short": "66f7a72",
-    "message": "docs: add full-codebase Docusaurus documentation site",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 3,
-    "sha": "4a2ece5e92fa5b08abf32cd91eb407f25df39972",
-    "sha_short": "4a2ece5",
-    "message": "docs: apply review fixes — accuracy corrections across the docs site",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 2,
-    "sha": "a129e04a21227883e148e93ac852cf47054e71ae",
-    "sha_short": "a129e04",
-    "message": "ci: build each CMake project",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a129e04a21227883e148e93ac852cf47054e71ae"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 2,
-    "sha": "8b29433062320266ed913539ec6848fd1f2690b8",
-    "sha_short": "8b29433",
-    "message": "ci: pin Visual Studio 2022 runner",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
+    "repo": "abnt-skill",
     "pr_number": 1,
-    "sha": "0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186",
-    "sha_short": "0587ed0",
-    "message": "Add reconstruction TODO audit annotations",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186"
+    "sha": "97bbcb0343a89e73e3ea84020507162937f43cd0",
+    "sha_short": "97bbcb0",
+    "message": "Transforma projeto na abnt-skill: comando /abnt sobre skills oficiais (docx/pdf/pptx/xlsx)",
+    "url": "https://github.com/havaianasdestruido/abnt-skill/commit/97bbcb0343a89e73e3ea84020507162937f43cd0"
+  },
+  {
+    "repo": "abnt-skill",
+    "pr_number": 1,
+    "sha": "a4d0723375c0d8d8c6b871f3a13f6ea507cf6752",
+    "sha_short": "a4d0723",
+    "message": "Aplica revisao: precisao ABNT, checklist duplex, limite Access, parser fail-closed",
+    "url": "https://github.com/havaianasdestruido/abnt-skill/commit/a4d0723375c0d8d8c6b871f3a13f6ea507cf6752"
   },
   {
     "repo": "apkdecomp-skill",
@@ -862,6 +838,326 @@
     "sha_short": "6757f18",
     "message": "fix: preserve combined site home links",
     "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/6757f18b5d4c377ac52072b9a53b046fcde14c6f"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 26,
+    "sha": "944494f0467c5b510505ac089fede54a72ae3b2c",
+    "sha_short": "944494f",
+    "message": "biblioteca: workspace falsa com persistência (opt-in por BG_USAR_WORKSPACE)",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/944494f0467c5b510505ac089fede54a72ae3b2c"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 26,
+    "sha": "2a182fd998fcd1a1ea6ec4e0471509190e595cc8",
+    "sha_short": "2a182fd",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/907f5a7a-basicgol",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/2a182fd998fcd1a1ea6ec4e0471509190e595cc8"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 26,
+    "sha": "7a76f85f6f62d4def5b6ec642760097979797c46",
+    "sha_short": "7a76f85",
+    "message": "correção: workspace gravava duas vezes no Windows; CI MSVC cobre o módulo",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/7a76f85f6f62d4def5b6ec642760097979797c46"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 25,
+    "sha": "bc308f254916d0da811dcaca226ef30c381e4606",
+    "sha_short": "bc308f2",
+    "message": "playground: depurador opcional, desligado por padrão (PR #25)",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/bc308f254916d0da811dcaca226ef30c381e4606"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 24,
+    "sha": "fd4e739c69a6f1d7d4a9a4eb6ce450a7a8748fc8",
+    "sha_short": "fd4e739",
+    "message": "playground: pré-visualização de C gerado, opcional (PR #24)",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/fd4e739c69a6f1d7d4a9a4eb6ce450a7a8748fc8"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 23,
+    "sha": "94f87887e32079fb475e6f08d54c57bae152c6ae",
+    "sha_short": "94f8788",
+    "message": "Add Nord and Dracula playground themes and remember selection in a cookie",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/94f87887e32079fb475e6f08d54c57bae152c6ae"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 22,
+    "sha": "0918399cf139c2530fbf1901919bb49b89a0f201",
+    "sha_short": "0918399",
+    "message": "Expand filesystem test coverage",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/0918399cf139c2530fbf1901919bb49b89a0f201"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 21,
+    "sha": "f0124abd8e3de51bfe82c43a1f316a4903b57fd7",
+    "sha_short": "f0124ab",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/f0124abd8e3de51bfe82c43a1f316a4903b57fd7"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 20,
+    "sha": "69067d49574bb87698371e386d9238ec31212911",
+    "sha_short": "69067d4",
+    "message": "docs: README enxuto com logo centralizada",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/69067d49574bb87698371e386d9238ec31212911"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 19,
+    "sha": "df7d4f2b18e5d3c001afad6943c90a748c1db2e4",
+    "sha_short": "df7d4f2",
+    "message": "Integrate playground into GitHub Pages publication",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/df7d4f2b18e5d3c001afad6943c90a748c1db2e4"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 18,
+    "sha": "57067ccf8ed0a1389374780e79f1997f1488a554",
+    "sha_short": "57067cc",
+    "message": "playground: BASICGOL compilado e executado no navegador (WebAssembly)",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/57067ccf8ed0a1389374780e79f1997f1488a554"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 18,
+    "sha": "8dbf69312d254405bfb4dddd81ad20e191c87432",
+    "sha_short": "8dbf693",
+    "message": "playground: topbar/sidebar fiéis ao cplayground, entrada interativa (JSPI) e ATRIBUICOES.md",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/8dbf69312d254405bfb4dddd81ad20e191c87432"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 18,
+    "sha": "66b3ffc85a965288651af5a45fbbc020ca7cd443",
+    "sha_short": "66b3ffc",
+    "message": "playground: README, teste de fumaça da página (CDP) e ligação nos READMEs",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/66b3ffc85a965288651af5a45fbbc020ca7cd443"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 18,
+    "sha": "dfb92aaed90c3b50f75cfe2f646a0e4492b688d0",
+    "sha_short": "dfb92aa",
+    "message": "playground: ?layout=code|term abre direto no modo embutido do cplayground",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/dfb92aaed90c3b50f75cfe2f646a0e4492b688d0"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 18,
+    "sha": "dec663e4e27deb23b1ea2bf57fcf8315b3735250",
+    "sha_short": "dec663e",
+    "message": "CHANGELOG: playground no navegador e sua verificação em três níveis",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/dec663e4e27deb23b1ea2bf57fcf8315b3735250"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 17,
+    "sha": "ceec5a4f4d9beb1d81e79cb01c415af7140ea499",
+    "sha_short": "ceec5a4",
+    "message": "Add cross-language interoperability examples",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/ceec5a4f4d9beb1d81e79cb01c415af7140ea499"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 16,
+    "sha": "6a1138a3abf883171d24fbf75648f3ce4d15a21b",
+    "sha_short": "6a1138a",
+    "message": "Fix audit document FAQ for documentation deployment",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/6a1138a3abf883171d24fbf75648f3ce4d15a21b"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 15,
+    "sha": "63fa61a49221cf1e83f826adf4ab58dd463b707f",
+    "sha_short": "63fa61a",
+    "message": "Add llms.txt for BASICGOL documentation",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/63fa61a49221cf1e83f826adf4ab58dd463b707f"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 14,
+    "sha": "80f8dccfb06e6dd7a0e8e1d2d907196f0c879a0b",
+    "sha_short": "80f8dcc",
+    "message": "Documentar auditoria de compiladores e exemplos",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/80f8dccfb06e6dd7a0e8e1d2d907196f0c879a0b"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 13,
+    "sha": "b286e59b4dd9790bc27dea571e14d056d3eac0d1",
+    "sha_short": "b286e59",
+    "message": "ci(temp): diagnosticar falha do MinGW-w64",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/b286e59b4dd9790bc27dea571e14d056d3eac0d1"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 13,
+    "sha": "6026207042adc4722dc41f32a499d088754ecd29",
+    "sha_short": "6026207",
+    "message": "fix(biblioteca): filesystem sem dependência de basicgol.h e sem snprintf truncável",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/6026207042adc4722dc41f32a499d088754ecd29"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 13,
+    "sha": "75fcc12573ae4a184f4edf6b52f6bf16a53344ce",
+    "sha_short": "75fcc12",
+    "message": "Revert \"ci(temp): diagnosticar falha do MinGW-w64\"",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/75fcc12573ae4a184f4edf6b52f6bf16a53344ce"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 12,
+    "sha": "4450a0e306a9b98b23f2ea32bce5c0032309aa28",
+    "sha_short": "4450a0e",
+    "message": "docs: expand every page with page-specific FAQ and authentic content",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/4450a0e306a9b98b23f2ea32bce5c0032309aa28"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 11,
+    "sha": "d5a433337749eb3e8ed758885ebacb35c07282f2",
+    "sha_short": "d5a4333",
+    "message": "docs: add Python-generated Docusaurus reference and Pages workflow",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/d5a433337749eb3e8ed758885ebacb35c07282f2"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 10,
+    "sha": "a7fc5f9b54997fc2a8438146858ce3e41e602110",
+    "sha_short": "a7fc5f9",
+    "message": "Add MinGW-w64 Windows build workflow",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/a7fc5f9b54997fc2a8438146858ce3e41e602110"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 10,
+    "sha": "061b5e91606ca01f61bc71bbadff101c1c97636d",
+    "sha_short": "061b5e9",
+    "message": "Diagnose MinGW test runner startup",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/061b5e91606ca01f61bc71bbadff101c1c97636d"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 10,
+    "sha": "f412cb2d629bbb13d2868aaf5bfd1d6ddfdb3d1c",
+    "sha_short": "f412cb2",
+    "message": "Keep boundary fixture compatible with GCC 15",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/f412cb2d629bbb13d2868aaf5bfd1d6ddfdb3d1c"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 10,
+    "sha": "52854ab692bc2cc12b75425d4f36145d8c4eb78d",
+    "sha_short": "52854ab",
+    "message": "Normalize Windows console newlines in test runners",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/52854ab692bc2cc12b75425d4f36145d8c4eb78d"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 10,
+    "sha": "759801300729d72a554e0353f8a319d3889d618f",
+    "sha_short": "7598013",
+    "message": "Use portable temporary files for golden comparisons",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/759801300729d72a554e0353f8a319d3889d618f"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 9,
+    "sha": "152ac8939dd0307da6059abfd0d35652f87961a2",
+    "sha_short": "152ac89",
+    "message": "docs(11): §8 com candidatos conhecidos de compiladores C, do mais ao menos conhecido",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/152ac8939dd0307da6059abfd0d35652f87961a2"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 8,
+    "sha": "843a1babee32d530c494e3e806a8d62f3de7caad",
+    "sha_short": "843a1ba",
+    "message": "Fase 6: portabilidade, dois frontends, sanitizers e endurecimento",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/843a1babee32d530c494e3e806a8d62f3de7caad"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 7,
+    "sha": "3a9d4bb1e0716acb7ccb638f3e3eac0f1f92c0d0",
+    "sha_short": "3a9d4bb",
+    "message": "Adiciona workflow de MSVC (cl.exe) ao CI",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/3a9d4bb1e0716acb7ccb638f3e3eac0f1f92c0d0"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 7,
+    "sha": "7e355eeb841cbca28e458124e8fa2d425886ab57",
+    "sha_short": "7e355ee",
+    "message": "Corrige compatibilidade do cabecalho com MSVC",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/7e355eeb841cbca28e458124e8fa2d425886ab57"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 7,
+    "sha": "c7d441b69abcd4fc7fb878b5253c8b8d3c6c9613",
+    "sha_short": "c7d441b",
+    "message": "Workflow MSVC: reporta diagnosticos do cl como annotations",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/c7d441b69abcd4fc7fb878b5253c8b8d3c6c9613"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 7,
+    "sha": "7bf7aec8a8dc704aab513207d68d0f3150fcb6b3",
+    "sha_short": "7bf7aec",
+    "message": "MSVC /W4 /WX: remove codigo inalancavel e constantes em condicoes",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/7bf7aec8a8dc704aab513207d68d0f3150fcb6b3"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 7,
+    "sha": "c6c6afe7f3958c39083aa7917bd78943aea4746a",
+    "sha_short": "c6c6afe",
+    "message": "MSVC: /link para a biblioteca estatica e ajuste C4295",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/c6c6afe7f3958c39083aa7917bd78943aea4746a"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 6,
+    "sha": "7efdbb1fe9a8132750a7d2bfb423e09b9bddda47",
+    "sha_short": "7efdbb1",
+    "message": "Add modular BASICGOL standard library",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/7efdbb1fe9a8132750a7d2bfb423e09b9bddda47"
+  },
+  {
+    "repo": "CNLeaks",
+    "pr_number": 3,
+    "sha": "84cca7554244bf01102228187388a234ab0f8dd1",
+    "sha_short": "84cca75",
+    "message": "Add SEO-optimized FAQ to README",
+    "url": "https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1"
+  },
+  {
+    "repo": "CNLeaks",
+    "pr_number": 2,
+    "sha": "7406c7323355740d3cab8948a0726dc987db4651",
+    "sha_short": "7406c73",
+    "message": "Render repository tree as nested Markdown list",
+    "url": "https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651"
+  },
+  {
+    "repo": "CNLeaks",
+    "pr_number": 1,
+    "sha": "cf0e67a5fa557d1991382c5917beaac2fb10e720",
+    "sha_short": "cf0e67a",
+    "message": "Add TREE.md: project file tree with hyperlinks",
+    "url": "https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720"
   },
   {
     "repo": "hemorroidabot",
@@ -985,11 +1281,51 @@
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 7,
-    "sha": "a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a",
-    "sha_short": "a636500",
-    "message": "chore(deps): bump next from 16.3.6 to 16.3.8",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a"
+    "pr_number": 14,
+    "sha": "ac7f96aa740e8f834207322baabc00f870f0a8b4",
+    "sha_short": "ac7f96a",
+    "message": "chore(deps): bump next from 16.3.6 to 16.4.5",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ac7f96aa740e8f834207322baabc00f870f0a8b4"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 13,
+    "sha": "2a4ac19a6011e62c115a503a805011598b8c0bb3",
+    "sha_short": "2a4ac19",
+    "message": "chore(deps): bump joi from 17.13.8 to 17.13.9",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/2a4ac19a6011e62c115a503a805011598b8c0bb3"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 12,
+    "sha": "b14ce07716a44fc209bbab5009f1a0ed5e57a56e",
+    "sha_short": "b14ce07",
+    "message": "chore(deps): bump follow-redirects from 1.16.1 to 1.16.2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/b14ce07716a44fc209bbab5009f1a0ed5e57a56e"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 11,
+    "sha": "beb692d20720586b0c8224544482e75bd049f84c",
+    "sha_short": "beb692d",
+    "message": "chore(deps): bump zod from 4.6.5 to 4.6.7",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/beb692d20720586b0c8224544482e75bd049f84c"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 9,
+    "sha": "74db569b415154c936332339d24028d686846af4",
+    "sha_short": "74db569",
+    "message": "chore(deps): bump body-parser",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/74db569b415154c936332339d24028d686846af4"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 8,
+    "sha": "47b6023dc53f5470f98dfeba28299005799d266d",
+    "sha_short": "47b6023",
+    "message": "chore(deps): bump fast-uri from 3.1.8 to 3.1.9",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/47b6023dc53f5470f98dfeba28299005799d266d"
   },
   {
     "repo": "KaukaMed",
@@ -1057,6 +1393,22 @@
   },
   {
     "repo": "KaukaMed",
+    "pr_number": 10,
+    "sha": "19413b68f39b687efc746416b5afdd8a6a99f6c6",
+    "sha_short": "19413b6",
+    "message": "chore(deps): bump next from 16.3.6 to 16.4.1",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/19413b68f39b687efc746416b5afdd8a6a99f6c6"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 7,
+    "sha": "a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a",
+    "sha_short": "a636500",
+    "message": "chore(deps): bump next from 16.3.6 to 16.3.8",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a"
+  },
+  {
+    "repo": "KaukaMed",
     "pr_number": 5,
     "sha": "f89552cf6560008cbd9dc30efb42b286f2c7a4db",
     "sha_short": "f89552c",
@@ -1110,6 +1462,206 @@
     "sha_short": "7d30615",
     "message": "chore(docker): adiciona Docker Compose com PostgreSQL e Redis para dev local",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7d306155d5da9b37dab4b57f476cd8deee096807"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 40,
+    "sha": "ae9f4b575627e791a400ae7878d01ac3060f52a7",
+    "sha_short": "ae9f4b5",
+    "message": "Singleplayer/integrated-server networking: pump per frame, not per tick",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/ae9f4b575627e791a400ae7878d01ac3060f52a7"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 39,
+    "sha": "423b1a8e5868081d1539535cb30819e1802fd62e",
+    "sha_short": "423b1a8",
+    "message": "Change 'Fork on GitLab' to 'Fork on GitHub'",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/423b1a8e5868081d1539535cb30819e1802fd62e"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 38,
+    "sha": "6194ecfce1ced19c7d6112f4104551735db928ab",
+    "sha_short": "6194ecf",
+    "message": "Add performance presets config (Bacteria to Ultra)",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/6194ecfce1ced19c7d6112f4104551735db928ab"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 37,
+    "sha": "707e93d3f96c9beccc531cf15b0ccd3e63ce3810",
+    "sha_short": "707e93d",
+    "message": "Fix stepped camera motion by keeping the browser frame loop display-paced",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/707e93d3f96c9beccc531cf15b0ccd3e63ce3810"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 36,
+    "sha": "7c3da2a6e4a273e6cc4da93cd7d374f1951c716d",
+    "sha_short": "7c3da2a",
+    "message": "Translate gamepad options in shipped languages",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7c3da2a6e4a273e6cc4da93cd7d374f1951c716d"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 35,
+    "sha": "4e54110ccbe2b11608fa8d06f99c2c2b8cde854a",
+    "sha_short": "4e54110",
+    "message": "Auto-detect system/browser language as the default client language",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/4e54110ccbe2b11608fa8d06f99c2c2b8cde854a"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 34,
+    "sha": "97ac654435e5c3dd854c477839e1e5298be380ad",
+    "sha_short": "97ac654",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/97ac654435e5c3dd854c477839e1e5298be380ad"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 33,
+    "sha": "eba140ca79aa0b6d81f291c3c87b5f2891b7137c",
+    "sha_short": "eba140c",
+    "message": "Simplify FNAW character meshes (~30% fewer triangles) and optimize vertex cache",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/eba140ca79aa0b6d81f291c3c87b5f2891b7137c"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 32,
+    "sha": "3feed420074e45ecc1a761263223dae847ee9e43",
+    "sha_short": "3feed42",
+    "message": "Optimize cross-runtime math, gamma encode LUTs, and trig symmetry",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/3feed420074e45ecc1a761263223dae847ee9e43"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 31,
+    "sha": "afe24b5fb7688fece03f3a7794aa3b0068db623a",
+    "sha_short": "afe24b5",
+    "message": "Add Disable Blur toggle in Video Settings",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/afe24b5fb7688fece03f3a7794aa3b0068db623a"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 31,
+    "sha": "69670c8a0f6e4a0384232c9085ec2c42244860b7",
+    "sha_short": "69670c8",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/89a4127e-kuack-1-8",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/69670c8a0f6e4a0384232c9085ec2c42244860b7"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 30,
+    "sha": "e20f5c727fbfb6b8a51fca305fca671f6bfb6b26",
+    "sha_short": "e20f5c7",
+    "message": "Compress all PNG images with lossy palette quantization",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/e20f5c727fbfb6b8a51fca305fca671f6bfb6b26"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 29,
+    "sha": "faeb09c67391ab1abb5b1c232437ac8425212eea",
+    "sha_short": "faeb09c",
+    "message": "Compress sound effects with mild Vorbis re-encoding",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/faeb09c67391ab1abb5b1c232437ac8425212eea"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 28,
+    "sha": "6b8cd3e860662ce1690d2ee0e8f13d2400e95a0b",
+    "sha_short": "6b8cd3e",
+    "message": "Reuse mesher scratch in BlockModelRenderer (no per-block allocation on the chunk-mesh path)",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/6b8cd3e860662ce1690d2ee0e8f13d2400e95a0b"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 28,
+    "sha": "3e4de5d4bd3e9e84405a4a3ebc4e756e8100fcfe",
+    "sha_short": "3e4de5d",
+    "message": "Merge origin/main into arena/03b68eb8-kuack-1-8: resolve doc conflicts, renumber mesher FINDINGS to #21",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/3e4de5d4bd3e9e84405a4a3ebc4e756e8100fcfe"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 27,
+    "sha": "a7ffd34f4e14441d5a4ead35e06c3d95685765c0",
+    "sha_short": "a7ffd34",
+    "message": "Optimise the built-in PBR/deferred shader hot loops",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/a7ffd34f4e14441d5a4ead35e06c3d95685765c0"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 26,
+    "sha": "dedcc5851c3f2da5b40bc14fdf4aa35d62270d5d",
+    "sha_short": "dedcc58",
+    "message": "Add complete gamepad support with console control presets",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/dedcc5851c3f2da5b40bc14fdf4aa35d62270d5d"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 25,
+    "sha": "8715974328fa0e22bbbfcd252fd6cfbba4427eb3",
+    "sha_short": "8715974",
+    "message": "Add cross-runtime exact gamma LUTs and repeatable benchmarks",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/8715974328fa0e22bbbfcd252fd6cfbba4427eb3"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 25,
+    "sha": "5f6fab5f4ae2087ab90ee67f00eb72b0d1ad6544",
+    "sha_short": "5f6fab5",
+    "message": "Fix pre-existing client build visibility error and document CI checks",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/5f6fab5f4ae2087ab90ee67f00eb72b0d1ad6544"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 25,
+    "sha": "24afe9cf2547ffdddc4a4224d6db5740304f4a0c",
+    "sha_short": "24afe9c",
+    "message": "Record passing Build client CI result in performance report",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/24afe9cf2547ffdddc4a4224d6db5740304f4a0c"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 24,
+    "sha": "13ae9311dc3046544746c5ad1a485dc1795405d0",
+    "sha_short": "13ae931",
+    "message": "chore: harden CI workflows, fix local scripts, and document testing",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/13ae9311dc3046544746c5ad1a485dc1795405d0"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 23,
+    "sha": "4b546d79f186593e7977d577d629806d69f0c901",
+    "sha_short": "4b546d7",
+    "message": "Math/LUT sweep: sine table for Matrix4f.rotate, gamma LUT for mipmaps",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/4b546d79f186593e7977d577d629806d69f0c901"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 23,
+    "sha": "d356f87bc9aaef0c2b452aa6d7c71f9dd5bbba51",
+    "sha_short": "d356f87",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/413f4472-kuack-1-8",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/d356f87bc9aaef0c2b452aa6d7c71f9dd5bbba51"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 22,
+    "sha": "e75df7cd236658a7463dbe4a22a210a278b14d62",
+    "sha_short": "e75df7c",
+    "message": "Optimize World/chunk tile-entity flush, getTileEntitiesIn, and skylight probes",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/e75df7cd236658a7463dbe4a22a210a278b14d62"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 21,
+    "sha": "8e9620bbb38f50c1ac40989734edd5bf400e8a3c",
+    "sha_short": "8e9620b",
+    "message": "Add PROMPT.md project instructions with benchmark requirement for performance PRs",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/8e9620bbb38f50c1ac40989734edd5bf400e8a3c"
   },
   {
     "repo": "PersonaDB",
@@ -1256,38 +1808,6 @@
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/a63fb24f0350fb2099eaa99501410f1c43c9e5b2"
   },
   {
-    "repo": "top100",
-    "pr_number": 2,
-    "sha": "d605050886d748354b1bea2d6739f671db2754a3",
-    "sha_short": "d605050",
-    "message": "Add full WebMCP support to every page",
-    "url": "https://github.com/havaianasdestruido/top100/commit/d605050886d748354b1bea2d6739f671db2754a3"
-  },
-  {
-    "repo": "top100",
-    "pr_number": 2,
-    "sha": "19e156e42924dc25ea65de55606908d117b2b18c",
-    "sha_short": "19e156e",
-    "message": "docs: describe the WebMCP layer and gate the workflow on its tests",
-    "url": "https://github.com/havaianasdestruido/top100/commit/19e156e42924dc25ea65de55606908d117b2b18c"
-  },
-  {
-    "repo": "top100",
-    "pr_number": 1,
-    "sha": "e3147393b4141b1d00ec9087e94d922160b0f150",
-    "sha_short": "e314739",
-    "message": "site: turn the 117-word page into a real content site for AI and search visibility",
-    "url": "https://github.com/havaianasdestruido/top100/commit/e3147393b4141b1d00ec9087e94d922160b0f150"
-  },
-  {
-    "repo": "top100",
-    "pr_number": 1,
-    "sha": "57aabb98925d9200f16f805c295fc63fc9f1a816",
-    "sha_short": "57aabb9",
-    "message": "review: fix 17 verified issues found in the first pass",
-    "url": "https://github.com/havaianasdestruido/top100/commit/57aabb98925d9200f16f805c295fc63fc9f1a816"
-  },
-  {
     "repo": "WAL-skill",
     "pr_number": 1,
     "sha": "905afbb4c2b065838bbad033a19c448c9733b7d8",
@@ -1296,20 +1816,116 @@
     "url": "https://github.com/havaianasdestruido/WAL-skill/commit/905afbb4c2b065838bbad033a19c448c9733b7d8"
   },
   {
-    "repo": "abnt-skill",
-    "pr_number": 1,
-    "sha": "97bbcb0343a89e73e3ea84020507162937f43cd0",
-    "sha_short": "97bbcb0",
-    "message": "Transforma projeto na abnt-skill: comando /abnt sobre skills oficiais (docx/pdf/pptx/xlsx)",
-    "url": "https://github.com/havaianasdestruido/abnt-skill/commit/97bbcb0343a89e73e3ea84020507162937f43cd0"
+    "repo": ".github",
+    "pr_number": 3,
+    "sha": "193312d7c2e85107301610a2434081f24e5416f7",
+    "sha_short": "193312d",
+    "message": "Revert \"Revert \"fix: broken img\"\"",
+    "url": "https://github.com/havaianasdestruido/.github/commit/193312d7c2e85107301610a2434081f24e5416f7"
   },
   {
-    "repo": "abnt-skill",
+    "repo": ".github",
+    "pr_number": 2,
+    "sha": "f8d0c6db8a21de677860b28c7655783ae15b84ce",
+    "sha_short": "f8d0c6d",
+    "message": "Revert \"fix: broken img\"",
+    "url": "https://github.com/havaianasdestruido/.github/commit/f8d0c6db8a21de677860b28c7655783ae15b84ce"
+  },
+  {
+    "repo": ".github",
     "pr_number": 1,
-    "sha": "a4d0723375c0d8d8c6b871f3a13f6ea507cf6752",
-    "sha_short": "a4d0723",
-    "message": "Aplica revisao: precisao ABNT, checklist duplex, limite Access, parser fail-closed",
-    "url": "https://github.com/havaianasdestruido/abnt-skill/commit/a4d0723375c0d8d8c6b871f3a13f6ea507cf6752"
+    "sha": "43c84d6fbfbea07ec707b13d191f859bef6dd680",
+    "sha_short": "43c84d6",
+    "message": "fix: broken img",
+    "url": "https://github.com/havaianasdestruido/.github/commit/43c84d6fbfbea07ec707b13d191f859bef6dd680"
+  },
+  {
+    "repo": "aero",
+    "pr_number": 2,
+    "sha": "9c016aa99767ad4819a3d06e6102e70f083f9e3b",
+    "sha_short": "9c016aa",
+    "message": "ci: stop reinstalling Chromium's system dependencies on every run",
+    "url": "https://github.com/havaianasdestruido/aero/commit/9c016aa99767ad4819a3d06e6102e70f083f9e3b"
+  },
+  {
+    "repo": "aero",
+    "pr_number": 1,
+    "sha": "1651ea34e2bbb0dbc31bfccd64d79b495300c9eb",
+    "sha_short": "1651ea3",
+    "message": "ci: build WASM + static site and deploy to GitHub Pages",
+    "url": "https://github.com/havaianasdestruido/aero/commit/1651ea34e2bbb0dbc31bfccd64d79b495300c9eb"
+  },
+  {
+    "repo": "aero",
+    "pr_number": 1,
+    "sha": "a5ae8df00836d275d08d097dfe70d4869eb1ad44",
+    "sha_short": "a5ae8df",
+    "message": "ci: surface build errors as check-run annotations",
+    "url": "https://github.com/havaianasdestruido/aero/commit/a5ae8df00836d275d08d097dfe70d4869eb1ad44"
+  },
+  {
+    "repo": "aero",
+    "pr_number": 1,
+    "sha": "cce587d270881442260d4d4d36f3f07f12478010",
+    "sha_short": "cce587d",
+    "message": "ci: make failure annotator exit non-zero",
+    "url": "https://github.com/havaianasdestruido/aero/commit/cce587d270881442260d4d4d36f3f07f12478010"
+  },
+  {
+    "repo": "aero",
+    "pr_number": 1,
+    "sha": "7f15d5422145070d389f264180a9af6135744b8c",
+    "sha_short": "7f15d54",
+    "message": "ci: invoke wasm build script directly so wasm-pack resolves from the workspace root",
+    "url": "https://github.com/havaianasdestruido/aero/commit/7f15d5422145070d389f264180a9af6135744b8c"
+  },
+  {
+    "repo": "aero",
+    "pr_number": 1,
+    "sha": "dc5b7753e9a100f79e6d7cbef47ccb14c7546b16",
+    "sha_short": "dc5b775",
+    "message": "ci: boot the built player in headless Chromium and annotate the result",
+    "url": "https://github.com/havaianasdestruido/aero/commit/dc5b7753e9a100f79e6d7cbef47ccb14c7546b16"
+  },
+  {
+    "repo": "AmIOnline",
+    "pr_number": 26,
+    "sha": "e18ac2082365cec6b9ce3b6a526e6c1f87ce4f95",
+    "sha_short": "e18ac20",
+    "message": "Add English, Russian, and Brazilian Portuguese localization",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/e18ac2082365cec6b9ce3b6a526e6c1f87ce4f95"
+  },
+  {
+    "repo": "AmIOnline",
+    "pr_number": 26,
+    "sha": "719c7bd9ff43ecf90b196c2dc516901c58bd7ede",
+    "sha_short": "719c7bd",
+    "message": "Fix nullable locale lookup in language picker",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/719c7bd9ff43ecf90b196c2dc516901c58bd7ede"
+  },
+  {
+    "repo": "AmIOnline",
+    "pr_number": 25,
+    "sha": "75ebe76c0221485ff76f3d83f6e220bcd24b9d89",
+    "sha_short": "75ebe76",
+    "message": "Replace mutableSetOf with CopyOnWriteArraySet in SharedPreferencesMonitoringRepository",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/75ebe76c0221485ff76f3d83f6e220bcd24b9d89"
+  },
+  {
+    "repo": "AmIOnline",
+    "pr_number": 24,
+    "sha": "0cd1086ea2f3c1260418504e2e651122fa683953",
+    "sha_short": "0cd1086",
+    "message": "Optimize `ProbeExecutor` by removing intermediate list allocations",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/0cd1086ea2f3c1260418504e2e651122fa683953"
+  },
+  {
+    "repo": "AmIOnline",
+    "pr_number": 23,
+    "sha": "a54eb86362464d03c4267d869d8de71faf94ae21",
+    "sha_short": "a54eb86",
+    "message": "Optimize flow collection in ProbeExecutor",
+    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/a54eb86362464d03c4267d869d8de71faf94ae21"
   },
   {
     "repo": "AmIOnline",
@@ -1512,76 +2128,52 @@
     "url": "https://github.com/havaianasdestruido/AmIOnline/commit/22229c772c1444a2ffb27bb8942972dfe615832c"
   },
   {
-    "repo": "AmIOnline",
-    "pr_number": 6,
-    "sha": "82e62446c3e420f9104aff10a12af03243ebf7a8",
-    "sha_short": "82e6244",
-    "message": "⚡ Bolt: [debounce scroll layout updates]",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/82e62446c3e420f9104aff10a12af03243ebf7a8"
-  },
-  {
-    "repo": "AmIOnline",
-    "pr_number": 5,
-    "sha": "ec7e9ec44e042e30e02f62796c6b108c54a1e3a7",
-    "sha_short": "ec7e9ec",
-    "message": "Extract hostname regex in NetworkUtils for performance",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/ec7e9ec44e042e30e02f62796c6b108c54a1e3a7"
-  },
-  {
-    "repo": "AmIOnline",
-    "pr_number": 5,
-    "sha": "552034085b20ad7a261aef6348d998d7ad1c0f89",
-    "sha_short": "5520340",
-    "message": "Merge branch 'main' into bolt-optimize-regex-12058775158933601535",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/552034085b20ad7a261aef6348d998d7ad1c0f89"
-  },
-  {
-    "repo": "AmIOnline",
+    "repo": "arduino-roadmap",
     "pr_number": 4,
-    "sha": "30bd0e46403fbc9fd42a853d21c6043411700b6a",
-    "sha_short": "30bd0e4",
-    "message": "⚡ Bolt: compile hostname regex once instead of per call",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/30bd0e46403fbc9fd42a853d21c6043411700b6a"
+    "sha": "74b5ea7ff19e5a8ef25654bbd7c04c65ecff94b8",
+    "sha_short": "74b5ea7",
+    "message": "Rename website to arduino-roadmap",
+    "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/74b5ea7ff19e5a8ef25654bbd7c04c65ecff94b8"
   },
   {
-    "repo": "AmIOnline",
+    "repo": "arduino-roadmap",
     "pr_number": 3,
-    "sha": "4346ee5a38e93b5e21cc71a13a1ce67a2040749b",
-    "sha_short": "4346ee5",
-    "message": "Improve ping console performance",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/4346ee5a38e93b5e21cc71a13a1ce67a2040749b"
+    "sha": "dba14e264cd42610b912f3e5152769bd9df533bb",
+    "sha_short": "dba14e2",
+    "message": "Add full Cuberto Mouse Follower circle cursor support",
+    "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/dba14e264cd42610b912f3e5152769bd9df533bb"
   },
   {
-    "repo": "AmIOnline",
+    "repo": "arduino-roadmap",
     "pr_number": 3,
-    "sha": "417a6e5e5303743efe20461e7127c863d5a3b60d",
-    "sha_short": "417a6e5",
-    "message": "Fix scroll and hostname review findings",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/417a6e5e5303743efe20461e7127c863d5a3b60d"
+    "sha": "37f8e16d4b8d006a85ae5da5c1b86a1f10df5f89",
+    "sha_short": "37f8e16",
+    "message": "Merge main and align circle cursor with dark/light themes",
+    "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/37f8e16d4b8d006a85ae5da5c1b86a1f10df5f89"
   },
   {
-    "repo": "AmIOnline",
-    "pr_number": 3,
-    "sha": "57b70d3422f82dcf5810ae9ab72f8968066edd0d",
-    "sha_short": "57b70d3",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/f627303f-amionline",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/57b70d3422f82dcf5810ae9ab72f8968066edd0d"
-  },
-  {
-    "repo": "AmIOnline",
-    "pr_number": 3,
-    "sha": "3ddfa975b74b6ec0b9d8c22c12d2ab6ee1b36168",
-    "sha_short": "3ddfa97",
-    "message": "Resolve hostname regex after base update",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/3ddfa975b74b6ec0b9d8c22c12d2ab6ee1b36168"
-  },
-  {
-    "repo": "AmIOnline",
+    "repo": "arduino-roadmap",
     "pr_number": 2,
-    "sha": "f606e3fb986a1ca27a0b5a5c6d4dcccc79e82eec",
-    "sha_short": "f606e3f",
-    "message": "Rename package to com.quack.online",
-    "url": "https://github.com/havaianasdestruido/AmIOnline/commit/f606e3fb986a1ca27a0b5a5c6d4dcccc79e82eec"
+    "sha": "58ce9ad95d0b47829d744ac10d9717792c002524",
+    "sha_short": "58ce9ad",
+    "message": "Add a dark-mode toggle and make dark the default theme.",
+    "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/58ce9ad95d0b47829d744ac10d9717792c002524"
+  },
+  {
+    "repo": "arduino-roadmap",
+    "pr_number": 2,
+    "sha": "ecbc5066db31f2b76b19c9758084a3dcaac25f78",
+    "sha_short": "ecbc506",
+    "message": "Tighten dark-mode badge contrast and drop open Vite hosts.",
+    "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/ecbc5066db31f2b76b19c9758084a3dcaac25f78"
+  },
+  {
+    "repo": "arduino-roadmap",
+    "pr_number": 1,
+    "sha": "ad2234fa766c12d8997cd38dc08aa49bb571fab6",
+    "sha_short": "ad2234f",
+    "message": "Add GitHub Pages deployment workflow",
+    "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/ad2234fa766c12d8997cd38dc08aa49bb571fab6"
   },
   {
     "repo": "AudioTaste",
@@ -1590,6 +2182,102 @@
     "sha_short": "4e7ad01",
     "message": "Install Vercel Speed Insights with framework support",
     "url": "https://github.com/havaianasdestruido/AudioTaste/commit/4e7ad01509542836213e7125ccc4fb067bb78d9b"
+  },
+  {
+    "repo": "basicgol-examples",
+    "pr_number": 1,
+    "sha": "3407e9f8b2fa8f140bfea52a6f6ad329d3c6cf50",
+    "sha_short": "3407e9f",
+    "message": "Port all 28 examples to BASICGOL and add build and smoke tests",
+    "url": "https://github.com/havaianasdestruido/basicgol-examples/commit/3407e9f8b2fa8f140bfea52a6f6ad329d3c6cf50"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "pr_number": 1,
+    "sha": "4a5592dea02f8e39ebc54adeba8f868b8d862733",
+    "sha_short": "4a5592d",
+    "message": "Port beginner examples to BASICGOL and add build and regression checks",
+    "url": "https://github.com/havaianasdestruido/beginners-basicgol-program-examples/commit/4a5592dea02f8e39ebc54adeba8f868b8d862733"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 23,
+    "sha": "5129e6b0b223e1c55423ee39c614952b9a4bbdba",
+    "sha_short": "5129e6b",
+    "message": "⚡ Bolt: [performance improvement] Vector3.Distance Optimization in BloodnBacon.cs",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5129e6b0b223e1c55423ee39c614952b9a4bbdba"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 22,
+    "sha": "85e130fe9ca724e60c974f091500d1f11cdc72b6",
+    "sha_short": "85e130f",
+    "message": "⚡ Bolt: [performance improvement] Vector2.Distance to Vector2.DistanceSquared",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/85e130fe9ca724e60c974f091500d1f11cdc72b6"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 21,
+    "sha": "a1814226ea975bcfcd143965fd601b6696778b42",
+    "sha_short": "a181422",
+    "message": "Replaced Vector3.Length() with Vector3.LengthSquared() where vectors are compared to limits to avoid Math.Sqrt calls.",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/a1814226ea975bcfcd143965fd601b6696778b42"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 20,
+    "sha": "94b03b665cda8851d7bf7330f8566344876da370",
+    "sha_short": "94b03b6",
+    "message": "⚡ Bolt: [performance improvement] Vector Math Optimization",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/94b03b665cda8851d7bf7330f8566344876da370"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 19,
+    "sha": "f8950583ade22727add2cfd2cc3f2462e72d9d43",
+    "sha_short": "f895058",
+    "message": "⚡ Bolt: [performance improvement] Optimize Vector2.Distance calls in enemynpc.cs",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/f8950583ade22727add2cfd2cc3f2462e72d9d43"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 18,
+    "sha": "7a1e3105875db83947ea4691a2e4d3e7b1e500cf",
+    "sha_short": "7a1e310",
+    "message": "⚡ Bolt: [performance improvement] avoid Math.Sqrt in twinBones logic",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/7a1e3105875db83947ea4691a2e4d3e7b1e500cf"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 17,
+    "sha": "1d227fba448f634418d3f51d6acb4217b56a72fb",
+    "sha_short": "1d227fb",
+    "message": "⚡ Bolt: Optimize `Vector3.Length()` calls in `Rover.cs` to use `Vector3.LengthSquared()`",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/1d227fba448f634418d3f51d6acb4217b56a72fb"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 16,
+    "sha": "da01d96c9a8018f282136ab2504191ef07bb8f7b",
+    "sha_short": "da01d96",
+    "message": "Optimize Vector Length calculations in boss fights",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/da01d96c9a8018f282136ab2504191ef07bb8f7b"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 15,
+    "sha": "663ac7d1899d2db8745da47a06d36cbe88b1fa99",
+    "sha_short": "663ac7d",
+    "message": "⚡ Bolt: Avoid Math.Sqrt for pumpkin distance thresholding",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/663ac7d1899d2db8745da47a06d36cbe88b1fa99"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 14,
+    "sha": "0b2893546c6d4034c33a5d6d8d3729b195b5d3a3",
+    "sha_short": "0b28935",
+    "message": "Optimize distance calculation for closest seat in astro.cs",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2893546c6d4034c33a5d6d8d3729b195b5d3a3"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
@@ -1606,6 +2294,14 @@
     "sha_short": "433e12e",
     "message": "⚡ Bolt: [performance improvement] Vector3.Length Optimization",
     "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/433e12e2493eec89db474fa61b3a988474192600"
+  },
+  {
+    "repo": "BloodAndBacon-DnSpyEx",
+    "pr_number": 12,
+    "sha": "0e0095e12e7f27ccdab313571c1f3b2d272c1fb9",
+    "sha_short": "0e0095e",
+    "message": "Merge branch 'main' into bolt/vector3-length-optimization-1594681938348682951",
+    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0e0095e12e7f27ccdab313571c1f3b2d272c1fb9"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
@@ -1672,28 +2368,92 @@
     "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/0b2b93958339271b74df2219669f04c1ba00552d"
   },
   {
-    "repo": "BloodAndBacon-DnSpyEx",
+    "repo": "bootgpt-cpp",
+    "pr_number": 7,
+    "sha": "419e85f54b0a8448e9d693bd2b700fe94a97ff1b",
+    "sha_short": "419e85f",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/419e85f54b0a8448e9d693bd2b700fe94a97ff1b"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "pr_number": 6,
+    "sha": "11f944a15f7f937ab685b9070d6e755d63733e6a",
+    "sha_short": "11f944a",
+    "message": "Refresh the demo GIF and MP4 with current model output",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/11f944a15f7f937ab685b9070d6e755d63733e6a"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "pr_number": 5,
+    "sha": "2e0955bbdf7e76a662a67b5b1f3d446f0948f314",
+    "sha_short": "2e0955b",
+    "message": "fix: preserve long identifiers in boot output",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/2e0955bbdf7e76a662a67b5b1f3d446f0948f314"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "pr_number": 5,
+    "sha": "851c5108f791b3220206447fb69e05fb27cc6cd4",
+    "sha_short": "851c510",
+    "message": "fix: restore alternatives to autoregressive sampling",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/851c5108f791b3220206447fb69e05fb27cc6cd4"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "pr_number": 5,
+    "sha": "291df949721f3c3c6fc30068affd1d98072ecacf",
+    "sha_short": "291df94",
+    "message": "test: make sampler diagnostics reproducible",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/291df949721f3c3c6fc30068affd1d98072ecacf"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "pr_number": 5,
+    "sha": "955473619cf29e5ccda6fc4f60abc340aa92dc9a",
+    "sha_short": "9554736",
+    "message": "test: document i386 QEMU boot validation",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/955473619cf29e5ccda6fc4f60abc340aa92dc9a"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "pr_number": 4,
+    "sha": "9eb675fc638068256bd979dfc88141321b760558",
+    "sha_short": "9eb675f",
+    "message": "Add VGA syntax highlighting to generated C++",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/9eb675fc638068256bd979dfc88141321b760558"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "pr_number": 4,
+    "sha": "939da96b097de463385438be9edc54a6df073d74",
+    "sha_short": "939da96",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/44d97fc8-bootgpt-cpp",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/939da96b097de463385438be9edc54a6df073d74"
+  },
+  {
+    "repo": "bootgpt-cpp",
     "pr_number": 3,
-    "sha": "6152c23998e240edf22d5deac21b25f3c7994deb",
-    "sha_short": "6152c23",
-    "message": "⚡ Bolt: Optimize Vector3.Distance with DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/6152c23998e240edf22d5deac21b25f3c7994deb"
+    "sha": "e80c9f995b4e4e334f601c7cbe041d3e6f3dec13",
+    "sha_short": "e80c9f9",
+    "message": "Expand training corpus and package trained model",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/e80c9f995b4e4e334f601c7cbe041d3e6f3dec13"
   },
   {
-    "repo": "BloodAndBacon-DnSpyEx",
+    "repo": "bootgpt-cpp",
     "pr_number": 2,
-    "sha": "dfef88e2a84714e9ecefba17fdcc62c22adeca1b",
-    "sha_short": "dfef88e",
-    "message": "Optimize Vector3.Distance to Vector3.DistanceSquared in debrisBlood",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/dfef88e2a84714e9ecefba17fdcc62c22adeca1b"
+    "sha": "fbc560d1a6993658f9a3d4214fbdf6f79684cfbd",
+    "sha_short": "fbc560d",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/fbc560d1a6993658f9a3d4214fbdf6f79684cfbd"
   },
   {
-    "repo": "BloodAndBacon-DnSpyEx",
+    "repo": "bootgpt-cpp",
     "pr_number": 1,
-    "sha": "5cf7b856d6e7452e12ca1e501be5ee587fe2197c",
-    "sha_short": "5cf7b85",
-    "message": "⚡ Bolt: Optimize Vector3.Distance to Vector3.DistanceSquared",
-    "url": "https://github.com/havaianasdestruido/BloodAndBacon-DnSpyEx/commit/5cf7b856d6e7452e12ca1e501be5ee587fe2197c"
+    "sha": "76513dc24af7475bbac331449db16734c289fd6f",
+    "sha_short": "76513dc",
+    "message": "Generate indented C++20 code on bare metal with Min-P + QAT",
+    "url": "https://github.com/havaianasdestruido/bootgpt-cpp/commit/76513dc24af7475bbac331449db16734c289fd6f"
   },
   {
     "repo": "bootloader-unlock-wall-of-shame",
@@ -1848,6 +2608,22 @@
     "url": "https://github.com/havaianasdestruido/CC/commit/b938534069d37b880531d05d49003cd9177fe8d6"
   },
   {
+    "repo": "chome-dino",
+    "pr_number": 2,
+    "sha": "a140b84eaa381e35ef0070fc4256b2350d0ff1f3",
+    "sha_short": "a140b84",
+    "message": "Add GitHub Pages workflow (Pages is configured in Actions mode)",
+    "url": "https://github.com/havaianasdestruido/chome-dino/commit/a140b84eaa381e35ef0070fc4256b2350d0ff1f3"
+  },
+  {
+    "repo": "chome-dino",
+    "pr_number": 1,
+    "sha": "437bf5622ecec02e01379410a119bbb6ccf6b111",
+    "sha_short": "437bf56",
+    "message": "Add self-contained chrome://dino/ mirror as static index.html",
+    "url": "https://github.com/havaianasdestruido/chome-dino/commit/437bf5622ecec02e01379410a119bbb6ccf6b111"
+  },
+  {
     "repo": "ChurrazMaster",
     "pr_number": 2,
     "sha": "e8980e1b15f07aa45224125a03a78e4e3b3e0086",
@@ -1926,6 +2702,38 @@
     "sha_short": "fe205a3",
     "message": "docs: adiciona esquema dos bancos Room, superfície de rede e guia de modificação",
     "url": "https://github.com/havaianasdestruido/ChurrazMaster/commit/fe205a326b352ae75eaaf92d230c1af6c929fd9a"
+  },
+  {
+    "repo": "ChurrazMaster",
+    "pr_number": 3,
+    "sha": "ba1bdb27027f904cf476035a2870ea5f3f98841d",
+    "sha_short": "ba1bdb2",
+    "message": "add: prepara ferramentas locais e extração verificável do KineMaster",
+    "url": "https://github.com/havaianasdestruido/ChurrazMaster/commit/ba1bdb27027f904cf476035a2870ea5f3f98841d"
+  },
+  {
+    "repo": "ChurrazMaster",
+    "pr_number": 3,
+    "sha": "19d851b0db17168f47d32b7096eec00ac1460511",
+    "sha_short": "19d851b",
+    "message": "add: analisa DEX ELF JNI formatos e assinaturas com cobertura auditável",
+    "url": "https://github.com/havaianasdestruido/ChurrazMaster/commit/19d851b0db17168f47d32b7096eec00ac1460511"
+  },
+  {
+    "repo": "ChurrazMaster",
+    "pr_number": 3,
+    "sha": "6e2352c585682a785107566655c5268f5709b039",
+    "sha_short": "6e2352c",
+    "message": "docs: consolida evidências limitações testes e plano persistente",
+    "url": "https://github.com/havaianasdestruido/ChurrazMaster/commit/6e2352c585682a785107566655c5268f5709b039"
+  },
+  {
+    "repo": "ChurrazMaster",
+    "pr_number": 3,
+    "sha": "b5567efbe7ca660b98687a9305cdd43fef82a889",
+    "sha_short": "b5567ef",
+    "message": "docs: vincula pull request em rascunho ao plano da missão",
+    "url": "https://github.com/havaianasdestruido/ChurrazMaster/commit/b5567efbe7ca660b98687a9305cdd43fef82a889"
   },
   {
     "repo": "CivilConection",
@@ -2072,30 +2880,6 @@
     "url": "https://github.com/havaianasdestruido/ClassHub/commit/2666af7097e22a05cf6d8772dd71ad44ee2b6c1b"
   },
   {
-    "repo": "CNLeaks",
-    "pr_number": 3,
-    "sha": "84cca7554244bf01102228187388a234ab0f8dd1",
-    "sha_short": "84cca75",
-    "message": "Add SEO-optimized FAQ to README",
-    "url": "https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1"
-  },
-  {
-    "repo": "CNLeaks",
-    "pr_number": 2,
-    "sha": "7406c7323355740d3cab8948a0726dc987db4651",
-    "sha_short": "7406c73",
-    "message": "Render repository tree as nested Markdown list",
-    "url": "https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651"
-  },
-  {
-    "repo": "CNLeaks",
-    "pr_number": 1,
-    "sha": "cf0e67a5fa557d1991382c5917beaac2fb10e720",
-    "sha_short": "cf0e67a",
-    "message": "Add TREE.md: project file tree with hyperlinks",
-    "url": "https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720"
-  },
-  {
     "repo": "dadosabertos",
     "pr_number": 2,
     "sha": "f414d83bed8f82ab8b4bf08e958da0918cc53ed9",
@@ -2174,6 +2958,38 @@
     "sha_short": "b90f4e8",
     "message": "chore: add .gitignore, drop committed __pycache__ artifacts",
     "url": "https://github.com/havaianasdestruido/eleicoes-data/commit/b90f4e8d553e37a6caec61aa4b19cb981c4883ca"
+  },
+  {
+    "repo": "estudos",
+    "pr_number": 12,
+    "sha": "a93eee1b21e8c5bc827cd6fff611be75d6a669e5",
+    "sha_short": "a93eee1",
+    "message": "Add static notebook site deployment",
+    "url": "https://github.com/havaianasdestruido/estudos/commit/a93eee1b21e8c5bc827cd6fff611be75d6a669e5"
+  },
+  {
+    "repo": "estudos",
+    "pr_number": 11,
+    "sha": "c28e376a6ccd4ec48457422461e4330071e01cd4",
+    "sha_short": "c28e376",
+    "message": "Adiciona notebook de diagramas de corpo livre",
+    "url": "https://github.com/havaianasdestruido/estudos/commit/c28e376a6ccd4ec48457422461e4330071e01cd4"
+  },
+  {
+    "repo": "estudos",
+    "pr_number": 9,
+    "sha": "508dc4a983103e4e3f65bb6b4978d231ff423b38",
+    "sha_short": "508dc4a",
+    "message": "quimica: notebooks de acidos, bases, sais e oxidos (15 notebooks em 4 subpastas)",
+    "url": "https://github.com/havaianasdestruido/estudos/commit/508dc4a983103e4e3f65bb6b4978d231ff423b38"
+  },
+  {
+    "repo": "estudos",
+    "pr_number": 6,
+    "sha": "1309f79ccc924956937765c9bd87716b22c08dd9",
+    "sha_short": "1309f79",
+    "message": "feat(skill): skill de notebooks de quimica com moleculas 3D interativas",
+    "url": "https://github.com/havaianasdestruido/estudos/commit/1309f79ccc924956937765c9bd87716b22c08dd9"
   },
   {
     "repo": "estudos",
@@ -2440,6 +3256,14 @@
     "url": "https://github.com/havaianasdestruido/g1/commit/32dafde694e374755166647d12f8882665b8b2cc"
   },
   {
+    "repo": "GH7zMAGNET",
+    "pr_number": 1,
+    "sha": "c34e7fa839e5dddb5eef416f5cd3a5614a9317ac",
+    "sha_short": "c34e7fa",
+    "message": "Make torrent optional and upload backup artifact",
+    "url": "https://github.com/havaianasdestruido/GH7zMAGNET/commit/c34e7fa839e5dddb5eef416f5cd3a5614a9317ac"
+  },
+  {
     "repo": "Giggles-Shit",
     "pr_number": 4,
     "sha": "548d50eddb3166d9c5c2ac8a3cd5164f0e5bdc21",
@@ -2529,11 +3353,67 @@
   },
   {
     "repo": "global-sitemap",
+    "pr_number": 7,
+    "sha": "e25db4ab40d5cfb6c3604e5a638ea47e52938fa4",
+    "sha_short": "e25db4a",
+    "message": "fix(ci): stage only sitemap outputs via a tested helper script",
+    "url": "https://github.com/havaianasdestruido/global-sitemap/commit/e25db4ab40d5cfb6c3604e5a638ea47e52938fa4"
+  },
+  {
+    "repo": "global-sitemap",
+    "pr_number": 6,
+    "sha": "836b85165144886c510c4397c9058c675a067ce9",
+    "sha_short": "836b851",
+    "message": "fix(ci): don't fail the commit step on empty pathspecs",
+    "url": "https://github.com/havaianasdestruido/global-sitemap/commit/836b85165144886c510c4397c9058c675a067ce9"
+  },
+  {
+    "repo": "global-sitemap",
+    "pr_number": 5,
+    "sha": "4bb2c94c7b06b2f02bb842d99a1d82c77e1e80a3",
+    "sha_short": "4bb2c94",
+    "message": "feat: emit sitemaps.org XML instead of the plain-text sitemap",
+    "url": "https://github.com/havaianasdestruido/global-sitemap/commit/4bb2c94c7b06b2f02bb842d99a1d82c77e1e80a3"
+  },
+  {
+    "repo": "global-sitemap",
+    "pr_number": 4,
+    "sha": "8540e2e548a9fc495f51fe0a8aae1ff220d37ec7",
+    "sha_short": "8540e2e",
+    "message": "Update sitemap URLs to pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/global-sitemap/commit/8540e2e548a9fc495f51fe0a8aae1ff220d37ec7"
+  },
+  {
+    "repo": "global-sitemap",
+    "pr_number": 3,
+    "sha": "3ee6a591da9d76a2cfa9c813ca2127ae4cdfc86d",
+    "sha_short": "3ee6a59",
+    "message": "Switch published sitemap from XML to plain text",
+    "url": "https://github.com/havaianasdestruido/global-sitemap/commit/3ee6a591da9d76a2cfa9c813ca2127ae4cdfc86d"
+  },
+  {
+    "repo": "global-sitemap",
+    "pr_number": 2,
+    "sha": "8969c5213176d0cdafb81b39201d0bf27b7ad682",
+    "sha_short": "8969c52",
+    "message": "fix(ci): stop the sitemap commit from failing on a race",
+    "url": "https://github.com/havaianasdestruido/global-sitemap/commit/8969c5213176d0cdafb81b39201d0bf27b7ad682"
+  },
+  {
+    "repo": "global-sitemap",
     "pr_number": 1,
     "sha": "272c38b588280626b858d81fe555a38d1c51cb87",
     "sha_short": "272c38b",
     "message": "feat: token-less XML sitemap generator + GitHub Actions workflow",
     "url": "https://github.com/havaianasdestruido/global-sitemap/commit/272c38b588280626b858d81fe555a38d1c51cb87"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
+    "pr_number": 5,
+    "sha": "91e0245b7c15b09b0f8d14e87fd2e95e9596ee59",
+    "sha_short": "91e0245",
+    "message": "Fix Lighthouse target-size and low-resolution image audits",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/91e0245b7c15b09b0f8d14e87fd2e95e9596ee59"
   },
   {
     "repo": "havaianasdestruido.github.io",
@@ -2574,6 +3454,94 @@
     "sha_short": "56e00a9",
     "message": "[ImgBot] Optimize images",
     "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/56e00a93cf6a687245159cc63b09c106fe7270bb"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 17,
+    "sha": "5707209cfcd23a81c02d1f00c0327e832bbca1b6",
+    "sha_short": "5707209",
+    "message": "⚡ Bolt: Optimize array assignments in shaders",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/5707209cfcd23a81c02d1f00c0327e832bbca1b6"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 16,
+    "sha": "92131cd2806d8659565bff247b40de82afca3b9c",
+    "sha_short": "92131cd",
+    "message": "⚡ Bolt: Cache system32 files to reduce disk I/O in randEXE",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/92131cd2806d8659565bff247b40de82afca3b9c"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 15,
+    "sha": "767759a834cbfbb6a993e10f534bd3f2f832d26f",
+    "sha_short": "767759a",
+    "message": "⚡ Bolt: Optimize Math.Sqrt in Shader7",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/767759a834cbfbb6a993e10f534bd3f2f832d26f"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 14,
+    "sha": "4255922ad04a8b857f2f46b0ecf805e3c705d3a4",
+    "sha_short": "4255922",
+    "message": "⚡ Bolt: [performance improvement] Precompute Math.Sqrt in Shader7",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/4255922ad04a8b857f2f46b0ecf805e3c705d3a4"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 13,
+    "sha": "293df5c35cc75a731eb196e2745f14c919884966",
+    "sha_short": "293df5c",
+    "message": "⚡ Bolt: Optimize Math.Sqrt in Shader8 by precalculating values",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/293df5c35cc75a731eb196e2745f14c919884966"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 12,
+    "sha": "f69177f59106b0bbc672a55af0acfca3c5a52595",
+    "sha_short": "f69177f",
+    "message": "⚡ Bolt: Optimize tight parallel inner loop rendering logic in Shader3 and Shader4",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/f69177f59106b0bbc672a55af0acfca3c5a52595"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 11,
+    "sha": "045ee8eab40b0d0f0eee5fd473b9a8fd138998ef",
+    "sha_short": "045ee8e",
+    "message": "⚡ Bolt: Remove redundant channel memory writes in Shader2()",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/045ee8eab40b0d0f0eee5fd473b9a8fd138998ef"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 10,
+    "sha": "4df402b92263500c912f9b8d648a23a09725996d",
+    "sha_short": "4df402b",
+    "message": "⚡ Bolt: [performance improvement] Precompute frame-constant math in Shader5",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/4df402b92263500c912f9b8d648a23a09725996d"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 9,
+    "sha": "d21c89f4e31a50697762f21d4886083b476a762d",
+    "sha_short": "d21c89f",
+    "message": "⚡ Bolt: [performance improvement] Precompute Math.Sin and Math.Cos in Shader5",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/d21c89f4e31a50697762f21d4886083b476a762d"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 9,
+    "sha": "4ee5713e609f24425ee30267072d3dde764f7b15",
+    "sha_short": "4ee5713",
+    "message": "Fix parallel loop index to start at 8",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/4ee5713e609f24425ee30267072d3dde764f7b15"
+  },
+  {
+    "repo": "Hiphenatus",
+    "pr_number": 9,
+    "sha": "b5785038c6300e409b8146610fe72f8105bc7d4f",
+    "sha_short": "b578503",
+    "message": "Merge branch 'main' into bolt-perf-shader5-sincos-cache-5844525877872971098",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/b5785038c6300e409b8146610fe72f8105bc7d4f"
   },
   {
     "repo": "Hiphenatus",
@@ -2638,6 +3606,158 @@
     "sha_short": "1bc3462",
     "message": "⚡ Bolt: Cache loop-invariant math calculations in Shaders",
     "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/1bc346215cd7465722f1d51239d262f69b14a9d9"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "pr_number": 3,
+    "sha": "ffb13b96aa189c42e1a163c3db16c2082a7344f2",
+    "sha_short": "ffb13b9",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/howtoscreenshot-steamdeck/commit/ffb13b96aa189c42e1a163c3db16c2082a7344f2"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "pr_number": 2,
+    "sha": "29be4c2f181ab4be9dbc349a3fec15a8db87d13f",
+    "sha_short": "29be4c2",
+    "message": "Address review feedback on Steam Deck guide",
+    "url": "https://github.com/havaianasdestruido/howtoscreenshot-steamdeck/commit/29be4c2f181ab4be9dbc349a3fec15a8db87d13f"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "pr_number": 1,
+    "sha": "e26aa7ad3119ca727b8479118d1eda0326a7f0b3",
+    "sha_short": "e26aa7a",
+    "message": "Add Steam Deck screenshot guide",
+    "url": "https://github.com/havaianasdestruido/howtoscreenshot-steamdeck/commit/e26aa7ad3119ca727b8479118d1eda0326a7f0b3"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 12,
+    "sha": "e9dc47d57bfb6d87489383bfc6294aecd7258753",
+    "sha_short": "e9dc47d",
+    "message": "⚡ Bolt: [performance improvement] Optimize GDIPayload9 using angle-addition identity",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/e9dc47d57bfb6d87489383bfc6294aecd7258753"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 11,
+    "sha": "a486657aed91305ec1245c5070a544dcba447bdd",
+    "sha_short": "a486657",
+    "message": "⚡ Bolt: Optimize GDIPayload53 inner loop trig via angle-addition identity",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/a486657aed91305ec1245c5070a544dcba447bdd"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 10,
+    "sha": "c02ad6b44d5319a9bc81fb9a43aa11c6aa786fb4",
+    "sha_short": "c02ad6b",
+    "message": "⚡ Bolt: Optimize trigonometric functions in GDIPayload55 by using angle-addition identity",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/c02ad6b44d5319a9bc81fb9a43aa11c6aa786fb4"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 9,
+    "sha": "47884b9179c8e5549e7bb822384001c7cc4209b3",
+    "sha_short": "47884b9",
+    "message": "⚡ Bolt: Optimize Payload 50 using trigonometric identities",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/47884b9179c8e5549e7bb822384001c7cc4209b3"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 8,
+    "sha": "447bbfc6afd58df06333b3044cf582c9688ad605",
+    "sha_short": "447bbfc",
+    "message": "⚡ Bolt: Optimize Payload 56 trig math by extracting terms out of loop",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/447bbfc6afd58df06333b3044cf582c9688ad605"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 7,
+    "sha": "edb32550615ed2611799706572b0052c706b2cd6",
+    "sha_short": "edb3255",
+    "message": "⚡ Bolt: Batched random bit generation in GDIPayload74",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/edb32550615ed2611799706572b0052c706b2cd6"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 6,
+    "sha": "cffc5a655a14232ef61966a05d2b13108956913c",
+    "sha_short": "cffc5a6",
+    "message": "⚡ Bolt: [performance improvement] Precompute distance squares in GDIPayload22",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/cffc5a655a14232ef61966a05d2b13108956913c"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 5,
+    "sha": "8480acfb6e1ba34ec2381d3868ef5b7a200489d0",
+    "sha_short": "8480acf",
+    "message": "⚡ Bolt: [performance improvement] Batched random bit generation in GDIPayload70",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/8480acfb6e1ba34ec2381d3868ef5b7a200489d0"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 4,
+    "sha": "f1530e5dc7de346acc391b8579b74fda30e4348d",
+    "sha_short": "f1530e5",
+    "message": "perf: cache frame-invariant per-pixel math in RAM (fxcache)",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/f1530e5dc7de346acc391b8579b74fda30e4348d"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 3,
+    "sha": "1a814f60782a2882780c990062c6524f97f835c3",
+    "sha_short": "1a814f6",
+    "message": "⚡ Bolt: [performance improvement] extract invariant trig calculations",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/1a814f60782a2882780c990062c6524f97f835c3"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 3,
+    "sha": "a24e9aa461588bffdcf3ab9393a16bdbfa3698ea",
+    "sha_short": "a24e9aa",
+    "message": "⚡ Bolt: [performance improvement] extract invariant trig calculations",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/a24e9aa461588bffdcf3ab9393a16bdbfa3698ea"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 1,
+    "sha": "990dfc5816a6969b92c56b45afd698d3d9ff8a10",
+    "sha_short": "990dfc5",
+    "message": "⚡ Bolt: Extracted invariant trigonometric calculations in GDIPayload59",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/990dfc5816a6969b92c56b45afd698d3d9ff8a10"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 1,
+    "sha": "a30a1c3ea60779d8b6c0e30f902078f907ff1d50",
+    "sha_short": "a30a1c3",
+    "message": "Fix compilation errors and warnings on MSVC",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/a30a1c3ea60779d8b6c0e30f902078f907ff1d50"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 1,
+    "sha": "6447f49ece46c774f96e7dc1545993dab1689c29",
+    "sha_short": "6447f49",
+    "message": "Fix artifact upload path in GitHub Actions",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/6447f49ece46c774f96e7dc1545993dab1689c29"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 1,
+    "sha": "9e3c97a6e9882d7b63cb9b22cd8fa7d5b423c535",
+    "sha_short": "9e3c97a",
+    "message": "Fix artifact upload path for Win32 and x64 builds",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/9e3c97a6e9882d7b63cb9b22cd8fa7d5b423c535"
+  },
+  {
+    "repo": "HPPD",
+    "pr_number": 1,
+    "sha": "2e141446a017cb58781f429a52e95981b7b564a4",
+    "sha_short": "2e14144",
+    "message": "Fix artifact upload action path syntax",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/2e141446a017cb58781f429a52e95981b7b564a4"
   },
   {
     "repo": "js-bot-detector",
@@ -2713,14 +3833,6 @@
   },
   {
     "repo": "microsoft",
-    "pr_number": 8,
-    "sha": "5bd9b417b750655a82e5dcf09254aecf39309820",
-    "sha_short": "5bd9b41",
-    "message": "⚡ Bolt: Optimize FlReadWrite loops in FLOPPY.C",
-    "url": "https://github.com/havaianasdestruido/microsoft/commit/5bd9b417b750655a82e5dcf09254aecf39309820"
-  },
-  {
-    "repo": "microsoft",
     "pr_number": 7,
     "sha": "6f5bbd1388e1ca9ab1b3b7b359911e7e1d52240f",
     "sha_short": "6f5bbd1",
@@ -2734,6 +3846,22 @@
     "sha_short": "f5ceef3",
     "message": "⚡ Bolt: Optimize divisions in readtoc.c",
     "url": "https://github.com/havaianasdestruido/microsoft/commit/f5ceef39700474612c32b39fc523e88f5d991d69"
+  },
+  {
+    "repo": "microsoft",
+    "pr_number": 9,
+    "sha": "39bc3c4ab829cadc33da63dd42368b1333d9c14d",
+    "sha_short": "39bc3c4",
+    "message": "⚡ Bolt: Optimize loop invariant divisions in MGA brush cache",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/39bc3c4ab829cadc33da63dd42368b1333d9c14d"
+  },
+  {
+    "repo": "microsoft",
+    "pr_number": 8,
+    "sha": "5bd9b417b750655a82e5dcf09254aecf39309820",
+    "sha_short": "5bd9b41",
+    "message": "⚡ Bolt: Optimize FlReadWrite loops in FLOPPY.C",
+    "url": "https://github.com/havaianasdestruido/microsoft/commit/5bd9b417b750655a82e5dcf09254aecf39309820"
   },
   {
     "repo": "microsoft",
@@ -2801,6 +3929,38 @@
   },
   {
     "repo": "mshearts",
+    "pr_number": 17,
+    "sha": "5a107a97c1fa496bc43585d9b33f98934ebafb5d",
+    "sha_short": "5a107a9",
+    "message": "ci: add build workflow that publishes mshearts.exe artifact",
+    "url": "https://github.com/havaianasdestruido/mshearts/commit/5a107a97c1fa496bc43585d9b33f98934ebafb5d"
+  },
+  {
+    "repo": "mshearts",
+    "pr_number": 16,
+    "sha": "84a41d75a91240e638fc11804f3b4c1a51fca3d2",
+    "sha_short": "84a41d7",
+    "message": "Fix all open issues (#2-#13)",
+    "url": "https://github.com/havaianasdestruido/mshearts/commit/84a41d75a91240e638fc11804f3b4c1a51fca3d2"
+  },
+  {
+    "repo": "mshearts",
+    "pr_number": 16,
+    "sha": "524a02e0cf5e67a076507f4ec31c8cf8881844d5",
+    "sha_short": "524a02e",
+    "message": "Fix all open issues (#2-#13)",
+    "url": "https://github.com/havaianasdestruido/mshearts/commit/524a02e0cf5e67a076507f4ec31c8cf8881844d5"
+  },
+  {
+    "repo": "mshearts",
+    "pr_number": 15,
+    "sha": "f49a181f55d612fddafba0cdf176546e4deb2ecc",
+    "sha_short": "f49a181",
+    "message": "⚡ Bolt: Replace __builtin_popcount with cross-platform bit counting",
+    "url": "https://github.com/havaianasdestruido/mshearts/commit/f49a181f55d612fddafba0cdf176546e4deb2ecc"
+  },
+  {
+    "repo": "mshearts",
     "pr_number": 14,
     "sha": "789c3935826119871327b6af8961cedf3914a38a",
     "sha_short": "789c393",
@@ -2817,179 +3977,171 @@
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 25,
-    "sha": "1dabaa8c47719a00f88c9a58b17d39fcbde5527e",
-    "sha_short": "1dabaa8",
-    "message": "docs: add AGENTS.md enforcing source-only (C/C++/Batch) changes",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/1dabaa8c47719a00f88c9a58b17d39fcbde5527e"
+    "pr_number": 52,
+    "sha": "dee7ce32af924a4c587581677040982c3f08adb4",
+    "sha_short": "dee7ce3",
+    "message": "Fix Docusaurus OOM: emit function index as static HTML",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/dee7ce32af924a4c587581677040982c3f08adb4"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 24,
-    "sha": "c952ddcdce699b2e1ee5d942e3ff2fcfebb9e096",
-    "sha_short": "c952ddc",
-    "message": "⚡ Bolt: optimize agents/verify.py link validation loop",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/c952ddcdce699b2e1ee5d942e3ff2fcfebb9e096"
+    "pr_number": 51,
+    "sha": "7c4a085c6f2d4a934cca29a5236f4b645ac50f3f",
+    "sha_short": "7c4a085",
+    "message": "docs: update README page count for the 30-page site",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/7c4a085c6f2d4a934cca29a5236f4b645ac50f3f"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 23,
-    "sha": "9323546305257b19547aad121eab200751309405",
-    "sha_short": "9323546",
-    "message": "Fix assignment in conditional operator in GetResultHeader",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/9323546305257b19547aad121eab200751309405"
+    "pr_number": 51,
+    "sha": "69b1a4ddecfe3d1d8f25ed8a66ea9ed4e1b1412e",
+    "sha_short": "69b1a4d",
+    "message": "docs: add review of PRs #48, #49 and #50",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/69b1a4ddecfe3d1d8f25ed8a66ea9ed4e1b1412e"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 22,
-    "sha": "416bdb4f7165ab6fa0172afe095dfea8c2d52c7e",
-    "sha_short": "416bdb4",
-    "message": "palette: improve screen reader accessibility on IE system error pages",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/416bdb4f7165ab6fa0172afe095dfea8c2d52c7e"
+    "pr_number": 50,
+    "sha": "1aae389c72dfd8f6bc54f589c7c6b4615efb76ba",
+    "sha_short": "1aae389",
+    "message": "Expand all wiki pages into the ultimate Windows source & API reference",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/1aae389c72dfd8f6bc54f589c7c6b4615efb76ba"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 21,
-    "sha": "ac23d576dc66593725ea6744263fc25d1b9c1cda",
-    "sha_short": "ac23d57",
-    "message": "🎨 Palette: Improve accessibility on HTTP error pages",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ac23d576dc66593725ea6744263fc25d1b9c1cda"
+    "pr_number": 49,
+    "sha": "e0a5a8689f6d749b0b3c89cd5037a40a60dc2750",
+    "sha_short": "e0a5a86",
+    "message": "docs: expand every guide page and add 19 API reference pages",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/e0a5a8689f6d749b0b3c89cd5037a40a60dc2750"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 20,
-    "sha": "b26e91e438ba07f25a9fcf0cb004ca95c03627f1",
-    "sha_short": "b26e91e",
-    "message": "⚡ Bolt: optimize source parsing and directory tree grouping in catalog generation",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b26e91e438ba07f25a9fcf0cb004ca95c03627f1"
+    "pr_number": 48,
+    "sha": "86fbe293b2f1a11d7767da37cd433341ec64f78f",
+    "sha_short": "86fbe29",
+    "message": "docs: add Windows API pages and verified win32 examples",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/86fbe293b2f1a11d7767da37cd433341ec64f78f"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 19,
-    "sha": "ccbf6f1ad295982422fb3042725b315c75e07e65",
-    "sha_short": "ccbf6f1",
-    "message": "Fix assignment operator bug in database insertion error check",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ccbf6f1ad295982422fb3042725b315c75e07e65"
+    "pr_number": 47,
+    "sha": "720036fed270907e6cbd555ca3c73274d18baccd",
+    "sha_short": "720036f",
+    "message": "docs: expand the site to 11 guide pages and add a FAQ to every page",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/720036fed270907e6cbd555ca3c73274d18baccd"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 18,
-    "sha": "30bb5676e81c45b28ffbd567965f2a96f51346f1",
-    "sha_short": "30bb567",
-    "message": "⚡ Bolt: Optimize catalog generation parsing and directory grouping",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/30bb5676e81c45b28ffbd567965f2a96f51346f1"
+    "pr_number": 46,
+    "sha": "6038e04a2184404d2255477eecfa47c2e9b9fd7d",
+    "sha_short": "6038e04",
+    "message": "🛡️ Sentinel: [HIGH] Fix termdd channel rebinding use-after-free (CVE-2019-0708)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6038e04a2184404d2255477eecfa47c2e9b9fd7d"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 17,
-    "sha": "bfeaddd04bc2dff08cdf80c058b475c0769543e2",
-    "sha_short": "bfeaddd",
-    "message": "Fix uninitialized pointer and buffer overflow in SMSS branding registry lookup.",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/bfeaddd04bc2dff08cdf80c058b475c0769543e2"
+    "pr_number": 45,
+    "sha": "e0a64fdf50c9b49da5dde5d54bcaf38f63978bc6",
+    "sha_short": "e0a64fd",
+    "message": "Fix buffer overflow and memory leaks in srv mailslot",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/e0a64fdf50c9b49da5dde5d54bcaf38f63978bc6"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 16,
-    "sha": "74bc53acd8bc45dd1478db89812390ac3aa4b727",
-    "sha_short": "74bc53a",
-    "message": "Fix form accessibility and decorative icon alt text in ASP search sample",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/74bc53acd8bc45dd1478db89812390ac3aa4b727"
+    "pr_number": 44,
+    "sha": "e8a950ce71a264f37bf0b72604fbd3c69197feb4",
+    "sha_short": "e8a950c",
+    "message": "🛡️ Sentinel: Fix buffer overflow in IIS UL snd test client",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/e8a950ce71a264f37bf0b72604fbd3c69197feb4"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 15,
-    "sha": "7422ce1a9877238d51ebca3aa1c04b4cfafd9447",
-    "sha_short": "7422ce1",
-    "message": "Fix transposed memset arguments in OVERLAPPED initializations",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/7422ce1a9877238d51ebca3aa1c04b4cfafd9447"
+    "pr_number": 43,
+    "sha": "231440c7ca722c2ab1e32ea6b71619d0681ede2e",
+    "sha_short": "231440c",
+    "message": "Fix physical memory writable mapping race in VDM initialization",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/231440c7ca722c2ab1e32ea6b71619d0681ede2e"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 14,
-    "sha": "007021e034e34ccc9518b4754f56e70f54a0b828",
-    "sha_short": "007021e",
-    "message": "I've improved the HTML accessibility in the Indexing Service search form.",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/007021e034e34ccc9518b4754f56e70f54a0b828"
+    "pr_number": 42,
+    "sha": "4f7be2b10dd658f2336b8e6f550ac78981b4844b",
+    "sha_short": "4f7be2b",
+    "message": "Fix crash in documentation generator test-evidence lookup",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4f7be2b10dd658f2336b8e6f550ac78981b4844b"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 13,
-    "sha": "166133ba9c75488311a737d2de15902608365c6b",
-    "sha_short": "166133b",
-    "message": "⚡ Bolt: optimize doc verification with memoized file existence checks",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/166133ba9c75488311a737d2de15902608365c6b"
+    "pr_number": 40,
+    "sha": "82014576c8c7949cbe8cf2d97d265bbbd666013d",
+    "sha_short": "8201457",
+    "message": "Add generated Docusaurus documentation site",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/82014576c8c7949cbe8cf2d97d265bbbd666013d"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 12,
-    "sha": "edadbc68e82935170b8e6b7966e5679a326ef6b3",
-    "sha_short": "edadbc6",
-    "message": "🛡️ Sentinel: Fix hardcoded product keys in README.md",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/edadbc68e82935170b8e6b7966e5679a326ef6b3"
+    "pr_number": 39,
+    "sha": "0b8337a007e4af6e2f2ed3d47d8900db101812b6",
+    "sha_short": "0b8337a",
+    "message": "Fix assignment in conditionals in NetMeeting audio codec initialization",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0b8337a007e4af6e2f2ed3d47d8900db101812b6"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 11,
-    "sha": "18894c57a688caf26105599a740619fe4b741606",
-    "sha_short": "18894c5",
-    "message": "⚡ Bolt: Optimize agents/verify.py link verification",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/18894c57a688caf26105599a740619fe4b741606"
+    "pr_number": 38,
+    "sha": "b184f89114dc3bc0b21e01890446e7d4fabcd632",
+    "sha_short": "b184f89",
+    "message": "🛡️ Sentinel: [HIGH] Fix uninitialized stack buffer in path canonicalization",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b184f89114dc3bc0b21e01890446e7d4fabcd632"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 10,
-    "sha": "ac5fb7d9b1d6a072eb14e95f16ed73c0400f4b4e",
-    "sha_short": "ac5fb7d",
-    "message": "🎨 Palette: Add alt=\"\" to decorative help icons in User Accounts HTML",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ac5fb7d9b1d6a072eb14e95f16ed73c0400f4b4e"
+    "pr_number": 37,
+    "sha": "d9b0bcd84d0995517d760355720db8ed091acb15",
+    "sha_short": "d9b0bcd",
+    "message": "🛡️ Sentinel: Fix BackUpPath buffer underwrite (NT-AUDIT-002)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/d9b0bcd84d0995517d760355720db8ed091acb15"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 9,
-    "sha": "ca67fd91e02ed569da0dc1aa0750dc0a219b7b45",
-    "sha_short": "ca67fd9",
-    "message": "fix(security): remove plain-text product keys from README",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ca67fd91e02ed569da0dc1aa0750dc0a219b7b45"
+    "pr_number": 36,
+    "sha": "40174082f7b35defc8831b4a37a1ab20045516e8",
+    "sha_short": "4017408",
+    "message": "🛡️ Sentinel: [CRITICAL] Fix NetSetup log stack overflow (NT-AUDIT-001)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/40174082f7b35defc8831b4a37a1ab20045516e8"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 8,
-    "sha": "9d9005e3f77e178fa211bb2e1039034bab3910cb",
-    "sha_short": "9d9005e",
-    "message": "Improve image accessibility on 404 error page",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/9d9005e3f77e178fa211bb2e1039034bab3910cb"
+    "pr_number": 35,
+    "sha": "8ba6a5c45ee9a70f258ba6c78f68f613870b10f0",
+    "sha_short": "8ba6a5c",
+    "message": "🛡️ Sentinel: Fix SrvSmbWriteRaw bounds check underflow (NT-AUDIT-006)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/8ba6a5c45ee9a70f258ba6c78f68f613870b10f0"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 7,
-    "sha": "8745fdcd71aea1b36a0febf5f598cb40fbdc0ad2",
-    "sha_short": "8745fdc",
-    "message": "⚡ Bolt: Optimize Path resolution and file reading in agents/verify.py",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/8745fdcd71aea1b36a0febf5f598cb40fbdc0ad2"
+    "pr_number": 34,
+    "sha": "3855f2afc0f25691ea6dcf1b055f8cb2c3646fff",
+    "sha_short": "3855f2a",
+    "message": "⚡ Bolt: optimize link parsing and path splitting in verify.py",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3855f2afc0f25691ea6dcf1b055f8cb2c3646fff"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 6,
-    "sha": "ad90633d215872abc155afd1f321174902c012c8",
-    "sha_short": "ad90633",
-    "message": "docs: record kernel performance audit findings",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ad90633d215872abc155afd1f321174902c012c8"
+    "pr_number": 33,
+    "sha": "0cd559d76ebb90e0dcd692a78d4fd3142ce19596",
+    "sha_short": "0cd559d",
+    "message": "docs: consolidate security audit bulletin",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0cd559d76ebb90e0dcd692a78d4fd3142ce19596"
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 6,
-    "sha": "ffcef0a6276443ae259b50e8e0058677e6c85594",
-    "sha_short": "ffcef0a",
-    "message": "perf: avoid repeated triage dump validation",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/ffcef0a6276443ae259b50e8e0058677e6c85594"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 6,
-    "sha": "d90d2f35f5a163cc727984c35cfe030cbe2f9f45",
-    "sha_short": "d90d2f3",
-    "message": "merge: preserve published audit report",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/d90d2f35f5a163cc727984c35cfe030cbe2f9f45"
+    "pr_number": 32,
+    "sha": "b64e04484b2ddfb41a009ef94f51a6c554d8d12a",
+    "sha_short": "b64e044",
+    "message": "docs: add source-level security bulletin",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b64e04484b2ddfb41a009ef94f51a6c554d8d12a"
   },
   {
     "repo": "Neo-Order-project",
@@ -3272,6 +4424,118 @@
     "url": "https://github.com/havaianasdestruido/orelha/commit/dee20af3633d20f0fcd76b1c06b48805c60ca791"
   },
   {
+    "repo": "osdbits-wasm",
+    "pr_number": 13,
+    "sha": "d90129c44efbcbdeb3bbdba053ed3d056967cd3d",
+    "sha_short": "d90129c",
+    "message": "Redesign all UI to UILess no-ui-browser-apps rules",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/d90129c44efbcbdeb3bbdba053ed3d056967cd3d"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 12,
+    "sha": "fdf10e3eafd3ec8568c46b17d21789f4956e8f65",
+    "sha_short": "fdf10e3",
+    "message": "Add Canvas 2D fallback for unavailable WebGPU",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/fdf10e3eafd3ec8568c46b17d21789f4956e8f65"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 11,
+    "sha": "0f39042bb07fe47a2078e3133f5053c8fdbe4558",
+    "sha_short": "0f39042",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/0f39042bb07fe47a2078e3133f5053c8fdbe4558"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 10,
+    "sha": "f24a0b9a6dd228f140e8f8ca4a0a5ae928320b81",
+    "sha_short": "f24a0b9",
+    "message": "fix(menu): stop dropping Mode D pointer clicks inside the config transition",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/f24a0b9a6dd228f140e8f8ca4a0a5ae928320b81"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 7,
+    "sha": "8e034daab316d93d7a2b03467736bfac2bba9d88",
+    "sha_short": "8e034da",
+    "message": "Deploy static site to GitHub Pages in CI",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/8e034daab316d93d7a2b03467736bfac2bba9d88"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 5,
+    "sha": "9e1e0df6c9ab50ebab1e718b3257f93fe31be417",
+    "sha_short": "9e1e0df",
+    "message": "build: configure offline Rust/WASM, strict TypeScript, WebGPU Playwright, and legal guard toolchain",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/9e1e0df6c9ab50ebab1e718b3257f93fe31be417"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 5,
+    "sha": "61a0248dfee26e0277e4b2d2fda7b7fd70e23f0c",
+    "sha_short": "61a0248",
+    "message": "add: implement deterministic Rust/WASM simulation core and C-ABI bridge for Modes A-E",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/61a0248dfee26e0277e4b2d2fda7b7fd70e23f0c"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 5,
+    "sha": "b3787e1095bb15611d7976aaaede1edeb89b554d",
+    "sha_short": "b3787e1",
+    "message": "add: implement clean-room procedural texture synthesizer, LZ resource importer, and PS2-GS WebGPU renderer",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/b3787e1095bb15611d7976aaaede1edeb89b554d"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 5,
+    "sha": "739817d87317dc62f8d2f75094d3a1a3eff7c9fb",
+    "sha_short": "739817d",
+    "message": "add: implement read-back-verified IndexedDB/OPFS persistence, Web Audio engine, and PS2 UI shell",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/739817d87317dc62f8d2f75094d3a1a3eff7c9fb"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 5,
+    "sha": "d660310965598ac1d6043071d34d379967cd5817",
+    "sha_short": "d660310",
+    "message": "test: add 12,500-case property/fuzz, unit, cold-restart persistence, visual golden, leak, and prod E2E suites",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/d660310965598ac1d6043071d34d379967cd5817"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "pr_number": 1,
+    "sha": "0176bf5608adf4f586a5a38c94864ce34225d23f",
+    "sha_short": "0176bf5",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/osdbits-wasm/commit/0176bf5608adf4f586a5a38c94864ce34225d23f"
+  },
+  {
+    "repo": "p2unrealscript",
+    "pr_number": 6,
+    "sha": "68b44a968856b61d8557fae950a5fbd33c1d8e50",
+    "sha_short": "68b44a9",
+    "message": "Compress texture assets with mild lossy DXT (engine-native), -46% bytes",
+    "url": "https://github.com/havaianasdestruido/p2unrealscript/commit/68b44a968856b61d8557fae950a5fbd33c1d8e50"
+  },
+  {
+    "repo": "p2unrealscript",
+    "pr_number": 5,
+    "sha": "04aa2667f57d1333c685f9b27b7e2ab6973c4b23",
+    "sha_short": "04aa266",
+    "message": "Optimize hot loops: cache MapScreen MapPoint scans, drop hot-path log I/O",
+    "url": "https://github.com/havaianasdestruido/p2unrealscript/commit/04aa2667f57d1333c685f9b27b7e2ab6973c4b23"
+  },
+  {
+    "repo": "p2unrealscript",
+    "pr_number": 4,
+    "sha": "71d226d16f7da2a617b311720b42a185a0f4853b",
+    "sha_short": "71d226d",
+    "message": "Optimize math hot paths; add source-embedded sine LUT (audited)",
+    "url": "https://github.com/havaianasdestruido/p2unrealscript/commit/71d226d16f7da2a617b311720b42a185a0f4853b"
+  },
+  {
     "repo": "p2unrealscript",
     "pr_number": 3,
     "sha": "359930be0c43cdec52a4f0fd20c00d9dec215205",
@@ -3352,6 +4616,94 @@
     "url": "https://github.com/havaianasdestruido/plainhtml-me/commit/c16e8d89d729bb2af68759765f5ad5a4c57214ef"
   },
   {
+    "repo": "Portugol-Studio",
+    "pr_number": 2,
+    "sha": "4f5b4d86a7a9a312cb5418d33a2b1404c5e7669f",
+    "sha_short": "4f5b4d8",
+    "message": "Fix P0 startup, save, console, and output issues",
+    "url": "https://github.com/havaianasdestruido/Portugol-Studio/commit/4f5b4d86a7a9a312cb5418d33a2b1404c5e7669f"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "pr_number": 1,
+    "sha": "1e10d36b7646c38acdbf9a0ed67b113b299b9b3b",
+    "sha_short": "1e10d36",
+    "message": ":memo: Adiciona ISSUES.md com a triagem do backlog aberto",
+    "url": "https://github.com/havaianasdestruido/Portugol-Studio/commit/1e10d36b7646c38acdbf9a0ed67b113b299b9b3b"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 6,
+    "sha": "19182b21d0b3b7a75d16b2c4e267ead7b4dfb65d",
+    "sha_short": "19182b2",
+    "message": "feat(phase-04): UPackage parser, UE2 object loaders, layered VFS, asset worker & legal docs",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/19182b21d0b3b7a75d16b2c4e267ead7b4dfb65d"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 6,
+    "sha": "be5c9b71febcd4ad05c31cc547f326a7377dc9eb",
+    "sha_short": "be5c9b7",
+    "message": "fix(test): use 64-byte header size in build_minimal_package",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/be5c9b71febcd4ad05c31cc547f326a7377dc9eb"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 5,
+    "sha": "d4945968df8319f6446e22bec47b92355ca62cef",
+    "sha_short": "d494596",
+    "message": "Phase 03: toolchain WASM + hello WebGPU fullscreen",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/d4945968df8319f6446e22bec47b92355ca62cef"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 5,
+    "sha": "406227ac2cf1cb8fcfa749852bd4c7321d32ec85",
+    "sha_short": "406227a",
+    "message": "ci: separa o build WASM em passos com anotacoes de erro legiveis",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/406227ac2cf1cb8fcfa749852bd4c7321d32ec85"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 5,
+    "sha": "518896e51ed84ee3b1d744b5bb7003d4cd2cfb04",
+    "sha_short": "518896e",
+    "message": "fix(runtime): dt f64 -> f32 na rotacao do triangulo",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/518896e51ed84ee3b1d744b5bb7003d4cd2cfb04"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 4,
+    "sha": "0bdc3e5488d5a38c36d625205226a3e0d862c1b2",
+    "sha_short": "0bdc3e5",
+    "message": "Phase 02: compile UnrealScript sources to audited IR",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/0bdc3e5488d5a38c36d625205226a3e0d862c1b2"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 3,
+    "sha": "a9f688b7c025c2d9eb3db431a9ba53fb6474c12b",
+    "sha_short": "a9f688b",
+    "message": "Phase 01: CI, GitHub Pages, sync com fork, hash de assets e service worker",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/a9f688b7c025c2d9eb3db431a9ba53fb6474c12b"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 2,
+    "sha": "0fefb67b1a20b6659b66e9a67823cb5f8bf03a9d",
+    "sha_short": "0fefb67",
+    "message": "Phase 00: fundacao e decisoes (ADRs 001-005 + estrutura do repo)",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/0fefb67b1a20b6659b66e9a67823cb5f8bf03a9d"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 1,
+    "sha": "beb3736321db50c24fd38b5a0392ced659ebccd0",
+    "sha_short": "beb3736",
+    "message": "docs: bundle game assets in the deploy; no user copy required, DMCA takedown accepted",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/beb3736321db50c24fd38b5a0392ced659ebccd0"
+  },
+  {
     "repo": "Projeto-TCC",
     "pr_number": 4,
     "sha": "139463983661f2ec597705110d14842ea0e38662",
@@ -3398,6 +4750,134 @@
     "sha_short": "0fbaa8c",
     "message": "fix(bercos): endurece migracao 001 (constraints, idempotencia, pre-requisitos) apos revisao",
     "url": "https://github.com/havaianasdestruido/Projeto-TCC/commit/0fbaa8c2b5257cd66fcf54275a7b5ab9563826bf"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 25,
+    "sha": "d48034ea2958a4905b7bb0aedf04b164d58f0e83",
+    "sha_short": "d48034e",
+    "message": "⚡ Bolt: Optimize MIDI parsing in processBlock",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/d48034ea2958a4905b7bb0aedf04b164d58f0e83"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 24,
+    "sha": "d387fe13e888c653210952bf33567e7bd89f8efb",
+    "sha_short": "d387fe1",
+    "message": "⚡ Bolt: Optimize JSON string building and atomic loads",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/d387fe13e888c653210952bf33567e7bd89f8efb"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 23,
+    "sha": "296192ceb81b7e09cf44edc1e53c6b17d4fdd314",
+    "sha_short": "296192c",
+    "message": "perf: Replace juce::String with std::string for WebSocket JSON payload construction",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/296192ceb81b7e09cf44edc1e53c6b17d4fdd314"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 22,
+    "sha": "02fc90d105a7984bb5d974320ecdfb6d4f7a9501",
+    "sha_short": "02fc90d",
+    "message": "⚡ Bolt: Optimize real-time telemetry lock with juce::SpinLock",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/02fc90d105a7984bb5d974320ecdfb6d4f7a9501"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 21,
+    "sha": "6167a916b380b2f7207df690ba27261a7f6914d9",
+    "sha_short": "6167a91",
+    "message": "Eliminate audio thread blocking on port change by using atomic port signalling for background thread socket rebinding.",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/6167a916b380b2f7207df690ba27261a7f6914d9"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 20,
+    "sha": "7eaba03888c2c1c08de0ea3e95315b75ee26cd45",
+    "sha_short": "7eaba03",
+    "message": "Optimize PositionData allocation in processBlock",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/7eaba03888c2c1c08de0ea3e95315b75ee26cd45"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 19,
+    "sha": "35aeb064b3603d46add84684ade51a2e61c6134b",
+    "sha_short": "35aeb06",
+    "message": "Use std::to_chars for fast, allocation-free double-to-string formatting",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/35aeb064b3603d46add84684ade51a2e61c6134b"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 18,
+    "sha": "c76c177afc856d698e46abf4482febaf3f0c74f1",
+    "sha_short": "c76c177",
+    "message": "Add cross-platform build workflow for Windows, macOS and Linux",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/c76c177afc856d698e46abf4482febaf3f0c74f1"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 18,
+    "sha": "28aa37398bc11ad0eef8b41e22a10e803bea5911",
+    "sha_short": "28aa373",
+    "message": "ci: add cross-platform build workflow (Windows/macOS/Linux)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/28aa37398bc11ad0eef8b41e22a10e803bea5911"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 18,
+    "sha": "7e92020ea30bb8a894a0caba95772589fa1e41ac",
+    "sha_short": "7e92020",
+    "message": "ci: fix Windows build, widen build matrix triggers and harden packaging",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/7e92020ea30bb8a894a0caba95772589fa1e41ac"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 18,
+    "sha": "3680cfc6d7d227679ee1d92230a7bcadb8356fa8",
+    "sha_short": "3680cfc",
+    "message": "Merge remote-tracking branch 'origin/arena/172b94d9-pwsv' into arena/172b94d9-pwsv",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/3680cfc6d7d227679ee1d92230a7bcadb8356fa8"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 18,
+    "sha": "756398882820edbadb81169b7405edf1bcd0ed6d",
+    "sha_short": "7563988",
+    "message": "fix(ci): keep project VERSION literal so build.py can read it",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/756398882820edbadb81169b7405edf1bcd0ed6d"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 17,
+    "sha": "029194a9f32d55f4f3f26a73f025e0791913d6e9",
+    "sha_short": "029194a",
+    "message": "Batch atomic operations in MIDI processing loop",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/029194a9f32d55f4f3f26a73f025e0791913d6e9"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 16,
+    "sha": "5983451c98d666d8ddf689d734a5f3e55b9ef581",
+    "sha_short": "5983451",
+    "message": "Remove temporary String heap allocations during serialization and UI updates",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/5983451c98d666d8ddf689d734a5f3e55b9ef581"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 15,
+    "sha": "a0cffe6ec639e26abecb75b71c469ad578a5fff9",
+    "sha_short": "a0cffe6",
+    "message": "Skip telemetry overhead when no clients are connected",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/a0cffe6ec639e26abecb75b71c469ad578a5fff9"
+  },
+  {
+    "repo": "PWSV",
+    "pr_number": 14,
+    "sha": "ba634421d8740ecc2a0d5329c377642e67dd5f34",
+    "sha_short": "ba63442",
+    "message": "Optimize WebSocketServer select loop",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/ba634421d8740ecc2a0d5329c377642e67dd5f34"
   },
   {
     "repo": "PWSV",
@@ -3464,76 +4944,116 @@
     "url": "https://github.com/havaianasdestruido/PWSV/commit/b06460935d4dfe96b44003eaf5751c7ebe9b2694"
   },
   {
-    "repo": "PWSV",
-    "pr_number": 5,
-    "sha": "cb1ee79aac417e7adfa8e3e6b6730033165b584f",
-    "sha_short": "cb1ee79",
-    "message": "Optimize WebSocketServer position update with try_lock",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/cb1ee79aac417e7adfa8e3e6b6730033165b584f"
-  },
-  {
-    "repo": "PWSV",
-    "pr_number": 4,
-    "sha": "f6e547acb67ec553ea770357c9c08bd64cf85544",
-    "sha_short": "f6e547a",
-    "message": "⚡ Bolt: Optimize tick loop and network framing for WebSocketServer",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/f6e547acb67ec553ea770357c9c08bd64cf85544"
-  },
-  {
-    "repo": "PWSV",
+    "repo": "pybot-rs",
     "pr_number": 3,
-    "sha": "0f853654437b79cafb57f63318f32e96424fd324",
-    "sha_short": "0f85365",
-    "message": "⚡ Bolt: Replace juce::String concatenations with operator<< in JSON serialization",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/0f853654437b79cafb57f63318f32e96424fd324"
+    "sha": "7637076b10619f955266f28bfb68bde41353de4d",
+    "sha_short": "7637076",
+    "message": "feat(util): add deterministic Python-compatible primitives",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/7637076b10619f955266f28bfb68bde41353de4d"
   },
   {
-    "repo": "PWSV",
+    "repo": "pybot-rs",
+    "pr_number": 3,
+    "sha": "3b39395c20ac0d24310cc260fe4b17fd1d836ed0",
+    "sha_short": "3b39395",
+    "message": "feat(phase2): add Unicode, RNG, and utility differential foundations",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/3b39395c20ac0d24310cc260fe4b17fd1d836ed0"
+  },
+  {
+    "repo": "pybot-rs",
+    "pr_number": 3,
+    "sha": "fa98f2b9337226c83313b5e6619b97fb14b0ae9c",
+    "sha_short": "fa98f2b",
+    "message": "docs(phase2): record delivered scope and remaining regex work",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/fa98f2b9337226c83313b5e6619b97fb14b0ae9c"
+  },
+  {
+    "repo": "pybot-rs",
     "pr_number": 2,
-    "sha": "be74d6c5a7e0e79d8977bd97dd8d341754903e04",
-    "sha_short": "be74d6c",
-    "message": "⚡ Bolt: O(1) MIDI array removal on audio thread",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/be74d6c5a7e0e79d8977bd97dd8d341754903e04"
+    "sha": "bee9a916cf2f8d26389da15e4eb788f5b3aa6e16",
+    "sha_short": "bee9a91",
+    "message": "chore(crate): std-only crate, deny lints, pinned MSRV and CI gates",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/bee9a916cf2f8d26389da15e4eb788f5b3aa6e16"
   },
   {
-    "repo": "PWSV",
-    "pr_number": 1,
-    "sha": "c1cfed6d8b6db416ba29471363e78051e8317c2c",
-    "sha_short": "c1cfed6",
-    "message": "Implement full codebase documentation with Docusaurus and Jekyll",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/c1cfed6d8b6db416ba29471363e78051e8317c2c"
+    "repo": "pybot-rs",
+    "pr_number": 2,
+    "sha": "ed76f2b1c74cc2ea7f70c2b238546f0509d253ae",
+    "sha_short": "ed76f2b",
+    "message": "feat(types): error type, limits, python string helpers and std-only hashes",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/ed76f2b1c74cc2ea7f70c2b238546f0509d253ae"
   },
   {
-    "repo": "PWSV",
-    "pr_number": 1,
-    "sha": "f70cd160cb6608610d133c9eb14fd9bb01fbd23d",
-    "sha_short": "f70cd16",
-    "message": "fix(ci): update ruby/setup-ruby commit SHA to v1.222.0 tag",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/f70cd160cb6608610d133c9eb14fd9bb01fbd23d"
+    "repo": "pybot-rs",
+    "pr_number": 2,
+    "sha": "c31d846c2137ffd34bb98e869f04d253246dddc3",
+    "sha_short": "c31d846",
+    "message": "feat(types): Turn, Session, Reply, ModuleId, ordered memory and its digest",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/c31d846c2137ffd34bb98e869f04d253246dddc3"
   },
   {
-    "repo": "PWSV",
-    "pr_number": 1,
-    "sha": "f720ee725c59bed84fd29ecd2e47f688b2875ec5",
-    "sha_short": "f720ee7",
-    "message": "fix(ci): remove Gemfile.lock to allow bundler platform gem resolution",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/f720ee725c59bed84fd29ecd2e47f688b2875ec5"
+    "repo": "pybot-rs",
+    "pr_number": 2,
+    "sha": "9481457971f5885ef465e21a38a1dd22d6708f6f",
+    "sha_short": "9481457",
+    "message": "feat(modules): static 109-module registry, skeleton handlers, pipeline engine",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/9481457971f5885ef465e21a38a1dd22d6708f6f"
   },
   {
-    "repo": "PWSV",
-    "pr_number": 1,
-    "sha": "c59136b4134926c5fe7107c2c1557bdea1c37552",
-    "sha_short": "c59136b",
-    "message": "fix(ci): set enablement to true for configure-pages",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/c59136b4134926c5fe7107c2c1557bdea1c37552"
+    "repo": "pybot-rs",
+    "pr_number": 2,
+    "sha": "a0f303be9def176b45811a1dda09b94ab3589bc1",
+    "sha_short": "a0f303b",
+    "message": "feat(cli): runtime facade, pybot.py's command line and the REPL",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/a0f303be9def176b45811a1dda09b94ab3589bc1"
   },
   {
-    "repo": "PWSV",
+    "repo": "pybot-rs",
     "pr_number": 1,
-    "sha": "1eea800835125417437294fe20acc9d2e885676e",
-    "sha_short": "1eea800",
-    "message": "ci: separate build and deploy jobs for GitHub Pages workflow",
-    "url": "https://github.com/havaianasdestruido/PWSV/commit/1eea800835125417437294fe20acc9d2e885676e"
+    "sha": "20dc7c3f459d8082cd690589a4e7b1d4c1dfb2cd",
+    "sha_short": "20dc7c3",
+    "message": "Fase 0 — Reconhecimento e baseline do PyBot",
+    "url": "https://github.com/havaianasdestruido/pybot-rs/commit/20dc7c3f459d8082cd690589a4e7b1d4c1dfb2cd"
+  },
+  {
+    "repo": "Quack3DMM",
+    "pr_number": 13,
+    "sha": "ef40701a3d7a4a88db09a86e10ef44e2439c1452",
+    "sha_short": "ef40701",
+    "message": "Perf: Use transparent map lookup for EventBus and HookSystem",
+    "url": "https://github.com/havaianasdestruido/Quack3DMM/commit/ef40701a3d7a4a88db09a86e10ef44e2439c1452"
+  },
+  {
+    "repo": "Quack3DMM",
+    "pr_number": 12,
+    "sha": "1ac954d4c3c3aa88ad38d75ee1ee73d5a30b8c08",
+    "sha_short": "1ac954d",
+    "message": "⚡ Bolt: [Performance improvement] Zero-allocation lookups in ToolManager",
+    "url": "https://github.com/havaianasdestruido/Quack3DMM/commit/1ac954d4c3c3aa88ad38d75ee1ee73d5a30b8c08"
+  },
+  {
+    "repo": "Quack3DMM",
+    "pr_number": 11,
+    "sha": "4c66a4fb16d20b513fda454e69abf7b342998ecb",
+    "sha_short": "4c66a4f",
+    "message": "Avoid temporary std::string allocations in ToolManager lookups using transparent comparators",
+    "url": "https://github.com/havaianasdestruido/Quack3DMM/commit/4c66a4fb16d20b513fda454e69abf7b342998ecb"
+  },
+  {
+    "repo": "Quack3DMM",
+    "pr_number": 10,
+    "sha": "ec4ff812324af2465799b5caf7b58cd5b48cc93d",
+    "sha_short": "ec4ff81",
+    "message": "⚡ Bolt: [performance improvement] Avoid string allocations in ToolManager",
+    "url": "https://github.com/havaianasdestruido/Quack3DMM/commit/ec4ff812324af2465799b5caf7b58cd5b48cc93d"
+  },
+  {
+    "repo": "Quack3DMM",
+    "pr_number": 9,
+    "sha": "554b985a14cec2cb29f9cdaed189e6aacbce7bf6",
+    "sha_short": "554b985",
+    "message": "Refactor ToolManager to avoid unnecessary temporary std::string allocations in hot paths",
+    "url": "https://github.com/havaianasdestruido/Quack3DMM/commit/554b985a14cec2cb29f9cdaed189e6aacbce7bf6"
   },
   {
     "repo": "Quack3DMM",
@@ -3665,6 +5185,102 @@
   },
   {
     "repo": "steamlogger",
+    "pr_number": 23,
+    "sha": "6730a0ff7a9c80f054b756c4eb6892a1d93fd6b5",
+    "sha_short": "6730a0f",
+    "message": "Add multi-platform build workflow for Linux, Windows, and Windows 7 x64",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/6730a0ff7a9c80f054b756c4eb6892a1d93fd6b5"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 22,
+    "sha": "511ce449ba61a24d255597b6fd2a1f38aa7aaa59",
+    "sha_short": "511ce44",
+    "message": "⚡ Bolt: Eliminate string cloning in summary_to_current_game",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/511ce449ba61a24d255597b6fd2a1f38aa7aaa59"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 21,
+    "sha": "57991852e89f86c025bec9e13465fb94f2481a21",
+    "sha_short": "5799185",
+    "message": "⚡ Bolt: Use `Arc<[u64]>` for friends cache to eliminate Vec cloning overhead",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/57991852e89f86c025bec9e13465fb94f2481a21"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 20,
+    "sha": "807bd77d477294b0eff92000b9eee9511f594897",
+    "sha_short": "807bd77",
+    "message": "feat: cache Steam friend list API requests",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/807bd77d477294b0eff92000b9eee9511f594897"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 19,
+    "sha": "da63afce1905635b901bc16af104022937168df1",
+    "sha_short": "da63afc",
+    "message": "Tolerate brief missing Steam game polls",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/da63afce1905635b901bc16af104022937168df1"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 19,
+    "sha": "a2ccf89a581e20c867688ece4d074db32bebd0fc",
+    "sha_short": "a2ccf89",
+    "message": "⚡ Bolt: Avoid string allocations for irrelevant friends",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/a2ccf89a581e20c867688ece4d074db32bebd0fc"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 19,
+    "sha": "80770e75dc9000b7ece501283054913947da9873",
+    "sha_short": "80770e7",
+    "message": "Merge commit 'da63afce1905635b901bc16af104022937168df1' into arena/cccfc3c1-steamlogger",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/80770e75dc9000b7ece501283054913947da9873"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 19,
+    "sha": "031a7ab2e03865885422ff3dcbba963088795ae4",
+    "sha_short": "031a7ab",
+    "message": "Merge commit 'a2ccf89a581e20c867688ece4d074db32bebd0fc' into arena/cccfc3c1-steamlogger",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/031a7ab2e03865885422ff3dcbba963088795ae4"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 19,
+    "sha": "d1d7f94a1ad77a65e2496c499e3542ccad2dfe15",
+    "sha_short": "d1d7f94",
+    "message": "Document integration and add Rust regression checks",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/d1d7f94a1ad77a65e2496c499e3542ccad2dfe15"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 18,
+    "sha": "a2ccf89a581e20c867688ece4d074db32bebd0fc",
+    "sha_short": "a2ccf89",
+    "message": "⚡ Bolt: Avoid string allocations for irrelevant friends",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/a2ccf89a581e20c867688ece4d074db32bebd0fc"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 17,
+    "sha": "7925fe8f16945639350c50bee0ba71fe1734d539",
+    "sha_short": "7925fe8",
+    "message": "Eliminate heap allocations in A2S server queries",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/7925fe8f16945639350c50bee0ba71fe1734d539"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 16,
+    "sha": "c2efe4da84566b08e3c37356f51b079e338d6076",
+    "sha_short": "c2efe4d",
+    "message": "Avoid intermediate string allocations when filtering friends",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/c2efe4da84566b08e3c37356f51b079e338d6076"
+  },
+  {
+    "repo": "steamlogger",
     "pr_number": 15,
     "sha": "a39ef4958a3e089aaf01d149f087996079a7154a",
     "sha_short": "a39ef49",
@@ -3678,22 +5294,6 @@
     "sha_short": "9687b88",
     "message": "⚡ Bolt: Lazily evaluate timestamps during polling loops",
     "url": "https://github.com/havaianasdestruido/steamlogger/commit/9687b8880ea1dbe42b74c1d66b6533491d4e9547"
-  },
-  {
-    "repo": "steamlogger",
-    "pr_number": 4,
-    "sha": "4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53",
-    "sha_short": "4c39f23",
-    "message": "⚡ Bolt: Stream JSON log to disk to avoid repeated allocations",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53"
-  },
-  {
-    "repo": "steamlogger",
-    "pr_number": 1,
-    "sha": "da63afce1905635b901bc16af104022937168df1",
-    "sha_short": "da63afc",
-    "message": "Tolerate brief missing Steam game polls",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/da63afce1905635b901bc16af104022937168df1"
   },
   {
     "repo": "steamlogger",
@@ -3769,27 +5369,11 @@
   },
   {
     "repo": "steamlogger",
-    "pr_number": 3,
-    "sha": "d675d2e036341813334584f40cf43b5e50feea04",
-    "sha_short": "d675d2e",
-    "message": "[ImgBot] Optimize images",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/d675d2e036341813334584f40cf43b5e50feea04"
-  },
-  {
-    "repo": "steamlogger",
-    "pr_number": 2,
-    "sha": "00a1d0df6adb9c3e0dc70cc165b7ec213b85aa8b",
-    "sha_short": "00a1d0d",
-    "message": "docs: add full Docusaurus documentation site",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/00a1d0df6adb9c3e0dc70cc165b7ec213b85aa8b"
-  },
-  {
-    "repo": "steamlogger",
-    "pr_number": 2,
-    "sha": "ed8f729bf205f73fd6ae9e02b7fcaebf9943d8d0",
-    "sha_short": "ed8f729",
-    "message": "docs: address review feedback on the documentation site",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/ed8f729bf205f73fd6ae9e02b7fcaebf9943d8d0"
+    "pr_number": 4,
+    "sha": "4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53",
+    "sha_short": "4c39f23",
+    "message": "⚡ Bolt: Stream JSON log to disk to avoid repeated allocations",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53"
   },
   {
     "repo": "terminal-win7",
@@ -3846,6 +5430,358 @@
     "sha_short": "ac6a849",
     "message": "Add Arabic, Persian, Turkish, French and Bengali manuals (per Google Trends regions)",
     "url": "https://github.com/havaianasdestruido/TermuxUbuntuPRoot/commit/ac6a84976393448ac5f03ed1e2aaf0449561637b"
+  },
+  {
+    "repo": "vscode",
+    "pr_number": 2,
+    "sha": "79cede638c4a4716665205b9ba8a830e1ff57812",
+    "sha_short": "79cede6",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/vscode/commit/79cede638c4a4716665205b9ba8a830e1ff57812"
+  },
+  {
+    "repo": "vscode",
+    "pr_number": 1,
+    "sha": "1cf6bdf9fcc5f04e16c19ea5a4ed6fb6df846058",
+    "sha_short": "1cf6bdf",
+    "message": "feat: extend the \"templating\" option to allow adding an array of options",
+    "url": "https://github.com/havaianasdestruido/vscode/commit/1cf6bdf9fcc5f04e16c19ea5a4ed6fb6df846058"
+  },
+  {
+    "repo": "vscode",
+    "pr_number": 1,
+    "sha": "effd26939600f84fa9f2e7f4cc7371e4001abd0a",
+    "sha_short": "effd269",
+    "message": "Add token background colors to themes",
+    "url": "https://github.com/havaianasdestruido/vscode/commit/effd26939600f84fa9f2e7f4cc7371e4001abd0a"
+  },
+  {
+    "repo": "vscode",
+    "pr_number": 1,
+    "sha": "d3fce9344292810175f56b5591e7cf6dfd19df72",
+    "sha_short": "d3fce93",
+    "message": "Merge branch 'main' into theme-token-background-color",
+    "url": "https://github.com/havaianasdestruido/vscode/commit/d3fce9344292810175f56b5591e7cf6dfd19df72"
+  },
+  {
+    "repo": "vscode",
+    "pr_number": 1,
+    "sha": "1291b04da73a790bbb3f569ae79be237d779f9ea",
+    "sha_short": "1291b04",
+    "message": "Lower token backgrounds on the z axis",
+    "url": "https://github.com/havaianasdestruido/vscode/commit/1291b04da73a790bbb3f569ae79be237d779f9ea"
+  },
+  {
+    "repo": "vscode",
+    "pr_number": 1,
+    "sha": "843fb805da1f8e778b66b5d5375eabf82785849c",
+    "sha_short": "843fb80",
+    "message": "Don't offer \"Add to .gitignore\" on .gitignore file (fix #187354)",
+    "url": "https://github.com/havaianasdestruido/vscode/commit/843fb805da1f8e778b66b5d5375eabf82785849c"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 11,
+    "sha": "64e27f047c6217cb21fb4ee73b353fc367a33a89",
+    "sha_short": "64e27f0",
+    "message": "Build guest artifacts from source; finish Phase 4/5 and green all gates",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/64e27f047c6217cb21fb4ee73b353fc367a33a89"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 11,
+    "sha": "4564832195f432e66aa67ffe1d3c8743e9f11e5a",
+    "sha_short": "4564832",
+    "message": "Fix CI: rustfmt drift and a racy wasm ABI test suite",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/4564832195f432e66aa67ffe1d3c8743e9f11e5a"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 11,
+    "sha": "44b6e1439dc21cfc779873cbb7fe8634bacbec49",
+    "sha_short": "44b6e14",
+    "message": "Fix CI: benchmark asserted throughput while competing with the suite",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/44b6e1439dc21cfc779873cbb7fe8634bacbec49"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 11,
+    "sha": "0d009f6a8d26eb90cb97d160a2d3857cf744c3df",
+    "sha_short": "0d009f6",
+    "message": "Fix CI: derive the quota-exhaustion bound from the browser's own quota",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/0d009f6a8d26eb90cb97d160a2d3857cf744c3df"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 10,
+    "sha": "2381136dfb16752c3c6ec4f052ad581bd50164b3",
+    "sha_short": "2381136",
+    "message": "docs: cite the final main gate run in TODO.MD and the acceptance report",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/2381136dfb16752c3c6ec4f052ad581bd50164b3"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 9,
+    "sha": "fb5f40eca932b5ef1a8ea33cfb95323e3670560e",
+    "sha_short": "fb5f40e",
+    "message": "docs: record the five-PR consolidation outcome and final acceptance report",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/fb5f40eca932b5ef1a8ea33cfb95323e3670560e"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 8,
+    "sha": "4b3032c244a48b632ed2006e9cc02ff2170c3b34",
+    "sha_short": "4b3032c",
+    "message": "add: FCVT conversion regression tests and CI failure diagnostics",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/4b3032c244a48b632ed2006e9cc02ff2170c3b34"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 8,
+    "sha": "03e4dc938c36299c4b1a80afc74840b2ee6ce9ba",
+    "sha_short": "03e4dc9",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/94e8543e-wasmnux",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/03e4dc938c36299c4b1a80afc74840b2ee6ce9ba"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 8,
+    "sha": "f934c83aac6821466b3045fa7d9777d7036cd0f3",
+    "sha_short": "f934c83",
+    "message": "fix(storage): bound OPFS writes to 64 KiB and reject short writes",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/f934c83aac6821466b3045fa7d9777d7036cd0f3"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 8,
+    "sha": "2026660cfba1b4e2e252cf6eed911f8fa0432ad7",
+    "sha_short": "2026660",
+    "message": "add: regression tests for unaligned guest access and malformed kernel images",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/2026660cfba1b4e2e252cf6eed911f8fa0432ad7"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 8,
+    "sha": "e297cb7df58d9850f835220d71a7f16e3ff70f89",
+    "sha_short": "e297cb7",
+    "message": "fix: apply rustfmt ordering and wrapping to the new RISC-V tests",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/e297cb7df58d9850f835220d71a7f16e3ff70f89"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 7,
+    "sha": "752691f9be089728f785fd33a7654f5639841e2f",
+    "sha_short": "752691f",
+    "message": "ci(pages): document the required manual Pages enablement",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/752691f9be089728f785fd33a7654f5639841e2f"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 6,
+    "sha": "3b131a76a0da2ad51145dd52530acbf06b17da68",
+    "sha_short": "3b131a7",
+    "message": "feat(hosting): deploy the static site to GitHub Pages (sub-path safe)",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/3b131a76a0da2ad51145dd52530acbf06b17da68"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 5,
+    "sha": "ff5768b4a9f1a46768dfa55bdb97be456189f03a",
+    "sha_short": "ff5768b",
+    "message": "Real RV64 Linux/Debian browser VM: Rust/WASM core, OPFS persistence, WebGPU/Canvas framebuffer",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/ff5768b4a9f1a46768dfa55bdb97be456189f03a"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 5,
+    "sha": "9a715161748c5ebc6c5b880fb021bb18da30439d",
+    "sha_short": "9a71516",
+    "message": "Mark CI gate verified after GitHub Actions rust/web jobs passed",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/9a715161748c5ebc6c5b880fb021bb18da30439d"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 4,
+    "sha": "3681c95c57f2dd9048746fd3d2a34b33385ecc6f",
+    "sha_short": "3681c95",
+    "message": "feat(vanilla): build upstream Linux 7.3.1 + static BusyBox 1.36.1 + ext4 persistent rootfs (Phase 5)",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/3681c95c57f2dd9048746fd3d2a34b33385ecc6f"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 4,
+    "sha": "7bd4d5abd702c9b93cd37a51e31573997f8bcddd",
+    "sha_short": "7bd4d5a",
+    "message": "chore(repo): commit workspace configuration, architecture & security docs, and CI workflow",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/7bd4d5abd702c9b93cd37a51e31573997f8bcddd"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 4,
+    "sha": "fa53e2539d8af853208e59fc983f1c98aa89b998",
+    "sha_short": "fa53e25",
+    "message": "feat(debian,net): add official Debian 13.7 trixie riscv64 ext4 rootfs, real APT/DPKG repo, and SSRF-safe network bridge (Phases 6 & 9)",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/fa53e2539d8af853208e59fc983f1c98aa89b998"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 4,
+    "sha": "c6d450cdc960014cf707f01930c6f59e4901ddf1",
+    "sha_short": "c6d450c",
+    "message": "feat(gpu): implement WebGPU WGSL compute/render framebuffer pipeline, device-loss recovery, and Canvas2D fallback (Phase 7)",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/c6d450cdc960014cf707f01930c6f59e4901ddf1"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 4,
+    "sha": "931199ddfb6b054814c68656c56cb2c55c5d4001",
+    "sha_short": "931199d",
+    "message": "feat(ui,pwa): build interactive xterm.js Linux workstation, snapshot/import UI, diagnostics, and PWA service worker (Phase 8)",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/931199ddfb6b054814c68656c56cb2c55c5d4001"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 3,
+    "sha": "ec5ae6f11290860c9155ef5d5c5d17095a8415b1",
+    "sha_short": "ec5ae6f",
+    "message": "Initial WASMNux implementation: Rust RISC-V RV64 emulator core + TypeScript browser runtime",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/ec5ae6f11290860c9155ef5d5c5d17095a8415b1"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 2,
+    "sha": "023e7d465c629db7e779ed4076d05def430815c6",
+    "sha_short": "023e7d4",
+    "message": "Add browser Linux diagnostic and standalone prototypes",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/023e7d465c629db7e779ed4076d05def430815c6"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 2,
+    "sha": "4d19ee260aa9d6f464fac223904d3a12098a083f",
+    "sha_short": "4d19ee2",
+    "message": "Rebuild diagnostic Rust Wasm and repair guest conversions",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/4d19ee260aa9d6f464fac223904d3a12098a083f"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 2,
+    "sha": "5039def40e194d9da409949a234b0f3e7f9a18f7",
+    "sha_short": "5039def",
+    "message": "Correct diagnostic block capacity and validate transfers",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/5039def40e194d9da409949a234b0f3e7f9a18f7"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 2,
+    "sha": "bb98f010e56f6970951ea9a93c65b87eff3f088e",
+    "sha_short": "bb98f01",
+    "message": "Correct diagnostic unaligned memory reads",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/bb98f010e56f6970951ea9a93c65b87eff3f088e"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 2,
+    "sha": "bdf7fa7352ddc9d115ad1932892315ecdd8302e5",
+    "sha_short": "bdf7fa7",
+    "message": "Record hosted CI verification",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/bdf7fa7352ddc9d115ad1932892315ecdd8302e5"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 1,
+    "sha": "c730af6534f37bd8ec8e14822a80d6d0dc48cb14",
+    "sha_short": "c730af6",
+    "message": "Phase 0+2 foundation: architecture decision (RISC-V64), TODO tracker, Rust VM core",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/c730af6534f37bd8ec8e14822a80d6d0dc48cb14"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 1,
+    "sha": "216086d1bf14ce1825a4b9631b075e1c77be5890",
+    "sha_short": "216086d",
+    "message": "Add CI (Rust fmt/clippy/test/wasm) and fmt-fix helper workflow",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/216086d1bf14ce1825a4b9631b075e1c77be5890"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 1,
+    "sha": "23f8bc7608ca4659008ee508f92931c96a001d2c",
+    "sha_short": "23f8bc7",
+    "message": "CI: split fmt job (patch artifact) from clippy/test/wasm job; web app scaffolding + capability detection + ChunkStore backends (OPFS/IDB/memory)",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/23f8bc7608ca4659008ee508f92931c96a001d2c"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 1,
+    "sha": "4f2beeee8b80d6d1c85ee8de5d3582796e1b33c7",
+    "sha_short": "4f2beee",
+    "message": "CI: actually split fmt/clippy/test jobs (previous commit raced the file write); add TS tests (20 passing) + lockfile",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/4f2beeee8b80d6d1c85ee8de5d3582796e1b33c7"
+  },
+  {
+    "repo": "WASMNux",
+    "pr_number": 1,
+    "sha": "df19a324cf29c4772e80b9274931cf406344bce1",
+    "sha_short": "df19a32",
+    "message": "Add profiles + SparseDisk sources (missed in earlier raced add) and .gitignore",
+    "url": "https://github.com/havaianasdestruido/WASMNux/commit/df19a324cf29c4772e80b9274931cf406344bce1"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 8,
+    "sha": "4109519f2e3ed3a40f99d4ab892c647d6f428994",
+    "sha_short": "4109519",
+    "message": "web: host the demo on GitHub Pages",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/4109519f2e3ed3a40f99d4ab892c647d6f428994"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 7,
+    "sha": "bc4482086d70e69071ed162d4732f37409582710",
+    "sha_short": "bc44820",
+    "message": "Integrate browser SMP, transactional sector storage and MMU/loader hardening",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/bc4482086d70e69071ed162d4732f37409582710"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 6,
+    "sha": "0e841c3b1cc9a0120872af4e806f3e747c90ec0e",
+    "sha_short": "0e841c3",
+    "message": "chore: lay the Phase 0 foundation (PR #5 core, JIT, harness, CI)",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/0e841c3b1cc9a0120872af4e806f3e747c90ec0e"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 6,
+    "sha": "7b3ed8640fae455a21c40a0ccc46fd9242853266",
+    "sha_short": "7b3ed86",
+    "message": "feat(core/mmu): Sv32/Sv39 MMU with software TLB",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/7b3ed8640fae455a21c40a0ccc46fd9242853266"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 6,
+    "sha": "70df2ee25b577417afa754ef7d8243ffc05b199f",
+    "sha_short": "70df2ee",
+    "message": "feat(core): experimental SMP workers and MMU safety regressions",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/70df2ee25b577417afa754ef7d8243ffc05b199f"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 6,
+    "sha": "42468a0042f2b536699e2fff87c0a13e4b4b7268",
+    "sha_short": "42468a0",
+    "message": "docs: record integration status and merge blockers",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/42468a0042f2b536699e2fff87c0a13e4b4b7268"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 6,
+    "sha": "af97c589bc753b3bb97cd25240d02d64d71c66f4",
+    "sha_short": "af97c58",
+    "message": "fix(jit): correct retirement accounting for reordered blocks",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/af97c589bc753b3bb97cd25240d02d64d71c66f4"
   },
   {
     "repo": "WebRadioFM",

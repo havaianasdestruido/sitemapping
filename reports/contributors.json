@@ -7,6 +7,12 @@
   },
   {
     "repo": "FNF-Phoenix-Engine",
+    "login": "havaianasdestruido",
+    "contributions": 1088,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "login": "moxie-coder",
     "contributions": 487,
     "profile_url": "https://github.com/moxie-coder"
@@ -16,12 +22,6 @@
     "login": "ShadowMario",
     "contributions": 363,
     "profile_url": "https://github.com/ShadowMario"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "login": "havaianasdestruido",
-    "contributions": 336,
-    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -55,21 +55,27 @@
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "login": "crowplexus",
-    "contributions": 37,
-    "profile_url": "https://github.com/crowplexus"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
     "login": "NAEL2XD",
     "contributions": 37,
     "profile_url": "https://github.com/NAEL2XD"
   },
   {
     "repo": "FNF-Phoenix-Engine",
+    "login": "crowplexus",
+    "contributions": 37,
+    "profile_url": "https://github.com/crowplexus"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "login": "Raltyro",
     "contributions": 26,
     "profile_url": "https://github.com/Raltyro"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "login": "google-labs-jules[bot]",
+    "contributions": 21,
+    "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -91,12 +97,6 @@
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "login": "google-labs-jules[bot]",
-    "contributions": 14,
-    "profile_url": "https://github.com/apps/google-labs-jules"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
     "login": "arena-ai-coding-agent[bot]",
     "contributions": 12,
     "profile_url": "https://github.com/apps/arena-ai-coding-agent"
@@ -112,6 +112,12 @@
     "login": "system32unknown",
     "contributions": 11,
     "profile_url": "https://github.com/system32unknown"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "login": "dependabot[bot]",
+    "contributions": 11,
+    "profile_url": "https://github.com/apps/dependabot"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -174,21 +180,15 @@
     "profile_url": "https://github.com/nahiassis"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "login": "skedgyedgy",
-    "contributions": 4,
-    "profile_url": "https://github.com/skedgyedgy"
-  },
-  {
     "repo": "R2K16",
     "login": "havaianasdestruido",
-    "contributions": 38,
+    "contributions": 65,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "R2K16",
     "login": "google-labs-jules[bot]",
-    "contributions": 17,
+    "contributions": 23,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -198,16 +198,40 @@
     "profile_url": "https://github.com/ImgBotApp"
   },
   {
+    "repo": "R2K16",
+    "login": "dependabot[bot]",
+    "contributions": 1,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "repo": "top100",
+    "login": "github-actions[bot]",
+    "contributions": 250,
+    "profile_url": "https://github.com/apps/github-actions"
+  },
+  {
+    "repo": "top100",
+    "login": "havaianasdestruido",
+    "contributions": 30,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "WindowsMovieMakerDecomp",
     "login": "havaianasdestruido",
-    "contributions": 61,
+    "contributions": 69,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
     "login": "google-labs-jules[bot]",
-    "contributions": 7,
+    "contributions": 15,
     "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "abnt-skill",
+    "login": "havaianasdestruido",
+    "contributions": 5,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "apkdecomp-skill",
@@ -216,9 +240,27 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "BASICGOL",
+    "login": "havaianasdestruido",
+    "contributions": 97,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "BASICGOL",
+    "login": "ImgBotApp",
+    "contributions": 1,
+    "profile_url": "https://github.com/ImgBotApp"
+  },
+  {
     "repo": "blaster",
     "login": "havaianasdestruido",
     "contributions": 7,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "CNLeaks",
+    "login": "havaianasdestruido",
+    "contributions": 17,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -264,6 +306,36 @@
     "profile_url": "https://github.com/apps/arena-ai-coding-agent"
   },
   {
+    "repo": "Kuack-1.8",
+    "login": "havaianasdestruido",
+    "contributions": 90,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "login": "lax1dude",
+    "contributions": 69,
+    "profile_url": "https://github.com/lax1dude"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "login": "ImgBotApp",
+    "contributions": 2,
+    "profile_url": "https://github.com/ImgBotApp"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "login": "3kh0",
+    "contributions": 1,
+    "profile_url": "https://github.com/3kh0"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "login": "actions-user",
+    "contributions": 1,
+    "profile_url": "https://github.com/actions-user"
+  },
+  {
     "repo": "PersonaDB",
     "login": "havaianasdestruido",
     "contributions": 24,
@@ -290,25 +362,13 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 144,
+    "contributions": 145,
     "profile_url": "https://github.com/actions-user"
   },
   {
     "repo": "sitemapping",
     "login": "havaianasdestruido",
-    "contributions": 24,
-    "profile_url": "https://github.com/havaianasdestruido"
-  },
-  {
-    "repo": "top100",
-    "login": "github-actions[bot]",
-    "contributions": 178,
-    "profile_url": "https://github.com/apps/github-actions"
-  },
-  {
-    "repo": "top100",
-    "login": "havaianasdestruido",
-    "contributions": 23,
+    "contributions": 26,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -332,13 +392,37 @@
   {
     "repo": ".github",
     "login": "havaianasdestruido",
-    "contributions": 23,
+    "contributions": 33,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
-    "repo": "abnt-skill",
+    "repo": "aero",
+    "login": "wilsonzlin",
+    "contributions": 22165,
+    "profile_url": "https://github.com/wilsonzlin"
+  },
+  {
+    "repo": "aero",
+    "login": "dependabot[bot]",
+    "contributions": 29,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "repo": "aero",
     "login": "havaianasdestruido",
-    "contributions": 5,
+    "contributions": 12,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "aero",
+    "login": "wilson-anysphere",
+    "contributions": 4,
+    "profile_url": "https://github.com/wilson-anysphere"
+  },
+  {
+    "repo": "ai-less.h",
+    "login": "havaianasdestruido",
+    "contributions": 3,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -350,14 +434,200 @@
   {
     "repo": "AmIOnline",
     "login": "havaianasdestruido",
-    "contributions": 42,
+    "contributions": 48,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "AmIOnline",
     "login": "google-labs-jules[bot]",
-    "contributions": 12,
+    "contributions": 15,
     "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "tigoe",
+    "contributions": 171,
+    "profile_url": "https://github.com/tigoe"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "per1234",
+    "contributions": 101,
+    "profile_url": "https://github.com/per1234"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "damellis",
+    "contributions": 37,
+    "profile_url": "https://github.com/damellis"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "cmaglie",
+    "contributions": 36,
+    "profile_url": "https://github.com/cmaglie"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "agdl",
+    "contributions": 30,
+    "profile_url": "https://github.com/agdl"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "dependabot[bot]",
+    "contributions": 22,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "zeveland",
+    "contributions": 12,
+    "profile_url": "https://github.com/zeveland"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "Fede85",
+    "contributions": 11,
+    "profile_url": "https://github.com/Fede85"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "shfitz",
+    "contributions": 9,
+    "profile_url": "https://github.com/shfitz"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "karlsoderby",
+    "contributions": 8,
+    "profile_url": "https://github.com/karlsoderby"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "facchinm",
+    "contributions": 6,
+    "profile_url": "https://github.com/facchinm"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "ffissore",
+    "contributions": 3,
+    "profile_url": "https://github.com/ffissore"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "fritzlb",
+    "contributions": 2,
+    "profile_url": "https://github.com/fritzlb"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "me-no-dev",
+    "contributions": 2,
+    "profile_url": "https://github.com/me-no-dev"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "ricardojlrufino",
+    "contributions": 1,
+    "profile_url": "https://github.com/ricardojlrufino"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "pfeerick",
+    "contributions": 1,
+    "profile_url": "https://github.com/pfeerick"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "mdxtinkernick",
+    "contributions": 1,
+    "profile_url": "https://github.com/mdxtinkernick"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "jogo-",
+    "contributions": 1,
+    "profile_url": "https://github.com/jogo-"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "zfields",
+    "contributions": 1,
+    "profile_url": "https://github.com/zfields"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "YakovL",
+    "contributions": 1,
+    "profile_url": "https://github.com/YakovL"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "ubidefeo",
+    "contributions": 1,
+    "profile_url": "https://github.com/ubidefeo"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "THE-Spellchecker",
+    "contributions": 1,
+    "profile_url": "https://github.com/THE-Spellchecker"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "maqifrnswa",
+    "contributions": 1,
+    "profile_url": "https://github.com/maqifrnswa"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "Unh0lyTigg",
+    "contributions": 1,
+    "profile_url": "https://github.com/Unh0lyTigg"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "PaoloP74",
+    "contributions": 1,
+    "profile_url": "https://github.com/PaoloP74"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "ocarneiro",
+    "contributions": 1,
+    "profile_url": "https://github.com/ocarneiro"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "mcoms",
+    "contributions": 1,
+    "profile_url": "https://github.com/mcoms"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "miek",
+    "contributions": 1,
+    "profile_url": "https://github.com/miek"
+  },
+  {
+    "repo": "arduino-examples-basicgol",
+    "login": "kengdahl",
+    "contributions": 1,
+    "profile_url": "https://github.com/kengdahl"
+  },
+  {
+    "repo": "arduino-roadmap",
+    "login": "havaianasdestruido",
+    "contributions": 15,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "AudioTaste",
@@ -372,15 +642,213 @@
     "profile_url": "https://github.com/apps/vercel"
   },
   {
+    "repo": "basicgol-examples",
+    "login": "arvindpdmn",
+    "contributions": 44,
+    "profile_url": "https://github.com/arvindpdmn"
+  },
+  {
+    "repo": "basicgol-examples",
+    "login": "havaianasdestruido",
+    "contributions": 2,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "basicgol-examples",
+    "login": "siddharth15627",
+    "contributions": 1,
+    "profile_url": "https://github.com/siddharth15627"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "gouravthakur39",
+    "contributions": 205,
+    "profile_url": "https://github.com/gouravthakur39"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "Pulgit555",
+    "contributions": 10,
+    "profile_url": "https://github.com/Pulgit555"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "sarveshsrv",
+    "contributions": 7,
+    "profile_url": "https://github.com/sarveshsrv"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "bharatchhipa",
+    "contributions": 7,
+    "profile_url": "https://github.com/bharatchhipa"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "geetanjaliaich",
+    "contributions": 7,
+    "profile_url": "https://github.com/geetanjaliaich"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "sripadt",
+    "contributions": 5,
+    "profile_url": "https://github.com/sripadt"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "Sudeep25022000",
+    "contributions": 5,
+    "profile_url": "https://github.com/Sudeep25022000"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "anirudh1200",
+    "contributions": 5,
+    "profile_url": "https://github.com/anirudh1200"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "breakstate",
+    "contributions": 4,
+    "profile_url": "https://github.com/breakstate"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "hrishikeshathalye",
+    "contributions": 4,
+    "profile_url": "https://github.com/hrishikeshathalye"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "QuentinManemla",
+    "contributions": 4,
+    "profile_url": "https://github.com/QuentinManemla"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "chaudhary1337",
+    "contributions": 4,
+    "profile_url": "https://github.com/chaudhary1337"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "implosion07",
+    "contributions": 4,
+    "profile_url": "https://github.com/implosion07"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "harry30225",
+    "contributions": 3,
+    "profile_url": "https://github.com/harry30225"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "Leoperon",
+    "contributions": 3,
+    "profile_url": "https://github.com/Leoperon"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "Manaarth",
+    "contributions": 3,
+    "profile_url": "https://github.com/Manaarth"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "ayanujju",
+    "contributions": 3,
+    "profile_url": "https://github.com/ayanujju"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "rishitc",
+    "contributions": 2,
+    "profile_url": "https://github.com/rishitc"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "havaianasdestruido",
+    "contributions": 2,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "shivangahuja24",
+    "contributions": 2,
+    "profile_url": "https://github.com/shivangahuja24"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "jackklassen",
+    "contributions": 2,
+    "profile_url": "https://github.com/jackklassen"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "l33tcat",
+    "contributions": 2,
+    "profile_url": "https://github.com/l33tcat"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "dcjc29",
+    "contributions": 2,
+    "profile_url": "https://github.com/dcjc29"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "anishtilak16",
+    "contributions": 2,
+    "profile_url": "https://github.com/anishtilak16"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "VedanshM",
+    "contributions": 2,
+    "profile_url": "https://github.com/VedanshM"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "thetejasmagade",
+    "contributions": 2,
+    "profile_url": "https://github.com/thetejasmagade"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "desai10",
+    "contributions": 2,
+    "profile_url": "https://github.com/desai10"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "skcshubham",
+    "contributions": 2,
+    "profile_url": "https://github.com/skcshubham"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "Rochisha24",
+    "contributions": 2,
+    "profile_url": "https://github.com/Rochisha24"
+  },
+  {
+    "repo": "beginners-basicgol-program-examples",
+    "login": "pjpollina",
+    "contributions": 2,
+    "profile_url": "https://github.com/pjpollina"
+  },
+  {
     "repo": "BloodAndBacon-DnSpyEx",
     "login": "havaianasdestruido",
-    "contributions": 15,
+    "contributions": 28,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "BloodAndBacon-DnSpyEx",
     "login": "google-labs-jules[bot]",
-    "contributions": 11,
+    "contributions": 23,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -388,6 +856,24 @@
     "login": "havaianasdestruido",
     "contributions": 6,
     "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "login": "havaianasdestruido",
+    "contributions": 16,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "login": "kerlenton",
+    "contributions": 3,
+    "profile_url": "https://github.com/kerlenton"
+  },
+  {
+    "repo": "bootgpt-cpp",
+    "login": "ImgBotApp",
+    "contributions": 2,
+    "profile_url": "https://github.com/ImgBotApp"
   },
   {
     "repo": "bootloader-unlock-wall-of-shame",
@@ -571,15 +1057,15 @@
   },
   {
     "repo": "brnews-db",
-    "login": "havaianasdestruido",
-    "contributions": 7,
-    "profile_url": "https://github.com/havaianasdestruido"
+    "login": "github-actions[bot]",
+    "contributions": 9,
+    "profile_url": "https://github.com/apps/github-actions"
   },
   {
     "repo": "brnews-db",
-    "login": "github-actions[bot]",
-    "contributions": 5,
-    "profile_url": "https://github.com/apps/github-actions"
+    "login": "havaianasdestruido",
+    "contributions": 9,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "BulkStarHistoryAdd",
@@ -792,9 +1278,15 @@
     "profile_url": "https://github.com/ImgBotApp"
   },
   {
+    "repo": "chome-dino",
+    "login": "havaianasdestruido",
+    "contributions": 3,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "ChurrazMaster",
     "login": "havaianasdestruido",
-    "contributions": 6,
+    "contributions": 12,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -894,12 +1386,6 @@
     "profile_url": "https://github.com/luizmoraes-dev"
   },
   {
-    "repo": "CNLeaks",
-    "login": "havaianasdestruido",
-    "contributions": 17,
-    "profile_url": "https://github.com/havaianasdestruido"
-  },
-  {
     "repo": "dadosabertos",
     "login": "havaianasdestruido",
     "contributions": 9,
@@ -932,7 +1418,7 @@
   {
     "repo": "estudos",
     "login": "havaianasdestruido",
-    "contributions": 14,
+    "contributions": 24,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1171,12 +1657,6 @@
   },
   {
     "repo": "freellmapi",
-    "login": "bharvey42",
-    "contributions": 1,
-    "profile_url": "https://github.com/bharvey42"
-  },
-  {
-    "repo": "freellmapi",
     "login": "immanuelsavio",
     "contributions": 1,
     "profile_url": "https://github.com/immanuelsavio"
@@ -1200,16 +1680,22 @@
     "profile_url": "https://github.com/qinghuanandejiangshi"
   },
   {
-    "repo": "ftping",
-    "login": "havaianasdestruido",
-    "contributions": 13,
-    "profile_url": "https://github.com/havaianasdestruido"
+    "repo": "freellmapi",
+    "login": "vjsai",
+    "contributions": 1,
+    "profile_url": "https://github.com/vjsai"
   },
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 11,
+    "contributions": 33,
     "profile_url": "https://github.com/apps/github-actions"
+  },
+  {
+    "repo": "ftping",
+    "login": "havaianasdestruido",
+    "contributions": 15,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "g1",
@@ -1232,19 +1718,19 @@
   {
     "repo": "gh-pages",
     "login": "github-actions[bot]",
-    "contributions": 9,
+    "contributions": 11,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
     "repo": "gh-pages",
     "login": "havaianasdestruido",
-    "contributions": 6,
+    "contributions": 7,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "GH7zMAGNET",
     "login": "havaianasdestruido",
-    "contributions": 5,
+    "contributions": 8,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1274,19 +1760,19 @@
   {
     "repo": "global-sitemap",
     "login": "havaianasdestruido",
-    "contributions": 5,
+    "contributions": 18,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "global-sitemap",
     "login": "github-actions[bot]",
-    "contributions": 3,
+    "contributions": 10,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
     "repo": "havaianasdestruido.github.io",
     "login": "havaianasdestruido",
-    "contributions": 47,
+    "contributions": 56,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1298,13 +1784,253 @@
   {
     "repo": "Hiphenatus",
     "login": "havaianasdestruido",
-    "contributions": 11,
+    "contributions": 20,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "Hiphenatus",
     "login": "google-labs-jules[bot]",
+    "contributions": 17,
+    "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "horizon",
+    "login": "ludovic111",
+    "contributions": 12199,
+    "profile_url": "https://github.com/ludovic111"
+  },
+  {
+    "repo": "horizon",
+    "login": "kacpherek",
+    "contributions": 1522,
+    "profile_url": "https://github.com/kacpherek"
+  },
+  {
+    "repo": "horizon",
+    "login": "rdbtCVS",
+    "contributions": 1333,
+    "profile_url": "https://github.com/rdbtCVS"
+  },
+  {
+    "repo": "horizon",
+    "login": "levzzz5154",
+    "contributions": 1201,
+    "profile_url": "https://github.com/levzzz5154"
+  },
+  {
+    "repo": "horizon",
+    "login": "MSedgeMC",
+    "contributions": 1034,
+    "profile_url": "https://github.com/MSedgeMC"
+  },
+  {
+    "repo": "horizon",
+    "login": "TheMrZZ",
+    "contributions": 511,
+    "profile_url": "https://github.com/TheMrZZ"
+  },
+  {
+    "repo": "horizon",
+    "login": "LionSpacer",
+    "contributions": 485,
+    "profile_url": "https://github.com/LionSpacer"
+  },
+  {
+    "repo": "horizon",
+    "login": "some-du6e",
+    "contributions": 384,
+    "profile_url": "https://github.com/some-du6e"
+  },
+  {
+    "repo": "horizon",
+    "login": "martipops",
+    "contributions": 310,
+    "profile_url": "https://github.com/martipops"
+  },
+  {
+    "repo": "horizon",
+    "login": "NikitaMGrimm",
+    "contributions": 276,
+    "profile_url": "https://github.com/NikitaMGrimm"
+  },
+  {
+    "repo": "horizon",
+    "login": "arismoko",
+    "contributions": 275,
+    "profile_url": "https://github.com/arismoko"
+  },
+  {
+    "repo": "horizon",
+    "login": "HrafnaValkyrja",
+    "contributions": 255,
+    "profile_url": "https://github.com/HrafnaValkyrja"
+  },
+  {
+    "repo": "horizon",
+    "login": "iseaprojects",
+    "contributions": 223,
+    "profile_url": "https://github.com/iseaprojects"
+  },
+  {
+    "repo": "horizon",
+    "login": "xFedeT",
+    "contributions": 199,
+    "profile_url": "https://github.com/xFedeT"
+  },
+  {
+    "repo": "horizon",
+    "login": "dontstopgorkingit",
+    "contributions": 192,
+    "profile_url": "https://github.com/dontstopgorkingit"
+  },
+  {
+    "repo": "horizon",
+    "login": "DUzzL",
+    "contributions": 190,
+    "profile_url": "https://github.com/DUzzL"
+  },
+  {
+    "repo": "horizon",
+    "login": "Joansitoh",
+    "contributions": 163,
+    "profile_url": "https://github.com/Joansitoh"
+  },
+  {
+    "repo": "horizon",
+    "login": "voidsipp",
+    "contributions": 149,
+    "profile_url": "https://github.com/voidsipp"
+  },
+  {
+    "repo": "horizon",
+    "login": "d3grando",
+    "contributions": 138,
+    "profile_url": "https://github.com/d3grando"
+  },
+  {
+    "repo": "horizon",
+    "login": "Akirabane",
+    "contributions": 137,
+    "profile_url": "https://github.com/Akirabane"
+  },
+  {
+    "repo": "horizon",
+    "login": "Xmilon",
+    "contributions": 135,
+    "profile_url": "https://github.com/Xmilon"
+  },
+  {
+    "repo": "horizon",
+    "login": "Online5277",
+    "contributions": 123,
+    "profile_url": "https://github.com/Online5277"
+  },
+  {
+    "repo": "horizon",
+    "login": "arslanarm",
+    "contributions": 123,
+    "profile_url": "https://github.com/arslanarm"
+  },
+  {
+    "repo": "horizon",
+    "login": "elythepreciouscat",
+    "contributions": 122,
+    "profile_url": "https://github.com/elythepreciouscat"
+  },
+  {
+    "repo": "horizon",
+    "login": "Teiwazik",
+    "contributions": 116,
+    "profile_url": "https://github.com/Teiwazik"
+  },
+  {
+    "repo": "horizon",
+    "login": "Domanffe",
+    "contributions": 105,
+    "profile_url": "https://github.com/Domanffe"
+  },
+  {
+    "repo": "horizon",
+    "login": "masa-masa-0314",
+    "contributions": 104,
+    "profile_url": "https://github.com/masa-masa-0314"
+  },
+  {
+    "repo": "horizon",
+    "login": "senjinthedragon",
+    "contributions": 102,
+    "profile_url": "https://github.com/senjinthedragon"
+  },
+  {
+    "repo": "horizon",
+    "login": "Ragbie",
+    "contributions": 93,
+    "profile_url": "https://github.com/Ragbie"
+  },
+  {
+    "repo": "horizon",
+    "login": "vnsmoreira",
+    "contributions": 85,
+    "profile_url": "https://github.com/vnsmoreira"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "s-thom",
+    "contributions": 252,
+    "profile_url": "https://github.com/s-thom"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "github-actions[bot]",
+    "contributions": 17,
+    "profile_url": "https://github.com/apps/github-actions"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "dependabot[bot]",
+    "contributions": 14,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "IsaacHatton",
     "contributions": 8,
+    "profile_url": "https://github.com/IsaacHatton"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "numenmca",
+    "contributions": 8,
+    "profile_url": "https://github.com/numenmca"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "dgw",
+    "contributions": 7,
+    "profile_url": "https://github.com/dgw"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "havaianasdestruido",
+    "contributions": 5,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "0xf0xx0",
+    "contributions": 3,
+    "profile_url": "https://github.com/0xf0xx0"
+  },
+  {
+    "repo": "HPPD",
+    "login": "havaianasdestruido",
+    "contributions": 133,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "HPPD",
+    "login": "google-labs-jules[bot]",
+    "contributions": 16,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -1512,6 +2238,366 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "is-a.bot",
+    "login": "notamitgamer",
+    "contributions": 142,
+    "profile_url": "https://github.com/notamitgamer"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "wdhdev",
+    "contributions": 137,
+    "profile_url": "https://github.com/wdhdev"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "liamatienza",
+    "contributions": 55,
+    "profile_url": "https://github.com/liamatienza"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "doughmination",
+    "contributions": 38,
+    "profile_url": "https://github.com/doughmination"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "gameroman",
+    "contributions": 26,
+    "profile_url": "https://github.com/gameroman"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "FWEEaaaa1",
+    "contributions": 26,
+    "profile_url": "https://github.com/FWEEaaaa1"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "jokoarynt",
+    "contributions": 20,
+    "profile_url": "https://github.com/jokoarynt"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "dragsbruh",
+    "contributions": 19,
+    "profile_url": "https://github.com/dragsbruh"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "10xdev4u-alt",
+    "contributions": 19,
+    "profile_url": "https://github.com/10xdev4u-alt"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "theadityasinghal",
+    "contributions": 18,
+    "profile_url": "https://github.com/theadityasinghal"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "karamalsopeh-netizen",
+    "contributions": 15,
+    "profile_url": "https://github.com/karamalsopeh-netizen"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "UnknownDxv",
+    "contributions": 15,
+    "profile_url": "https://github.com/UnknownDxv"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "cristianjadiel67-svg",
+    "contributions": 15,
+    "profile_url": "https://github.com/cristianjadiel67-svg"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "ccreatesaserver-afk",
+    "contributions": 15,
+    "profile_url": "https://github.com/ccreatesaserver-afk"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "PyMite6941",
+    "contributions": 14,
+    "profile_url": "https://github.com/PyMite6941"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "NASSREDDINE-net",
+    "contributions": 14,
+    "profile_url": "https://github.com/NASSREDDINE-net"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "PlugIsAPringle",
+    "contributions": 13,
+    "profile_url": "https://github.com/PlugIsAPringle"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "mysticalpengu",
+    "contributions": 13,
+    "profile_url": "https://github.com/mysticalpengu"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "kuxhaan7",
+    "contributions": 12,
+    "profile_url": "https://github.com/kuxhaan7"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "emonOPL",
+    "contributions": 10,
+    "profile_url": "https://github.com/emonOPL"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "Sivothajan",
+    "contributions": 10,
+    "profile_url": "https://github.com/Sivothajan"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "itszubariel",
+    "contributions": 10,
+    "profile_url": "https://github.com/itszubariel"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "nglonggiang",
+    "contributions": 10,
+    "profile_url": "https://github.com/nglonggiang"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "is-a-dev-bot",
+    "contributions": 10,
+    "profile_url": "https://github.com/is-a-dev-bot"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "azinamotoe",
+    "contributions": 9,
+    "profile_url": "https://github.com/azinamotoe"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "bbillboyz",
+    "contributions": 9,
+    "profile_url": "https://github.com/bbillboyz"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "ok-coder1",
+    "contributions": 9,
+    "profile_url": "https://github.com/ok-coder1"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "yfzoyz",
+    "contributions": 9,
+    "profile_url": "https://github.com/yfzoyz"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "amart-yux",
+    "contributions": 8,
+    "profile_url": "https://github.com/amart-yux"
+  },
+  {
+    "repo": "is-a.bot",
+    "login": "backspac3bar",
+    "contributions": 8,
+    "profile_url": "https://github.com/backspac3bar"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "foxtacles",
+    "contributions": 1242,
+    "profile_url": "https://github.com/foxtacles"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "AJenbo",
+    "contributions": 218,
+    "profile_url": "https://github.com/AJenbo"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "disinvite",
+    "contributions": 207,
+    "profile_url": "https://github.com/disinvite"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "MishaProductions",
+    "contributions": 134,
+    "profile_url": "https://github.com/MishaProductions"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "itsmattkc",
+    "contributions": 123,
+    "profile_url": "https://github.com/itsmattkc"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "jonschz",
+    "contributions": 114,
+    "profile_url": "https://github.com/jonschz"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "xZise",
+    "contributions": 107,
+    "profile_url": "https://github.com/xZise"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "madebr",
+    "contributions": 99,
+    "profile_url": "https://github.com/madebr"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "jpeisach",
+    "contributions": 91,
+    "profile_url": "https://github.com/jpeisach"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "Ramen2X",
+    "contributions": 78,
+    "profile_url": "https://github.com/Ramen2X"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "tahg",
+    "contributions": 45,
+    "profile_url": "https://github.com/tahg"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "VoxelTek",
+    "contributions": 18,
+    "profile_url": "https://github.com/VoxelTek"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "floriandotorg",
+    "contributions": 17,
+    "profile_url": "https://github.com/floriandotorg"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "stonedDiscord",
+    "contributions": 15,
+    "profile_url": "https://github.com/stonedDiscord"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "Helloyunho",
+    "contributions": 14,
+    "profile_url": "https://github.com/Helloyunho"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "stravant",
+    "contributions": 11,
+    "profile_url": "https://github.com/stravant"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "WamWooWam",
+    "contributions": 7,
+    "profile_url": "https://github.com/WamWooWam"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "AllMeatball",
+    "contributions": 5,
+    "profile_url": "https://github.com/AllMeatball"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "DimaLeon2000",
+    "contributions": 5,
+    "profile_url": "https://github.com/DimaLeon2000"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "BranDougherty",
+    "contributions": 5,
+    "profile_url": "https://github.com/BranDougherty"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "southcitycapture",
+    "contributions": 5,
+    "profile_url": "https://github.com/southcitycapture"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "korbosoft",
+    "contributions": 4,
+    "profile_url": "https://github.com/korbosoft"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "mosswg",
+    "contributions": 4,
+    "profile_url": "https://github.com/mosswg"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "vMidz",
+    "contributions": 3,
+    "profile_url": "https://github.com/vMidz"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "olebeck",
+    "contributions": 3,
+    "profile_url": "https://github.com/olebeck"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "tntexplosivesltd",
+    "contributions": 3,
+    "profile_url": "https://github.com/tntexplosivesltd"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "StevenSYS",
+    "contributions": 3,
+    "profile_url": "https://github.com/StevenSYS"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "Saritus",
+    "contributions": 3,
+    "profile_url": "https://github.com/Saritus"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "estchd",
+    "contributions": 3,
+    "profile_url": "https://github.com/estchd"
+  },
+  {
+    "repo": "isle-portable",
+    "login": "danielhejduk",
+    "contributions": 3,
+    "profile_url": "https://github.com/danielhejduk"
+  },
+  {
     "repo": "js-bot-detector",
     "login": "niksbanna",
     "contributions": 10,
@@ -1527,6 +2613,12 @@
     "repo": "js-bot-detector",
     "login": "havaianasdestruido",
     "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "lalal-dw-free",
+    "login": "havaianasdestruido",
+    "contributions": 4,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1574,13 +2666,13 @@
   {
     "repo": "microsoft",
     "login": "havaianasdestruido",
-    "contributions": 6,
+    "contributions": 8,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "microsoft",
     "login": "google-labs-jules[bot]",
-    "contributions": 4,
+    "contributions": 6,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -1622,25 +2714,25 @@
   {
     "repo": "mshearts",
     "login": "havaianasdestruido",
-    "contributions": 4,
+    "contributions": 8,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "mshearts",
     "login": "google-labs-jules[bot]",
-    "contributions": 1,
+    "contributions": 2,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
     "repo": "neo-nt5",
     "login": "havaianasdestruido",
-    "contributions": 29,
+    "contributions": 55,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "neo-nt5",
     "login": "google-labs-jules[bot]",
-    "contributions": 15,
+    "contributions": 25,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -1740,16 +2832,34 @@
     "profile_url": "https://github.com/ImgBotApp"
   },
   {
-    "repo": "p2unrealscript",
-    "login": "Kizoky",
-    "contributions": 7,
-    "profile_url": "https://github.com/Kizoky"
+    "repo": "osdbits-wasm",
+    "login": "aap",
+    "contributions": 61,
+    "profile_url": "https://github.com/aap"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "login": "havaianasdestruido",
+    "contributions": 15,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "osdbits-wasm",
+    "login": "ImgBotApp",
+    "contributions": 2,
+    "profile_url": "https://github.com/ImgBotApp"
   },
   {
     "repo": "p2unrealscript",
     "login": "havaianasdestruido",
-    "contributions": 7,
+    "contributions": 13,
     "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "p2unrealscript",
+    "login": "Kizoky",
+    "contributions": 7,
+    "profile_url": "https://github.com/Kizoky"
   },
   {
     "repo": "p2unrealscript",
@@ -1866,6 +2976,72 @@
     "profile_url": "https://github.com/roian6"
   },
   {
+    "repo": "Portugol-Studio",
+    "login": "AdsonEsteves",
+    "contributions": 140,
+    "profile_url": "https://github.com/AdsonEsteves"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "AlissonSteffens",
+    "contributions": 63,
+    "profile_url": "https://github.com/AlissonSteffens"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "Rafaelfcosta",
+    "contributions": 35,
+    "profile_url": "https://github.com/Rafaelfcosta"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "elieserdejesus",
+    "contributions": 29,
+    "profile_url": "https://github.com/elieserdejesus"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "rytix",
+    "contributions": 5,
+    "profile_url": "https://github.com/rytix"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "gabrielschade",
+    "contributions": 4,
+    "profile_url": "https://github.com/gabrielschade"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "manoelcampos",
+    "contributions": 4,
+    "profile_url": "https://github.com/manoelcampos"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "havaianasdestruido",
+    "contributions": 3,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "dalecarnegie95",
+    "contributions": 2,
+    "profile_url": "https://github.com/dalecarnegie95"
+  },
+  {
+    "repo": "Portugol-Studio",
+    "login": "mateus4k",
+    "contributions": 1,
+    "profile_url": "https://github.com/mateus4k"
+  },
+  {
+    "repo": "Postal2WASM",
+    "login": "havaianasdestruido",
+    "contributions": 14,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "Projeto-TCC",
     "login": "havaianasdestruido",
     "contributions": 106,
@@ -1910,25 +3086,55 @@
   {
     "repo": "PWSV",
     "login": "havaianasdestruido",
-    "contributions": 21,
+    "contributions": 34,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "PWSV",
     "login": "google-labs-jules[bot]",
-    "contributions": 9,
+    "contributions": 21,
     "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "pybot-rs",
+    "login": "havaianasdestruido",
+    "contributions": 30,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "pybot-rs",
+    "login": "lewtun",
+    "contributions": 10,
+    "profile_url": "https://github.com/lewtun"
+  },
+  {
+    "repo": "pybot-rs",
+    "login": "lvwerra",
+    "contributions": 4,
+    "profile_url": "https://github.com/lvwerra"
+  },
+  {
+    "repo": "pybot-rs",
+    "login": "cmpatino",
+    "contributions": 4,
+    "profile_url": "https://github.com/cmpatino"
+  },
+  {
+    "repo": "pybot-rs",
+    "login": "hf-security-analysis[bot]",
+    "contributions": 1,
+    "profile_url": "https://github.com/apps/hf-security-analysis"
   },
   {
     "repo": "Quack3DMM",
     "login": "havaianasdestruido",
-    "contributions": 13,
+    "contributions": 16,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "Quack3DMM",
     "login": "google-labs-jules[bot]",
-    "contributions": 6,
+    "contributions": 9,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -2004,6 +3210,366 @@
     "profile_url": "https://github.com/gamenew09"
   },
   {
+    "repo": "register",
+    "login": "Tweak4141",
+    "contributions": 682,
+    "profile_url": "https://github.com/Tweak4141"
+  },
+  {
+    "repo": "register",
+    "login": "DEV-DIBSTER",
+    "contributions": 269,
+    "profile_url": "https://github.com/DEV-DIBSTER"
+  },
+  {
+    "repo": "register",
+    "login": "wclarkey",
+    "contributions": 265,
+    "profile_url": "https://github.com/wclarkey"
+  },
+  {
+    "repo": "register",
+    "login": "ItsMarwan",
+    "contributions": 19,
+    "profile_url": "https://github.com/ItsMarwan"
+  },
+  {
+    "repo": "register",
+    "login": "clarkedev",
+    "contributions": 19,
+    "profile_url": "https://github.com/clarkedev"
+  },
+  {
+    "repo": "register",
+    "login": "its-tujo",
+    "contributions": 19,
+    "profile_url": "https://github.com/its-tujo"
+  },
+  {
+    "repo": "register",
+    "login": "nolimanom",
+    "contributions": 16,
+    "profile_url": "https://github.com/nolimanom"
+  },
+  {
+    "repo": "register",
+    "login": "KaminoCodes",
+    "contributions": 15,
+    "profile_url": "https://github.com/KaminoCodes"
+  },
+  {
+    "repo": "register",
+    "login": "dany24raj",
+    "contributions": 13,
+    "profile_url": "https://github.com/dany24raj"
+  },
+  {
+    "repo": "register",
+    "login": "Chrxmaticc",
+    "contributions": 12,
+    "profile_url": "https://github.com/Chrxmaticc"
+  },
+  {
+    "repo": "register",
+    "login": "AtharvRG",
+    "contributions": 11,
+    "profile_url": "https://github.com/AtharvRG"
+  },
+  {
+    "repo": "register",
+    "login": "JohnDiether",
+    "contributions": 11,
+    "profile_url": "https://github.com/JohnDiether"
+  },
+  {
+    "repo": "register",
+    "login": "LateAlways",
+    "contributions": 10,
+    "profile_url": "https://github.com/LateAlways"
+  },
+  {
+    "repo": "register",
+    "login": "kareem-g",
+    "contributions": 9,
+    "profile_url": "https://github.com/kareem-g"
+  },
+  {
+    "repo": "register",
+    "login": "sliomota",
+    "contributions": 8,
+    "profile_url": "https://github.com/sliomota"
+  },
+  {
+    "repo": "register",
+    "login": "SabhyaAggarwal",
+    "contributions": 8,
+    "profile_url": "https://github.com/SabhyaAggarwal"
+  },
+  {
+    "repo": "register",
+    "login": "pyzit",
+    "contributions": 8,
+    "profile_url": "https://github.com/pyzit"
+  },
+  {
+    "repo": "register",
+    "login": "QuinnH496",
+    "contributions": 8,
+    "profile_url": "https://github.com/QuinnH496"
+  },
+  {
+    "repo": "register",
+    "login": "ComradeMohan",
+    "contributions": 8,
+    "profile_url": "https://github.com/ComradeMohan"
+  },
+  {
+    "repo": "register",
+    "login": "JonathanXDR",
+    "contributions": 8,
+    "profile_url": "https://github.com/JonathanXDR"
+  },
+  {
+    "repo": "register",
+    "login": "MatviyRoman",
+    "contributions": 7,
+    "profile_url": "https://github.com/MatviyRoman"
+  },
+  {
+    "repo": "register",
+    "login": "deputyryan32",
+    "contributions": 7,
+    "profile_url": "https://github.com/deputyryan32"
+  },
+  {
+    "repo": "register",
+    "login": "yetii-code",
+    "contributions": 7,
+    "profile_url": "https://github.com/yetii-code"
+  },
+  {
+    "repo": "register",
+    "login": "MUBENDIRAN",
+    "contributions": 7,
+    "profile_url": "https://github.com/MUBENDIRAN"
+  },
+  {
+    "repo": "register",
+    "login": "lversky",
+    "contributions": 7,
+    "profile_url": "https://github.com/lversky"
+  },
+  {
+    "repo": "register",
+    "login": "baa4ts",
+    "contributions": 7,
+    "profile_url": "https://github.com/baa4ts"
+  },
+  {
+    "repo": "register",
+    "login": "fwy13",
+    "contributions": 7,
+    "profile_url": "https://github.com/fwy13"
+  },
+  {
+    "repo": "register",
+    "login": "avalynndev",
+    "contributions": 7,
+    "profile_url": "https://github.com/avalynndev"
+  },
+  {
+    "repo": "register",
+    "login": "anondev-sudo",
+    "contributions": 7,
+    "profile_url": "https://github.com/anondev-sudo"
+  },
+  {
+    "repo": "register",
+    "login": "ahsanTUF",
+    "contributions": 7,
+    "profile_url": "https://github.com/ahsanTUF"
+  },
+  {
+    "repo": "registerr",
+    "login": "DEV-DIBSTER",
+    "contributions": 5248,
+    "profile_url": "https://github.com/DEV-DIBSTER"
+  },
+  {
+    "repo": "registerr",
+    "login": "STICKnoLOGIC",
+    "contributions": 3938,
+    "profile_url": "https://github.com/STICKnoLOGIC"
+  },
+  {
+    "repo": "registerr",
+    "login": "iostpa",
+    "contributions": 3914,
+    "profile_url": "https://github.com/iostpa"
+  },
+  {
+    "repo": "registerr",
+    "login": "wdhdev",
+    "contributions": 2215,
+    "profile_url": "https://github.com/wdhdev"
+  },
+  {
+    "repo": "registerr",
+    "login": "orangci",
+    "contributions": 2113,
+    "profile_url": "https://github.com/orangci"
+  },
+  {
+    "repo": "registerr",
+    "login": "phenax",
+    "contributions": 1880,
+    "profile_url": "https://github.com/phenax"
+  },
+  {
+    "repo": "registerr",
+    "login": "MaskDuck",
+    "contributions": 1451,
+    "profile_url": "https://github.com/MaskDuck"
+  },
+  {
+    "repo": "registerr",
+    "login": "notamitgamer",
+    "contributions": 1450,
+    "profile_url": "https://github.com/notamitgamer"
+  },
+  {
+    "repo": "registerr",
+    "login": "dragsbruh",
+    "contributions": 1342,
+    "profile_url": "https://github.com/dragsbruh"
+  },
+  {
+    "repo": "registerr",
+    "login": "linuskang",
+    "contributions": 1086,
+    "profile_url": "https://github.com/linuskang"
+  },
+  {
+    "repo": "registerr",
+    "login": "gameroman",
+    "contributions": 946,
+    "profile_url": "https://github.com/gameroman"
+  },
+  {
+    "repo": "registerr",
+    "login": "DevMatei",
+    "contributions": 831,
+    "profile_url": "https://github.com/DevMatei"
+  },
+  {
+    "repo": "registerr",
+    "login": "is-a-dev-bot",
+    "contributions": 751,
+    "profile_url": "https://github.com/is-a-dev-bot"
+  },
+  {
+    "repo": "registerr",
+    "login": "21Z",
+    "contributions": 685,
+    "profile_url": "https://github.com/21Z"
+  },
+  {
+    "repo": "registerr",
+    "login": "liamatienza",
+    "contributions": 512,
+    "profile_url": "https://github.com/liamatienza"
+  },
+  {
+    "repo": "registerr",
+    "login": "hackermondev",
+    "contributions": 470,
+    "profile_url": "https://github.com/hackermondev"
+  },
+  {
+    "repo": "registerr",
+    "login": "jayjxon",
+    "contributions": 415,
+    "profile_url": "https://github.com/jayjxon"
+  },
+  {
+    "repo": "registerr",
+    "login": "doughmination",
+    "contributions": 402,
+    "profile_url": "https://github.com/doughmination"
+  },
+  {
+    "repo": "registerr",
+    "login": "Yunexiz",
+    "contributions": 397,
+    "profile_url": "https://github.com/Yunexiz"
+  },
+  {
+    "repo": "registerr",
+    "login": "FWEEaaaa1",
+    "contributions": 389,
+    "profile_url": "https://github.com/FWEEaaaa1"
+  },
+  {
+    "repo": "registerr",
+    "login": "mtgsquad",
+    "contributions": 327,
+    "profile_url": "https://github.com/mtgsquad"
+  },
+  {
+    "repo": "registerr",
+    "login": "omsenjalia",
+    "contributions": 297,
+    "profile_url": "https://github.com/omsenjalia"
+  },
+  {
+    "repo": "registerr",
+    "login": "Stef-DP",
+    "contributions": 294,
+    "profile_url": "https://github.com/Stef-DP"
+  },
+  {
+    "repo": "registerr",
+    "login": "satr14washere",
+    "contributions": 269,
+    "profile_url": "https://github.com/satr14washere"
+  },
+  {
+    "repo": "registerr",
+    "login": "ok-coder1",
+    "contributions": 252,
+    "profile_url": "https://github.com/ok-coder1"
+  },
+  {
+    "repo": "registerr",
+    "login": "VaibhavSys",
+    "contributions": 249,
+    "profile_url": "https://github.com/VaibhavSys"
+  },
+  {
+    "repo": "registerr",
+    "login": "yethikrishna",
+    "contributions": 245,
+    "profile_url": "https://github.com/yethikrishna"
+  },
+  {
+    "repo": "registerr",
+    "login": "zurai02",
+    "contributions": 237,
+    "profile_url": "https://github.com/zurai02"
+  },
+  {
+    "repo": "registerr",
+    "login": "MaseDev33",
+    "contributions": 221,
+    "profile_url": "https://github.com/MaseDev33"
+  },
+  {
+    "repo": "registerr",
+    "login": "justdevw",
+    "contributions": 166,
+    "profile_url": "https://github.com/justdevw"
+  },
+  {
     "repo": "resumos-eleicao-2026",
     "login": "havaianasdestruido",
     "contributions": 7,
@@ -2076,15 +3642,33 @@
     "profile_url": "https://github.com/ImgBotApp"
   },
   {
+    "repo": "Sonic4Episode1",
+    "login": "WamWooWam",
+    "contributions": 10,
+    "profile_url": "https://github.com/WamWooWam"
+  },
+  {
+    "repo": "Sonic4Episode1",
+    "login": "havaianasdestruido",
+    "contributions": 2,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "Sonic4Episode1",
+    "login": "uwx",
+    "contributions": 2,
+    "profile_url": "https://github.com/uwx"
+  },
+  {
     "repo": "steamlogger",
     "login": "havaianasdestruido",
-    "contributions": 17,
+    "contributions": 30,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "steamlogger",
     "login": "google-labs-jules[bot]",
-    "contributions": 8,
+    "contributions": 15,
     "profile_url": "https://github.com/apps/google-labs-jules"
   },
   {
@@ -2110,12 +3694,6 @@
     "login": "lhecker",
     "contributions": 697,
     "profile_url": "https://github.com/lhecker"
-  },
-  {
-    "repo": "terminal-win7",
-    "login": "carlos-zamora",
-    "contributions": 373,
-    "profile_url": "https://github.com/carlos-zamora"
   },
   {
     "repo": "terminal-win7",
@@ -2221,9 +3799,9 @@
   },
   {
     "repo": "terminal-win7",
-    "login": "kaihugo",
+    "login": "waf",
     "contributions": 12,
-    "profile_url": "https://github.com/kaihugo"
+    "profile_url": "https://github.com/waf"
   },
   {
     "repo": "terminal-win7",
@@ -2233,9 +3811,9 @@
   },
   {
     "repo": "terminal-win7",
-    "login": "waf",
+    "login": "kaihugo",
     "contributions": 12,
-    "profile_url": "https://github.com/waf"
+    "profile_url": "https://github.com/kaihugo"
   },
   {
     "repo": "terminal-win7",
@@ -2251,15 +3829,21 @@
   },
   {
     "repo": "terminal-win7",
+    "login": "metathinker",
+    "contributions": 10,
+    "profile_url": "https://github.com/metathinker"
+  },
+  {
+    "repo": "terminal-win7",
     "login": "oising",
     "contributions": 10,
     "profile_url": "https://github.com/oising"
   },
   {
     "repo": "terminal-win7",
-    "login": "metathinker",
-    "contributions": 10,
-    "profile_url": "https://github.com/metathinker"
+    "login": "KaiyuWang16",
+    "contributions": 9,
+    "profile_url": "https://github.com/KaiyuWang16"
   },
   {
     "repo": "terminal-win7",
@@ -2269,9 +3853,9 @@
   },
   {
     "repo": "terminal-win7",
-    "login": "KaiyuWang16",
-    "contributions": 9,
-    "profile_url": "https://github.com/KaiyuWang16"
+    "login": "mcpiroman",
+    "contributions": 8,
+    "profile_url": "https://github.com/mcpiroman"
   },
   {
     "repo": "TermuxUbuntuPRoot",
@@ -2280,9 +3864,39 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "test",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "Theseus-wasm",
+    "login": "MrMilenko",
+    "contributions": 121,
+    "profile_url": "https://github.com/MrMilenko"
+  },
+  {
+    "repo": "Theseus-wasm",
+    "login": "megagtrwrath",
+    "contributions": 8,
+    "profile_url": "https://github.com/megagtrwrath"
+  },
+  {
+    "repo": "Theseus-wasm",
+    "login": "nzgamer41",
+    "contributions": 5,
+    "profile_url": "https://github.com/nzgamer41"
+  },
+  {
     "repo": "transition-plugin",
     "login": "havaianasdestruido",
     "contributions": 3,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "UILess",
+    "login": "havaianasdestruido",
+    "contributions": 2,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2308,6 +3922,186 @@
     "login": "UnforeseenOcean",
     "contributions": 1,
     "profile_url": "https://github.com/UnforeseenOcean"
+  },
+  {
+    "repo": "vscode",
+    "login": "bpasero",
+    "contributions": 14748,
+    "profile_url": "https://github.com/bpasero"
+  },
+  {
+    "repo": "vscode",
+    "login": "jrieken",
+    "contributions": 12778,
+    "profile_url": "https://github.com/jrieken"
+  },
+  {
+    "repo": "vscode",
+    "login": "Tyriar",
+    "contributions": 12520,
+    "profile_url": "https://github.com/Tyriar"
+  },
+  {
+    "repo": "vscode",
+    "login": "sandy081",
+    "contributions": 9490,
+    "profile_url": "https://github.com/sandy081"
+  },
+  {
+    "repo": "vscode",
+    "login": "joaomoreno",
+    "contributions": 8941,
+    "profile_url": "https://github.com/joaomoreno"
+  },
+  {
+    "repo": "vscode",
+    "login": "alexdima",
+    "contributions": 8146,
+    "profile_url": "https://github.com/alexdima"
+  },
+  {
+    "repo": "vscode",
+    "login": "roblourens",
+    "contributions": 7128,
+    "profile_url": "https://github.com/roblourens"
+  },
+  {
+    "repo": "vscode",
+    "login": "meganrogge",
+    "contributions": 5461,
+    "profile_url": "https://github.com/meganrogge"
+  },
+  {
+    "repo": "vscode",
+    "login": "aeschli",
+    "contributions": 5346,
+    "profile_url": "https://github.com/aeschli"
+  },
+  {
+    "repo": "vscode",
+    "login": "rebornix",
+    "contributions": 5127,
+    "profile_url": "https://github.com/rebornix"
+  },
+  {
+    "repo": "vscode",
+    "login": "connor4312",
+    "contributions": 3743,
+    "profile_url": "https://github.com/connor4312"
+  },
+  {
+    "repo": "vscode",
+    "login": "hediet",
+    "contributions": 2898,
+    "profile_url": "https://github.com/hediet"
+  },
+  {
+    "repo": "vscode",
+    "login": "alexr00",
+    "contributions": 2851,
+    "profile_url": "https://github.com/alexr00"
+  },
+  {
+    "repo": "vscode",
+    "login": "lszomoru",
+    "contributions": 2848,
+    "profile_url": "https://github.com/lszomoru"
+  },
+  {
+    "repo": "vscode",
+    "login": "benibenj",
+    "contributions": 2435,
+    "profile_url": "https://github.com/benibenj"
+  },
+  {
+    "repo": "vscode",
+    "login": "mrleemurray",
+    "contributions": 1776,
+    "profile_url": "https://github.com/mrleemurray"
+  },
+  {
+    "repo": "vscode",
+    "login": "sbatten",
+    "contributions": 1698,
+    "profile_url": "https://github.com/sbatten"
+  },
+  {
+    "repo": "vscode",
+    "login": "chrmarti",
+    "contributions": 1689,
+    "profile_url": "https://github.com/chrmarti"
+  },
+  {
+    "repo": "vscode",
+    "login": "aiday-mar",
+    "contributions": 1623,
+    "profile_url": "https://github.com/aiday-mar"
+  },
+  {
+    "repo": "vscode",
+    "login": "mjbvz",
+    "contributions": 1589,
+    "profile_url": "https://github.com/mjbvz"
+  },
+  {
+    "repo": "vscode",
+    "login": "TylerLeonhardt",
+    "contributions": 1553,
+    "profile_url": "https://github.com/TylerLeonhardt"
+  },
+  {
+    "repo": "vscode",
+    "login": "lramos15",
+    "contributions": 1475,
+    "profile_url": "https://github.com/lramos15"
+  },
+  {
+    "repo": "vscode",
+    "login": "DonJayamanne",
+    "contributions": 1302,
+    "profile_url": "https://github.com/DonJayamanne"
+  },
+  {
+    "repo": "vscode",
+    "login": "weinand",
+    "contributions": 1164,
+    "profile_url": "https://github.com/weinand"
+  },
+  {
+    "repo": "vscode",
+    "login": "dbaeumer",
+    "contributions": 1157,
+    "profile_url": "https://github.com/dbaeumer"
+  },
+  {
+    "repo": "vscode",
+    "login": "osortega",
+    "contributions": 1157,
+    "profile_url": "https://github.com/osortega"
+  },
+  {
+    "repo": "vscode",
+    "login": "Copilot",
+    "contributions": 1142,
+    "profile_url": "https://github.com/apps/copilot-swe-agent"
+  },
+  {
+    "repo": "vscode",
+    "login": "justschen",
+    "contributions": 1011,
+    "profile_url": "https://github.com/justschen"
+  },
+  {
+    "repo": "vscode",
+    "login": "amunger",
+    "contributions": 985,
+    "profile_url": "https://github.com/amunger"
+  },
+  {
+    "repo": "vscode",
+    "login": "dmitrivMS",
+    "contributions": 968,
+    "profile_url": "https://github.com/dmitrivMS"
   },
   {
     "repo": "VsDave",
@@ -2388,9 +4182,27 @@
     "profile_url": "https://github.com/TheBuilderXD"
   },
   {
+    "repo": "WASMNux",
+    "login": "havaianasdestruido",
+    "contributions": 24,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "login": "havaianasdestruido",
+    "contributions": 24,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "WebRadioFM",
     "login": "havaianasdestruido",
     "contributions": 6,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "Win-AmIOnline",
+    "login": "havaianasdestruido",
+    "contributions": 2,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
