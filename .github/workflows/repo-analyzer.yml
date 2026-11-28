@@ -4,11 +4,22 @@ on:
   schedule:
     - cron: '0 0 * * *' # Runs at 00:00
   workflow_dispatch:       # Trigger manual
-  push: # run on push so it can automatically run when i edit the python file/actions workflow
+  push:
     branches: ["main"]
-    
+    paths:
+      - scripts/generate_report.py
+      - scripts/queries/*.graphql
+      - .github/workflows/repo-analyzer.yml
+
+# Don't spend the same quota on concurrent scans.
+concurrency:
+  group: repo-analyzer
+  cancel-in-progress: false
+
 permissions:
   contents: write
+  issues: read
+  pull-requests: read
 
 jobs:
   analyze:

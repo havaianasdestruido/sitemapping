@@ -1,0 +1,13 @@
+# Continue only histories that didn't fit in the batch, pinned to the same commit.
+query BranchHistory($owner: String!, $repo: String!, $head: GitObjectID!, $after: String!, $first: Int!) {
+  repository(owner: $owner, name: $repo) {
+    object(oid: $head) {
+      ... on Commit {
+        history(first: $first, after: $after) {
+          nodes { oid message authoredDate author { name } }
+          pageInfo { hasNextPage endCursor }
+        }
+      }
+    }
+  }
+}

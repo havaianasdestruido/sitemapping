@@ -22,9 +22,15 @@ WebMCP is an experimental browser API. This site implements the page-scoped tool
 
 The report contains repository, branch, commit, issue, pull request and pull-request commit, fork, stargazer, watcher, contributor, release and release-asset, language, follower, following, and starred-repository records (16 categories). Each category is exported in CSV, JSON, and JSONL form.
 
+## GitHub API usage
+
+The analyzer batches each repository's branch histories, pull requests (including commit counts and samples), watchers, languages, and fork parent into a single GraphQL request. It keeps the existing report limits: for example, up to 20 PRs per state with five commit records each. Only long branch histories or watcher lists need a continuation. REST still supplies contributors and other details, but the analyzer skips issue states, releases, forks, and stargazers when GitHub reports zero for that specific list.
+
+In the offline test with two short branches and 20 PRs, the analyzer makes **two repository requests** (the batch and the contributor list), down from 33 for the same fixture. The workflow logs the actual REST and GraphQL request counts, including retries. Daily and manual runs remain available; pushes to `main` only trigger a scan when the generator, its queries, or the analyzer workflow changes. Analyzer runs do not overlap.
+
 ## Generator reliability
 
-The analyzer validates the profile response before generating files, uses bounded connection/read timeouts with retries for transient request failures, and atomically replaces each report/export file to avoid partial files. Category-level API failures are recorded in the GitHub Actions warnings so incomplete snapshots are visible in the run logs.
+The analyzer validates the profile before generating files, uses bounded timeouts and retries for transient failures, and atomically replaces each report/export file. If GitHub signals a rate limit or returns a failed or partial GraphQL batch, collection stops before publishing, leaving the previous snapshot intact. Non-rate-limit REST category failures are summarized in the Actions warnings.
 
 ## Star history
 

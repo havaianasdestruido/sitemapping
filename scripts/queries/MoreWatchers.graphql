@@ -1,0 +1,5 @@
+query MoreWatchers($owner: String!, $repo: String!, $after: String!) {
+  repository(owner: $owner, name: $repo) {
+    watchers(first: 100, after: $after) { nodes { login url } }
+  }
+}
