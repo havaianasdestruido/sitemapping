@@ -2,20 +2,20 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Haxe",
-    "bytes": 6310536,
-    "percent": 78.4
+    "bytes": 6311382,
+    "percent": 78.1
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "language": "Shell",
+    "bytes": 327854,
+    "percent": 4.1
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "C++",
     "bytes": 322838,
     "percent": 4.0
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "language": "Shell",
-    "bytes": 317103,
-    "percent": 3.9
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -27,7 +27,7 @@
     "repo": "FNF-Phoenix-Engine",
     "language": "Java",
     "bytes": 189431,
-    "percent": 2.4
+    "percent": 2.3
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -37,15 +37,15 @@
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "language": "PowerShell",
-    "bytes": 130761,
-    "percent": 1.6
+    "language": "JavaScript",
+    "bytes": 142108,
+    "percent": 1.8
   },
   {
     "repo": "FNF-Phoenix-Engine",
-    "language": "JavaScript",
-    "bytes": 121048,
-    "percent": 1.5
+    "language": "PowerShell",
+    "bytes": 132137,
+    "percent": 1.6
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -56,7 +56,7 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Batchfile",
-    "bytes": 96875,
+    "bytes": 97215,
     "percent": 1.2
   },
   {
@@ -68,7 +68,7 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "CSS",
-    "bytes": 7213,
+    "bytes": 8799,
     "percent": 0.1
   },
   {
@@ -704,7 +704,7 @@
   {
     "repo": "Kuack-1.8",
     "language": "Java",
-    "bytes": 19484990,
+    "bytes": 19495369,
     "percent": 97.3
   },
   {

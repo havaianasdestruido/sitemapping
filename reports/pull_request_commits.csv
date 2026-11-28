@@ -1,4 +1,5 @@
 repo,pr_number,sha,sha_short,message,url
+FNF-Phoenix-Engine,411,f1bae7e12d1007d0396e096bc7efd83cfad964b3,f1bae7e,fix(flash): stabilize FlxTypedGroup draw order and equal-key sorting,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f1bae7e12d1007d0396e096bc7efd83cfad964b3
 FNF-Phoenix-Engine,410,0c20bb1e973801a47d4582db2831cac705f2c242,0c20bb1,docs: generate the screenshot gallery from the README,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0c20bb1e973801a47d4582db2831cac705f2c242
 FNF-Phoenix-Engine,409,b721f7b146705ddfec3e2cdb8cec95a3a91edb72,b721f7b,docs: correct stale repo tree and package counts,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b721f7b146705ddfec3e2cdb8cec95a3a91edb72
 FNF-Phoenix-Engine,408,74c63e38595635eee49695430a37e515e3ba92d5,74c63e3,Automatically confirm Flash dependency installs,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/74c63e38595635eee49695430a37e515e3ba92d5
@@ -29,8 +30,6 @@ FNF-Phoenix-Engine,392,ffcf3ba67efc0b2a75adc71671e2a615e1da565c,ffcf3ba,docs(mod
 FNF-Phoenix-Engine,392,5b161840cc3a1adff85c1fa545284099ac98e2dd,5b16184,"docs(modding): correct camera, health and score-text details",https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5b161840cc3a1adff85c1fa545284099ac98e2dd
 FNF-Phoenix-Engine,391,35e2a4d83c9ec8bcb7bb6d7354862bc60927ffdd,35e2a4d,feat(shaders): add ourple example shaders to mods/shaders,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/35e2a4d83c9ec8bcb7bb6d7354862bc60927ffdd
 FNF-Phoenix-Engine,391,117b6c3d34036e2ef3234be941039370ea826e16,117b6c3,fix(shaders): remove uniform initializers from vignetteGlitch,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/117b6c3d34036e2ef3234be941039370ea826e16
-FNF-Phoenix-Engine,390,020686bdfcc6af6d397d43fb95867aea0a4b5330,020686b,docs: add per-screen pages with layout reconstructions,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/020686bdfcc6af6d397d43fb95867aea0a4b5330
-FNF-Phoenix-Engine,389,22fa5bb201224ee88d5036fdb95a2a4599d4224b,22fa5bb,build(deps): bump actions/cache from 4 to 6,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/22fa5bb201224ee88d5036fdb95a2a4599d4224b
 R2K16,28,64ca4e80f2015ed5f85e7bc7534782e4930dc12b,64ca4e8,Add page-specific documentation FAQs,https://github.com/havaianasdestruido/R2K16/commit/64ca4e80f2015ed5f85e7bc7534782e4930dc12b
 R2K16,27,bc61118e1d5168f710750e27007299e801fbb21c,bc61118,⚡ Bolt: Use const auto& to prevent expensive COM AddRef/Release on each iteration,https://github.com/havaianasdestruido/R2K16/commit/bc61118e1d5168f710750e27007299e801fbb21c
 R2K16,26,53873706212bc7c88f2f53823dfda75a0f2a0540,5387370,⚡ Bolt: Reduce C++/CX WinRT reference counting overhead,https://github.com/havaianasdestruido/R2K16/commit/53873706212bc7c88f2f53823dfda75a0f2a0540
@@ -224,6 +223,7 @@ PersonaDB,1,4ec345a922409f39ba7b19c272e31f86955b9ef5,4ec345a,"Add docstrings for
 pong-pop,3,0b452305acfc9acbde3097a56f397fe7e0de921f,0b45230,Show score on play button during games,https://github.com/havaianasdestruido/pong-pop/commit/0b452305acfc9acbde3097a56f397fe7e0de921f
 pong-pop,2,796d5c1f8434666fa2d70df3093f594ec3d26c03,796d5c1,Smooth AI paddle window movement,https://github.com/havaianasdestruido/pong-pop/commit/796d5c1f8434666fa2d70df3093f594ec3d26c03
 pong-pop,1,ebce1a99b0c8c9c21ffd5527c3b589af2b134f73,ebce1a9,Create popup window Pong game,https://github.com/havaianasdestruido/pong-pop/commit/ebce1a99b0c8c9c21ffd5527c3b589af2b134f73
+sitemapping,2,12feefe28f2dc695ce1910e82a44475ef50710b5,12feefe,Batch repository reads to reduce GitHub API usage,https://github.com/havaianasdestruido/sitemapping/commit/12feefe28f2dc695ce1910e82a44475ef50710b5
 sitemapping,1,a63fb24f0350fb2099eaa99501410f1c43c9e5b2,a63fb24,Implement secure WebMCP report explorer,https://github.com/havaianasdestruido/sitemapping/commit/a63fb24f0350fb2099eaa99501410f1c43c9e5b2
 WAL-skill,1,905afbb4c2b065838bbad033a19c448c9733b7d8,905afbb,Add W3C WAI frontend accessibility Claude skill,https://github.com/havaianasdestruido/WAL-skill/commit/905afbb4c2b065838bbad033a19c448c9733b7d8
 .github,3,193312d7c2e85107301610a2434081f24e5416f7,193312d,"Revert ""Revert ""fix: broken img""""",https://github.com/havaianasdestruido/.github/commit/193312d7c2e85107301610a2434081f24e5416f7
@@ -580,6 +580,7 @@ Portugol-Studio,2,4f5b4d86a7a9a312cb5418d33a2b1404c5e7669f,4f5b4d8,"Fix P0 start
 Portugol-Studio,1,1e10d36b7646c38acdbf9a0ed67b113b299b9b3b,1e10d36,:memo: Adiciona ISSUES.md com a triagem do backlog aberto,https://github.com/havaianasdestruido/Portugol-Studio/commit/1e10d36b7646c38acdbf9a0ed67b113b299b9b3b
 Postal2WASM,6,19182b21d0b3b7a75d16b2c4e267ead7b4dfb65d,19182b2,"feat(phase-04): UPackage parser, UE2 object loaders, layered VFS, asset worker & legal docs",https://github.com/havaianasdestruido/Postal2WASM/commit/19182b21d0b3b7a75d16b2c4e267ead7b4dfb65d
 Postal2WASM,6,be5c9b71febcd4ad05c31cc547f326a7377dc9eb,be5c9b7,fix(test): use 64-byte header size in build_minimal_package,https://github.com/havaianasdestruido/Postal2WASM/commit/be5c9b71febcd4ad05c31cc547f326a7377dc9eb
+Postal2WASM,6,2203327ad2e4f26749916545f4402e3bc713aa3b,2203327,fix(test): use 64-byte header slice in build_minimal_package,https://github.com/havaianasdestruido/Postal2WASM/commit/2203327ad2e4f26749916545f4402e3bc713aa3b
 Postal2WASM,5,d4945968df8319f6446e22bec47b92355ca62cef,d494596,Phase 03: toolchain WASM + hello WebGPU fullscreen,https://github.com/havaianasdestruido/Postal2WASM/commit/d4945968df8319f6446e22bec47b92355ca62cef
 Postal2WASM,5,406227ac2cf1cb8fcfa749852bd4c7321d32ec85,406227a,ci: separa o build WASM em passos com anotacoes de erro legiveis,https://github.com/havaianasdestruido/Postal2WASM/commit/406227ac2cf1cb8fcfa749852bd4c7321d32ec85
 Postal2WASM,5,518896e51ed84ee3b1d744b5bb7003d4cd2cfb04,518896e,fix(runtime): dt f64 -> f32 na rotacao do triangulo,https://github.com/havaianasdestruido/Postal2WASM/commit/518896e51ed84ee3b1d744b5bb7003d4cd2cfb04

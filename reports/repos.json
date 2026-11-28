@@ -7,7 +7,7 @@
     "stars": 5,
     "forks": 0,
     "watchers": 5,
-    "open_issues": 1,
+    "open_issues": 0,
     "language": "Haxe",
     "default_branch": "main",
     "created_at": "2026-04-23T14:23:01Z",
@@ -1167,7 +1167,7 @@
     "is_fork": true,
     "is_archived": false,
     "is_template": false,
-    "forked_from": "horizon-rust/horizon"
+    "forked_from": ""
   },
   {
     "name": "howtoscreenshot-steamdeck",
@@ -1951,7 +1951,7 @@
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 0,
+    "open_issues": 1,
     "language": "Rust",
     "default_branch": "main",
     "created_at": "2026-11-28T14:05:51Z",
