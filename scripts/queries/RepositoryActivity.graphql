@@ -1,0 +1,53 @@
+# One read per repository instead of one list/detail request per branch and PR.
+query RepositoryActivity($owner: String!, $repo: String!, $branches: Int!, $history: Int!, $prs: Int!) {
+  repository(owner: $owner, name: $repo) {
+    parent { nameWithOwner url }
+    openIssues: issues(first: 1, states: [OPEN]) { totalCount }
+    closedIssues: issues(first: 1, states: [CLOSED]) { totalCount }
+    releases(first: 1) { totalCount }
+    watchers(first: 100) {
+      nodes { login url }
+      pageInfo { hasNextPage endCursor }
+    }
+    languages(first: 100) {
+      edges { size node { name } }
+      pageInfo { hasNextPage }
+    }
+    refs(refPrefix: "refs/heads/", first: $branches, orderBy: {field: ALPHABETICAL, direction: ASC}) {
+      totalCount
+      nodes {
+        name
+        target {
+          oid
+          ... on Commit {
+            history(first: $history) {
+              nodes { oid message authoredDate author { name } }
+              pageInfo { hasNextPage endCursor }
+            }
+          }
+        }
+      }
+    }
+    openPRs: pullRequests(states: [OPEN], first: $prs, orderBy: {field: CREATED_AT, direction: DESC}) {
+      nodes { ...ReportPR }
+    }
+    closedPRs: pullRequests(states: [CLOSED, MERGED], first: $prs, orderBy: {field: CREATED_AT, direction: DESC}) {
+      nodes { ...ReportPR }
+    }
+  }
+}
+
+fragment ReportPR on PullRequest {
+  number
+  title
+  url
+  author { login }
+  createdAt
+  mergedAt
+  baseRefName
+  headRefName
+  commits(first: 5) {
+    totalCount
+    nodes { commit { oid message } }
+  }
+}

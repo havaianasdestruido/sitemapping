@@ -8,6 +8,7 @@ import html
 import re
 import requests
 from datetime import datetime, timezone
+from pathlib import Path
 from urllib.parse import quote, urlencode, urlsplit
 
 # ─────────────────────────────────────────────
@@ -30,9 +31,18 @@ BASE_URL = "https://api.github.com"
 OUTPUT_DIR = "reports"
 
 MAX_COMMITS_PAGES = 4      # how many commit pages to list per branch
+COMMIT_PAGE_SIZE = 35      # GitHub web pages, not API pages
+COMMITS_PER_PAGE_SHOWN = 10
+# Only the first ten entries on the final web page are used in the report.
+HISTORY_WINDOW = (MAX_COMMITS_PAGES - 1) * COMMIT_PAGE_SIZE + COMMITS_PER_PAGE_SHOWN
 MAX_ISSUES = 20            # max issues to list per repo
 MAX_PRS = 20               # max PRs to list per repo
 MAX_BRANCHES = 8           # max branches to list per repo
+
+GRAPHQL_QUERIES = {
+    path.stem: path.read_text(encoding="utf-8")
+    for path in Path(__file__).with_name("queries").glob("*.graphql")
+}
 
 # Acumula os registros de cada categoria em paralelo à geração do Markdown.
 # Cada valor é uma lista de dicts com o MESMO conjunto de chaves (exigência do CSV).
@@ -64,11 +74,12 @@ DATA = {
 # para diagnosticar por que uma categoria ficou vazia (rate limit, 403 de
 # escopo, 404 de endpoint, etc.) em vez de deixar isso passar em silêncio.
 API_ERRORS = []
+REQUEST_COUNTS = {"REST": 0, "GraphQL": 0}
 REPORT_GENERATED_AT = None
 
 
-def safe_request(url, params=None, headers=None):
-    """GET with bounded timeouts and retries for transient API failures."""
+def safe_request(url, params=None, headers=None, *, graphql=None):
+    """Read the API with bounded retries; stop the whole collection on a rate limit."""
     try:
         parsed = urlsplit(url)
         trusted_url = (
@@ -88,23 +99,22 @@ def safe_request(url, params=None, headers=None):
         return []
 
     request_headers = {**HEADERS, **(headers or {})}
-    last_failure = None
     for attempt in range(5):
         try:
-            response = requests.get(
-                url,
-                headers=request_headers,
-                params=params,
-                timeout=(5, 30),
-            )
+            if graphql is None:
+                REQUEST_COUNTS["REST"] += 1
+                response = requests.get(url, headers=request_headers, params=params, timeout=(5, 30))
+            else:
+                REQUEST_COUNTS["GraphQL"] += 1
+                response = requests.post(url, headers=request_headers, json=graphql, timeout=(5, 30))
         except requests.RequestException as error:
-            last_failure = {"url": url, "status": "request_error", "body": str(error)[:200]}
             if attempt < 4:
                 wait = min(2 ** attempt, 8)
                 print(f"  Temporary request failure. Retrying in {wait}s...")
                 time.sleep(wait)
                 continue
-            break
+            API_ERRORS.append({"url": url, "status": "request_error", "body": str(error)[:200]})
+            return []
 
         if response.status_code == 200:
             try:
@@ -116,12 +126,15 @@ def safe_request(url, params=None, headers=None):
         if response.status_code == 409:
             # Empty repository or a GitHub conflict is expected for these read endpoints.
             return []
-        if response.status_code == 403 and "rate limit" in response.text.lower():
-            wait = 60 * (attempt + 1)
-            print(f"  Rate limited. Waiting {wait}s...")
-            time.sleep(wait)
-            continue
-        if response.status_code in {408, 429, 500, 502, 503, 504} and attempt < 4:
+        if response.status_code == 429 or (
+            response.status_code == 403 and (
+                "rate limit" in response.text.lower()
+                or response.headers.get("X-RateLimit-Remaining") == "0"
+                or "Retry-After" in response.headers
+            )
+        ):
+            raise RuntimeError("GitHub API rate limit reached; stopping without replacing the report or exports.")
+        if response.status_code in {408, 500, 502, 503, 504} and attempt < 4:
             wait = min(2 ** attempt, 8)
             print(f"  GitHub returned {response.status_code}. Retrying in {wait}s...")
             time.sleep(wait)
@@ -131,11 +144,22 @@ def safe_request(url, params=None, headers=None):
         API_ERRORS.append({"url": url, "status": response.status_code, "body": response.text[:200]})
         return []
 
-    if last_failure:
-        API_ERRORS.append(last_failure)
-        return []
-    API_ERRORS.append({"url": url, "status": "rate_limit_exhausted", "body": ""})
-    return []
+
+def repository_query(operation, owner, repo_name, **variables):
+    result = safe_request(f"{BASE_URL}/graphql", graphql={
+        "operationName": operation,
+        "query": GRAPHQL_QUERIES[operation],
+        "variables": {"owner": owner, "repo": repo_name, **variables},
+    })
+    # GraphQL can return HTTP 200 with errors (including RATE_LIMITED) and
+    # partial data. Never turn a failed batch into a snapshot of empty lists.
+    if isinstance(result, dict) and result.get("errors"):
+        detail = result["errors"][0].get("message", "query failed")
+        raise RuntimeError(f"GitHub {operation} failed for {owner}/{repo_name}: {detail}")
+    repo = (result.get("data") or {}).get("repository") if isinstance(result, dict) else None
+    if repo is None:
+        raise RuntimeError(f"GitHub {operation} returned no repository for {owner}/{repo_name}; stopping collection.")
+    return repo
 
 
 def get_all_pages(url, max_pages=10, per_page=100):
@@ -153,7 +177,7 @@ def get_all_pages(url, max_pages=10, per_page=100):
     return results
 
 
-def commit_page_url(owner, repo, branch, after_sha=None, per_page=35):
+def commit_page_url(owner, repo, branch, after_sha=None, per_page=COMMIT_PAGE_SIZE):
     """Build a GitHub commits page URL with optional 'after' param."""
     base = f"https://github.com/{quote(str(owner), safe='-._~')}/{quote(str(repo), safe='-._~')}"
     base += f"/commits/{quote(str(branch), safe='/-._~')}"
@@ -245,64 +269,62 @@ def md_image(alt, url):
 #  num único passe pelas mesmas chamadas de API)
 # ─────────────────────────────────────────────
 
-def build_commits_section(owner, repo_name, branch, level=3):
-    """Lists commit pages (paginated) for a given branch."""
+def build_commits_section(owner, repo_name, branch, target, level=3):
+    """Render web-sized pages from the batched history, continuing only if needed."""
     lines = []
-    url = f"{BASE_URL}/repos/{owner}/{repo_name}/commits"
-
-    page = 1
-    last_sha = None
-
-    while page <= MAX_COMMITS_PAGES:
-        params = {"sha": branch, "per_page": 35, "page": page}
-        data = safe_request(url, params=params)
-
-        if not data:
+    history = target["history"]
+    commits = list(history["nodes"])
+    while len(commits) < HISTORY_WINDOW and history["pageInfo"]["hasNextPage"]:
+        more = repository_query(
+            "BranchHistory", owner, repo_name, head=target["oid"],
+            after=history["pageInfo"]["endCursor"], first=min(100, HISTORY_WINDOW - len(commits)),
+        )
+        history = more["object"]["history"]
+        if not history["nodes"]:
             break
+        commits.extend(history["nodes"])
 
+    for start in range(0, min(len(commits), HISTORY_WINDOW), COMMIT_PAGE_SIZE):
+        page = start // COMMIT_PAGE_SIZE + 1
+        last_sha = commits[start - 1]["oid"] if start else None
         page_url = commit_page_url(owner, repo_name, branch, last_sha)
-        prefix = indent(level)
-        lines.append(f"{prefix}- 📄 {md_link(f'Commits Page {page}', page_url)}")
+        lines.append(f"{indent(level)}- 📄 {md_link(f'Commits Page {page}', page_url)}")
 
-        for commit in data[:10]:  # show up to 10 commits per page
-            sha = commit["sha"][:7]
-            msg = esc(commit["commit"]["message"].split("\n")[0][:72])
-            author = commit["commit"]["author"]["name"]
-            date = commit["commit"]["author"]["date"][:10]
-            commit_url = github_repo_url(owner, repo_name, "commit", commit["sha"])
+        for commit in commits[start:start + COMMITS_PER_PAGE_SHOWN]:
+            sha = commit["oid"][:7]
+            message = commit["message"].partition("\n")[0]
+            author = (commit["author"] or {}).get("name") or "unknown"
+            date = commit["authoredDate"]
+            commit_url = github_repo_url(owner, repo_name, "commit", commit["oid"])
             lines.append(
                 f"{indent(level + 1)}- {md_link(sha, commit_url)} "
-                f"{msg} — {esc(author)} ({esc(date)})"
+                f"{esc(message[:72])} — {esc(author)} ({esc(date[:10])})"
             )
 
             DATA["commits"].append({
                 "repo": repo_name,
                 "branch": branch,
-                "sha": commit["sha"],
+                "sha": commit["oid"],
                 "sha_short": sha,
                 "author": author,
-                "date": commit["commit"]["author"]["date"],
-                "message": commit["commit"]["message"].split("\n")[0],
+                "date": date,
+                "message": message,
                 "url": commit_url,
             })
-
-        last_sha = data[-1]["sha"]
-
-        if len(data) < 35:
-            break
-        page += 1
 
     return lines
 
 
-def build_issues_section(owner, repo_name, level=2):
+def build_issues_section(owner, repo_name, activity, level=2):
     """Lists open and closed issues."""
     lines = []
     lines.append(f"{indent(level)}- ### 🐛 Issues")
 
     for state in ["open", "closed"]:
         url = f"{BASE_URL}/repos/{owner}/{repo_name}/issues"
-        issues = safe_request(url, params={"state": state, "per_page": MAX_ISSUES, "page": 1})
+        issues = []
+        if activity[f"{state}Issues"]["totalCount"]:
+            issues = safe_request(url, params={"state": state, "per_page": MAX_ISSUES, "page": 1})
         issues = [i for i in issues if "pull_request" not in i] if issues else []
 
         lines.append(f"{indent(level + 1)}- **{state.capitalize()} Issues** ({len(issues)})")
@@ -342,27 +364,23 @@ def build_issues_section(owner, repo_name, level=2):
     return lines
 
 
-def build_prs_section(owner, repo_name, level=2):
+def build_prs_section(owner, repo_name, activity, level=2):
     """Lists open and closed pull requests."""
     lines = []
     lines.append(f"{indent(level)}- ### 🔀 Pull Requests")
 
     for state in ["open", "closed"]:
-        url = f"{BASE_URL}/repos/{owner}/{repo_name}/pulls"
-        prs = safe_request(url, params={"state": state, "per_page": MAX_PRS, "page": 1})
-        if not prs:
-            prs = []
-
+        prs = activity[f"{state}PRs"]["nodes"]
         lines.append(f"{indent(level + 1)}- **{state.capitalize()} PRs** ({len(prs)})")
 
         for pr in prs[:MAX_PRS]:
             num = pr["number"]
-            pr_url = pr["html_url"]
-            user = pr["user"]["login"]
-            created = pr["created_at"][:10]
-            base_branch = pr["base"]["ref"]
-            head_branch = pr["head"]["ref"]
-            merged = pr.get("merged_at")
+            pr_url = pr["url"]
+            user = (pr["author"] or {}).get("login", "ghost")
+            created = pr["createdAt"][:10]
+            base_branch = pr["baseRefName"]
+            head_branch = pr["headRefName"]
+            merged = pr["mergedAt"]
             status = "✅ Merged" if merged else ("🟢 Open" if state == "open" else "🔴 Closed")
             pr_link = md_link(f"#{num} {pr['title'][:60]}", pr_url)
             lines.append(
@@ -370,22 +388,23 @@ def build_prs_section(owner, repo_name, level=2):
                 f" — {esc(user)} ({esc(created)}) {code_span(head_branch)} → {code_span(base_branch)}"
             )
 
-            pr_commits_url = f"{BASE_URL}/repos/{owner}/{repo_name}/pulls/{num}/commits"
-            pr_commits = safe_request(pr_commits_url)
-            if pr_commits:
-                lines.append(f"{indent(level + 3)}- 📝 {len(pr_commits)} commit(s) in this PR")
-                for c in pr_commits[:5]:
-                    csha = c["sha"][:7]
-                    cmsg = esc(c["commit"]["message"].split("\n")[0][:60])
-                    c_url = github_repo_url(owner, repo_name, "commit", c["sha"])
+            commit_count = pr["commits"]["totalCount"]
+            if commit_count:
+                lines.append(f"{indent(level + 3)}- 📝 {commit_count} commit(s) in this PR")
+                for entry in pr["commits"]["nodes"]:
+                    c = entry["commit"]
+                    csha = c["oid"][:7]
+                    message = c["message"].partition("\n")[0]
+                    cmsg = esc(message[:60])
+                    c_url = github_repo_url(owner, repo_name, "commit", c["oid"])
                     lines.append(f"{indent(level + 4)}- {md_link(csha, c_url)} {cmsg}")
 
                     DATA["pull_request_commits"].append({
                         "repo": repo_name,
                         "pr_number": num,
-                        "sha": c["sha"],
+                        "sha": c["oid"],
                         "sha_short": csha,
-                        "message": c["commit"]["message"].split("\n")[0],
+                        "message": message,
                         "url": c_url,
                     })
 
@@ -396,21 +415,21 @@ def build_prs_section(owner, repo_name, level=2):
                 "number": num,
                 "title": pr["title"],
                 "user": user,
-                "created_at": pr["created_at"],
+                "created_at": pr["createdAt"],
                 "base_branch": base_branch,
                 "head_branch": head_branch,
-                "commit_count": len(pr_commits) if pr_commits else 0,
+                "commit_count": commit_count,
                 "url": pr_url,
             })
 
     return lines
 
 
-def build_forks_section(owner, repo_name, level=2):
+def build_forks_section(owner, repo_name, count, level=2):
     """Lists forks with forker info."""
     lines = []
     url = f"{BASE_URL}/repos/{owner}/{repo_name}/forks"
-    forks = get_all_pages(url, max_pages=3)
+    forks = [] if count == 0 else get_all_pages(url, max_pages=3)
 
     lines.append(f"{indent(level)}- ### 🍴 Forks ({len(forks)})")
 
@@ -444,11 +463,11 @@ def build_forks_section(owner, repo_name, level=2):
     return lines
 
 
-def build_stargazers_section(owner, repo_name, level=2):
+def build_stargazers_section(owner, repo_name, count, level=2):
     """Lists people who starred the repo."""
     lines = []
     url = f"{BASE_URL}/repos/{owner}/{repo_name}/stargazers"
-    stargazers = safe_request(
+    stargazers = [] if count == 0 else safe_request(
         url,
         params={"per_page": 100},
         headers={"Accept": "application/vnd.github.star+json"},
@@ -485,17 +504,19 @@ def build_stargazers_section(owner, repo_name, level=2):
     return lines
 
 
-def build_watchers_section(owner, repo_name, level=2):
+def build_watchers_section(owner, repo_name, connection, level=2):
     """Lists people watching the repo."""
     lines = []
-    url = f"{BASE_URL}/repos/{owner}/{repo_name}/subscribers"
-    watchers = get_all_pages(url, max_pages=2)
+    watchers = list(connection["nodes"])
+    if connection["pageInfo"]["hasNextPage"]:
+        more = repository_query("MoreWatchers", owner, repo_name, after=connection["pageInfo"]["endCursor"])
+        watchers.extend(more["watchers"]["nodes"])  # Same cap of two 100-user pages.
 
     lines.append(f"{indent(level)}- ### 👀 Watchers / Subscribers ({len(watchers)})")
 
     for w in watchers:
         login = w["login"]
-        profile_url = w["html_url"]
+        profile_url = w["url"]
         lines.append(f"{indent(level + 1)}- {md_link(f'@{login}', profile_url)}")
 
         DATA["watchers"].append({
@@ -536,11 +557,11 @@ def build_contributors_section(owner, repo_name, level=2):
     return lines
 
 
-def build_releases_section(owner, repo_name, level=2):
+def build_releases_section(owner, repo_name, count, level=2):
     """Lists releases."""
     lines = []
     url = f"{BASE_URL}/repos/{owner}/{repo_name}/releases"
-    releases = safe_request(url)
+    releases = [] if count == 0 else safe_request(url)
     if not releases:
         releases = []
 
@@ -587,11 +608,15 @@ def build_releases_section(owner, repo_name, level=2):
     return lines
 
 
-def build_languages_section(owner, repo_name, level=2):
+def build_languages_section(owner, repo_name, connection, level=2):
     """Shows language breakdown."""
     lines = []
     url = f"{BASE_URL}/repos/{owner}/{repo_name}/languages"
-    langs = safe_request(url)
+    # Use the full REST map if GitHub omitted this nullable field or it was truncated.
+    if connection is None or connection["pageInfo"]["hasNextPage"]:
+        langs = safe_request(url)
+    else:
+        langs = {edge["node"]["name"]: edge["size"] for edge in connection["edges"]}
     if not langs or not isinstance(langs, dict):
         return lines
 
@@ -612,17 +637,18 @@ def build_languages_section(owner, repo_name, level=2):
     return lines
 
 
-def build_branches_and_commits(owner, repo_name, default_branch, level=2):
+def build_branches_and_commits(owner, repo_name, default_branch, refs, level=2):
     """Lists branches with their commit pages."""
     lines = []
-    url = f"{BASE_URL}/repos/{owner}/{repo_name}/branches"
-    branches = get_all_pages(url, max_pages=2)
+    refs = refs or {"totalCount": 0, "nodes": []}  # Empty repository
+    total = refs["totalCount"]
+    lines.append(f"{indent(level)}- ### 🌿 Branches ({total})")
 
-    lines.append(f"{indent(level)}- ### 🌿 Branches ({len(branches)})")
-
-    for branch in branches[:MAX_BRANCHES]:
+    for branch in refs["nodes"]:
         bname = branch["name"]
-        sha = branch["commit"]["sha"][:7]
+        target = branch["target"] or {}  # A ref can point to a missing object.
+        head_sha = target.get("oid", "")
+        sha = head_sha[:7]
         branch_url = github_repo_url(owner, repo_name, "tree", bname)
         default_tag = " _(default)_" if bname == default_branch else ""
         lines.append(
@@ -632,7 +658,7 @@ def build_branches_and_commits(owner, repo_name, default_branch, level=2):
         DATA["branches"].append({
             "repo": repo_name,
             "name": bname,
-            "head_sha": branch["commit"]["sha"],
+            "head_sha": head_sha,
             "head_sha_short": sha,
             "is_default": bname == default_branch,
             "url": branch_url,
@@ -641,11 +667,11 @@ def build_branches_and_commits(owner, repo_name, default_branch, level=2):
         commits_url_link = github_repo_url(owner, repo_name, "commits", bname)
         lines.append(f"{indent(level + 2)}- 📋 {md_link('All Commits', commits_url_link)}")
 
-        commit_lines = build_commits_section(owner, repo_name, bname, level=level + 2)
-        lines.extend(commit_lines)
+        if "history" in target:
+            lines.extend(build_commits_section(owner, repo_name, bname, target, level=level + 2))
 
-    if len(branches) > MAX_BRANCHES:
-        remaining = len(branches) - MAX_BRANCHES
+    if total > MAX_BRANCHES:
+        remaining = total - MAX_BRANCHES
         all_branches_url = github_repo_url(owner, repo_name, "branches")
         lines.append(
             f"{indent(level + 1)}- …and {remaining} more — "
@@ -803,15 +829,15 @@ def build_report():
         )
         lines.append("")
 
+        activity = repository_query(
+            "RepositoryActivity", owner, repo_name,
+            branches=MAX_BRANCHES, history=min(100, HISTORY_WINDOW), prs=MAX_PRS,
+        )
         parent_full_name = ""
-        if is_fork:
-            repo_detail = safe_request(f"{BASE_URL}/repos/{owner}/{repo_name}")
-            if repo_detail and isinstance(repo_detail, dict):
-                parent = repo_detail.get("parent", {})
-                if parent:
-                    parent_full_name = parent.get("full_name", "")
-                    purl = parent.get("html_url", "")
-                    lines.append(f"  - 🔗 Forked from: {md_link(parent_full_name, purl)}")
+        parent = activity["parent"]
+        if is_fork and parent:
+            parent_full_name = parent["nameWithOwner"]
+            lines.append(f"  - 🔗 Forked from: {md_link(parent_full_name, parent['url'])}")
 
         DATA["repos"].append({
             "name": repo_name,
@@ -832,23 +858,23 @@ def build_report():
             "forked_from": parent_full_name,
         })
 
-        lines.extend(build_branches_and_commits(owner, repo_name, default_branch, level=2))
+        lines.extend(build_branches_and_commits(owner, repo_name, default_branch, activity["refs"], level=2))
         lines.append("")
-        lines.extend(build_issues_section(owner, repo_name, level=2))
+        lines.extend(build_issues_section(owner, repo_name, activity, level=2))
         lines.append("")
-        lines.extend(build_prs_section(owner, repo_name, level=2))
+        lines.extend(build_prs_section(owner, repo_name, activity, level=2))
         lines.append("")
-        lines.extend(build_forks_section(owner, repo_name, level=2))
+        lines.extend(build_forks_section(owner, repo_name, repo.get("forks_count"), level=2))
         lines.append("")
-        lines.extend(build_stargazers_section(owner, repo_name, level=2))
+        lines.extend(build_stargazers_section(owner, repo_name, repo.get("stargazers_count"), level=2))
         lines.append("")
-        lines.extend(build_watchers_section(owner, repo_name, level=2))
+        lines.extend(build_watchers_section(owner, repo_name, activity["watchers"], level=2))
         lines.append("")
         lines.extend(build_contributors_section(owner, repo_name, level=2))
         lines.append("")
-        lines.extend(build_releases_section(owner, repo_name, level=2))
+        lines.extend(build_releases_section(owner, repo_name, activity["releases"]["totalCount"], level=2))
         lines.append("")
-        lines.extend(build_languages_section(owner, repo_name, level=2))
+        lines.extend(build_languages_section(owner, repo_name, activity["languages"], level=2))
         lines.append("")
         lines.append("---")
         lines.append("")
@@ -973,7 +999,11 @@ def export_all():
 if __name__ == "__main__":
     print(f"Starting report generation for @{USERNAME}...")
 
-    report = build_report()  # também popula DATA[...] durante a coleta
+    try:
+        report = build_report()  # também popula DATA[...] durante a coleta
+    finally:
+        print(f"GitHub API requests (including retries): {REQUEST_COUNTS['REST']} REST, "
+              f"{REQUEST_COUNTS['GraphQL']} GraphQL")
     atomic_write("REPORT.md", lambda handle: handle.write(report))
     print("Report written to REPORT.md")
 
