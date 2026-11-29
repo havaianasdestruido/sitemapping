@@ -8,7 +8,7 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "login": "havaianasdestruido",
-    "contributions": 1091,
+    "contributions": 1096,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -206,7 +206,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 251,
+    "contributions": 252,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -218,7 +218,7 @@
   {
     "repo": "WindowsMovieMakerDecomp",
     "login": "havaianasdestruido",
-    "contributions": 69,
+    "contributions": 71,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -237,6 +237,12 @@
     "repo": "apkdecomp-skill",
     "login": "havaianasdestruido",
     "contributions": 8,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "arduino-roadmap",
+    "login": "havaianasdestruido",
+    "contributions": 22,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -308,7 +314,7 @@
   {
     "repo": "Kuack-1.8",
     "login": "havaianasdestruido",
-    "contributions": 90,
+    "contributions": 103,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -338,7 +344,7 @@
   {
     "repo": "PersonaDB",
     "login": "havaianasdestruido",
-    "contributions": 24,
+    "contributions": 32,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -348,9 +354,15 @@
     "profile_url": "https://github.com/apps/coderabbitai"
   },
   {
+    "repo": "PersonaDB",
+    "login": "ImgBotApp",
+    "contributions": 1,
+    "profile_url": "https://github.com/ImgBotApp"
+  },
+  {
     "repo": "pong-pop",
     "login": "havaianasdestruido",
-    "contributions": 19,
+    "contributions": 23,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -362,7 +374,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 146,
+    "contributions": 147,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -624,12 +636,6 @@
     "profile_url": "https://github.com/kengdahl"
   },
   {
-    "repo": "arduino-roadmap",
-    "login": "havaianasdestruido",
-    "contributions": 15,
-    "profile_url": "https://github.com/havaianasdestruido"
-  },
-  {
     "repo": "AudioTaste",
     "login": "havaianasdestruido",
     "contributions": 5,
@@ -842,7 +848,7 @@
   {
     "repo": "BloodAndBacon-DnSpyEx",
     "login": "havaianasdestruido",
-    "contributions": 28,
+    "contributions": 35,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1657,6 +1663,12 @@
   },
   {
     "repo": "freellmapi",
+    "login": "bharvey42",
+    "contributions": 1,
+    "profile_url": "https://github.com/bharvey42"
+  },
+  {
+    "repo": "freellmapi",
     "login": "immanuelsavio",
     "contributions": 1,
     "profile_url": "https://github.com/immanuelsavio"
@@ -1678,12 +1690,6 @@
     "login": "qinghuanandejiangshi",
     "contributions": 1,
     "profile_url": "https://github.com/qinghuanandejiangshi"
-  },
-  {
-    "repo": "freellmapi",
-    "login": "vjsai",
-    "contributions": 1,
-    "profile_url": "https://github.com/vjsai"
   },
   {
     "repo": "ftping",
@@ -2024,7 +2030,7 @@
   {
     "repo": "HPPD",
     "login": "havaianasdestruido",
-    "contributions": 133,
+    "contributions": 135,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2233,6 +2239,12 @@
   },
   {
     "repo": "imgrep",
+    "login": "havaianasdestruido",
+    "contributions": 5,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "IPWASP",
     "login": "havaianasdestruido",
     "contributions": 5,
     "profile_url": "https://github.com/havaianasdestruido"
@@ -2714,7 +2726,7 @@
   {
     "repo": "mshearts",
     "login": "havaianasdestruido",
-    "contributions": 8,
+    "contributions": 9,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2726,7 +2738,7 @@
   {
     "repo": "neo-nt5",
     "login": "havaianasdestruido",
-    "contributions": 55,
+    "contributions": 61,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2922,6 +2934,12 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "playsrc",
+    "login": "Hona",
+    "contributions": 1208,
+    "profile_url": "https://github.com/Hona"
+  },
+  {
     "repo": "pm-claude-skills-opencode",
     "login": "mohitagw15856",
     "contributions": 802,
@@ -3038,7 +3056,7 @@
   {
     "repo": "Postal2WASM",
     "login": "havaianasdestruido",
-    "contributions": 14,
+    "contributions": 28,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -3098,7 +3116,7 @@
   {
     "repo": "pybot-rs",
     "login": "havaianasdestruido",
-    "contributions": 30,
+    "contributions": 40,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -3128,7 +3146,7 @@
   {
     "repo": "Quack3DMM",
     "login": "havaianasdestruido",
-    "contributions": 16,
+    "contributions": 23,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -3870,6 +3888,18 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "The-Simpsons-Hit-and-Run-web",
+    "login": "havaianasdestruido",
+    "contributions": 4,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "The-Simpsons-Hit-and-Run-web",
+    "login": "Svxy",
+    "contributions": 2,
+    "profile_url": "https://github.com/Svxy"
+  },
+  {
     "repo": "Theseus-wasm",
     "login": "MrMilenko",
     "contributions": 121,
@@ -3916,6 +3946,12 @@
     "login": "Leurak",
     "contributions": 4,
     "profile_url": "https://github.com/Leurak"
+  },
+  {
+    "repo": "VineMEMZ",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "VineMEMZ",
@@ -4190,7 +4226,7 @@
   {
     "repo": "WasmNUX-v2",
     "login": "havaianasdestruido",
-    "contributions": 24,
+    "contributions": 34,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {

@@ -77,17 +77,6 @@
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/26"
   },
   {
-    "repo": "WindowsMovieMakerDecomp",
-    "state": "closed",
-    "number": 25,
-    "title": "bug: DirectUI preview stack (GPURenderer/PlaybackEngine/TimelineDispatcher) is constructed but never driven",
-    "user": "havaianasdestruido",
-    "created_at": "2026-10-16T01:38:28Z",
-    "labels": "",
-    "comments": 0,
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/25"
-  },
-  {
     "repo": "mshearts",
     "state": "closed",
     "number": 13,
