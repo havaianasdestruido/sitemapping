@@ -3,6 +3,19 @@
     "repo": "FNF-Phoenix-Engine",
     "state": "closed",
     "status": "merged",
+    "number": 414,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T15:14:14Z",
+    "base_branch": "main",
+    "head_branch": "arena/e5ffbdf8-fnf-phoenix-engine",
+    "commit_count": 5,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/414"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "state": "closed",
+    "status": "merged",
     "number": 413,
     "title": "docs: track concrete repository review improvements",
     "user": "havaianasdestruido",
@@ -245,19 +258,6 @@
     "head_branch": "arena/f56d9574-fnf-phoenix-engine",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/394"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "closed",
-    "status": "merged",
-    "number": 393,
-    "title": "fix: repair pre-existing Haxe compile errors breaking Build and Documentation CI",
-    "user": "havaianasdestruido",
-    "created_at": "2026-11-23T18:38:26Z",
-    "base_branch": "main",
-    "head_branch": "arena/896785c3-fnf-phoenix-engine",
-    "commit_count": 2,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/393"
   },
   {
     "repo": "R2K16",
@@ -575,6 +575,19 @@
     "repo": "WindowsMovieMakerDecomp",
     "state": "closed",
     "status": "merged",
+    "number": 46,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:26:54Z",
+    "base_branch": "main",
+    "head_branch": "arena/cb089b95-windowsmoviemakerdecomp",
+    "commit_count": 3,
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/46"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "state": "closed",
+    "status": "merged",
     "number": 45,
     "title": "perf: reduce algorithmic complexity in hot paths",
     "user": "havaianasdestruido",
@@ -817,19 +830,6 @@
     "head_branch": "arena/caeabdf4-windowsmoviemakerdecomp",
     "commit_count": 2,
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/9"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "state": "closed",
-    "status": "merged",
-    "number": 8,
-    "title": "⚡ Bolt: Eliminate large string copies in X3DReader",
-    "user": "havaianasdestruido",
-    "created_at": "2026-10-10T14:43:04Z",
-    "base_branch": "main",
-    "head_branch": "bolt-x3dreader-zero-copy-parsing-2982655532714649705",
-    "commit_count": 2,
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/8"
   },
   {
     "repo": "abnt-skill",
@@ -2330,6 +2330,19 @@
     "repo": "AudioTaste",
     "state": "closed",
     "status": "merged",
+    "number": 2,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:15:03Z",
+    "base_branch": "main",
+    "head_branch": "arena/d5a400f1-audiotaste",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/AudioTaste/pull/2"
+  },
+  {
+    "repo": "AudioTaste",
+    "state": "closed",
+    "status": "merged",
     "number": 1,
     "title": "Install Vercel Speed Insights with framework support",
     "user": "vercel",
@@ -3263,6 +3276,19 @@
     "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/pull/1"
   },
   {
+    "repo": "face-tagger",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:14:10Z",
+    "base_branch": "master",
+    "head_branch": "arena/7f97a896-face-tagger",
+    "commit_count": 3,
+    "url": "https://github.com/havaianasdestruido/face-tagger/pull/1"
+  },
+  {
     "repo": "FNF-Cubes-Live-Wallpaper",
     "state": "closed",
     "status": "closed",
@@ -4121,6 +4147,19 @@
     "url": "https://github.com/havaianasdestruido/HPPD/pull/1"
   },
   {
+    "repo": "hscript-improved",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:33:59Z",
+    "base_branch": "master",
+    "head_branch": "arena/d5c360eb-hscript-improved",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/hscript-improved/pull/1"
+  },
+  {
     "repo": "js-bot-detector",
     "state": "closed",
     "status": "merged",
@@ -4163,6 +4202,19 @@
     "repo": "MeatyMod",
     "state": "closed",
     "status": "merged",
+    "number": 2,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:21:13Z",
+    "base_branch": "main",
+    "head_branch": "arena/a82e9cb5-meatymod",
+    "commit_count": 3,
+    "url": "https://github.com/havaianasdestruido/MeatyMod/pull/2"
+  },
+  {
+    "repo": "MeatyMod",
+    "state": "closed",
+    "status": "merged",
     "number": 1,
     "title": "docs: full documentation site — Jekyll landing page + Docusaurus at /docs",
     "user": "havaianasdestruido",
@@ -4184,6 +4236,19 @@
     "head_branch": "arena/7491ba89-memz-1",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/memz-1/pull/1"
+  },
+  {
+    "repo": "metadata-editor",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:11:48Z",
+    "base_branch": "master",
+    "head_branch": "arena/46aedcbc-metadata-editor",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/metadata-editor/pull/1"
   },
   {
     "repo": "microsoft",
@@ -5174,6 +5239,32 @@
     "url": "https://github.com/havaianasdestruido/PhonkHub/pull/1"
   },
   {
+    "repo": "photoviewer",
+    "state": "closed",
+    "status": "closed",
+    "number": 2,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:11:48Z",
+    "base_branch": "master",
+    "head_branch": "arena/391809c3-photoviewer",
+    "commit_count": 2,
+    "url": "https://github.com/havaianasdestruido/photoviewer/pull/2"
+  },
+  {
+    "repo": "photoviewer",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:11:06Z",
+    "base_branch": "master",
+    "head_branch": "arena/f74642ed-photoviewer",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/photoviewer/pull/1"
+  },
+  {
     "repo": "plainhtml-me",
     "state": "closed",
     "status": "merged",
@@ -5214,15 +5305,15 @@
   },
   {
     "repo": "Postal2WASM",
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "merged",
     "number": 8,
     "title": "Phase 06: Renderer WebGPU (frame graph, BSP, UE2 materials, particles, post, Canvas HUD)",
     "user": "havaianasdestruido",
     "created_at": "2026-11-28T23:38:45Z",
     "base_branch": "main",
     "head_branch": "arena/642daaa6-postal2wasm",
-    "commit_count": 21,
+    "commit_count": 61,
     "url": "https://github.com/havaianasdestruido/Postal2WASM/pull/8"
   },
   {
@@ -5915,6 +6006,19 @@
     "url": "https://github.com/havaianasdestruido/resumos-eleicao-2026/pull/1"
   },
   {
+    "repo": "RoBrowser",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:09:45Z",
+    "base_branch": "main",
+    "head_branch": "arena/f2c163e2-robrowser",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/RoBrowser/pull/1"
+  },
+  {
     "repo": "seohelper",
     "state": "closed",
     "status": "merged",
@@ -5939,6 +6043,19 @@
     "head_branch": "arena/01a0e9c3-seohelper",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/seohelper/pull/1"
+  },
+  {
+    "repo": "slideshow-studio",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:12:31Z",
+    "base_branch": "master",
+    "head_branch": "arena/40bfeebb-slideshow-studio",
+    "commit_count": 4,
+    "url": "https://github.com/havaianasdestruido/slideshow-studio/pull/1"
   },
   {
     "repo": "Sonic4",
@@ -6292,6 +6409,19 @@
     "url": "https://github.com/havaianasdestruido/The-Simpsons-Hit-and-Run-web/pull/1"
   },
   {
+    "repo": "transition-plugin",
+    "state": "closed",
+    "status": "merged",
+    "number": 1,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:21:59Z",
+    "base_branch": "master",
+    "head_branch": "arena/0ea4e79f-transition-plugin",
+    "commit_count": 2,
+    "url": "https://github.com/havaianasdestruido/transition-plugin/pull/1"
+  },
+  {
     "repo": "VineMEMZ",
     "state": "closed",
     "status": "merged",
@@ -6550,6 +6680,19 @@
     "head_branch": "arena/3e53c530-wasmnux-v2",
     "commit_count": 17,
     "url": "https://github.com/havaianasdestruido/WasmNUX-v2/pull/6"
+  },
+  {
+    "repo": "WebRadioFM",
+    "state": "closed",
+    "status": "merged",
+    "number": 2,
+    "title": "perf: reduce algorithmic complexity in hot paths",
+    "user": "havaianasdestruido",
+    "created_at": "2026-11-29T14:10:09Z",
+    "base_branch": "main",
+    "head_branch": "arena/bd441769-webradiofm",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/pull/2"
   },
   {
     "repo": "WebRadioFM",

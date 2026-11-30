@@ -2,8 +2,8 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Haxe",
-    "bytes": 6367109,
-    "percent": 78.2
+    "bytes": 6405265,
+    "percent": 78.3
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -15,7 +15,7 @@
     "repo": "FNF-Phoenix-Engine",
     "language": "C++",
     "bytes": 322838,
-    "percent": 4.0
+    "percent": 3.9
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -51,7 +51,7 @@
     "repo": "FNF-Phoenix-Engine",
     "language": "C",
     "bytes": 110226,
-    "percent": 1.4
+    "percent": 1.3
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -470,7 +470,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 7722259,
+    "bytes": 7721518,
     "percent": 95.7
   },
   {
@@ -494,14 +494,14 @@
   {
     "repo": "WindowsMovieMakerDecomp",
     "language": "C++",
-    "bytes": 6411753,
-    "percent": 90.1
+    "bytes": 6413828,
+    "percent": 89.9
   },
   {
     "repo": "WindowsMovieMakerDecomp",
     "language": "Python",
-    "bytes": 336582,
-    "percent": 4.7
+    "bytes": 353880,
+    "percent": 5.0
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -1064,20 +1064,20 @@
   {
     "repo": "AudioTaste",
     "language": "JavaScript",
-    "bytes": 88551,
-    "percent": 79.3
+    "bytes": 94486,
+    "percent": 80.3
   },
   {
     "repo": "AudioTaste",
     "language": "CSS",
     "bytes": 15248,
-    "percent": 13.6
+    "percent": 13.0
   },
   {
     "repo": "AudioTaste",
     "language": "HTML",
     "bytes": 7933,
-    "percent": 7.1
+    "percent": 6.7
   },
   {
     "repo": "basicgol-examples",
@@ -1472,7 +1472,7 @@
   {
     "repo": "face-tagger",
     "language": "C#",
-    "bytes": 9145,
+    "bytes": 10218,
     "percent": 100.0
   },
   {
@@ -1778,14 +1778,14 @@
   {
     "repo": "hscript-improved",
     "language": "Haxe",
-    "bytes": 206716,
-    "percent": 99.7
+    "bytes": 210329,
+    "percent": 99.8
   },
   {
     "repo": "hscript-improved",
     "language": "Batchfile",
     "bytes": 519,
-    "percent": 0.3
+    "percent": 0.2
   },
   {
     "repo": "hxluau",
@@ -2024,32 +2024,32 @@
   {
     "repo": "MeatyMod",
     "language": "C#",
-    "bytes": 219991,
-    "percent": 82.0
+    "bytes": 228404,
+    "percent": 82.6
   },
   {
     "repo": "MeatyMod",
     "language": "HTML",
     "bytes": 16492,
-    "percent": 6.1
+    "percent": 6.0
   },
   {
     "repo": "MeatyMod",
     "language": "CSS",
     "bytes": 14140,
-    "percent": 5.3
+    "percent": 5.1
   },
   {
     "repo": "MeatyMod",
     "language": "Batchfile",
     "bytes": 8807,
-    "percent": 3.3
+    "percent": 3.2
   },
   {
     "repo": "MeatyMod",
     "language": "PowerShell",
     "bytes": 8410,
-    "percent": 3.1
+    "percent": 3.0
   },
   {
     "repo": "MeatyMod",
@@ -3086,7 +3086,7 @@
   {
     "repo": "photoviewer",
     "language": "C#",
-    "bytes": 54122,
+    "bytes": 54276,
     "percent": 100.0
   },
   {
@@ -3266,20 +3266,20 @@
   {
     "repo": "Postal2WASM",
     "language": "Rust",
-    "bytes": 637284,
-    "percent": 89.9
+    "bytes": 973977,
+    "percent": 93.2
   },
   {
     "repo": "Postal2WASM",
     "language": "Python",
     "bytes": 55764,
-    "percent": 7.9
+    "percent": 5.3
   },
   {
     "repo": "Postal2WASM",
     "language": "JavaScript",
     "bytes": 15102,
-    "percent": 2.1
+    "percent": 1.4
   },
   {
     "repo": "Postal2WASM",
@@ -3494,14 +3494,14 @@
   {
     "repo": "RoBrowser",
     "language": "Luau",
-    "bytes": 43359,
-    "percent": 90.0
+    "bytes": 45573,
+    "percent": 90.4
   },
   {
     "repo": "RoBrowser",
     "language": "CSS",
     "bytes": 4836,
-    "percent": 10.0
+    "percent": 9.6
   },
   {
     "repo": "scrobbleviz",
@@ -3854,14 +3854,14 @@
   {
     "repo": "transition-plugin",
     "language": "Rust",
-    "bytes": 1769,
-    "percent": 76.7
+    "bytes": 3910,
+    "percent": 87.9
   },
   {
     "repo": "transition-plugin",
     "language": "C#",
     "bytes": 538,
-    "percent": 23.3
+    "percent": 12.1
   },
   {
     "repo": "TSOS",
@@ -4262,26 +4262,26 @@
   {
     "repo": "WebRadioFM",
     "language": "C#",
-    "bytes": 94930,
-    "percent": 68.2
+    "bytes": 93889,
+    "percent": 67.9
   },
   {
     "repo": "WebRadioFM",
     "language": "CSS",
     "bytes": 15071,
-    "percent": 10.8
+    "percent": 10.9
   },
   {
     "repo": "WebRadioFM",
     "language": "PowerShell",
     "bytes": 14796,
-    "percent": 10.6
+    "percent": 10.7
   },
   {
     "repo": "WebRadioFM",
     "language": "JavaScript",
     "bytes": 13917,
-    "percent": 10.0
+    "percent": 10.1
   },
   {
     "repo": "WebRadioFM",

@@ -1,6 +1,46 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 414,
+    "sha": "dcdea11c9825f8e852b11da1ee7acbd527cffc14",
+    "sha_short": "dcdea11",
+    "message": "perf(modchart): binary search lab keyframes and compact timeline events O(n^2) -> O(n log n)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dcdea11c9825f8e852b11da1ee7acbd527cffc14"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 414,
+    "sha": "3cc519d3a051b7e31759c3e2f65753783886911d",
+    "sha_short": "3cc519d",
+    "message": "perf(modchart): eliminate per-note PercentStore string allocations and idle scans O(p) -> O(1)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3cc519d3a051b7e31759c3e2f65753783886911d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 414,
+    "sha": "a4dbb120ffa120f4adde53ca5aa249e3ab6d98af",
+    "sha_short": "a4dbb12",
+    "message": "perf(charting): binary search BPM map, cache section step prefixes, and linearize grid clear O(S + B) -> O(log B)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4dbb120ffa120f4adde53ca5aa249e3ab6d98af"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 414,
+    "sha": "34c3f527e3b22193bb599e4cd3ae94b8b4939389",
+    "sha_short": "34c3f52",
+    "message": "perf(gameplay): eliminate quadratic pool scans and linear group indexOf lookups O(n^2) -> O(n)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/34c3f527e3b22193bb599e4cd3ae94b8b4939389"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 414,
+    "sha": "a61867e4de7c5580ab0fc4587d07325f63885b3e",
+    "sha_short": "a61867e",
+    "message": "perf(ui): pool retired Alphabet glyphs and linearize clearLetters O(L^2) -> O(L)",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a61867e4de7c5580ab0fc4587d07325f63885b3e"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 413,
     "sha": "205b6cefed050c24a81ce0d09b9ec638025bf57d",
     "sha_short": "205b6ce",
@@ -222,22 +262,6 @@
     "sha_short": "7046872",
     "message": "docs: drop fake screen reconstructions from the wiki mirror",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7046872e7108a8528b0122cdb78714a05bb69d84"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 393,
-    "sha": "a05ab56ebf19580ad29e317e15ff98ee48cb681c",
-    "sha_short": "a05ab56",
-    "message": "fix: repair pre-existing Haxe compile errors breaking Build and Documentation CI",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a05ab56ebf19580ad29e317e15ff98ee48cb681c"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 393,
-    "sha": "78a0087e83c611eadecafb4b06c3d9f8d2cd84e2",
-    "sha_short": "78a0087",
-    "message": "ci(main): invalidate stale haxelib caches that fail the Compile step in ~1 minute",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/78a0087e83c611eadecafb4b06c3d9f8d2cd84e2"
   },
   {
     "repo": "R2K16",
@@ -577,6 +601,30 @@
   },
   {
     "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 46,
+    "sha": "18feabca72f56917118d25515650cd7dc245d4ac",
+    "sha_short": "18feabc",
+    "message": "perf(clipboard): index media lookup in SerializeSelection O(E*M) -> O(E+M)",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/18feabca72f56917118d25515650cd7dc245d4ac"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 46,
+    "sha": "c8b7c9432d4a5051f3c53d9628d783daa65ec120",
+    "sha_short": "c8b7c94",
+    "message": "perf(project): index extent track lookup in ReadEffectsElement O(F*E) -> O(F+E)",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c8b7c9432d4a5051f3c53d9628d783daa65ec120"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 46,
+    "sha": "fa8dd5ac9e9c78a429dae5a3ddce5381361c4f01",
+    "sha_short": "fa8dd5a",
+    "message": "perf(ui): cull offscreen filmstrip clips O(N) -> O(log N + visible)",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fa8dd5ac9e9c78a429dae5a3ddce5381361c4f01"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
     "pr_number": 45,
     "sha": "147acc6775a026d6b064fbbc45ee459d1bf0163e",
     "sha_short": "147acc6",
@@ -766,22 +814,6 @@
     "sha_short": "c7b123d",
     "message": "fix: address review findings across inventory, datetime parsing, close flow, selection state and replica wiring",
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c7b123d797cb40c86d9008a50dab6a44205d8ea8"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 8,
-    "sha": "797b47b8f4fe1b769423de2e08a447f2441d5ad7",
-    "sha_short": "797b47b",
-    "message": "⚡ Bolt: Eliminate large string copies in X3DReader",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/797b47b8f4fe1b769423de2e08a447f2441d5ad7"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 8,
-    "sha": "b955764e7ba9ba8dcdcbadaa909b9a9bd799ff29",
-    "sha_short": "b955764",
-    "message": "Merge branch 'main' into bolt-x3dreader-zero-copy-parsing-2982655532714649705",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b955764e7ba9ba8dcdcbadaa909b9a9bd799ff29"
   },
   {
     "repo": "abnt-skill",
@@ -2265,6 +2297,14 @@
   },
   {
     "repo": "AudioTaste",
+    "pr_number": 2,
+    "sha": "7b4d7924d4f0e1e443a63372e856ef62d31db27b",
+    "sha_short": "7b4d792",
+    "message": "perf(trends): avoid quadratic page accumulation",
+    "url": "https://github.com/havaianasdestruido/AudioTaste/commit/7b4d7924d4f0e1e443a63372e856ef62d31db27b"
+  },
+  {
+    "repo": "AudioTaste",
     "pr_number": 1,
     "sha": "4e7ad01509542836213e7125ccc4fb067bb78d9b",
     "sha_short": "4e7ad01",
@@ -3200,6 +3240,30 @@
     "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/299b72a11732fe88043029d28ce3634c6be31bb3"
   },
   {
+    "repo": "face-tagger",
+    "pr_number": 1,
+    "sha": "f8445dc7d0d7e94747ee27af3e25bbb620cd7327",
+    "sha_short": "f8445dc",
+    "message": "perf(paint): invalidate only the changed selection band on mouse move",
+    "url": "https://github.com/havaianasdestruido/face-tagger/commit/f8445dc7d0d7e94747ee27af3e25bbb620cd7327"
+  },
+  {
+    "repo": "face-tagger",
+    "pr_number": 1,
+    "sha": "69a25c2faa90aaa14c08671a5a7867addc41b77c",
+    "sha_short": "69a25c2",
+    "message": "perf(startup): single directory scan and batched image-list population",
+    "url": "https://github.com/havaianasdestruido/face-tagger/commit/69a25c2faa90aaa14c08671a5a7867addc41b77c"
+  },
+  {
+    "repo": "face-tagger",
+    "pr_number": 1,
+    "sha": "9edb295437c6055e03f519daf8f8c040369091eb",
+    "sha_short": "9edb295",
+    "message": "perf(load): release the previous bitmap when switching images",
+    "url": "https://github.com/havaianasdestruido/face-tagger/commit/9edb295437c6055e03f519daf8f8c040369091eb"
+  },
+  {
     "repo": "FNF-Cubes-Live-Wallpaper",
     "pr_number": 3,
     "sha": "94b2b4ec1d5fa75a25b43b95b0c3137160113422",
@@ -3888,6 +3952,14 @@
     "url": "https://github.com/havaianasdestruido/HPPD/commit/2e141446a017cb58781f429a52e95981b7b564a4"
   },
   {
+    "repo": "hscript-improved",
+    "pr_number": 1,
+    "sha": "cb11c9ee9f5327d20fe85e3dfae50e13ce58bd04",
+    "sha_short": "cb11c9e",
+    "message": "perf(parser,interp): cut per-token allocations and O(n) field scans",
+    "url": "https://github.com/havaianasdestruido/hscript-improved/commit/cb11c9ee9f5327d20fe85e3dfae50e13ce58bd04"
+  },
+  {
     "repo": "js-bot-detector",
     "pr_number": 1,
     "sha": "c79cfd2c3b42f7d1ca174ae4e70f4c642fa15291",
@@ -3937,6 +4009,30 @@
   },
   {
     "repo": "MeatyMod",
+    "pr_number": 2,
+    "sha": "52bd204d913c834fea5c06b440dd0dc9458e8881",
+    "sha_short": "52bd204",
+    "message": "perf(oink): cache reflection fields and config parsing, deduplicate per-frame disk logs",
+    "url": "https://github.com/havaianasdestruido/MeatyMod/commit/52bd204d913c834fea5c06b440dd0dc9458e8881"
+  },
+  {
+    "repo": "MeatyMod",
+    "pr_number": 2,
+    "sha": "ae9cf003ee6f2bc39bd93658a6c4c13a159c4043",
+    "sha_short": "ae9cf00",
+    "message": "perf(quackmenu): cache parsed OpenMenuKey across per-frame updates",
+    "url": "https://github.com/havaianasdestruido/MeatyMod/commit/ae9cf003ee6f2bc39bd93658a6c4c13a159c4043"
+  },
+  {
+    "repo": "MeatyMod",
+    "pr_number": 2,
+    "sha": "ceb21f66602af306629c057e3ef476ac03325cb6",
+    "sha_short": "ceb21f6",
+    "message": "perf(memscan): replace O(n*m) byte search with SIMD-KMP O(n+m) and reuse scan buffers",
+    "url": "https://github.com/havaianasdestruido/MeatyMod/commit/ceb21f66602af306629c057e3ef476ac03325cb6"
+  },
+  {
+    "repo": "MeatyMod",
     "pr_number": 1,
     "sha": "29140f360725d97fb23050756e56f9ddedbc5a06",
     "sha_short": "29140f3",
@@ -3958,6 +4054,14 @@
     "sha_short": "3c2ae90",
     "message": "Cache payload computations in RAM to cut CPU usage",
     "url": "https://github.com/havaianasdestruido/memz-1/commit/3c2ae90a083f4ec411720e68c6d28547169a08d8"
+  },
+  {
+    "repo": "metadata-editor",
+    "pr_number": 1,
+    "sha": "56c1acef93bda3fd9035e01c7cd9dbe7fd55b822",
+    "sha_short": "56c1ace",
+    "message": "docs(perf): record algorithmic audit and verification limits",
+    "url": "https://github.com/havaianasdestruido/metadata-editor/commit/56c1acef93bda3fd9035e01c7cd9dbe7fd55b822"
   },
   {
     "repo": "microsoft",
@@ -4776,6 +4880,30 @@
     "url": "https://github.com/havaianasdestruido/PhonkHub/commit/1157448635d2332673f45483671e2cab1c95f135"
   },
   {
+    "repo": "photoviewer",
+    "pr_number": 2,
+    "sha": "e714df24c5bd763d191e7da43cd682ce70241ff5",
+    "sha_short": "e714df2",
+    "message": "perf(thumbnails): repaint only changed cells on selection O(n) -> O(1)",
+    "url": "https://github.com/havaianasdestruido/photoviewer/commit/e714df24c5bd763d191e7da43cd682ce70241ff5"
+  },
+  {
+    "repo": "photoviewer",
+    "pr_number": 2,
+    "sha": "53d9a38c80032733aff94eade81c4da8fbc375ed",
+    "sha_short": "53d9a38",
+    "message": "perf(viewer): reuse full-resolution raster across zoom O(W*H) -> O(1)",
+    "url": "https://github.com/havaianasdestruido/photoviewer/commit/53d9a38c80032733aff94eade81c4da8fbc375ed"
+  },
+  {
+    "repo": "photoviewer",
+    "pr_number": 1,
+    "sha": "cae98117b6fc01419ed541425af14b6c149a12e0",
+    "sha_short": "cae9811",
+    "message": "perf(thumbnail): reduce algorithmic complexity in hot paths",
+    "url": "https://github.com/havaianasdestruido/photoviewer/commit/cae98117b6fc01419ed541425af14b6c149a12e0"
+  },
+  {
     "repo": "plainhtml-me",
     "pr_number": 1,
     "sha": "c16e8d89d729bb2af68759765f5ad5a4c57214ef",
@@ -5504,6 +5632,14 @@
     "url": "https://github.com/havaianasdestruido/resumos-eleicao-2026/commit/548d4a89cc3583c61f502331a2d5fd7431225d00"
   },
   {
+    "repo": "RoBrowser",
+    "pr_number": 1,
+    "sha": "dca01f7c1469c099ad0053558e69df95da6a85c5",
+    "sha_short": "dca01f7",
+    "message": "perf(parser): avoid quadratic boolean attribute scans",
+    "url": "https://github.com/havaianasdestruido/RoBrowser/commit/dca01f7c1469c099ad0053558e69df95da6a85c5"
+  },
+  {
     "repo": "seohelper",
     "pr_number": 2,
     "sha": "ce1f740d52f3b643d4a441b187060fa7a9cefa80",
@@ -5526,6 +5662,38 @@
     "sha_short": "0cf919c",
     "message": "Refocus scan skill on plain-text chat results",
     "url": "https://github.com/havaianasdestruido/seohelper/commit/0cf919c768ed72c83ad523229924c294187dac4d"
+  },
+  {
+    "repo": "slideshow-studio",
+    "pr_number": 1,
+    "sha": "86946c1c908dfe3848b050723aebce9781eecd59",
+    "sha_short": "86946c1",
+    "message": "perf(form1): dispose previous preview bitmap instead of leaking it each tick",
+    "url": "https://github.com/havaianasdestruido/slideshow-studio/commit/86946c1c908dfe3848b050723aebce9781eecd59"
+  },
+  {
+    "repo": "slideshow-studio",
+    "pr_number": 1,
+    "sha": "6b202906f8ea6b9171934dae0e658d6b0deb2b83",
+    "sha_short": "6b20290",
+    "message": "perf(form1): reuse single preview timer instead of spawning one per click",
+    "url": "https://github.com/havaianasdestruido/slideshow-studio/commit/6b202906f8ea6b9171934dae0e658d6b0deb2b83"
+  },
+  {
+    "repo": "slideshow-studio",
+    "pr_number": 1,
+    "sha": "bd463c467d9559ececc7e7256257fafd4cac0f18",
+    "sha_short": "bd463c4",
+    "message": "perf(form1): dispose export bitmaps per iteration",
+    "url": "https://github.com/havaianasdestruido/slideshow-studio/commit/bd463c467d9559ececc7e7256257fafd4cac0f18"
+  },
+  {
+    "repo": "slideshow-studio",
+    "pr_number": 1,
+    "sha": "d6d0cc8676a09eb55f1c683850aae7aea336f5c1",
+    "sha_short": "d6d0cc8",
+    "message": "perf(mainform): drop redundant pre-scale in ShowFrame, let Zoom scale once",
+    "url": "https://github.com/havaianasdestruido/slideshow-studio/commit/d6d0cc8676a09eb55f1c683850aae7aea336f5c1"
   },
   {
     "repo": "Sonic4",
@@ -5806,6 +5974,22 @@
     "sha_short": "048fa08",
     "message": "PHASE 00: auditoria completa e baseline verificável",
     "url": "https://github.com/havaianasdestruido/The-Simpsons-Hit-and-Run-web/commit/048fa0839d65f20ef5a0a21293fe2423299145ed"
+  },
+  {
+    "repo": "transition-plugin",
+    "pr_number": 1,
+    "sha": "be7f4b60a4d35e98d3e5a61429718c0c9b7796d2",
+    "sha_short": "be7f4b6",
+    "message": "perf(core): replace per-pixel fmodf loop with O(1) power-of-two reduction",
+    "url": "https://github.com/havaianasdestruido/transition-plugin/commit/be7f4b60a4d35e98d3e5a61429718c0c9b7796d2"
+  },
+  {
+    "repo": "transition-plugin",
+    "pr_number": 1,
+    "sha": "37b5d87749c91a53936bb617f991277219485fb0",
+    "sha_short": "37b5d87",
+    "message": "perf(cli): reuse frame buffer across renders O(F*P) -> O(P) allocations/copies",
+    "url": "https://github.com/havaianasdestruido/transition-plugin/commit/37b5d87749c91a53936bb617f991277219485fb0"
   },
   {
     "repo": "VineMEMZ",
@@ -6230,6 +6414,14 @@
     "sha_short": "af97c58",
     "message": "fix(jit): correct retirement accounting for reordered blocks",
     "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/af97c589bc753b3bb97cd25240d02d64d71c66f4"
+  },
+  {
+    "repo": "WebRadioFM",
+    "pr_number": 2,
+    "sha": "730f4b4e11d715c1ac091b8195610d03ceb7e2ec",
+    "sha_short": "730f4b4",
+    "message": "perf(startup): remove discarded per-song album-art decode (O(n) -> O(1))",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/730f4b4e11d715c1ac091b8195610d03ceb7e2ec"
   },
   {
     "repo": "WebRadioFM",
