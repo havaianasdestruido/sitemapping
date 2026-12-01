@@ -1545,6 +1545,142 @@
   },
   {
     "repo": "Kuack-1.8",
+    "pr_number": 56,
+    "sha": "40831e4dc2fbcb85bbc1a4f46431f522a367d42c",
+    "sha_short": "40831e4",
+    "message": "feat: add Distant Horizons baked-in integration (Sodium port pattern)",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/40831e4dc2fbcb85bbc1a4f46431f522a367d42c"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 55,
+    "sha": "db02c220e004ce85fe59427095a73d930819166c",
+    "sha_short": "db02c22",
+    "message": "Bundle Nitro 8x resource pack",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/db02c220e004ce85fe59427095a73d930819166c"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 54,
+    "sha": "0017aed3c347047ba142ffdf47171c8091de084b",
+    "sha_short": "0017aed",
+    "message": "ci: stop the Pages deploy racing the artifact upload",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/0017aed3c347047ba142ffdf47171c8091de084b"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 53,
+    "sha": "576c326a2ead96d81dd36c729a6d27cccf5d5bb2",
+    "sha_short": "576c326",
+    "message": "Add client brand reporting toggle",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/576c326a2ead96d81dd36c729a6d27cccf5d5bb2"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 52,
+    "sha": "78f5e85936109996770b62ed804c85aba29ed469",
+    "sha_short": "78f5e85",
+    "message": "Add opt-in network brand spoofing options",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/78f5e85936109996770b62ed804c85aba29ed469"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 51,
+    "sha": "e9b77dd0336f985f4942552af29f3336cd139a07",
+    "sha_short": "e9b77dd",
+    "message": "Add client identity and cracked-status controls",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/e9b77dd0336f985f4942552af29f3336cd139a07"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 50,
+    "sha": "c68c2033bb2d8bf3fdcfa2e663a61e04ca9b09cc",
+    "sha_short": "c68c203",
+    "message": "CI(temp): publish compiled dist as fetchable ref for automated profiling",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/c68c2033bb2d8bf3fdcfa2e663a61e04ca9b09cc"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 50,
+    "sha": "042e56f8db0c396d895300659407b7ecda131ae5",
+    "sha_short": "042e56f",
+    "message": "CI(temp): allow the dist publish step to push",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/042e56f8db0c396d895300659407b7ecda131ae5"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 50,
+    "sha": "c5ca13ffd4101dfb5e19cc6995ebd49c7382eeec",
+    "sha_short": "c5ca13f",
+    "message": "CI(temp): unminified build for readable profiler symbol names",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/c5ca13ffd4101dfb5e19cc6995ebd49c7382eeec"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 50,
+    "sha": "6cf6b863734780d3013db91b890de3d6cd5d7e67",
+    "sha_short": "6cf6b86",
+    "message": "Revert \"CI(temp): unminified build for readable profiler symbol names\"",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/6cf6b863734780d3013db91b890de3d6cd5d7e67"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 50,
+    "sha": "2c011bbaf3a7930ac594fafd9b51759bc8a06130",
+    "sha_short": "2c011bb",
+    "message": "Revert \"CI(temp): allow the dist publish step to push\"",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/2c011bbaf3a7930ac594fafd9b51759bc8a06130"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 49,
+    "sha": "413518b397e07c8a3daa6f3ccddceff9b77c5504",
+    "sha_short": "413518b",
+    "message": "Build desktop release artifacts on publish",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/413518b397e07c8a3daa6f3ccddceff9b77c5504"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 48,
+    "sha": "5fd10730f4fd5acdacf18cce5f2881f300db035e",
+    "sha_short": "5fd1073",
+    "message": "Move gamepad/controller options from Video Settings to Controls",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/5fd10730f4fd5acdacf18cce5f2881f300db035e"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 47,
+    "sha": "dfd7143ac2a77fc45a043d4b7617df946fbcab44",
+    "sha_short": "dfd7143",
+    "message": "Replace bundled xray pack with 1.8-compatible Xray_1.8 resource pack",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/dfd7143ac2a77fc45a043d4b7617df946fbcab44"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 46,
+    "sha": "d1c42dce5b9734c7459ccd60992080a4b8f94f39",
+    "sha_short": "d1c42dc",
+    "message": "Use Arduino Uno R3 as default performance preset",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/d1c42dce5b9734c7459ccd60992080a4b8f94f39"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 45,
+    "sha": "5a6e9a3bf82c920344ba0df0e40e5401ee91bf8f",
+    "sha_short": "5a6e9a3",
+    "message": "Allow runtime activation of frame diagnostics",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/5a6e9a3bf82c920344ba0df0e40e5401ee91bf8f"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 44,
+    "sha": "f394cebb937eaae1454d4b90ae46cbb3f0bb7c4d",
+    "sha_short": "f394ceb",
+    "message": "perf(renderer): avoid unchanged chunk position allocations",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/f394cebb937eaae1454d4b90ae46cbb3f0bb7c4d"
+  },
+  {
+    "repo": "Kuack-1.8",
     "pr_number": 43,
     "sha": "bd3d1aebf639214bb1b8146fa54cce257919128d",
     "sha_short": "bd3d1ae",
@@ -1638,134 +1774,6 @@
     "sha_short": "7c3da2a",
     "message": "Translate gamepad options in shipped languages",
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7c3da2a6e4a273e6cc4da93cd7d374f1951c716d"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 35,
-    "sha": "4e54110ccbe2b11608fa8d06f99c2c2b8cde854a",
-    "sha_short": "4e54110",
-    "message": "Auto-detect system/browser language as the default client language",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/4e54110ccbe2b11608fa8d06f99c2c2b8cde854a"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 34,
-    "sha": "97ac654435e5c3dd854c477839e1e5298be380ad",
-    "sha_short": "97ac654",
-    "message": "[ImgBot] Optimize images",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/97ac654435e5c3dd854c477839e1e5298be380ad"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 33,
-    "sha": "eba140ca79aa0b6d81f291c3c87b5f2891b7137c",
-    "sha_short": "eba140c",
-    "message": "Simplify FNAW character meshes (~30% fewer triangles) and optimize vertex cache",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/eba140ca79aa0b6d81f291c3c87b5f2891b7137c"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 32,
-    "sha": "3feed420074e45ecc1a761263223dae847ee9e43",
-    "sha_short": "3feed42",
-    "message": "Optimize cross-runtime math, gamma encode LUTs, and trig symmetry",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/3feed420074e45ecc1a761263223dae847ee9e43"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 31,
-    "sha": "afe24b5fb7688fece03f3a7794aa3b0068db623a",
-    "sha_short": "afe24b5",
-    "message": "Add Disable Blur toggle in Video Settings",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/afe24b5fb7688fece03f3a7794aa3b0068db623a"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 31,
-    "sha": "69670c8a0f6e4a0384232c9085ec2c42244860b7",
-    "sha_short": "69670c8",
-    "message": "Merge remote-tracking branch 'origin/main' into arena/89a4127e-kuack-1-8",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/69670c8a0f6e4a0384232c9085ec2c42244860b7"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 30,
-    "sha": "e20f5c727fbfb6b8a51fca305fca671f6bfb6b26",
-    "sha_short": "e20f5c7",
-    "message": "Compress all PNG images with lossy palette quantization",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/e20f5c727fbfb6b8a51fca305fca671f6bfb6b26"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 29,
-    "sha": "faeb09c67391ab1abb5b1c232437ac8425212eea",
-    "sha_short": "faeb09c",
-    "message": "Compress sound effects with mild Vorbis re-encoding",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/faeb09c67391ab1abb5b1c232437ac8425212eea"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 28,
-    "sha": "6b8cd3e860662ce1690d2ee0e8f13d2400e95a0b",
-    "sha_short": "6b8cd3e",
-    "message": "Reuse mesher scratch in BlockModelRenderer (no per-block allocation on the chunk-mesh path)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/6b8cd3e860662ce1690d2ee0e8f13d2400e95a0b"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 28,
-    "sha": "3e4de5d4bd3e9e84405a4a3ebc4e756e8100fcfe",
-    "sha_short": "3e4de5d",
-    "message": "Merge origin/main into arena/03b68eb8-kuack-1-8: resolve doc conflicts, renumber mesher FINDINGS to #21",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/3e4de5d4bd3e9e84405a4a3ebc4e756e8100fcfe"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 27,
-    "sha": "a7ffd34f4e14441d5a4ead35e06c3d95685765c0",
-    "sha_short": "a7ffd34",
-    "message": "Optimise the built-in PBR/deferred shader hot loops",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/a7ffd34f4e14441d5a4ead35e06c3d95685765c0"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 26,
-    "sha": "dedcc5851c3f2da5b40bc14fdf4aa35d62270d5d",
-    "sha_short": "dedcc58",
-    "message": "Add complete gamepad support with console control presets",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/dedcc5851c3f2da5b40bc14fdf4aa35d62270d5d"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 25,
-    "sha": "8715974328fa0e22bbbfcd252fd6cfbba4427eb3",
-    "sha_short": "8715974",
-    "message": "Add cross-runtime exact gamma LUTs and repeatable benchmarks",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/8715974328fa0e22bbbfcd252fd6cfbba4427eb3"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 25,
-    "sha": "5f6fab5f4ae2087ab90ee67f00eb72b0d1ad6544",
-    "sha_short": "5f6fab5",
-    "message": "Fix pre-existing client build visibility error and document CI checks",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/5f6fab5f4ae2087ab90ee67f00eb72b0d1ad6544"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 25,
-    "sha": "24afe9cf2547ffdddc4a4224d6db5740304f4a0c",
-    "sha_short": "24afe9c",
-    "message": "Record passing Build client CI result in performance report",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/24afe9cf2547ffdddc4a4224d6db5740304f4a0c"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 24,
-    "sha": "13ae9311dc3046544746c5ad1a485dc1795405d0",
-    "sha_short": "13ae931",
-    "message": "chore: harden CI workflows, fix local scripts, and document testing",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/13ae9311dc3046544746c5ad1a485dc1795405d0"
   },
   {
     "repo": "PersonaDB",

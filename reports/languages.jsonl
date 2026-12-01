@@ -76,7 +76,7 @@
 {"repo": "R2K16", "language": "SCSS", "bytes": 259, "percent": 0.0}
 {"repo": "R2K16", "language": "GDB", "bytes": 227, "percent": 0.0}
 {"repo": "R2K16", "language": "Sass", "bytes": 167, "percent": 0.0}
-{"repo": "top100", "language": "HTML", "bytes": 7721518, "percent": 95.7}
+{"repo": "top100", "language": "HTML", "bytes": 7723242, "percent": 95.7}
 {"repo": "top100", "language": "Python", "bytes": 173866, "percent": 2.2}
 {"repo": "top100", "language": "JavaScript", "bytes": 162741, "percent": 2.0}
 {"repo": "top100", "language": "CSS", "bytes": 6452, "percent": 0.1}
@@ -119,9 +119,9 @@
 {"repo": "KaukaMed", "language": "PLpgSQL", "bytes": 21380, "percent": 39.6}
 {"repo": "KaukaMed", "language": "JavaScript", "bytes": 6363, "percent": 11.8}
 {"repo": "KaukaMed", "language": "CSS", "bytes": 4067, "percent": 7.5}
-{"repo": "Kuack-1.8", "language": "Java", "bytes": 19630498, "percent": 97.3}
+{"repo": "Kuack-1.8", "language": "Java", "bytes": 19655011, "percent": 97.2}
 {"repo": "Kuack-1.8", "language": "GLSL", "bytes": 281104, "percent": 1.4}
-{"repo": "Kuack-1.8", "language": "Python", "bytes": 91264, "percent": 0.5}
+{"repo": "Kuack-1.8", "language": "Python", "bytes": 113855, "percent": 0.6}
 {"repo": "Kuack-1.8", "language": "JavaScript", "bytes": 70860, "percent": 0.4}
 {"repo": "Kuack-1.8", "language": "C", "bytes": 62920, "percent": 0.3}
 {"repo": "Kuack-1.8", "language": "Shell", "bytes": 25467, "percent": 0.1}
@@ -313,7 +313,6 @@
 {"repo": "ImgBotAutomerger", "language": "PowerShell", "bytes": 893, "percent": 100.0}
 {"repo": "ImgBotTools", "language": "Shell", "bytes": 7209, "percent": 100.0}
 {"repo": "imgrep", "language": "HTML", "bytes": 4133, "percent": 100.0}
-{"repo": "IPWASP", "language": "Shell", "bytes": 2700, "percent": 100.0}
 {"repo": "is-a.bot", "language": "JavaScript", "bytes": 42248, "percent": 100.0}
 {"repo": "isle-portable", "language": "C++", "bytes": 4014432, "percent": 85.2}
 {"repo": "isle-portable", "language": "C", "bytes": 455112, "percent": 9.7}

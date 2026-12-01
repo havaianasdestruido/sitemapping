@@ -154,8 +154,8 @@
   {
     "repo": "top100",
     "name": "main",
-    "head_sha": "d6bb73050cc3267b4a10afada5dd3089f197b8a3",
-    "head_sha_short": "d6bb730",
+    "head_sha": "529030d9655089ac6a052f2ee37bdb92d17f43cf",
+    "head_sha_short": "529030d",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/top100/tree/main"
   },
@@ -553,11 +553,43 @@
   },
   {
     "repo": "Kuack-1.8",
+    "name": "arena/a1bb2a02-kuack-1-8",
+    "head_sha": "e9b77dd0336f985f4942552af29f3336cd139a07",
+    "head_sha_short": "e9b77dd",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/a1bb2a02-kuack-1-8"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "name": "arena/a38ba5de-kuack-1-8",
+    "head_sha": "78f5e85936109996770b62ed804c85aba29ed469",
+    "head_sha_short": "78f5e85",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/a38ba5de-kuack-1-8"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "name": "arena/a90aca06-kuack-1-8",
+    "head_sha": "dfd7143ac2a77fc45a043d4b7617df946fbcab44",
+    "head_sha_short": "dfd7143",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/a90aca06-kuack-1-8"
+  },
+  {
+    "repo": "Kuack-1.8",
     "name": "arena/a6027e9f-kuack-1-8",
     "head_sha": "86325f81039d306a8fbbebf6f0f3d0ce95f5eeff",
     "head_sha_short": "86325f8",
     "is_default": false,
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/a6027e9f-kuack-1-8"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "name": "arena/ad0774db-kuack-1-8",
+    "head_sha": "413518b397e07c8a3daa6f3ccddceff9b77c5504",
+    "head_sha_short": "413518b",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/ad0774db-kuack-1-8"
   },
   {
     "repo": "Kuack-1.8",
@@ -577,43 +609,11 @@
   },
   {
     "repo": "Kuack-1.8",
-    "name": "arena/baf6d5c7-kuack-1-8",
-    "head_sha": "4e54110ccbe2b11608fa8d06f99c2c2b8cde854a",
-    "head_sha_short": "4e54110",
+    "name": "arena/b43388ee-kuack-1-8",
+    "head_sha": "0017aed3c347047ba142ffdf47171c8091de084b",
+    "head_sha_short": "0017aed",
     "is_default": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/baf6d5c7-kuack-1-8"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "arena/caa5faf2-kuack-1-8",
-    "head_sha": "a9dae04f6d88edaaa6c3a33443151b8c11fe9609",
-    "head_sha_short": "a9dae04",
-    "is_default": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/caa5faf2-kuack-1-8"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "arena/d8dfa3bb-kuack-1-8",
-    "head_sha": "c7bd9e105b9ad4c5b5cabbc71e9730634e91ff1a",
-    "head_sha_short": "c7bd9e1",
-    "is_default": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/d8dfa3bb-kuack-1-8"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "arena/d1943458-kuack-1-8",
-    "head_sha": "3c8926794b1b8fc4a0143b94efc0603097b9656c",
-    "head_sha_short": "3c89267",
-    "is_default": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/d1943458-kuack-1-8"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "arena/d2805737-kuack-1-8",
-    "head_sha": "9d4257c066c8e9f964a414d1a0174147000b735b",
-    "head_sha_short": "9d4257c",
-    "is_default": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/d2805737-kuack-1-8"
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/b43388ee-kuack-1-8"
   },
   {
     "repo": "PersonaDB",
@@ -754,8 +754,8 @@
   {
     "repo": "sitemapping",
     "name": "main",
-    "head_sha": "b28be93cf7587d9f01ac9c1273a211ddc572e811",
-    "head_sha_short": "b28be93",
+    "head_sha": "31fef131c8acb9db4703b12505d388f94d3c607f",
+    "head_sha_short": "31fef13",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/sitemapping/tree/main"
   },
@@ -1138,8 +1138,8 @@
   {
     "repo": "brnews-db",
     "name": "main",
-    "head_sha": "df0464313b32fae430513e47efc4e07c9d89099c",
-    "head_sha_short": "df04643",
+    "head_sha": "6caa9583a77150d573b99a4ca95f056213895579",
+    "head_sha_short": "6caa958",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/brnews-db/tree/main"
   },
@@ -1674,8 +1674,8 @@
   {
     "repo": "ftping",
     "name": "main",
-    "head_sha": "ac70c815cccb91f3003d16ca28b20d894c260046",
-    "head_sha_short": "ac70c81",
+    "head_sha": "79bcfb20d625de58d70bee47bcf1e4e0792d7bcc",
+    "head_sha_short": "79bcfb2",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/ftping/tree/main"
   },
@@ -1706,8 +1706,8 @@
   {
     "repo": "gh-pages",
     "name": "main",
-    "head_sha": "c4e93103996b22c8828c246ae6f83d483ebc263d",
-    "head_sha_short": "c4e9310",
+    "head_sha": "b1bcde38b6a16a834abcf99bb9ab62ee3acbfe83",
+    "head_sha_short": "b1bcde3",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/gh-pages/tree/main"
   },
@@ -2114,8 +2114,8 @@
   {
     "repo": "IPWASP",
     "name": "main",
-    "head_sha": "804a9af5b01e52d3e101a6c49edc7cd860f0d8f2",
-    "head_sha_short": "804a9af",
+    "head_sha": "6920bc7ded7c8ef7e4431eb29caee49dea4920cf",
+    "head_sha_short": "6920bc7",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/IPWASP/tree/main"
   },

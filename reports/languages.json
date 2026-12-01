@@ -470,7 +470,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 7721518,
+    "bytes": 7723242,
     "percent": 95.7
   },
   {
@@ -728,8 +728,8 @@
   {
     "repo": "Kuack-1.8",
     "language": "Java",
-    "bytes": 19630498,
-    "percent": 97.3
+    "bytes": 19655011,
+    "percent": 97.2
   },
   {
     "repo": "Kuack-1.8",
@@ -740,8 +740,8 @@
   {
     "repo": "Kuack-1.8",
     "language": "Python",
-    "bytes": 91264,
-    "percent": 0.5
+    "bytes": 113855,
+    "percent": 0.6
   },
   {
     "repo": "Kuack-1.8",
@@ -1887,12 +1887,6 @@
     "repo": "imgrep",
     "language": "HTML",
     "bytes": 4133,
-    "percent": 100.0
-  },
-  {
-    "repo": "IPWASP",
-    "language": "Shell",
-    "bytes": 2700,
     "percent": 100.0
   },
   {

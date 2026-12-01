@@ -77,7 +77,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,7721518,95.7
+top100,HTML,7723242,95.7
 top100,Python,173866,2.2
 top100,JavaScript,162741,2.0
 top100,CSS,6452,0.1
@@ -120,9 +120,9 @@ KaukaMed,TypeScript,22175,41.1
 KaukaMed,PLpgSQL,21380,39.6
 KaukaMed,JavaScript,6363,11.8
 KaukaMed,CSS,4067,7.5
-Kuack-1.8,Java,19630498,97.3
+Kuack-1.8,Java,19655011,97.2
 Kuack-1.8,GLSL,281104,1.4
-Kuack-1.8,Python,91264,0.5
+Kuack-1.8,Python,113855,0.6
 Kuack-1.8,JavaScript,70860,0.4
 Kuack-1.8,C,62920,0.3
 Kuack-1.8,Shell,25467,0.1
@@ -314,7 +314,6 @@ ImaturidadePlusPlus,Rich Text Format,14,0.0
 ImgBotAutomerger,PowerShell,893,100.0
 ImgBotTools,Shell,7209,100.0
 imgrep,HTML,4133,100.0
-IPWASP,Shell,2700,100.0
 is-a.bot,JavaScript,42248,100.0
 isle-portable,C++,4014432,85.2
 isle-portable,C,455112,9.7

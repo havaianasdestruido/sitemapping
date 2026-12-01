@@ -2,7 +2,7 @@
   {
     "full_name": "vulnix0x4/a-better-antivirus",
     "url": "https://github.com/vulnix0x4/a-better-antivirus",
-    "description": "Catches infostealers in the act on Windows: plants fake passwords, wallets and app data that only malware would read, and freezes whatever touches them."
+    "description": "Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.1 s. Use it alongside your antivirus."
   },
   {
     "full_name": "openai/math",
