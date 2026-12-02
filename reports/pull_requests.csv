@@ -102,6 +102,7 @@ hemorroidabot,closed,merged,4,"fix: bugs de cache e de modelo (download, carga e
 hemorroidabot,closed,closed,3,feat: add plain-html-ui Claude Code skill for brutalist css-less frontends,arena-ai-coding-agent,2026-09-30T14:51:13Z,master,arena/01a0f2c9-hemorroidabot,1,https://github.com/havaianasdestruido/hemorroidabot/pull/3
 hemorroidabot,closed,merged,2,Add i18n support (pt-BR / en-US),havaianasdestruido,2026-09-22T00:06:47Z,master,codex/add-i18n.js-with-pt-br-and-en-support,1,https://github.com/havaianasdestruido/hemorroidabot/pull/2
 hemorroidabot,closed,merged,1,[ImgBot] Optimize images,imgbot,2026-09-21T00:38:44Z,master,imgbot,1,https://github.com/havaianasdestruido/hemorroidabot/pull/1
+KaukaMed,open,open,15,chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12,dependabot,2026-12-02T10:54:03Z,main,dependabot/npm_and_yarn/http-proxy-middleware-2.0.12,1,https://github.com/havaianasdestruido/KaukaMed/pull/15
 KaukaMed,open,open,14,chore(deps): bump next from 16.3.6 to 16.4.5,dependabot,2026-11-17T00:51:03Z,main,dependabot/npm_and_yarn/next-16.4.5,1,https://github.com/havaianasdestruido/KaukaMed/pull/14
 KaukaMed,open,open,13,chore(deps): bump joi from 17.13.8 to 17.13.9,dependabot,2026-11-05T09:13:00Z,main,dependabot/npm_and_yarn/joi-17.13.9,1,https://github.com/havaianasdestruido/KaukaMed/pull/13
 KaukaMed,open,open,12,chore(deps): bump follow-redirects from 1.16.1 to 1.16.2,dependabot,2026-11-05T02:48:56Z,main,dependabot/npm_and_yarn/follow-redirects-1.16.2,1,https://github.com/havaianasdestruido/KaukaMed/pull/12

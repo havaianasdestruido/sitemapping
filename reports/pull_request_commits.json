@@ -1361,6 +1361,14 @@
   },
   {
     "repo": "KaukaMed",
+    "pr_number": 15,
+    "sha": "acfdbc0635bdcbfec9742c886738b3f7acb7395c",
+    "sha_short": "acfdbc0",
+    "message": "chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/acfdbc0635bdcbfec9742c886738b3f7acb7395c"
+  },
+  {
+    "repo": "KaukaMed",
     "pr_number": 14,
     "sha": "ac7f96aa740e8f834207322baabc00f870f0a8b4",
     "sha_short": "ac7f96a",

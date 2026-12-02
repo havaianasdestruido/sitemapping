@@ -169,6 +169,7 @@ hemorroidabot,4,d11f8ecea8e07767e060ecf1ddfebd47502a7229,d11f8ec,"fix: revisao -
 hemorroidabot,3,de0a86a681d76c55fb52874d9b5448e3d073e9e9,de0a86a,feat: add plain-html-ui Claude Code skill for brutalist css-less frontends,https://github.com/havaianasdestruido/hemorroidabot/commit/de0a86a681d76c55fb52874d9b5448e3d073e9e9
 hemorroidabot,2,9611bd3a2e82b786aaaac0fa3435b1d1556fb5a3,9611bd3,Add pt-BR and en-US i18n support,https://github.com/havaianasdestruido/hemorroidabot/commit/9611bd3a2e82b786aaaac0fa3435b1d1556fb5a3
 hemorroidabot,1,01192ecb6b21eab290172910a228fdfde0c1321a,01192ec,[ImgBot] Optimize images,https://github.com/havaianasdestruido/hemorroidabot/commit/01192ecb6b21eab290172910a228fdfde0c1321a
+KaukaMed,15,acfdbc0635bdcbfec9742c886738b3f7acb7395c,acfdbc0,chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12,https://github.com/havaianasdestruido/KaukaMed/commit/acfdbc0635bdcbfec9742c886738b3f7acb7395c
 KaukaMed,14,ac7f96aa740e8f834207322baabc00f870f0a8b4,ac7f96a,chore(deps): bump next from 16.3.6 to 16.4.5,https://github.com/havaianasdestruido/KaukaMed/commit/ac7f96aa740e8f834207322baabc00f870f0a8b4
 KaukaMed,13,2a4ac19a6011e62c115a503a805011598b8c0bb3,2a4ac19,chore(deps): bump joi from 17.13.8 to 17.13.9,https://github.com/havaianasdestruido/KaukaMed/commit/2a4ac19a6011e62c115a503a805011598b8c0bb3
 KaukaMed,12,b14ce07716a44fc209bbab5009f1a0ed5e57a56e,b14ce07,chore(deps): bump follow-redirects from 1.16.1 to 1.16.2,https://github.com/havaianasdestruido/KaukaMed/commit/b14ce07716a44fc209bbab5009f1a0ed5e57a56e
