@@ -601,6 +601,14 @@
   },
   {
     "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 47,
+    "sha": "19ab4b117444cbadfae6c6ca4343afe4e6cfe923",
+    "sha_short": "19ab4b1",
+    "message": "docs(AGENTS): require Conventional Commits for all commits",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/19ab4b117444cbadfae6c6ca4343afe4e6cfe923"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
     "pr_number": 46,
     "sha": "18feabca72f56917118d25515650cd7dc245d4ac",
     "sha_short": "18feabc",
@@ -798,22 +806,6 @@
     "sha_short": "5051b61",
     "message": "⚡ Bolt: [performance improvement]",
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5051b61da4e789f2a41dc2825cd80df273d97281"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 9,
-    "sha": "8e6ee45c5d70754847175dada6f6d5e8f950ae6e",
-    "sha_short": "8e6ee45",
-    "message": "feat: complete remaining decomp gaps + 1:1 UI shell reconstruction",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8e6ee45c5d70754847175dada6f6d5e8f950ae6e"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 9,
-    "sha": "c7b123d797cb40c86d9008a50dab6a44205d8ea8",
-    "sha_short": "c7b123d",
-    "message": "fix: address review findings across inventory, datetime parsing, close flow, selection state and replica wiring",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c7b123d797cb40c86d9008a50dab6a44205d8ea8"
   },
   {
     "repo": "abnt-skill",
@@ -1281,6 +1273,14 @@
   },
   {
     "repo": "hemorroidabot",
+    "pr_number": 9,
+    "sha": "57d4edfc51dc594d995bbea018e0c09f8f1666fc",
+    "sha_short": "57d4edf",
+    "message": "docs(agents): require latest Conventional Commits spec for git commits",
+    "url": "https://github.com/havaianasdestruido/hemorroidabot/commit/57d4edfc51dc594d995bbea018e0c09f8f1666fc"
+  },
+  {
+    "repo": "hemorroidabot",
     "pr_number": 8,
     "sha": "185d0d399dfab9c9cd6c037d5b15c173d3d8e306",
     "sha_short": "185d0d3",
@@ -1481,6 +1481,14 @@
   },
   {
     "repo": "KaukaMed",
+    "pr_number": 16,
+    "sha": "c5750289ffad1d40f058490cdf7479b1f561711a",
+    "sha_short": "c575028",
+    "message": "docs: require Conventional Commits for all git commits",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c5750289ffad1d40f058490cdf7479b1f561711a"
+  },
+  {
+    "repo": "KaukaMed",
     "pr_number": 10,
     "sha": "19413b68f39b687efc746416b5afdd8a6a99f6c6",
     "sha_short": "19413b6",
@@ -1553,11 +1561,163 @@
   },
   {
     "repo": "Kuack-1.8",
+    "pr_number": 67,
+    "sha": "7564ca4a985b3f101aa81498d3c92d0c47257f58",
+    "sha_short": "7564ca4",
+    "message": "Port Distant Horizons into the native renderer with the mod's config menus",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7564ca4a985b3f101aa81498d3c92d0c47257f58"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 67,
+    "sha": "6768ab33781033ccb61683ac248ae4698a5cb415",
+    "sha_short": "6768ab3",
+    "message": "Add pt_BR translations for the Distant Horizons port strings",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/6768ab33781033ccb61683ac248ae4698a5cb415"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 67,
+    "sha": "8e606d6c010067bae17aa914f3444e74e37c3b12",
+    "sha_short": "8e606d6",
+    "message": "Remove duplicate showGenerationProgress tooltip key in en_US.lang",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/8e606d6c010067bae17aa914f3444e74e37c3b12"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 66,
+    "sha": "e094dc0233a54846077b00ebed0b19cda3609e17",
+    "sha_short": "e094dc0",
+    "message": "Lossy-compress the bundled resource packs (-53.6% total)",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/e094dc0233a54846077b00ebed0b19cda3609e17"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 65,
+    "sha": "d040083a2f01a11844410fe3431b8401e00a06b0",
+    "sha_short": "d040083",
+    "message": "Port Distant Horizons baked-in settings and menus",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/d040083a2f01a11844410fe3431b8401e00a06b0"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 63,
+    "sha": "a1b4b59b8b34cc05349b4d6393f30533d7ba8be0",
+    "sha_short": "a1b4b59",
+    "message": "feat: add native Distant Horizons-style terrain settings",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/a1b4b59b8b34cc05349b4d6393f30533d7ba8be0"
+  },
+  {
+    "repo": "Kuack-1.8",
     "pr_number": 56,
     "sha": "40831e4dc2fbcb85bbc1a4f46431f522a367d42c",
     "sha_short": "40831e4",
     "message": "feat: add Distant Horizons baked-in integration (Sodium port pattern)",
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/40831e4dc2fbcb85bbc1a4f46431f522a367d42c"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 56,
+    "sha": "2680c54e3d99776f76899c764cc86a2d492414cf",
+    "sha_short": "2680c54",
+    "message": "Restore renderSky method and PerformancePresets.shouldRenderSkyExtras hook to fix CI failures",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/2680c54e3d99776f76899c764cc86a2d492414cf"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 68,
+    "sha": "a7b0b621bac4f8a36b57a8a92d29a1311590cf85",
+    "sha_short": "a7b0b62",
+    "message": "Make gamepad right analog stick move camera across all presets and respect deadzone",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/a7b0b621bac4f8a36b57a8a92d29a1311590cf85"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 64,
+    "sha": "e6cc30d389b424c34e2ded3f0322326d849b15b1",
+    "sha_short": "e6cc30d",
+    "message": "Add an \"Ignore D-Pad\" toggle to the gamepad options",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/e6cc30d389b424c34e2ded3f0322326d849b15b1"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 62,
+    "sha": "5ea3098a2599b4a825e2b35c0d301bc50eb18a66",
+    "sha_short": "5ea3098",
+    "message": "Speed up the client build with compiler/JVM flags and CI caching",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/5ea3098a2599b4a825e2b35c0d301bc50eb18a66"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 62,
+    "sha": "043f2305898cd4e5b2ee7dfed2d3c40017a88c66",
+    "sha_short": "043f230",
+    "message": "Record the real CI timings for the build-speed change",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/043f2305898cd4e5b2ee7dfed2d3c40017a88c66"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 61,
+    "sha": "72e01bc2c774bcbec7799fb3583200268cdc0b4f",
+    "sha_short": "72e01bc",
+    "message": "fix: make gtag id a secret replaced from GTAG repository secret in HTML templates",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/72e01bc2c774bcbec7799fb3583200268cdc0b4f"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 61,
+    "sha": "7914ffd2566e06eaf0161363222e7085787aa67a",
+    "sha_short": "7914ffd",
+    "message": "fix: inject GA4 ID from repository secret in build artifacts",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7914ffd2566e06eaf0161363222e7085787aa67a"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 61,
+    "sha": "b706a3911d07fa8bce1e8a4c608de65307cb3247",
+    "sha_short": "b706a39",
+    "message": "fix: avoid failing builds for unavailable GA4 secret",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/b706a3911d07fa8bce1e8a4c608de65307cb3247"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 61,
+    "sha": "03225276873a16a11504966c541a445b0c4f32ab",
+    "sha_short": "0322527",
+    "message": "fix: accept common analytics tag identifiers",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/03225276873a16a11504966c541a445b0c4f32ab"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 60,
+    "sha": "68e9c7260cc383565efdae4e9af23fbba113c5e5",
+    "sha_short": "68e9c72",
+    "message": "Fix web client build crash on inline <script> tags",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/68e9c7260cc383565efdae4e9af23fbba113c5e5"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 59,
+    "sha": "3d41fe7050aaefa9a64cb880ff3dff6b18d30192",
+    "sha_short": "3d41fe7",
+    "message": "Add Google Analytics event tracking via GTM",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/3d41fe7050aaefa9a64cb880ff3dff6b18d30192"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 58,
+    "sha": "7d95b87b41534306f9ecc207120ed8e1e1744187",
+    "sha_short": "7d95b87",
+    "message": "Add missing pt_BR translations for new strings",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7d95b87b41534306f9ecc207120ed8e1e1744187"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 57,
+    "sha": "58292406f36e4ba58f10c46556e468b985f9d05c",
+    "sha_short": "5829240",
+    "message": "Add Google Tag Manager tag to all HTML pages including offline clients",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/58292406f36e4ba58f10c46556e468b985f9d05c"
   },
   {
     "repo": "Kuack-1.8",
@@ -1688,100 +1848,12 @@
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/f394cebb937eaae1454d4b90ae46cbb3f0bb7c4d"
   },
   {
-    "repo": "Kuack-1.8",
-    "pr_number": 43,
-    "sha": "bd3d1aebf639214bb1b8146fa54cce257919128d",
-    "sha_short": "bd3d1ae",
-    "message": "Add opt-in frame performance diagnostics",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/bd3d1aebf639214bb1b8146fa54cce257919128d"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 42,
-    "sha": "795f8420cc87d25f8a22495b3188cb8687b43ae4",
-    "sha_short": "795f842",
-    "message": "perf(world): replace pendingTickListEntriesThisTick ArrayList with ArrayDeque + lazy HashSet O(K^2) -> O(K)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/795f8420cc87d25f8a22495b3188cb8687b43ae4"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 42,
-    "sha": "7dd964d03d880673e76384b473314641fe4fca84",
-    "sha_short": "7dd964d",
-    "message": "perf(client): replace ChunkProviderClient.chunkListing ArrayList with LinkedHashSet O(C^2) -> O(C)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7dd964d03d880673e76384b473314641fe4fca84"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 42,
-    "sha": "a1c1d8eda6992e3a4d0dc4142b13dad1adafc1d9",
-    "sha_short": "a1c1d8e",
-    "message": "perf(util): mix 2D coordinates in LongHashMap.getHashedKey O(sqrt(C)) -> O(1)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/a1c1d8eda6992e3a4d0dc4142b13dad1adafc1d9"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 42,
-    "sha": "59816108de3f3163c5a33828b1a966f23b19793d",
-    "sha_short": "5981610",
-    "message": "perf(particles): eliminate quadratic removal, cap eviction, and pre-add layer scans in EffectRenderer",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/59816108de3f3163c5a33828b1a966f23b19793d"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 42,
-    "sha": "b9c2fcf08a3085c4f8ec6099bdb846d45ea18e12",
-    "sha_short": "b9c2fcf",
-    "message": "perf(world): compact BiomeCache.cleanupCache in place O(N*E) -> O(N)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/b9c2fcf08a3085c4f8ec6099bdb846d45ea18e12"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 41,
-    "sha": "ac673c2230f0a070c73216a3b89bded8bc6ad87f",
-    "sha_short": "ac673c2",
-    "message": "perf(chat): bound split worklist shifts O(n²) to O(n)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/ac673c2230f0a070c73216a3b89bded8bc6ad87f"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 40,
-    "sha": "ae9f4b575627e791a400ae7878d01ac3060f52a7",
-    "sha_short": "ae9f4b5",
-    "message": "Singleplayer/integrated-server networking: pump per frame, not per tick",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/ae9f4b575627e791a400ae7878d01ac3060f52a7"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 39,
-    "sha": "423b1a8e5868081d1539535cb30819e1802fd62e",
-    "sha_short": "423b1a8",
-    "message": "Change 'Fork on GitLab' to 'Fork on GitHub'",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/423b1a8e5868081d1539535cb30819e1802fd62e"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 38,
-    "sha": "6194ecfce1ced19c7d6112f4104551735db928ab",
-    "sha_short": "6194ecf",
-    "message": "Add performance presets config (Bacteria to Ultra)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/6194ecfce1ced19c7d6112f4104551735db928ab"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 37,
-    "sha": "707e93d3f96c9beccc531cf15b0ccd3e63ce3810",
-    "sha_short": "707e93d",
-    "message": "Fix stepped camera motion by keeping the browser frame loop display-paced",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/707e93d3f96c9beccc531cf15b0ccd3e63ce3810"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 36,
-    "sha": "7c3da2a6e4a273e6cc4da93cd7d374f1951c716d",
-    "sha_short": "7c3da2a",
-    "message": "Translate gamepad options in shipped languages",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7c3da2a6e4a273e6cc4da93cd7d374f1951c716d"
+    "repo": "PersonaDB",
+    "pr_number": 10,
+    "sha": "6c817f08ca5e4e564c8b38425e8409a777aa948a",
+    "sha_short": "6c817f0",
+    "message": "docs: require Conventional Commits for all git commits",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/6c817f08ca5e4e564c8b38425e8409a777aa948a"
   },
   {
     "repo": "PersonaDB",
@@ -3352,6 +3424,14 @@
     "url": "https://github.com/havaianasdestruido/FNF-PeoteView/commit/354c48e9e18eafea87696d0ed8be12c2dc95f758"
   },
   {
+    "repo": "FNF-Phoenix-Engine-fork",
+    "pr_number": 1,
+    "sha": "7546f12d7be80298db5e6d334dfc59b74dd49fd6",
+    "sha_short": "7546f12",
+    "message": "docs: add AGENTS.md requiring Conventional Commits for all commits",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine-fork/commit/7546f12d7be80298db5e6d334dfc59b74dd49fd6"
+  },
+  {
     "repo": "freellmapi",
     "pr_number": 2,
     "sha": "3b9aa4cb201af8cb2a35e2236d59d62d7b7181a0",
@@ -3657,6 +3737,14 @@
   },
   {
     "repo": "Hiphenatus",
+    "pr_number": 18,
+    "sha": "353a7da6a46d8a44d1881dd711878ffaa2416151",
+    "sha_short": "353a7da",
+    "message": "docs: require Conventional Commits v1.0.0 for all git commits",
+    "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/353a7da6a46d8a44d1881dd711878ffaa2416151"
+  },
+  {
+    "repo": "Hiphenatus",
     "pr_number": 17,
     "sha": "5707209cfcd23a81c02d1f00c0327e832bbca1b6",
     "sha_short": "5707209",
@@ -3833,6 +3921,14 @@
   },
   {
     "repo": "HPPD",
+    "pr_number": 14,
+    "sha": "67d9d5a7f1ea2a2456e18aa1bccbbbb1c9496683",
+    "sha_short": "67d9d5a",
+    "message": "docs: require Conventional Commit messages",
+    "url": "https://github.com/havaianasdestruido/HPPD/commit/67d9d5a7f1ea2a2456e18aa1bccbbbb1c9496683"
+  },
+  {
+    "repo": "HPPD",
     "pr_number": 13,
     "sha": "c7bc2fbbc2f6f6cb195c60667e3c48526194a4b5",
     "sha_short": "c7bc2fb",
@@ -3982,6 +4078,94 @@
     "sha_short": "c79cfd2",
     "message": "fix: eliminate false positives across every signal",
     "url": "https://github.com/havaianasdestruido/js-bot-detector/commit/c79cfd2c3b42f7d1ca174ae4e70f4c642fa15291"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 9,
+    "sha": "4778acc00300b488f8191423e09b5e37c8ad422d",
+    "sha_short": "4778acc",
+    "message": "Fase 1: pipeline de build por versão ligado ao CI",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/4778acc00300b488f8191423e09b5e37c8ad422d"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 8,
+    "sha": "6640866d2f0385dbf57583ec6c2ab4d371dde1c0",
+    "sha_short": "6640866",
+    "message": "Fase 1: pipeline de port por versão (decompilação, patches, assets e build)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/6640866d2f0385dbf57583ec6c2ab4d371dde1c0"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 7,
+    "sha": "362f6121734cf66638085c4c869dfd1031da08da",
+    "sha_short": "362f612",
+    "message": "Fase 1: pipeline de build por versão (base, patches, plano, site)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/362f6121734cf66638085c4c869dfd1031da08da"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 6,
+    "sha": "3d4f8140263a20ae35aea7738d290b9cd616f5ae",
+    "sha_short": "3d4f814",
+    "message": "Fase 1: orquestração de build por versão + pipeline completo",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/3d4f8140263a20ae35aea7738d290b9cd616f5ae"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 6,
+    "sha": "717a438857f1db18e617dede97bf80d731a8b9d3",
+    "sha_short": "717a438",
+    "message": "fix(workflows): runner.temp não é válido em env de job; pages.yml descobre run de build por qualquer workflow",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/717a438857f1db18e617dede97bf80d731a8b9d3"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 6,
+    "sha": "779d328d0967b7d9ed10f0c72e61c0fd9f8e8c42",
+    "sha_short": "779d328",
+    "message": "ci: catálogos e status da build b9ec5e7 [skip ci]",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/779d328d0967b7d9ed10f0c72e61c0fd9f8e8c42"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 5,
+    "sha": "e069ada8a244e8b6ee975569bd5f7e576a94d23b",
+    "sha_short": "e069ada",
+    "message": "feat: iniciar fase 00 do catalogo multi-versao",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/e069ada8a244e8b6ee975569bd5f7e576a94d23b"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 4,
+    "sha": "7341d8d31a2a69da0f838d3eb3e2f01f22dd10fc",
+    "sha_short": "7341d8d",
+    "message": "Fase 00: estrutura Kuack-multi + entregáveis para revisão",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/7341d8d31a2a69da0f838d3eb3e2f01f22dd10fc"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 3,
+    "sha": "5c73005c2544ad82e688d3fb3fe27f0588f5397e",
+    "sha_short": "5c73005",
+    "message": "feat: bootstrap Kuack-multi (Fase 0 — extrair patches do Kuack-1.8)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/5c73005c2544ad82e688d3fb3fe27f0588f5397e"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 2,
+    "sha": "db62c0587cc69c7afdc3e4d5a7265b7fdcb44a68",
+    "sha_short": "db62c05",
+    "message": "Fase 0: extração de patches do Kuack-1.8, lista de versões e gerador do índice",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/db62c0587cc69c7afdc3e4d5a7265b7fdcb44a68"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 1,
+    "sha": "b2adfaf62fb5b43d307516136dcea5627dbfd847",
+    "sha_short": "b2adfaf",
+    "message": "Fase 0: extração de patches do Kuack-1.8 + estrutura do Kuack-multi",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/b2adfaf62fb5b43d307516136dcea5627dbfd847"
   },
   {
     "repo": "LetterPad",
@@ -4233,6 +4417,14 @@
   },
   {
     "repo": "neo-nt5",
+    "pr_number": 54,
+    "sha": "6a984099a62d78f8a4529a8f2e31a025fba02409",
+    "sha_short": "6a98409",
+    "message": "docs: require Conventional Commits for all git commits",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6a984099a62d78f8a4529a8f2e31a025fba02409"
+  },
+  {
+    "repo": "neo-nt5",
     "pr_number": 53,
     "sha": "4b0a18c88a942acf6f3166ccc6e65951e584c15c",
     "sha_short": "4b0a18c",
@@ -4422,14 +4614,6 @@
     "sha_short": "3855f2a",
     "message": "⚡ Bolt: optimize link parsing and path splitting in verify.py",
     "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3855f2afc0f25691ea6dcf1b055f8cb2c3646fff"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 33,
-    "sha": "0cd559d76ebb90e0dcd692a78d4fd3142ce19596",
-    "sha_short": "0cd559d",
-    "message": "docs: consolidate security audit bulletin",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0cd559d76ebb90e0dcd692a78d4fd3142ce19596"
   },
   {
     "repo": "Neo-Order-project",
@@ -4942,6 +5126,14 @@
     "sha_short": "1e10d36",
     "message": ":memo: Adiciona ISSUES.md com a triagem do backlog aberto",
     "url": "https://github.com/havaianasdestruido/Portugol-Studio/commit/1e10d36b7646c38acdbf9a0ed67b113b299b9b3b"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 9,
+    "sha": "0c5550bd78a65356d1155133eeb4d1c6a75e343f",
+    "sha_short": "0c5550b",
+    "message": "docs(PHASES): mark completed roadmap items as done",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/0c5550bd78a65356d1155133eeb4d1c6a75e343f"
   },
   {
     "repo": "Postal2WASM",
@@ -6008,6 +6200,70 @@
     "url": "https://github.com/havaianasdestruido/transition-plugin/commit/37b5d87749c91a53936bb617f991277219485fb0"
   },
   {
+    "repo": "TSOS",
+    "pr_number": 5,
+    "sha": "c9a4ab22f48940c6a4aeb0dd2b42376122866fdc",
+    "sha_short": "c9a4ab2",
+    "message": "step 04: stage 2 loader — extended read, A20 and the E820 memory map",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/c9a4ab22f48940c6a4aeb0dd2b42376122866fdc"
+  },
+  {
+    "repo": "TSOS",
+    "pr_number": 5,
+    "sha": "64f182938620c49e99bd9a66d3866559798240b3",
+    "sha_short": "64f1829",
+    "message": "step 05: GDT and protected mode with the 32-bit assembler mode",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/64f182938620c49e99bd9a66d3866559798240b3"
+  },
+  {
+    "repo": "TSOS",
+    "pr_number": 5,
+    "sha": "fdb409accec11bf3caf08da3309d369175f46d27",
+    "sha_short": "fdb409a",
+    "message": "step 06: long mode — PML4 bootstrap, 64-bit assembler mode, BootInfo, kmain",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/fdb409accec11bf3caf08da3309d369175f46d27"
+  },
+  {
+    "repo": "TSOS",
+    "pr_number": 5,
+    "sha": "6daf764a7706117139254697e9ccece6845f074c",
+    "sha_short": "6daf764",
+    "message": "docs: document TSOS_QEMU for the boot tests",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/6daf764a7706117139254697e9ccece6845f074c"
+  },
+  {
+    "repo": "TSOS",
+    "pr_number": 4,
+    "sha": "0866d7621f2006560753ec1e0b9515a9cb466c9a",
+    "sha_short": "0866d76",
+    "message": "feat(boot): complete Part A — stage 2 loader, protected mode, long mode",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/0866d7621f2006560753ec1e0b9515a9cb466c9a"
+  },
+  {
+    "repo": "TSOS",
+    "pr_number": 3,
+    "sha": "86d4292779ad349b48c40561b78e10ec3b07f6c5",
+    "sha_short": "86d4292",
+    "message": "feat(boot): complete Part A (stage 2 loader, GDT/prot32, PML4/long64)",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/86d4292779ad349b48c40561b78e10ec3b07f6c5"
+  },
+  {
+    "repo": "TSOS",
+    "pr_number": 2,
+    "sha": "c1f9e07fcca319647ad00df9e5503019c4481ba4",
+    "sha_short": "c1f9e07",
+    "message": "feat: complete Part A steps 04-06 (stage2 loader, GDT, long mode)",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/c1f9e07fcca319647ad00df9e5503019c4481ba4"
+  },
+  {
+    "repo": "TSOS",
+    "pr_number": 1,
+    "sha": "f6084a9c35d16c3ce80877314f1b66218fa20471",
+    "sha_short": "f6084a9",
+    "message": "docs: recommend conventional commit messages",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/f6084a9c35d16c3ce80877314f1b66218fa20471"
+  },
+  {
     "repo": "VineMEMZ",
     "pr_number": 1,
     "sha": "c8d69e604c8d12e9fe0810f7460db53339b0afc3",
@@ -6321,6 +6577,14 @@
   },
   {
     "repo": "WasmNUX-v2",
+    "pr_number": 12,
+    "sha": "9afc28e4f175b452aa2e11dff3c2c222750f7fed",
+    "sha_short": "9afc28e",
+    "message": "docs(roadmap): re-audit checkboxes and annotate partial progress",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/9afc28e4f175b452aa2e11dff3c2c222750f7fed"
+  },
+  {
+    "repo": "WasmNUX-v2",
     "pr_number": 11,
     "sha": "c613393a4a35be5ac0df78fb7bc19e36da2ff9cf",
     "sha_short": "c613393",
@@ -6454,6 +6718,14 @@
     "sha_short": "36681f0",
     "message": "fix: address documentation review feedback",
     "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/36681f09e25e00179a3c7f46e86312e4ffdfef51"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "pr_number": 1,
+    "sha": "e459b7d1f24f9b87972ed69deaf30c3e93ccc1b2",
+    "sha_short": "e459b7d",
+    "message": "feat: add Xbox gamepad support with joystick.cfg and Valve Standard presets",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/e459b7d1f24f9b87972ed69deaf30c3e93ccc1b2"
   },
   {
     "repo": "Win7Defender-Decomp",

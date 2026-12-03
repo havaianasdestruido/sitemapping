@@ -206,7 +206,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 259,
+    "contributions": 260,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -218,7 +218,7 @@
   {
     "repo": "WindowsMovieMakerDecomp",
     "login": "havaianasdestruido",
-    "contributions": 75,
+    "contributions": 77,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -278,7 +278,7 @@
   {
     "repo": "hemorroidabot",
     "login": "havaianasdestruido",
-    "contributions": 44,
+    "contributions": 46,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -296,7 +296,7 @@
   {
     "repo": "KaukaMed",
     "login": "havaianasdestruido",
-    "contributions": 13,
+    "contributions": 15,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -314,7 +314,7 @@
   {
     "repo": "Kuack-1.8",
     "login": "havaianasdestruido",
-    "contributions": 131,
+    "contributions": 150,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -344,7 +344,7 @@
   {
     "repo": "PersonaDB",
     "login": "havaianasdestruido",
-    "contributions": 32,
+    "contributions": 34,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -374,7 +374,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 150,
+    "contributions": 151,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -1508,7 +1508,7 @@
   {
     "repo": "FNF-Phoenix-Engine-fork",
     "login": "havaianasdestruido",
-    "contributions": 4,
+    "contributions": 6,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1694,7 +1694,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 36,
+    "contributions": 37,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1790,7 +1790,7 @@
   {
     "repo": "Hiphenatus",
     "login": "havaianasdestruido",
-    "contributions": 20,
+    "contributions": 22,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2030,7 +2030,7 @@
   {
     "repo": "HPPD",
     "login": "havaianasdestruido",
-    "contributions": 135,
+    "contributions": 136,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2629,6 +2629,12 @@
   },
   {
     "repo": "Kuack-Multi",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "Kuack-Multi",
     "login": "arena-ai-coding-agent[bot]",
     "contributions": 1,
     "profile_url": "https://github.com/apps/arena-ai-coding-agent"
@@ -2744,7 +2750,7 @@
   {
     "repo": "neo-nt5",
     "login": "havaianasdestruido",
-    "contributions": 61,
+    "contributions": 63,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -3062,7 +3068,7 @@
   {
     "repo": "Postal2WASM",
     "login": "havaianasdestruido",
-    "contributions": 90,
+    "contributions": 92,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -3908,7 +3914,7 @@
   {
     "repo": "Theseus-wasm",
     "login": "MrMilenko",
-    "contributions": 121,
+    "contributions": 503,
     "profile_url": "https://github.com/MrMilenko"
   },
   {
@@ -3927,6 +3933,12 @@
     "repo": "transition-plugin",
     "login": "havaianasdestruido",
     "contributions": 6,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "TSOS",
+    "login": "havaianasdestruido",
+    "contributions": 2,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -4232,7 +4244,7 @@
   {
     "repo": "WasmNUX-v2",
     "login": "havaianasdestruido",
-    "contributions": 34,
+    "contributions": 36,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -4240,6 +4252,18 @@
     "login": "havaianasdestruido",
     "contributions": 7,
     "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "login": "x8BitRain",
+    "contributions": 43,
+    "profile_url": "https://github.com/x8BitRain"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "login": "veygax",
+    "contributions": 1,
+    "profile_url": "https://github.com/veygax"
   },
   {
     "repo": "Win-AmIOnline",

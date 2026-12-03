@@ -1,5 +1,10 @@
 [
   {
+    "full_name": "qoomon/starlines",
+    "url": "https://github.com/qoomon/starlines",
+    "description": "Create beautiful stargazers histograms of your repositories and gists"
+  },
+  {
     "full_name": "vulnix0x4/a-better-antivirus",
     "url": "https://github.com/vulnix0x4/a-better-antivirus",
     "description": "Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.1 s. Use it alongside your antivirus."
