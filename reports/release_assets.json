@@ -11,7 +11,7 @@
     "repo": "FNF-Phoenix-Engine",
     "release_name": "v0.0.2-beta",
     "asset_name": "FNF-Phoenix-Engine-windows.zip",
-    "downloads": 0,
+    "downloads": 1,
     "size_mb": 294.24,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip"
   },
@@ -51,7 +51,7 @@
     "repo": "FNF-Phoenix-Engine",
     "release_name": "0.0.1-hotfix.1",
     "asset_name": "FNF-Phoenix-Engine-android.apk",
-    "downloads": 19,
+    "downloads": 20,
     "size_mb": 234.94,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-android.apk"
   },

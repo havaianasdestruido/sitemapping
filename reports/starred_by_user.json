@@ -400,11 +400,6 @@
     "description": "Windows NT 5.0 kernel source code."
   },
   {
-    "full_name": "cynegeirus/windows-nt5",
-    "url": "https://github.com/cynegeirus/windows-nt5",
-    "description": "I do not own this source code. The leaks are not from me. I uploaded the extracted source code to a new repository because I thought it would benefit developers."
-  },
-  {
     "full_name": "epicleet/tps2017",
     "url": "https://github.com/epicleet/tps2017",
     "description": "Results of the Public Security Tests of the Brazilian voting system – 2017"

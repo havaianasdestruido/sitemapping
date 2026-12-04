@@ -1707,7 +1707,7 @@
     "is_fork": true,
     "is_archived": false,
     "is_template": false,
-    "forked_from": "cynegeirus/windows-nt5"
+    "forked_from": "IgorKorkin/windows-nt5-src"
   },
   {
     "name": "Neo-Order-project",
@@ -2653,7 +2653,7 @@
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 1,
+    "open_issues": 0,
     "language": "unknown",
     "default_branch": "main",
     "created_at": "2026-12-03T16:51:53Z",

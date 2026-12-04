@@ -18,7 +18,7 @@ R2K16,arena/1e1dc032-r2k16,6466eb33bd027ff6e6fd0a1b7baf7b30a13a0222,6466eb3,Fals
 top100,arena/eb58bd2f-top100,b83e179efa6edb11086764265e6187b084b7fd1a,b83e179,False,https://github.com/havaianasdestruido/top100/tree/arena/eb58bd2f-top100
 top100,arena/51c06a64-top100,19e156e42924dc25ea65de55606908d117b2b18c,19e156e,False,https://github.com/havaianasdestruido/top100/tree/arena/51c06a64-top100
 top100,arena/135d0a81-top100,3488fb427acb9589d424b7936efc8fe92406642b,3488fb4,False,https://github.com/havaianasdestruido/top100/tree/arena/135d0a81-top100
-top100,main,0004b2aa6851aca8d85cc2fc76d0c9a81624d5d2,0004b2a,True,https://github.com/havaianasdestruido/top100/tree/main
+top100,main,39dae7c1c6f4e56ac138ea9e2fccfdf213756a5b,39dae7c,True,https://github.com/havaianasdestruido/top100/tree/main
 WindowsMovieMakerDecomp,arena/b2afcea8-windowsmoviemakerdecomp,06026d0ee57fb99ba35f075d22ac782348ae92fe,06026d0,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/b2afcea8-windowsmoviemakerdecomp
 WindowsMovieMakerDecomp,arena/caeabdf4-windowsmoviemakerdecomp,c7b123d797cb40c86d9008a50dab6a44205d8ea8,c7b123d,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/caeabdf4-windowsmoviemakerdecomp
 WindowsMovieMakerDecomp,arena/cb089b95-windowsmoviemakerdecomp,fa8dd5ac9e9c78a429dae5a3ddce5381361c4f01,fa8dd5a,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/cb089b95-windowsmoviemakerdecomp
@@ -93,7 +93,7 @@ pong-pop,main,9996c38d3003738f1614c44352686a100d34f726,9996c38,True,https://gith
 PrintSpoolerAutoRun,main,2c118e7fe1cbbbc466ae66b77302e6c53458554b,2c118e7,True,https://github.com/havaianasdestruido/PrintSpoolerAutoRun/tree/main
 sitemapping,arena/6a1ac155-sitemapping,a63fb24f0350fb2099eaa99501410f1c43c9e5b2,a63fb24,False,https://github.com/havaianasdestruido/sitemapping/tree/arena/6a1ac155-sitemapping
 sitemapping,arena/28fbdcc4-sitemapping,12feefe28f2dc695ce1910e82a44475ef50710b5,12feefe,False,https://github.com/havaianasdestruido/sitemapping/tree/arena/28fbdcc4-sitemapping
-sitemapping,main,37383bfab321c3d2d653682c884f1764949b26eb,37383bf,True,https://github.com/havaianasdestruido/sitemapping/tree/main
+sitemapping,main,6db0c02546b84e9a0ab26c19fda5ab601fffa383,6db0c02,True,https://github.com/havaianasdestruido/sitemapping/tree/main
 WAL-skill,arena/01a0fd83-wal-skill,905afbb4c2b065838bbad033a19c448c9733b7d8,905afbb,False,https://github.com/havaianasdestruido/WAL-skill/tree/arena/01a0fd83-wal-skill
 WAL-skill,main,60abcdc0ee5cd505ec7ca69317f337f2bc8b979d,60abcdc,True,https://github.com/havaianasdestruido/WAL-skill/tree/main
 Win7APIs,main,231896442cb7537a08cf5c7f23864854ac7a9247,2318964,True,https://github.com/havaianasdestruido/Win7APIs/tree/main
@@ -209,7 +209,7 @@ ftping,arena/1b8691df-ftping,52a3b2ed292a9c8c3d57a64b8610fe3e9153c5b1,52a3b2e,Fa
 ftping,arena/3e89e2c3-ftping,7b35c04a10a9d1e23cb5523cb64ad350bc6cc820,7b35c04,False,https://github.com/havaianasdestruido/ftping/tree/arena/3e89e2c3-ftping
 ftping,arena/48d75177-ftping,5485102ffbafd414058edec049f6a211e4c37401,5485102,False,https://github.com/havaianasdestruido/ftping/tree/arena/48d75177-ftping
 ftping,arena/9105ecaa-ftping,e7171b6a5e35722af1bca916ba39dc13556d69d3,e7171b6,False,https://github.com/havaianasdestruido/ftping/tree/arena/9105ecaa-ftping
-ftping,main,535c2b4d7e2778552db3c6366ff3e8f7471f1504,535c2b4,True,https://github.com/havaianasdestruido/ftping/tree/main
+ftping,main,7d3602ecfae36add5035ed211fc9d3687594329d,7d3602e,True,https://github.com/havaianasdestruido/ftping/tree/main
 g1,arena/d9e38148-g1,cbc7cbfe9365acf671466643ca4cd9b8cea8af7c,cbc7cbf,False,https://github.com/havaianasdestruido/g1/tree/arena/d9e38148-g1
 g1,arena/01a0e805-g1,32dafde694e374755166647d12f8882665b8b2cc,32dafde,False,https://github.com/havaianasdestruido/g1/tree/arena/01a0e805-g1
 g1,main,120a6ac5cec29d96474a35903309146bad2f2b4c,120a6ac,True,https://github.com/havaianasdestruido/g1/tree/main
@@ -478,7 +478,7 @@ WebRadioFM,arena/bd441769-webradiofm,730f4b4e11d715c1ac091b8195610d03ceb7e2ec,73
 WebRadioFM,arena/01a0fd79-webradiofm,36681f09e25e00179a3c7f46e86312e4ffdfef51,36681f0,False,https://github.com/havaianasdestruido/WebRadioFM/tree/arena/01a0fd79-webradiofm
 WebRadioFM,main,b0e6ec28d095c210f1a62aeb8ebf39199723e12a,b0e6ec2,True,https://github.com/havaianasdestruido/WebRadioFM/tree/main
 webXash-gamepad,arena/7fe746bc-webxash-gamepad,e459b7d1f24f9b87972ed69deaf30c3e93ccc1b2,e459b7d,False,https://github.com/havaianasdestruido/webXash-gamepad/tree/arena/7fe746bc-webxash-gamepad
-webXash-gamepad,main,ff86609dac6f67b52a4731260dd9900e2e6fce65,ff86609,True,https://github.com/havaianasdestruido/webXash-gamepad/tree/main
+webXash-gamepad,main,e1f2aeb583b0f142e99ef7f1b60d31e8290d0994,e1f2aeb,True,https://github.com/havaianasdestruido/webXash-gamepad/tree/main
 Win-AmIOnline,main,5530fc8040f853e899a12616ff6727c108bb4c58,5530fc8,True,https://github.com/havaianasdestruido/Win-AmIOnline/tree/main
 Win7Defender,main,f6a141fe12af735d37e34efdab7fdea04d7cb4da,f6a141f,True,https://github.com/havaianasdestruido/Win7Defender/tree/main
 Win7Defender-Decomp,arena/b2cd6b59-win7defender-decomp,be92b823308b4792b70ac93503d879aac46c078f,be92b82,False,https://github.com/havaianasdestruido/Win7Defender-Decomp/tree/arena/b2cd6b59-win7defender-decomp

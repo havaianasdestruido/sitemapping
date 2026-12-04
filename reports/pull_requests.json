@@ -7073,8 +7073,8 @@
   },
   {
     "repo": "webXash-gamepad",
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "merged",
     "number": 1,
     "title": "feat: add Xbox gamepad support with joystick.cfg and Valve Standard presets",
     "user": "havaianasdestruido",

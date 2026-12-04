@@ -93,7 +93,7 @@ movielibrary,havaianasdestruido,https://github.com/havaianasdestruido/movielibra
 moviemaker-launcher,havaianasdestruido,https://github.com/havaianasdestruido/moviemaker-launcher,,0,0,0,0,C#,master,2026-08-03T16:49:58Z,2026-09-21T01:10:26Z,False,False,False,
 mshearts,havaianasdestruido,https://github.com/havaianasdestruido/mshearts,"mshearts taken from windows nt 5.1's source doe, now patched to add new stuff.",0,0,0,1,C++,main,2026-10-10T17:02:40Z,2026-11-06T14:08:06Z,False,False,False,
 MYStimBoard,havaianasdestruido,https://github.com/havaianasdestruido/MYStimBoard,,0,0,0,0,Kotlin,main,2026-10-30T18:34:53Z,2026-10-30T18:35:56Z,False,False,False,
-neo-nt5,havaianasdestruido,https://github.com/havaianasdestruido/neo-nt5,Windows NT5 fork.,0,0,0,0,C++,main,2026-10-05T13:52:53Z,2026-11-11T21:06:13Z,True,False,False,cynegeirus/windows-nt5
+neo-nt5,havaianasdestruido,https://github.com/havaianasdestruido/neo-nt5,Windows NT5 fork.,0,0,0,0,C++,main,2026-10-05T13:52:53Z,2026-11-11T21:06:13Z,True,False,False,IgorKorkin/windows-nt5-src
 Neo-Order-project,havaianasdestruido,https://github.com/havaianasdestruido/Neo-Order-project,,0,0,0,0,HTML,main,2026-09-28T20:04:48Z,2026-09-28T20:29:31Z,True,False,False,NeoOrder-AYJP/Neo-Order-project
 noisy,havaianasdestruido,https://github.com/havaianasdestruido/noisy,,0,0,0,0,C#,main,2026-09-07T17:18:20Z,2026-09-22T16:53:49Z,False,False,False,
 nomescenso2022,havaianasdestruido,https://github.com/havaianasdestruido/nomescenso2022,,0,0,0,0,Jupyter Notebook,main,2026-09-28T12:21:54Z,2026-10-14T19:56:29Z,False,False,False,
@@ -146,7 +146,7 @@ VsDave,havaianasdestruido,https://github.com/havaianasdestruido/VsDave,"Vs. Dave
 WASMNux,havaianasdestruido,https://github.com/havaianasdestruido/WASMNux,Browser-Native Linux - WebAssembly + WebGPU + Persistent Storage.,0,0,0,1,TypeScript,main,2026-10-31T18:29:17Z,2026-11-08T17:39:04Z,False,False,False,
 WasmNUX-v2,havaianasdestruido,https://github.com/havaianasdestruido/WasmNUX-v2,Linux + WASM.,0,0,0,0,TypeScript,main,2026-11-19T01:26:28Z,2026-11-28T23:14:52Z,False,False,False,
 WebRadioFM,havaianasdestruido,https://github.com/havaianasdestruido/WebRadioFM,Windows Phone music player with Last.FM integration.,0,0,0,0,C#,main,2026-05-16T21:24:33Z,2026-11-08T17:39:18Z,False,False,False,
-webXash-gamepad,havaianasdestruido,https://github.com/havaianasdestruido/webXash-gamepad,Half-Life in your browser powered by webxash3d-fwgs,0,0,0,1,unknown,main,2026-12-03T16:51:53Z,2026-12-03T16:51:53Z,True,False,False,x8BitRain/webXash
+webXash-gamepad,havaianasdestruido,https://github.com/havaianasdestruido/webXash-gamepad,Half-Life in your browser powered by webxash3d-fwgs,0,0,0,0,unknown,main,2026-12-03T16:51:53Z,2026-12-03T16:51:53Z,True,False,False,x8BitRain/webXash
 Win-AmIOnline,havaianasdestruido,https://github.com/havaianasdestruido/Win-AmIOnline,,0,0,0,0,PowerShell,main,2026-11-23T21:24:07Z,2026-11-23T21:24:34Z,False,False,False,
 Win7Defender,havaianasdestruido,https://github.com/havaianasdestruido/Win7Defender,,0,0,0,0,unknown,main,2026-10-10T16:45:58Z,2026-10-14T21:17:19Z,False,False,True,
 Win7Defender-Decomp,havaianasdestruido,https://github.com/havaianasdestruido/Win7Defender-Decomp,,0,0,0,0,C,main,2026-10-14T21:18:27Z,2026-10-16T00:29:47Z,False,False,False,
