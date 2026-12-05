@@ -206,7 +206,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 261,
+    "contributions": 263,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -314,7 +314,7 @@
   {
     "repo": "Kuack-1.8",
     "login": "havaianasdestruido",
-    "contributions": 150,
+    "contributions": 177,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -374,7 +374,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 152,
+    "contributions": 153,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -1694,7 +1694,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 38,
+    "contributions": 39,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1798,6 +1798,30 @@
     "login": "google-labs-jules[bot]",
     "contributions": 17,
     "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "hl-engine-js",
+    "login": "steren",
+    "contributions": 57,
+    "profile_url": "https://github.com/steren"
+  },
+  {
+    "repo": "hl-engine-js",
+    "login": "btarg",
+    "contributions": 13,
+    "profile_url": "https://github.com/btarg"
+  },
+  {
+    "repo": "hl-engine-js",
+    "login": "havaianasdestruido",
+    "contributions": 4,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "hl-engine-js",
+    "login": "x8BitRain",
+    "contributions": 2,
+    "profile_url": "https://github.com/x8BitRain"
   },
   {
     "repo": "horizon",
@@ -2658,6 +2682,12 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "MC-Client-26.4-rc-1",
+    "login": "havaianasdestruido",
+    "contributions": 2,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "MeatyMod",
     "login": "havaianasdestruido",
     "contributions": 7,
@@ -3238,6 +3268,12 @@
     "login": "gamenew09",
     "contributions": 1,
     "profile_url": "https://github.com/gamenew09"
+  },
+  {
+    "repo": "RedstoneGuard-src",
+    "login": "havaianasdestruido",
+    "contributions": 3,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "register",
@@ -4262,7 +4298,7 @@
   {
     "repo": "webXash-gamepad",
     "login": "havaianasdestruido",
-    "contributions": 2,
+    "contributions": 4,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -4359,6 +4395,198 @@
     "repo": "wpf",
     "login": "havaianasdestruido",
     "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "Xottab-DUTY",
+    "contributions": 4648,
+    "profile_url": "https://github.com/Xottab-DUTY"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "eagleivg",
+    "contributions": 447,
+    "profile_url": "https://github.com/eagleivg"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "q4a",
+    "contributions": 313,
+    "profile_url": "https://github.com/q4a"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "vTurbine",
+    "contributions": 231,
+    "profile_url": "https://github.com/vTurbine"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "CrossVR",
+    "contributions": 211,
+    "profile_url": "https://github.com/CrossVR"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "intorr",
+    "contributions": 181,
+    "profile_url": "https://github.com/intorr"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "dependabot[bot]",
+    "contributions": 173,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "revolucas",
+    "contributions": 156,
+    "profile_url": "https://github.com/revolucas"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "dimhotepus",
+    "contributions": 109,
+    "profile_url": "https://github.com/dimhotepus"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "Zegeri",
+    "contributions": 106,
+    "profile_url": "https://github.com/Zegeri"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "SkyLoaderr",
+    "contributions": 99,
+    "profile_url": "https://github.com/SkyLoaderr"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "Kaffeine",
+    "contributions": 98,
+    "profile_url": "https://github.com/Kaffeine"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "avoitishin",
+    "contributions": 97,
+    "profile_url": "https://github.com/avoitishin"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "yohjimane",
+    "contributions": 93,
+    "profile_url": "https://github.com/yohjimane"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "AMS21",
+    "contributions": 83,
+    "profile_url": "https://github.com/AMS21"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "ChugunovRoman",
+    "contributions": 51,
+    "profile_url": "https://github.com/ChugunovRoman"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "ShokerStlk",
+    "contributions": 39,
+    "profile_url": "https://github.com/ShokerStlk"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "qweasdd136963",
+    "contributions": 38,
+    "profile_url": "https://github.com/qweasdd136963"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "Masterkatze",
+    "contributions": 37,
+    "profile_url": "https://github.com/Masterkatze"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "Plotja",
+    "contributions": 36,
+    "profile_url": "https://github.com/Plotja"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "CasualDev242",
+    "contributions": 35,
+    "profile_url": "https://github.com/CasualDev242"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "GermanAizek",
+    "contributions": 32,
+    "profile_url": "https://github.com/GermanAizek"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "Zigatun",
+    "contributions": 28,
+    "profile_url": "https://github.com/Zigatun"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "tamlin-mike",
+    "contributions": 26,
+    "profile_url": "https://github.com/tamlin-mike"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "FreeZoneMods",
+    "contributions": 26,
+    "profile_url": "https://github.com/FreeZoneMods"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "invokr",
+    "contributions": 23,
+    "profile_url": "https://github.com/invokr"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "Neloreck",
+    "contributions": 22,
+    "profile_url": "https://github.com/Neloreck"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "justtails",
+    "contributions": 20,
+    "profile_url": "https://github.com/justtails"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "r-a-sattarov",
+    "contributions": 16,
+    "profile_url": "https://github.com/r-a-sattarov"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "login": "gunslingermod",
+    "contributions": 15,
+    "profile_url": "https://github.com/gunslingermod"
+  },
+  {
+    "repo": "zone-vm",
+    "login": "x8BitRain",
+    "contributions": 6,
+    "profile_url": "https://github.com/x8BitRain"
+  },
+  {
+    "repo": "zone-vm",
+    "login": "havaianasdestruido",
+    "contributions": 4,
     "profile_url": "https://github.com/havaianasdestruido"
   }
 ]

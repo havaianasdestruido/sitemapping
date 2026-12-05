@@ -5672,6 +5672,26 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "1322aaa9f9e80daf9a95a1b5dd58ddd1664c112c",
+    "sha_short": "1322aaa",
+    "author": "github-actions[bot]",
+    "date": "2026-12-04T23:49:24Z",
+    "message": "data: update top repos data (2026-12-04 23:49 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/1322aaa9f9e80daf9a95a1b5dd58ddd1664c112c"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
+    "sha": "6274f9fe4f7f5c860e1a69eddbebc0e2a5613646",
+    "sha_short": "6274f9f",
+    "author": "github-actions[bot]",
+    "date": "2026-12-04T16:54:12Z",
+    "message": "data: update top repos data (2026-12-04 16:54 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/6274f9fe4f7f5c860e1a69eddbebc0e2a5613646"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "39dae7c1c6f4e56ac138ea9e2fccfdf213756a5b",
     "sha_short": "39dae7c",
     "author": "github-actions[bot]",
@@ -5752,22 +5772,22 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "eacdff4910e2dcc0eb49f8b63974f68aabe9cec6",
-    "sha_short": "eacdff4",
-    "author": "github-actions[bot]",
-    "date": "2026-11-29T08:36:59Z",
-    "message": "data: update top repos data (2026-11-29 08:36 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/eacdff4910e2dcc0eb49f8b63974f68aabe9cec6"
+    "sha": "b83e179efa6edb11086764265e6187b084b7fd1a",
+    "sha_short": "b83e179",
+    "author": "havaianasdestruido",
+    "date": "2026-11-21T15:58:35Z",
+    "message": "Add eight programming languages to Top100",
+    "url": "https://github.com/havaianasdestruido/top100/commit/b83e179efa6edb11086764265e6187b084b7fd1a"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "de63f48dfe8b0130cf924caf18d8c8daacee4e52",
-    "sha_short": "de63f48",
+    "sha": "cd458d53ee3a2e7f3a28ae7f373eaa1e62be1ce0",
+    "sha_short": "cd458d5",
     "author": "github-actions[bot]",
-    "date": "2026-11-29T00:27:34Z",
-    "message": "data: update top repos data (2026-11-29 00:27 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/de63f48dfe8b0130cf924caf18d8c8daacee4e52"
+    "date": "2026-11-21T09:35:12Z",
+    "message": "data: update top repos data (2026-11-21 09:35 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/cd458d53ee3a2e7f3a28ae7f373eaa1e62be1ce0"
   },
   {
     "repo": "top100",
@@ -5852,22 +5872,22 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "5ec1bb4888d6f4fd271976091b20d2babd40d633",
-    "sha_short": "5ec1bb4",
+    "sha": "d43271f62558d2ef1988c9b94ebffe92df8c2876",
+    "sha_short": "d43271f",
     "author": "github-actions[bot]",
-    "date": "2026-11-18T13:50:12Z",
-    "message": "data: update top repos data (2026-11-18 13:50 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/5ec1bb4888d6f4fd271976091b20d2babd40d633"
+    "date": "2026-11-12T09:40:56Z",
+    "message": "data: update top repos data (2026-11-12 09:40 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/d43271f62558d2ef1988c9b94ebffe92df8c2876"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "800f6c27927ede0ece9370e765f16ee716518dd3",
-    "sha_short": "800f6c2",
+    "sha": "f3b81feacda279edab57188b560cd82d7fd5171f",
+    "sha_short": "f3b81fe",
     "author": "github-actions[bot]",
-    "date": "2026-11-18T04:10:05Z",
-    "message": "data: update top repos data (2026-11-18 04:10 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/800f6c27927ede0ece9370e765f16ee716518dd3"
+    "date": "2026-11-12T01:29:09Z",
+    "message": "data: update top repos data (2026-11-12 01:29 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/f3b81feacda279edab57188b560cd82d7fd5171f"
   },
   {
     "repo": "top100",
@@ -5952,22 +5972,22 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "8304b23a523a4ffc2de9f35c2bd5cd878fa7af26",
-    "sha_short": "8304b23",
+    "sha": "2f99c1f99f46fa18c33b5dd7020271e5c56e2b9e",
+    "sha_short": "2f99c1f",
     "author": "github-actions[bot]",
-    "date": "2026-11-09T05:54:59Z",
-    "message": "data: update top repos data (2026-11-09 05:54 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/8304b23a523a4ffc2de9f35c2bd5cd878fa7af26"
+    "date": "2026-10-20T03:26:03Z",
+    "message": "data: update top repos data (2026-10-20 03:26 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/2f99c1f99f46fa18c33b5dd7020271e5c56e2b9e"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "3e6cfc1ab8d20ccefa94d40b101fd3c630bf9ef5",
-    "sha_short": "3e6cfc1",
+    "sha": "66494d82a2c1eddabbce87132e0bc37759f6265b",
+    "sha_short": "66494d8",
     "author": "github-actions[bot]",
-    "date": "2026-11-08T23:37:52Z",
-    "message": "data: update top repos data (2026-11-08 23:37 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/3e6cfc1ab8d20ccefa94d40b101fd3c630bf9ef5"
+    "date": "2026-10-20T00:01:45Z",
+    "message": "data: update top repos data (2026-10-20 00:01 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/66494d82a2c1eddabbce87132e0bc37759f6265b"
   },
   {
     "repo": "top100",
@@ -6048,26 +6068,6 @@
     "date": "2026-10-18T17:45:28Z",
     "message": "data: update top repos data (2026-10-18 17:45 UTC)",
     "url": "https://github.com/havaianasdestruido/top100/commit/dda934746a95c3d331adf85b59d260fa7c09dce2"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "f6b8796ff1df6d18b181612e2a2d05694acc9102",
-    "sha_short": "f6b8796",
-    "author": "github-actions[bot]",
-    "date": "2026-10-18T14:59:57Z",
-    "message": "data: update top repos data (2026-10-18 14:59 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/f6b8796ff1df6d18b181612e2a2d05694acc9102"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "217e3c0f28ccd20d6f2e2d0d3fa378b3ef0128eb",
-    "sha_short": "217e3c0",
-    "author": "github-actions[bot]",
-    "date": "2026-10-18T11:51:27Z",
-    "message": "data: update top repos data (2026-10-18 11:51 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/217e3c0f28ccd20d6f2e2d0d3fa378b3ef0128eb"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -19342,6 +19342,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "9673b7e7200294d1bd4a835f70798b2634a41f1f",
+    "sha_short": "9673b7e",
+    "author": "GitHub Action Bot",
+    "date": "2026-12-04T12:09:21Z",
+    "message": "📊 [2026-12-04 12:09:21 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/9673b7e7200294d1bd4a835f70798b2634a41f1f"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "6db0c02546b84e9a0ab26c19fda5ab601fffa383",
     "sha_short": "6db0c02",
     "author": "GitHub Action Bot",
@@ -19432,12 +19442,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "579db624c122c009bf1d8a84bff8f7d0b11e27f5",
-    "sha_short": "579db62",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-28T18:16:18Z",
-    "message": "Update repo-analyzer.yml",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/579db624c122c009bf1d8a84bff8f7d0b11e27f5"
+    "sha": "45199d75eddb6dd047692b72ca5fbaad8bec162c",
+    "sha_short": "45199d7",
+    "author": "GitHub Action Bot",
+    "date": "2026-10-17T08:22:02Z",
+    "message": "📊 [2026-10-17 08:22:02 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/45199d75eddb6dd047692b72ca5fbaad8bec162c"
   },
   {
     "repo": "sitemapping",
@@ -19532,12 +19542,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "49852ba99ad855d92b0a5bd07cbb3d8a141bea8f",
-    "sha_short": "49852ba",
-    "author": "GitHub Action Bot",
-    "date": "2026-10-15T08:50:37Z",
-    "message": "📊 [2026-10-15 08:50:37 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/49852ba99ad855d92b0a5bd07cbb3d8a141bea8f"
+    "sha": "2adbc6ee7117a82c375da2d71ca7d510d64ef47a",
+    "sha_short": "2adbc6e",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-08T19:14:17Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/6a1ac155-sitemapping",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/2adbc6ee7117a82c375da2d71ca7d510d64ef47a"
   },
   {
     "repo": "sitemapping",
@@ -19632,12 +19642,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "f7e074b7bbdae4d46dfdb13f6428445ca1666271",
-    "sha_short": "f7e074b",
+    "sha": "026ac8cc975a2e24a2885633842142d1ee516c05",
+    "sha_short": "026ac8c",
     "author": "GitHub Action Bot",
-    "date": "2026-10-05T11:07:19Z",
-    "message": "📊 [2026-10-05 11:07:19 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/f7e074b7bbdae4d46dfdb13f6428445ca1666271"
+    "date": "2026-09-29T10:20:25Z",
+    "message": "📊 [2026-09-29 10:20:25 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/026ac8cc975a2e24a2885633842142d1ee516c05"
   },
   {
     "repo": "sitemapping",
@@ -19728,16 +19738,6 @@
     "date": "2026-09-26T22:20:35Z",
     "message": "📊 [2026-09-26 22:20:35 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/644506f518735e6e45a081648bdf1078f7cba406"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "bec9c378a9c1fb1527d8b2280acf0eda212d0d44",
-    "sha_short": "bec9c37",
-    "author": "GitHub Action Bot",
-    "date": "2026-09-26T18:54:27Z",
-    "message": "📊 [2026-09-26 18:54:27 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/bec9c378a9c1fb1527d8b2280acf0eda212d0d44"
   },
   {
     "repo": "WAL-skill",
@@ -37152,6 +37152,16 @@
   {
     "repo": "ftping",
     "branch": "main",
+    "sha": "cc35b5448b3e9ef84a3be0d3987d88f841345316",
+    "sha_short": "cc35b54",
+    "author": "github-actions[bot]",
+    "date": "2026-12-04T13:04:05Z",
+    "message": "Add daily FTP reachability report",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/cc35b5448b3e9ef84a3be0d3987d88f841345316"
+  },
+  {
+    "repo": "ftping",
+    "branch": "main",
     "sha": "7d3602ecfae36add5035ed211fc9d3687594329d",
     "sha_short": "7d3602e",
     "author": "github-actions[bot]",
@@ -37242,12 +37252,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "c1c20d8eab57943d89a041a3bdb6695cafca38c7",
-    "sha_short": "c1c20d8",
+    "sha": "0de0dedf0e8bc7b647f4bafd597bfec8245b5203",
+    "sha_short": "0de0ded",
     "author": "github-actions[bot]",
-    "date": "2026-11-24T08:31:35Z",
+    "date": "2026-10-17T03:12:05Z",
     "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/c1c20d8eab57943d89a041a3bdb6695cafca38c7"
+    "url": "https://github.com/havaianasdestruido/ftping/commit/0de0dedf0e8bc7b647f4bafd597bfec8245b5203"
   },
   {
     "repo": "ftping",
@@ -37338,16 +37348,6 @@
     "date": "2026-10-13T13:13:37Z",
     "message": "Merge pull request #4 from havaianasdestruido/arena/9105ecaa-ftping",
     "url": "https://github.com/havaianasdestruido/ftping/commit/721dea2ce0e2fb98ee49e0d751fdcfa10bcdd007"
-  },
-  {
-    "repo": "ftping",
-    "branch": "main",
-    "sha": "e7171b6a5e35722af1bca916ba39dc13556d69d3",
-    "sha_short": "e7171b6",
-    "author": "havaianasdestruido",
-    "date": "2026-10-13T13:10:16Z",
-    "message": "Write root directory listings for reachable FTP servers to reports/dir",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/e7171b6a5e35722af1bca916ba39dc13556d69d3"
   },
   {
     "repo": "g1",
@@ -41028,6 +41028,906 @@
     "date": "2025-04-15T20:21:17Z",
     "message": "Adicione .gitattributes, .gitignore, README.md e LICENSE.txt.",
     "url": "https://github.com/havaianasdestruido/Hiphenatus/commit/3175b4141e6f10995a9dc8d33cc1ad6abe9ae440"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "851e78e6341be388d119dfe36d1f9855ff2e3d1d",
+    "sha_short": "851e78e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:25:28Z",
+    "message": "Add GitHub Pages static deployment workflow",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/851e78e6341be388d119dfe36d1f9855ff2e3d1d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "8458ae7c27397344c2caa9cfdf6533963d021274",
+    "sha_short": "8458ae7",
+    "author": "mint",
+    "date": "2023-02-27T07:23:02Z",
+    "message": "Merge branch 'main' of github.com:x8BitRain/hl-engine-js",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/8458ae7c27397344c2caa9cfdf6533963d021274"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "3c7d8eea365f199927650b0a29f0892661091505",
+    "sha_short": "3c7d8ee",
+    "author": "mint",
+    "date": "2023-02-26T18:28:05Z",
+    "message": "allow launch arguments to be passed to start() as array",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/3c7d8eea365f199927650b0a29f0892661091505"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "5c775083566c6bfeeadc8e5f589c5115ac717caf",
+    "sha_short": "5c77508",
+    "author": "Steren",
+    "date": "2023-02-26T17:25:23Z",
+    "message": "Typo",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/5c775083566c6bfeeadc8e5f589c5115ac717caf"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "326a9b2489dd4df33313b28e39472f06dcf4b354",
+    "sha_short": "326a9b2",
+    "author": "Steren",
+    "date": "2023-02-26T05:42:37Z",
+    "message": "Minor README tweaks",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/326a9b2489dd4df33313b28e39472f06dcf4b354"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "eb97bcf184ca9d6339d22e3f0ea181206cbd6350",
+    "sha_short": "eb97bcf",
+    "author": "Steren",
+    "date": "2023-01-28T17:33:56Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/eb97bcf184ca9d6339d22e3f0ea181206cbd6350"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "66f6426bbd417dd08d1ca21a7c6e84f2950c0fa3",
+    "sha_short": "66f6426",
+    "author": "Steren",
+    "date": "2023-01-17T04:17:19Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/66f6426bbd417dd08d1ca21a7c6e84f2950c0fa3"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "ec9764a7e40c0b2ea639df34f9cb20259708564d",
+    "sha_short": "ec9764a",
+    "author": "Steren",
+    "date": "2023-01-16T23:02:40Z",
+    "message": "Link to repo from page",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/ec9764a7e40c0b2ea639df34f9cb20259708564d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "2d188236a7ab2a079c09e316a53b77e2217a265d",
+    "sha_short": "2d18823",
+    "author": "Steren",
+    "date": "2023-01-16T23:02:09Z",
+    "message": "Fix README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/2d188236a7ab2a079c09e316a53b77e2217a265d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "c25bef2c4a3dfc98ef04614bae929d2ef77bae58",
+    "sha_short": "c25bef2",
+    "author": "Steren",
+    "date": "2023-01-16T22:58:00Z",
+    "message": "Update README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/c25bef2c4a3dfc98ef04614bae929d2ef77bae58"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "a6866e25f3889d58d75544e41368ef620c305cb1",
+    "sha_short": "a6866e2",
+    "author": "Steren",
+    "date": "2023-01-10T05:41:15Z",
+    "message": "simplify",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/a6866e25f3889d58d75544e41368ef620c305cb1"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "9b593f4b04dcb0eef075ddbb5d72f9527100b051",
+    "sha_short": "9b593f4",
+    "author": "Steren",
+    "date": "2023-01-10T05:38:59Z",
+    "message": "refactor",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/9b593f4b04dcb0eef075ddbb5d72f9527100b051"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "640c619cc9049018a508c08d5ade6894ec67d476",
+    "sha_short": "640c619",
+    "author": "Steren",
+    "date": "2023-01-10T05:31:49Z",
+    "message": "move DOM params to new file",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/640c619cc9049018a508c08d5ade6894ec67d476"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "905c529c3fa72342d2c277578bcae282cf85f103",
+    "sha_short": "905c529",
+    "author": "Steren",
+    "date": "2023-01-10T05:27:30Z",
+    "message": "cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/905c529c3fa72342d2c277578bcae282cf85f103"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "1bba9090b6f0f2ccc3ef0be00397f3101d50141e",
+    "sha_short": "1bba909",
+    "author": "Steren",
+    "date": "2023-01-10T05:18:25Z",
+    "message": "more refactoring",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/1bba9090b6f0f2ccc3ef0be00397f3101d50141e"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "0b15ec0ce6b4a7fa0244a12e5476df6d2249eacb",
+    "sha_short": "0b15ec0",
+    "author": "Steren",
+    "date": "2023-01-10T04:59:59Z",
+    "message": "cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/0b15ec0ce6b4a7fa0244a12e5476df6d2249eacb"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "59db64702f13a2f02d73707bd5c3c64060124e41",
+    "sha_short": "59db647",
+    "author": "Steren",
+    "date": "2023-01-10T04:43:35Z",
+    "message": "more cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/59db64702f13a2f02d73707bd5c3c64060124e41"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "c7dce7cbf83da8c39c305d1419de73f4d38fbe2d",
+    "sha_short": "c7dce7c",
+    "author": "Steren",
+    "date": "2022-12-29T15:13:05Z",
+    "message": "More cleanups",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/c7dce7cbf83da8c39c305d1419de73f4d38fbe2d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "d2b76c2b167ec2af48b30c3f9576e9e82526b08a",
+    "sha_short": "d2b76c2",
+    "author": "Steren",
+    "date": "2022-12-29T15:09:56Z",
+    "message": "cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/d2b76c2b167ec2af48b30c3f9576e9e82526b08a"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "63a92516c72c733919a427c155121720b37138ae",
+    "sha_short": "63a9251",
+    "author": "Steren",
+    "date": "2022-12-29T15:06:16Z",
+    "message": "remove unecessary memory init code",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/63a92516c72c733919a427c155121720b37138ae"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "296ccfd34a804440ee8ad58c5d8d2699bf76c495",
+    "sha_short": "296ccfd",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:30:42Z",
+    "message": ":orange_book: Update README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/296ccfd34a804440ee8ad58c5d8d2699bf76c495"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "0849f2f1b2201e1bd95926ec9ca2911ab74e595e",
+    "sha_short": "0849f2f",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:26:05Z",
+    "message": ":art: Fix icons",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/0849f2f1b2201e1bd95926ec9ca2911ab74e595e"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "f64117966d0c76a5626f412851d99f9bbb837b07",
+    "sha_short": "f641179",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:23:49Z",
+    "message": ":camera: Add new screenshots",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/f64117966d0c76a5626f412851d99f9bbb837b07"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "5a5acc941a7f8e003cf9bc586f2ec7ac7206b584",
+    "sha_short": "5a5acc9",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:59:44Z",
+    "message": ":art: Added Favicon and 404 redirect page",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/5a5acc941a7f8e003cf9bc586f2ec7ac7206b584"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "8a8ba6d683e8ce35f1aba6e548f27112e5b0aef5",
+    "sha_short": "8a8ba6d",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:54:03Z",
+    "message": "Set theme jekyll-theme-minimal",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/8a8ba6d683e8ce35f1aba6e548f27112e5b0aef5"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "640d21a14deb98bb381e3c74b37b7d36c2f28dba",
+    "sha_short": "640d21a",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:49:30Z",
+    "message": ":link: Update website and README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/640d21a14deb98bb381e3c74b37b7d36c2f28dba"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "dac9f9576b5b003b55f47e40fe8495f32c63536c",
+    "sha_short": "dac9f95",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:32:57Z",
+    "message": "Set theme jekyll-theme-slate",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/dac9f9576b5b003b55f47e40fe8495f32c63536c"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "87c5566fbdb6c1428fdb2ec092206422f46a6483",
+    "sha_short": "87c5566",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:30:08Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/87c5566fbdb6c1428fdb2ec092206422f46a6483"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "3c948d67d33872d06d11f24ec6edd5ed38b3a6e7",
+    "sha_short": "3c948d6",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:02:47Z",
+    "message": ":orange_book: Fixed typo, updated README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/3c948d67d33872d06d11f24ec6edd5ed38b3a6e7"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/a62be8ca-hl-engine-js",
+    "sha": "49791fabaab0997f538136f78914e94e4b767847",
+    "sha_short": "49791fa",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T13:37:24Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/49791fabaab0997f538136f78914e94e4b767847"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "741d07da710c8641fb3d7fbe5dc3555559ecb33d",
+    "sha_short": "741d07d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:49:37Z",
+    "message": "fix: default params.args to empty array when omitted",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/741d07da710c8641fb3d7fbe5dc3555559ecb33d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "960931b237e50623ddbe303c6857f6be4c029ead",
+    "sha_short": "960931b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:25:45Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/a62be8ca-hl-engine-js",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/960931b237e50623ddbe303c6857f6be4c029ead"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "851e78e6341be388d119dfe36d1f9855ff2e3d1d",
+    "sha_short": "851e78e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:25:28Z",
+    "message": "Add GitHub Pages static deployment workflow",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/851e78e6341be388d119dfe36d1f9855ff2e3d1d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "8458ae7c27397344c2caa9cfdf6533963d021274",
+    "sha_short": "8458ae7",
+    "author": "mint",
+    "date": "2023-02-27T07:23:02Z",
+    "message": "Merge branch 'main' of github.com:x8BitRain/hl-engine-js",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/8458ae7c27397344c2caa9cfdf6533963d021274"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "3c7d8eea365f199927650b0a29f0892661091505",
+    "sha_short": "3c7d8ee",
+    "author": "mint",
+    "date": "2023-02-26T18:28:05Z",
+    "message": "allow launch arguments to be passed to start() as array",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/3c7d8eea365f199927650b0a29f0892661091505"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "5c775083566c6bfeeadc8e5f589c5115ac717caf",
+    "sha_short": "5c77508",
+    "author": "Steren",
+    "date": "2023-02-26T17:25:23Z",
+    "message": "Typo",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/5c775083566c6bfeeadc8e5f589c5115ac717caf"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "326a9b2489dd4df33313b28e39472f06dcf4b354",
+    "sha_short": "326a9b2",
+    "author": "Steren",
+    "date": "2023-02-26T05:42:37Z",
+    "message": "Minor README tweaks",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/326a9b2489dd4df33313b28e39472f06dcf4b354"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "eb97bcf184ca9d6339d22e3f0ea181206cbd6350",
+    "sha_short": "eb97bcf",
+    "author": "Steren",
+    "date": "2023-01-28T17:33:56Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/eb97bcf184ca9d6339d22e3f0ea181206cbd6350"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "66f6426bbd417dd08d1ca21a7c6e84f2950c0fa3",
+    "sha_short": "66f6426",
+    "author": "Steren",
+    "date": "2023-01-17T04:17:19Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/66f6426bbd417dd08d1ca21a7c6e84f2950c0fa3"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "ec9764a7e40c0b2ea639df34f9cb20259708564d",
+    "sha_short": "ec9764a",
+    "author": "Steren",
+    "date": "2023-01-16T23:02:40Z",
+    "message": "Link to repo from page",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/ec9764a7e40c0b2ea639df34f9cb20259708564d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "d8dc6984803807acfc4d8dc920524dc7ebdc457a",
+    "sha_short": "d8dc698",
+    "author": "Steren",
+    "date": "2023-01-10T05:52:05Z",
+    "message": "refactor",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/d8dc6984803807acfc4d8dc920524dc7ebdc457a"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "ffea0eae8f9d8ab815cd7371e5b6f71136f8a4ef",
+    "sha_short": "ffea0ea",
+    "author": "Steren",
+    "date": "2023-01-10T05:43:38Z",
+    "message": "fix typo",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/ffea0eae8f9d8ab815cd7371e5b6f71136f8a4ef"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "a6866e25f3889d58d75544e41368ef620c305cb1",
+    "sha_short": "a6866e2",
+    "author": "Steren",
+    "date": "2023-01-10T05:41:15Z",
+    "message": "simplify",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/a6866e25f3889d58d75544e41368ef620c305cb1"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "9b593f4b04dcb0eef075ddbb5d72f9527100b051",
+    "sha_short": "9b593f4",
+    "author": "Steren",
+    "date": "2023-01-10T05:38:59Z",
+    "message": "refactor",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/9b593f4b04dcb0eef075ddbb5d72f9527100b051"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "640c619cc9049018a508c08d5ade6894ec67d476",
+    "sha_short": "640c619",
+    "author": "Steren",
+    "date": "2023-01-10T05:31:49Z",
+    "message": "move DOM params to new file",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/640c619cc9049018a508c08d5ade6894ec67d476"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "905c529c3fa72342d2c277578bcae282cf85f103",
+    "sha_short": "905c529",
+    "author": "Steren",
+    "date": "2023-01-10T05:27:30Z",
+    "message": "cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/905c529c3fa72342d2c277578bcae282cf85f103"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "1bba9090b6f0f2ccc3ef0be00397f3101d50141e",
+    "sha_short": "1bba909",
+    "author": "Steren",
+    "date": "2023-01-10T05:18:25Z",
+    "message": "more refactoring",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/1bba9090b6f0f2ccc3ef0be00397f3101d50141e"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "0b15ec0ce6b4a7fa0244a12e5476df6d2249eacb",
+    "sha_short": "0b15ec0",
+    "author": "Steren",
+    "date": "2023-01-10T04:59:59Z",
+    "message": "cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/0b15ec0ce6b4a7fa0244a12e5476df6d2249eacb"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "59db64702f13a2f02d73707bd5c3c64060124e41",
+    "sha_short": "59db647",
+    "author": "Steren",
+    "date": "2023-01-10T04:43:35Z",
+    "message": "more cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/59db64702f13a2f02d73707bd5c3c64060124e41"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "c7dce7cbf83da8c39c305d1419de73f4d38fbe2d",
+    "sha_short": "c7dce7c",
+    "author": "Steren",
+    "date": "2022-12-29T15:13:05Z",
+    "message": "More cleanups",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/c7dce7cbf83da8c39c305d1419de73f4d38fbe2d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "2bb875131b8752d7c0ac993733eb5e0f13188c61",
+    "sha_short": "2bb8751",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-20T10:08:12Z",
+    "message": ":orange_book: Update README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/2bb875131b8752d7c0ac993733eb5e0f13188c61"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "9db0a9f6a5d8faf0fa86a637f23240e1a27aceee",
+    "sha_short": "9db0a9f",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-20T09:44:30Z",
+    "message": ":globe_with_meridians: Update website",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/9db0a9f6a5d8faf0fa86a637f23240e1a27aceee"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "296ccfd34a804440ee8ad58c5d8d2699bf76c495",
+    "sha_short": "296ccfd",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:30:42Z",
+    "message": ":orange_book: Update README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/296ccfd34a804440ee8ad58c5d8d2699bf76c495"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "0849f2f1b2201e1bd95926ec9ca2911ab74e595e",
+    "sha_short": "0849f2f",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:26:05Z",
+    "message": ":art: Fix icons",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/0849f2f1b2201e1bd95926ec9ca2911ab74e595e"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "f64117966d0c76a5626f412851d99f9bbb837b07",
+    "sha_short": "f641179",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:23:49Z",
+    "message": ":camera: Add new screenshots",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/f64117966d0c76a5626f412851d99f9bbb837b07"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "5a5acc941a7f8e003cf9bc586f2ec7ac7206b584",
+    "sha_short": "5a5acc9",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:59:44Z",
+    "message": ":art: Added Favicon and 404 redirect page",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/5a5acc941a7f8e003cf9bc586f2ec7ac7206b584"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "8a8ba6d683e8ce35f1aba6e548f27112e5b0aef5",
+    "sha_short": "8a8ba6d",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:54:03Z",
+    "message": "Set theme jekyll-theme-minimal",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/8a8ba6d683e8ce35f1aba6e548f27112e5b0aef5"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "640d21a14deb98bb381e3c74b37b7d36c2f28dba",
+    "sha_short": "640d21a",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:49:30Z",
+    "message": ":link: Update website and README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/640d21a14deb98bb381e3c74b37b7d36c2f28dba"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "dac9f9576b5b003b55f47e40fe8495f32c63536c",
+    "sha_short": "dac9f95",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:32:57Z",
+    "message": "Set theme jekyll-theme-slate",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/dac9f9576b5b003b55f47e40fe8495f32c63536c"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "arena/681abbd6-hl-engine-js",
+    "sha": "87c5566fbdb6c1428fdb2ec092206422f46a6483",
+    "sha_short": "87c5566",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:30:08Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/87c5566fbdb6c1428fdb2ec092206422f46a6483"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "57c2000d8c101dd8fc4e55fb7dad6abf64bddd06",
+    "sha_short": "57c2000",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:50:22Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/681abbd6-hl-engine-js",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/57c2000d8c101dd8fc4e55fb7dad6abf64bddd06"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "741d07da710c8641fb3d7fbe5dc3555559ecb33d",
+    "sha_short": "741d07d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:49:37Z",
+    "message": "fix: default params.args to empty array when omitted",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/741d07da710c8641fb3d7fbe5dc3555559ecb33d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "960931b237e50623ddbe303c6857f6be4c029ead",
+    "sha_short": "960931b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:25:45Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/a62be8ca-hl-engine-js",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/960931b237e50623ddbe303c6857f6be4c029ead"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "851e78e6341be388d119dfe36d1f9855ff2e3d1d",
+    "sha_short": "851e78e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:25:28Z",
+    "message": "Add GitHub Pages static deployment workflow",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/851e78e6341be388d119dfe36d1f9855ff2e3d1d"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "8458ae7c27397344c2caa9cfdf6533963d021274",
+    "sha_short": "8458ae7",
+    "author": "mint",
+    "date": "2023-02-27T07:23:02Z",
+    "message": "Merge branch 'main' of github.com:x8BitRain/hl-engine-js",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/8458ae7c27397344c2caa9cfdf6533963d021274"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "3c7d8eea365f199927650b0a29f0892661091505",
+    "sha_short": "3c7d8ee",
+    "author": "mint",
+    "date": "2023-02-26T18:28:05Z",
+    "message": "allow launch arguments to be passed to start() as array",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/3c7d8eea365f199927650b0a29f0892661091505"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "5c775083566c6bfeeadc8e5f589c5115ac717caf",
+    "sha_short": "5c77508",
+    "author": "Steren",
+    "date": "2023-02-26T17:25:23Z",
+    "message": "Typo",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/5c775083566c6bfeeadc8e5f589c5115ac717caf"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "326a9b2489dd4df33313b28e39472f06dcf4b354",
+    "sha_short": "326a9b2",
+    "author": "Steren",
+    "date": "2023-02-26T05:42:37Z",
+    "message": "Minor README tweaks",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/326a9b2489dd4df33313b28e39472f06dcf4b354"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "eb97bcf184ca9d6339d22e3f0ea181206cbd6350",
+    "sha_short": "eb97bcf",
+    "author": "Steren",
+    "date": "2023-01-28T17:33:56Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/eb97bcf184ca9d6339d22e3f0ea181206cbd6350"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "66f6426bbd417dd08d1ca21a7c6e84f2950c0fa3",
+    "sha_short": "66f6426",
+    "author": "Steren",
+    "date": "2023-01-17T04:17:19Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/66f6426bbd417dd08d1ca21a7c6e84f2950c0fa3"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "2e646733fb4366c0d632e6013c7309a5bf9183e0",
+    "sha_short": "2e64673",
+    "author": "Steren",
+    "date": "2023-01-10T05:55:51Z",
+    "message": "refactor",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/2e646733fb4366c0d632e6013c7309a5bf9183e0"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "d8dc6984803807acfc4d8dc920524dc7ebdc457a",
+    "sha_short": "d8dc698",
+    "author": "Steren",
+    "date": "2023-01-10T05:52:05Z",
+    "message": "refactor",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/d8dc6984803807acfc4d8dc920524dc7ebdc457a"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "ffea0eae8f9d8ab815cd7371e5b6f71136f8a4ef",
+    "sha_short": "ffea0ea",
+    "author": "Steren",
+    "date": "2023-01-10T05:43:38Z",
+    "message": "fix typo",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/ffea0eae8f9d8ab815cd7371e5b6f71136f8a4ef"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "a6866e25f3889d58d75544e41368ef620c305cb1",
+    "sha_short": "a6866e2",
+    "author": "Steren",
+    "date": "2023-01-10T05:41:15Z",
+    "message": "simplify",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/a6866e25f3889d58d75544e41368ef620c305cb1"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "9b593f4b04dcb0eef075ddbb5d72f9527100b051",
+    "sha_short": "9b593f4",
+    "author": "Steren",
+    "date": "2023-01-10T05:38:59Z",
+    "message": "refactor",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/9b593f4b04dcb0eef075ddbb5d72f9527100b051"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "640c619cc9049018a508c08d5ade6894ec67d476",
+    "sha_short": "640c619",
+    "author": "Steren",
+    "date": "2023-01-10T05:31:49Z",
+    "message": "move DOM params to new file",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/640c619cc9049018a508c08d5ade6894ec67d476"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "905c529c3fa72342d2c277578bcae282cf85f103",
+    "sha_short": "905c529",
+    "author": "Steren",
+    "date": "2023-01-10T05:27:30Z",
+    "message": "cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/905c529c3fa72342d2c277578bcae282cf85f103"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "1bba9090b6f0f2ccc3ef0be00397f3101d50141e",
+    "sha_short": "1bba909",
+    "author": "Steren",
+    "date": "2023-01-10T05:18:25Z",
+    "message": "more refactoring",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/1bba9090b6f0f2ccc3ef0be00397f3101d50141e"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "0b15ec0ce6b4a7fa0244a12e5476df6d2249eacb",
+    "sha_short": "0b15ec0",
+    "author": "Steren",
+    "date": "2023-01-10T04:59:59Z",
+    "message": "cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/0b15ec0ce6b4a7fa0244a12e5476df6d2249eacb"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "59db64702f13a2f02d73707bd5c3c64060124e41",
+    "sha_short": "59db647",
+    "author": "Steren",
+    "date": "2023-01-10T04:43:35Z",
+    "message": "more cleanup",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/59db64702f13a2f02d73707bd5c3c64060124e41"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "0fa03e6467d03b8a17a46d1e72f178feb991145b",
+    "sha_short": "0fa03e6",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-20T10:26:44Z",
+    "message": ":camera: Add new screenshot",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/0fa03e6467d03b8a17a46d1e72f178feb991145b"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "2bb875131b8752d7c0ac993733eb5e0f13188c61",
+    "sha_short": "2bb8751",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-20T10:08:12Z",
+    "message": ":orange_book: Update README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/2bb875131b8752d7c0ac993733eb5e0f13188c61"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "9db0a9f6a5d8faf0fa86a637f23240e1a27aceee",
+    "sha_short": "9db0a9f",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-20T09:44:30Z",
+    "message": ":globe_with_meridians: Update website",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/9db0a9f6a5d8faf0fa86a637f23240e1a27aceee"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "296ccfd34a804440ee8ad58c5d8d2699bf76c495",
+    "sha_short": "296ccfd",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:30:42Z",
+    "message": ":orange_book: Update README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/296ccfd34a804440ee8ad58c5d8d2699bf76c495"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "0849f2f1b2201e1bd95926ec9ca2911ab74e595e",
+    "sha_short": "0849f2f",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:26:05Z",
+    "message": ":art: Fix icons",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/0849f2f1b2201e1bd95926ec9ca2911ab74e595e"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "f64117966d0c76a5626f412851d99f9bbb837b07",
+    "sha_short": "f641179",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T15:23:49Z",
+    "message": ":camera: Add new screenshots",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/f64117966d0c76a5626f412851d99f9bbb837b07"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "5a5acc941a7f8e003cf9bc586f2ec7ac7206b584",
+    "sha_short": "5a5acc9",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:59:44Z",
+    "message": ":art: Added Favicon and 404 redirect page",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/5a5acc941a7f8e003cf9bc586f2ec7ac7206b584"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "8a8ba6d683e8ce35f1aba6e548f27112e5b0aef5",
+    "sha_short": "8a8ba6d",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:54:03Z",
+    "message": "Set theme jekyll-theme-minimal",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/8a8ba6d683e8ce35f1aba6e548f27112e5b0aef5"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "640d21a14deb98bb381e3c74b37b7d36c2f28dba",
+    "sha_short": "640d21a",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:49:30Z",
+    "message": ":link: Update website and README",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/640d21a14deb98bb381e3c74b37b7d36c2f28dba"
+  },
+  {
+    "repo": "hl-engine-js",
+    "branch": "main",
+    "sha": "dac9f9576b5b003b55f47e40fe8495f32c63536c",
+    "sha_short": "dac9f95",
+    "author": "iCrazyBlaze",
+    "date": "2018-05-19T14:32:57Z",
+    "message": "Set theme jekyll-theme-slate",
+    "url": "https://github.com/havaianasdestruido/hl-engine-js/commit/dac9f9576b5b003b55f47e40fe8495f32c63536c"
   },
   {
     "repo": "horizon",
@@ -50248,6 +51148,166 @@
     "date": "2026-09-14T23:49:32Z",
     "message": "adicionado: exemplo de instalação completada",
     "url": "https://github.com/havaianasdestruido/manimce-claude/commit/f5ea9c72f5e48b22e27ff463564ba8924455a0b2"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/d22e8273-mc-client-26-4-rc-1",
+    "sha": "e8b8fd77bc865697a1d033edb660d89ed82a769e",
+    "sha_short": "e8b8fd7",
+    "author": "havaianasdestruido",
+    "date": "2026-12-05T00:08:30Z",
+    "message": "Add Gradle source distribution and CI",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/e8b8fd77bc865697a1d033edb660d89ed82a769e"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/d22e8273-mc-client-26-4-rc-1",
+    "sha": "308bc38f9e6666461dd48b14da21cdc637dc227a",
+    "sha_short": "308bc38",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-04T23:36:45Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/308bc38f9e6666461dd48b14da21cdc637dc227a"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/f08fffe0-mc-client-26-4-rc-1",
+    "sha": "a7c300da609edc4d0f0da9ecbfc212265b2bd6f4",
+    "sha_short": "a7c300d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-05T00:08:29Z",
+    "message": "Set up Gradle build and CI",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a7c300da609edc4d0f0da9ecbfc212265b2bd6f4"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/f08fffe0-mc-client-26-4-rc-1",
+    "sha": "308bc38f9e6666461dd48b14da21cdc637dc227a",
+    "sha_short": "308bc38",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-04T23:36:45Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/308bc38f9e6666461dd48b14da21cdc637dc227a"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "70e0d79b810fd537f74178738d9fdcdc496fb48e",
+    "sha_short": "70e0d79",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:32:32Z",
+    "message": "docs: exact audit numbers (1,702 files) and verified CI status",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/70e0d79b810fd537f74178738d9fdcdc496fb48e"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "6f362fe533dfa6568da559b80d09286619814d38",
+    "sha_short": "6f362fe",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:28:56Z",
+    "message": "repos: allow org.lwjgl through Mojang's repository (freetype mojang build)",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/6f362fe533dfa6568da559b80d09286619814d38"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "e13d61eeb81516c8af356cfe38af3118f00dbc1e",
+    "sha_short": "e13d61e",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:25:38Z",
+    "message": "deps: use verified Minecraft 26.x coordinates",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/e13d61eeb81516c8af356cfe38af3118f00dbc1e"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "f071cad660d892246f4a9a3c86a179d72ededd48",
+    "sha_short": "f071cad",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:21:49Z",
+    "message": "deps: drop com.mojang:osx-util (not referenced, not published); log unresolved coordinates in CI",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/f071cad660d892246f4a9a3c86a179d72ededd48"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "37039bbef02fea44aaaba61739be2d3a8172774d",
+    "sha_short": "37039bb",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:18:31Z",
+    "message": "ci: setup-java v5, show the javac failure detail",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/37039bbef02fea44aaaba61739be2d3a8172774d"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "6487bb42691972724f0533e12aa6d42f3fde28f7",
+    "sha_short": "6487bb4",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:15:18Z",
+    "message": "ci: report source-audit summary and packaging status as notices",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/6487bb42691972724f0533e12aa6d42f3fde28f7"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "721a561916fb46973261c44d53a6e0b525880d69",
+    "sha_short": "721a561",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:12:05Z",
+    "message": "build: replace @Field state with methods (fields initialise before the script target exists)",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/721a561916fb46973261c44d53a6e0b525880d69"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "b8f100089a3ff05c391590b0f09e87b57c6a7d71",
+    "sha_short": "b8f1000",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:08:51Z",
+    "message": "build: make script methods see sourcesDir/decompiledMarkers via @Field",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/b8f100089a3ff05c391590b0f09e87b57c6a7d71"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "561dcc7cc066fab0b349ede6dd5effc6a9ce0c69",
+    "sha_short": "561dcc7",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:05:35Z",
+    "message": "build: avoid Groovy compiler bug",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/561dcc7cc066fab0b349ede6dd5effc6a9ce0c69"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "3c6b01e07b5c1140fb7cd871c753c5151b1f1212",
+    "sha_short": "3c6b01e",
+    "author": "Arena Agent",
+    "date": "2026-12-05T01:01:55Z",
+    "message": "settings: pluginManagement must be the first statement",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/3c6b01e07b5c1140fb7cd871c753c5151b1f1212"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "a38a1f9b58e4b16b0136828324f7bb1013a05448",
+    "sha_short": "a38a1f9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-05T00:05:43Z",
+    "message": "Add initial README with project information",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a38a1f9b58e4b16b0136828324f7bb1013a05448"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "308bc38f9e6666461dd48b14da21cdc637dc227a",
+    "sha_short": "308bc38",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-04T23:36:45Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/308bc38f9e6666461dd48b14da21cdc637dc227a"
   },
   {
     "repo": "MeatyMod",
@@ -71350,6 +72410,76 @@
     "url": "https://github.com/havaianasdestruido/Rbx2Source-enhanced/commit/e33c2d103a2ab05483bbd9a9d39689b091ecec30"
   },
   {
+    "repo": "RedstoneGuard-src",
+    "branch": "arena/8ee050ca-redstoneguard-src",
+    "sha": "eba2a1500cb9ee3615ec7ff9dc849a2222bd88e4",
+    "sha_short": "eba2a15",
+    "author": "Arena Agent",
+    "date": "2026-12-04T22:55:49Z",
+    "message": "Repair decompiled RedstoneGuard so it compiles and runs",
+    "url": "https://github.com/havaianasdestruido/RedstoneGuard-src/commit/eba2a1500cb9ee3615ec7ff9dc849a2222bd88e4"
+  },
+  {
+    "repo": "RedstoneGuard-src",
+    "branch": "arena/8ee050ca-redstoneguard-src",
+    "sha": "dac11e9b79c1a6ea1ffb93b0042dd0ef218564c7",
+    "sha_short": "dac11e9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:40:05Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/RedstoneGuard-src/commit/dac11e9b79c1a6ea1ffb93b0042dd0ef218564c7"
+  },
+  {
+    "repo": "RedstoneGuard-src",
+    "branch": "arena/8ee050ca-redstoneguard-src",
+    "sha": "2b6f4b9db257ab2d9d791a5db16177ef1c161ac5",
+    "sha_short": "2b6f4b9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:37:31Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/RedstoneGuard-src/commit/2b6f4b9db257ab2d9d791a5db16177ef1c161ac5"
+  },
+  {
+    "repo": "RedstoneGuard-src",
+    "branch": "main",
+    "sha": "ececdf1d0bafb589df26aab6d7a299a543fe4e1e",
+    "sha_short": "ececdf1",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T23:32:30Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/8ee050ca-redstoneguard-src",
+    "url": "https://github.com/havaianasdestruido/RedstoneGuard-src/commit/ececdf1d0bafb589df26aab6d7a299a543fe4e1e"
+  },
+  {
+    "repo": "RedstoneGuard-src",
+    "branch": "main",
+    "sha": "eba2a1500cb9ee3615ec7ff9dc849a2222bd88e4",
+    "sha_short": "eba2a15",
+    "author": "Arena Agent",
+    "date": "2026-12-04T22:55:49Z",
+    "message": "Repair decompiled RedstoneGuard so it compiles and runs",
+    "url": "https://github.com/havaianasdestruido/RedstoneGuard-src/commit/eba2a1500cb9ee3615ec7ff9dc849a2222bd88e4"
+  },
+  {
+    "repo": "RedstoneGuard-src",
+    "branch": "main",
+    "sha": "dac11e9b79c1a6ea1ffb93b0042dd0ef218564c7",
+    "sha_short": "dac11e9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:40:05Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/RedstoneGuard-src/commit/dac11e9b79c1a6ea1ffb93b0042dd0ef218564c7"
+  },
+  {
+    "repo": "RedstoneGuard-src",
+    "branch": "main",
+    "sha": "2b6f4b9db257ab2d9d791a5db16177ef1c161ac5",
+    "sha_short": "2b6f4b9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:37:31Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/RedstoneGuard-src/commit/2b6f4b9db257ab2d9d791a5db16177ef1c161ac5"
+  },
+  {
     "repo": "register",
     "branch": "main",
     "sha": "741a9d07821e600fd2262c1922913078d74f8c78",
@@ -80211,6 +81341,226 @@
   },
   {
     "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "36897cb952dc536773de4b92faba10b1525610b1",
+    "sha_short": "36897cb",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:22:30Z",
+    "message": "Add GitHub Pages deployment workflow",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/36897cb952dc536773de4b92faba10b1525610b1"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "e1f2aeb583b0f142e99ef7f1b60d31e8290d0994",
+    "sha_short": "e1f2aeb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T12:01:47Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/7fe746bc-webxash-gamepad",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/e1f2aeb583b0f142e99ef7f1b60d31e8290d0994"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "e459b7d1f24f9b87972ed69deaf30c3e93ccc1b2",
+    "sha_short": "e459b7d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-03T18:11:52Z",
+    "message": "feat: add Xbox gamepad support with joystick.cfg and Valve Standard presets",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/e459b7d1f24f9b87972ed69deaf30c3e93ccc1b2"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "ff86609dac6f67b52a4731260dd9900e2e6fce65",
+    "sha_short": "ff86609",
+    "author": "Dash",
+    "date": "2026-01-28T20:49:19Z",
+    "message": "fix: only add reload listener after game starts",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/ff86609dac6f67b52a4731260dd9900e2e6fce65"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "6de3b76360d36a19af6188228e8c9ec7fecf14a8",
+    "sha_short": "6de3b76",
+    "author": "Dash",
+    "date": "2026-01-28T20:43:51Z",
+    "message": "fix: cs wasm paths",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/6de3b76360d36a19af6188228e8c9ec7fecf14a8"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "19fbf3063dad63d95bc216d7607b567e01a321e4",
+    "sha_short": "19fbf30",
+    "author": "Dash",
+    "date": "2026-01-26T08:15:53Z",
+    "message": "fix: opfor and bshift",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/19fbf3063dad63d95bc216d7607b567e01a321e4"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "6bef7d9e8b2d2cd59c477d1742dab807c209d70d",
+    "sha_short": "6bef7d9",
+    "author": "Dash",
+    "date": "2026-01-22T12:47:26Z",
+    "message": "chore: update hlsdk",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/6bef7d9e8b2d2cd59c477d1742dab807c209d70d"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "c35d6cce21b8800352065aaae7e72f0f91aebbc6",
+    "sha_short": "c35d6cc",
+    "author": "Dash",
+    "date": "2026-01-22T12:04:09Z",
+    "message": "fix: prompt reload on MP connection failure",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/c35d6cce21b8800352065aaae7e72f0f91aebbc6"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "61761b45e78305334e6fa326d2e790a2eea5b641",
+    "sha_short": "61761b4",
+    "author": "Dash",
+    "date": "2026-01-18T14:07:13Z",
+    "message": "fix: mp help link",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/61761b45e78305334e6fa326d2e790a2eea5b641"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "c412a5ab21867065fe25feb374b3e13a992487dc",
+    "sha_short": "c412a5a",
+    "author": "Dash",
+    "date": "2026-01-18T14:05:16Z",
+    "message": "chore: load extras",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/c412a5ab21867065fe25feb374b3e13a992487dc"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "f965fabe6e393ea030d2072b509c9a6531ff7134",
+    "sha_short": "f965fab",
+    "author": "Dash",
+    "date": "2025-06-26T14:13:13Z",
+    "message": "fix: show error message on browsers that don't support the filesystem access API",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/f965fabe6e393ea030d2072b509c9a6531ff7134"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "3f77a2f98091d3aff30f12039043e8ea01d66043",
+    "sha_short": "3f77a2f",
+    "author": "Dash Bell",
+    "date": "2025-06-19T18:32:42Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/3f77a2f98091d3aff30f12039043e8ea01d66043"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "116dd05e5083a86a74737ffec4ca252e6fb4cba6",
+    "sha_short": "116dd05",
+    "author": "Dash Bell",
+    "date": "2025-06-19T18:27:26Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/116dd05e5083a86a74737ffec4ca252e6fb4cba6"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "2aad68a9e5fe1c284d84ba6515ecdb5c5a3a0c7f",
+    "sha_short": "2aad68a",
+    "author": "Dash Bell",
+    "date": "2025-06-19T18:23:06Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/2aad68a9e5fe1c284d84ba6515ecdb5c5a3a0c7f"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "a3dbfd78f8d83f55681cda6f12f599051f5c1666",
+    "sha_short": "a3dbfd7",
+    "author": "Dash Bell",
+    "date": "2025-06-19T18:16:34Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/a3dbfd78f8d83f55681cda6f12f599051f5c1666"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "e15e1a8f8c71a44f265aef45ccaac66feb359775",
+    "sha_short": "e15e1a8",
+    "author": "Dash",
+    "date": "2025-06-19T17:46:42Z",
+    "message": "chore: typing",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/e15e1a8f8c71a44f265aef45ccaac66feb359775"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "b9f01fea635985f2582c08ca491c7239b931d1e7",
+    "sha_short": "b9f01fe",
+    "author": "Dash",
+    "date": "2025-06-19T16:39:50Z",
+    "message": "fix: setting the correct public path",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/b9f01fea635985f2582c08ca491c7239b931d1e7"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "8e2ecd426425dff6dc4aab8c10504f2ddeb4deee",
+    "sha_short": "8e2ecd4",
+    "author": "Dash",
+    "date": "2025-06-19T15:33:32Z",
+    "message": "chore: build script",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/8e2ecd426425dff6dc4aab8c10504f2ddeb4deee"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "573987e598dd5654ce9fa0b3a4a82d013f326cde",
+    "sha_short": "573987e",
+    "author": "Dash",
+    "date": "2025-06-19T15:27:11Z",
+    "message": "gst",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/573987e598dd5654ce9fa0b3a4a82d013f326cde"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "arena/59e442f9-webxash-gamepad",
+    "sha": "b3c31c3ae8e0e8e479fd8c446668fbafcc8fec5f",
+    "sha_short": "b3c31c3",
+    "author": "Dash",
+    "date": "2025-06-19T14:39:21Z",
+    "message": "chore: add demo zips",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/b3c31c3ae8e0e8e479fd8c446668fbafcc8fec5f"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "main",
+    "sha": "0a8f80b54688e4f30a765152fbb3f232d63a6f3d",
+    "sha_short": "0a8f80b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:24:21Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/59e442f9-webxash-gamepad",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/0a8f80b54688e4f30a765152fbb3f232d63a6f3d"
+  },
+  {
+    "repo": "webXash-gamepad",
+    "branch": "main",
+    "sha": "36897cb952dc536773de4b92faba10b1525610b1",
+    "sha_short": "36897cb",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:22:30Z",
+    "message": "Add GitHub Pages deployment workflow",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/36897cb952dc536773de4b92faba10b1525610b1"
+  },
+  {
+    "repo": "webXash-gamepad",
     "branch": "main",
     "sha": "e1f2aeb583b0f142e99ef7f1b60d31e8290d0994",
     "sha_short": "e1f2aeb",
@@ -80292,22 +81642,22 @@
   {
     "repo": "webXash-gamepad",
     "branch": "main",
-    "sha": "c412a5ab21867065fe25feb374b3e13a992487dc",
-    "sha_short": "c412a5a",
+    "sha": "05e6eee87c94e6bdc88a6083bc2d48d3d646c201",
+    "sha_short": "05e6eee",
     "author": "Dash",
-    "date": "2026-01-18T14:05:16Z",
-    "message": "chore: load extras",
-    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/c412a5ab21867065fe25feb374b3e13a992487dc"
+    "date": "2025-06-26T14:14:25Z",
+    "message": "fix: typing",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/05e6eee87c94e6bdc88a6083bc2d48d3d646c201"
   },
   {
     "repo": "webXash-gamepad",
     "branch": "main",
-    "sha": "9f7a48857e2a1d84ffd1f496209e5564cac9d08d",
-    "sha_short": "9f7a488",
+    "sha": "f965fabe6e393ea030d2072b509c9a6531ff7134",
+    "sha_short": "f965fab",
     "author": "Dash",
-    "date": "2026-01-18T13:49:51Z",
-    "message": "chore: cleanup",
-    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/9f7a48857e2a1d84ffd1f496209e5564cac9d08d"
+    "date": "2025-06-26T14:13:13Z",
+    "message": "fix: show error message on browsers that don't support the filesystem access API",
+    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/f965fabe6e393ea030d2072b509c9a6531ff7134"
   },
   {
     "repo": "webXash-gamepad",
@@ -80388,26 +81738,6 @@
     "date": "2025-06-19T15:27:11Z",
     "message": "gst",
     "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/573987e598dd5654ce9fa0b3a4a82d013f326cde"
-  },
-  {
-    "repo": "webXash-gamepad",
-    "branch": "main",
-    "sha": "b3c31c3ae8e0e8e479fd8c446668fbafcc8fec5f",
-    "sha_short": "b3c31c3",
-    "author": "Dash",
-    "date": "2025-06-19T14:39:21Z",
-    "message": "chore: add demo zips",
-    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/b3c31c3ae8e0e8e479fd8c446668fbafcc8fec5f"
-  },
-  {
-    "repo": "webXash-gamepad",
-    "branch": "main",
-    "sha": "5323bf75a95ac38a65e8594d6ff8caf6727cac97",
-    "sha_short": "5323bf7",
-    "author": "Dash Bell",
-    "date": "2025-06-19T14:36:31Z",
-    "message": "Update README.md",
-    "url": "https://github.com/havaianasdestruido/webXash-gamepad/commit/5323bf75a95ac38a65e8594d6ff8caf6727cac97"
   },
   {
     "repo": "Win-AmIOnline",
@@ -81538,5 +82868,1445 @@
     "date": "2026-10-14T22:13:04Z",
     "message": "Create LICENSE",
     "url": "https://github.com/havaianasdestruido/wpf/commit/6bb5859560b902daff739b913d901561a066a83b"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "8e8e1e2beb8f4fcb4a3bb0d8b3d60771d5a6e66d",
+    "sha_short": "8e8e1e2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:27:41Z",
+    "message": "perf(xrGame): use binary search in Load_GameSpecific_CFORM_SetMaterials O(T*M) -> O(T log M)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8e8e1e2beb8f4fcb4a3bb0d8b3d60771d5a6e66d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "d86515852611d17f037e3302881f3165c329cda9",
+    "sha_short": "d865158",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:25:19Z",
+    "message": "Merge pull request #1 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/d86515852611d17f037e3302881f3165c329cda9"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "5ee3a6b35e5283e2497aec414d497ba474cb0088",
+    "sha_short": "5ee3a6b",
+    "author": "ImgBotApp",
+    "date": "2026-12-04T22:23:32Z",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/5ee3a6b35e5283e2497aec414d497ba474cb0088"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "a7055a4b9583d0111ea4026313e1b5a3828d7b4d",
+    "sha_short": "a7055a4",
+    "author": "Sultan Luchezarniy",
+    "date": "2026-09-22T12:58:54Z",
+    "message": "Merge pull request #2146 from q09009/feature/android-build",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/a7055a4b9583d0111ea4026313e1b5a3828d7b4d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "aa85eb55cc2ec7f25221d284c6e1ce31373bad6d",
+    "sha_short": "aa85eb5",
+    "author": "q09009",
+    "date": "2026-09-22T07:28:09Z",
+    "message": "handle stat failures during directory scanning",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/aa85eb55cc2ec7f25221d284c6e1ce31373bad6d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "8c74d74f8f0430b9cac51b6a49d3e03e8dfb326a",
+    "sha_short": "8c74d74",
+    "author": "q09009",
+    "date": "2026-09-22T07:17:34Z",
+    "message": "skip dot entries during Android directory traversal",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8c74d74f8f0430b9cac51b6a49d3e03e8dfb326a"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "ca6c3b2b583884a96e33f9631d632c8410e7f0cb",
+    "sha_short": "ca6c3b2",
+    "author": "q09009",
+    "date": "2026-09-15T09:49:09Z",
+    "message": "Avoid standalone pthread linkage on Android",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/ca6c3b2b583884a96e33f9631d632c8410e7f0cb"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "dda286c868042cbc3402d5021006b68cc3686019",
+    "sha_short": "dda286c",
+    "author": "q09009",
+    "date": "2026-09-15T09:18:06Z",
+    "message": "Use Android-safe GameSpy thread cleanup",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/dda286c868042cbc3402d5021006b68cc3686019"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "247d72764eb7ec33cbaf02d59786617ab63751fd",
+    "sha_short": "247d727",
+    "author": "Xottab-DUTY",
+    "date": "2026-09-20T03:32:05Z",
+    "message": "Properly show tasks icons in PDA (closes #2086, closes #2087)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/247d72764eb7ec33cbaf02d59786617ab63751fd"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "93dcb615810a6a15911623c93f60f0664de78275",
+    "sha_short": "93dcb61",
+    "author": "Xottab-DUTY",
+    "date": "2026-09-20T03:24:24Z",
+    "message": "Show hint windows of CUIPdaWnd and CUITaskWnd in the UI debugger tree",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/93dcb615810a6a15911623c93f60f0664de78275"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "1e71a4b2c92c2b3cab1730142c506a3e6554d631",
+    "sha_short": "1e71a4b",
+    "author": "ChugunovRoman",
+    "date": "2026-07-07T07:07:23Z",
+    "message": "Build fix",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/1e71a4b2c92c2b3cab1730142c506a3e6554d631"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "11b8c4ecac4f249cf8b856389bd722cb421df787",
+    "sha_short": "11b8c4e",
+    "author": "dependabot[bot]",
+    "date": "2026-05-07T13:08:16Z",
+    "message": "build(deps): bump Externals/sse2neon from `f1bc16e` to `3b70b37` (#2083)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/11b8c4ecac4f249cf8b856389bd722cb421df787"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "8e8bfd62b4530284c75e0a2a064a4224e36e3c67",
+    "sha_short": "8e8bfd6",
+    "author": "dependabot[bot]",
+    "date": "2026-05-07T13:07:48Z",
+    "message": "build(deps): bump Externals/sse2rvv from `373f788` to `f1ab916` (#2084)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8e8bfd62b4530284c75e0a2a064a4224e36e3c67"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "2b2ea0eb03780de8dfbb2a9707abd57dccba5498",
+    "sha_short": "2b2ea0e",
+    "author": "dependabot[bot]",
+    "date": "2026-05-07T13:07:00Z",
+    "message": "build(deps): bump Externals/gli from `7efdcf8` to `3542f88` (#2082)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/2b2ea0eb03780de8dfbb2a9707abd57dccba5498"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "7368d4b0ec7dabad6f7108655d66cfbe34d5364c",
+    "sha_short": "7368d4b",
+    "author": "Xottab-DUTY",
+    "date": "2026-03-31T22:03:54Z",
+    "message": "xrGame/ui/UITalkDialogWnd.cpp: don't set mechanic/trade hints if they are missing (closes #1888)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/7368d4b0ec7dabad6f7108655d66cfbe34d5364c"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "c9effd33873eb48dfd3add42adb8bba7695d01ec",
+    "sha_short": "c9effd3",
+    "author": "Xottab-DUTY",
+    "date": "2026-03-31T21:08:23Z",
+    "message": "Simplify UIMapList weather selection",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/c9effd33873eb48dfd3add42adb8bba7695d01ec"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "589f6471cdfc6abd49907291e4ece0d1ed47c830",
+    "sha_short": "589f647",
+    "author": "Xottab-DUTY",
+    "date": "2026-03-31T21:00:00Z",
+    "message": "Build fix",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/589f6471cdfc6abd49907291e4ece0d1ed47c830"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "e1759950ae874b00b377c09d0e24ff2872bcaae8",
+    "sha_short": "e175995",
+    "author": "Xottab-DUTY",
+    "date": "2026-03-31T13:46:56Z",
+    "message": "Build fix",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/e1759950ae874b00b377c09d0e24ff2872bcaae8"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "c3b30889338026fcb4dea0d5c9023835b22f7b5f",
+    "sha_short": "c3b3088",
+    "author": "Xottab-DUTY",
+    "date": "2026-03-30T12:01:52Z",
+    "message": "Fixed keybinds conflicts caused by input context system",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/c3b30889338026fcb4dea0d5c9023835b22f7b5f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "2854dbebdff46f330d8fe9db2947bde16f1adbb5",
+    "sha_short": "2854dbe",
+    "author": "Xottab-DUTY",
+    "date": "2026-03-30T23:57:08Z",
+    "message": "Simplified game graph script export from EE (#1865)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/2854dbebdff46f330d8fe9db2947bde16f1adbb5"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "62b2e33e1ed7bdeefbcdf6de7840efa4956ec602",
+    "sha_short": "62b2e33",
+    "author": "AMS21",
+    "date": "2026-02-01T15:20:09Z",
+    "message": "fix: Mark rsqrt function as noexcept (#2041)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/62b2e33e1ed7bdeefbcdf6de7840efa4956ec602"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "138df3e8c755552efffc4ffb41fee2dbdda97fd4",
+    "sha_short": "138df3e",
+    "author": "dependabot[bot]",
+    "date": "2026-01-29T10:59:41Z",
+    "message": "build(deps): bump Externals/imgui from `396b33d` to `be2cfc2` (#2038)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/138df3e8c755552efffc4ffb41fee2dbdda97fd4"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "ae04ac8e6573eb71dd9739121530e2f4d470eb43",
+    "sha_short": "ae04ac8",
+    "author": "dependabot[bot]",
+    "date": "2026-01-29T10:59:29Z",
+    "message": "build(deps): bump Externals/sse2neon from `07fd1e9` to `f1bc16e` (#2036)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/ae04ac8e6573eb71dd9739121530e2f4d470eb43"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "58c018913a7de33ce792cd382499c0799350e43f",
+    "sha_short": "58c0189",
+    "author": "Igor Anpilogov",
+    "date": "2026-01-29T10:59:02Z",
+    "message": "Fixup VSCode tasks (#2026)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/58c018913a7de33ce792cd382499c0799350e43f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "1d041e7db6b1900ca12b831d752564afec4e71c9",
+    "sha_short": "1d041e7",
+    "author": "Xottab-DUTY",
+    "date": "2026-01-29T10:19:40Z",
+    "message": "Fix missing closing tag in pol/openxray.xml (fixes #2034)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/1d041e7db6b1900ca12b831d752564afec4e71c9"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "83a099ff0af223d0331f5c50528e5e8e42642b88",
+    "sha_short": "83a099f",
+    "author": "Xottab-DUTY",
+    "date": "2026-01-29T10:18:54Z",
+    "message": "xrCore/_color.h: make few functions noexcept",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/83a099ff0af223d0331f5c50528e5e8e42642b88"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "e3b0e3c5e106a8440ffe7229398ee88edd61db1e",
+    "sha_short": "e3b0e3c",
+    "author": "Xottab-DUTY",
+    "date": "2026-01-01T16:53:12Z",
+    "message": "Port CS/COP X-Ray Extensions script functions (#2028)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/e3b0e3c5e106a8440ffe7229398ee88edd61db1e"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "6db2fca68a06e4087e30cd71c30f3c51380ade1f",
+    "sha_short": "6db2fca",
+    "author": "Xottab-DUTY",
+    "date": "2026-01-01T16:51:51Z",
+    "message": "xrEngine/xr_level_controller.cpp: make IsBinded and GetActionDik safe",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/6db2fca68a06e4087e30cd71c30f3c51380ade1f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "14b088eae65205ff03abedf694fcf52f71beec9c",
+    "sha_short": "14b088e",
+    "author": "Xottab-DUTY",
+    "date": "2026-01-01T13:28:48Z",
+    "message": "Support sending info portions when switching PDA tabs",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/14b088eae65205ff03abedf694fcf52f71beec9c"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "6d6b1a67e40410b8cf73a268a34f33513329ef90",
+    "sha_short": "6d6b1a6",
+    "author": "Xottab-DUTY",
+    "date": "2026-01-29T10:45:51Z",
+    "message": "README.md: reflect some geographical changes in the funding section",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/6d6b1a67e40410b8cf73a268a34f33513329ef90"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "dc3c07ac29550e5c3c64c09975131f7e153d32a2",
+    "sha_short": "dc3c07a",
+    "author": "Рыбаев Илья",
+    "date": "2025-12-25T11:06:05Z",
+    "message": "Remove shared_str::operator* (#1948) (#2019)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/dc3c07ac29550e5c3c64c09975131f7e153d32a2"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "8907fb958b038f45f1eac719455c77ea2ef6d368",
+    "sha_short": "8907fb9",
+    "author": "Igor Anpilogov",
+    "date": "2025-12-24T18:15:56Z",
+    "message": "xr_ini: add wildcard ltx imports (#2005)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8907fb958b038f45f1eac719455c77ea2ef6d368"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "57a82460278a4f42b4a64273b87abe174ac17731",
+    "sha_short": "57a8246",
+    "author": "Ramil Sattarov",
+    "date": "2025-12-23T19:47:13Z",
+    "message": "Fixed configuration on CMake < 3.24 (#2018)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/57a82460278a4f42b4a64273b87abe174ac17731"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "8711e894d18e607c6ff8ccb5ceade28d627867cb",
+    "sha_short": "8711e89",
+    "author": "dependabot[bot]",
+    "date": "2025-12-23T12:03:33Z",
+    "message": "build(deps): bump Externals/sse2neon from `d352d24` to `ade5552` (#2016)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8711e894d18e607c6ff8ccb5ceade28d627867cb"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "9f82bdf474b0728536d1309f0f6bde0a2bdb8413",
+    "sha_short": "9f82bdf",
+    "author": "dependabot[bot]",
+    "date": "2025-12-23T12:03:12Z",
+    "message": "build(deps): bump Externals/imgui from `9ca7ea0` to `0a47833` (#2015)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/9f82bdf474b0728536d1309f0f6bde0a2bdb8413"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "69b90f5c75545e868ddd87601a903edd1e2784e2",
+    "sha_short": "69b90f5",
+    "author": "dependabot[bot]",
+    "date": "2025-12-23T12:02:34Z",
+    "message": "build(deps): bump cross-platform-actions/action from 0.30.0 to 0.32.0 (#2017)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/69b90f5c75545e868ddd87601a903edd1e2784e2"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "13f5cdc6c3586beb41608ccc1357d91c16f6efca",
+    "sha_short": "13f5cdc",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-23T11:05:49Z",
+    "message": "Make CUIArtefactParams work in SOC (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/13f5cdc6c3586beb41608ccc1357d91c16f6efca"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "f7e484fb3702148ac6da19666f9b7ee0b627445c",
+    "sha_short": "f7e484f",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-23T09:47:05Z",
+    "message": "CUIXmlInitBase::GetColor can now accept full RGBA colors as default",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/f7e484fb3702148ac6da19666f9b7ee0b627445c"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "ba7b49221af2752616f04e8be5bbe6097c72be56",
+    "sha_short": "ba7b492",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-23T09:29:46Z",
+    "message": "xrUICore/XML/UIXmlInitBase.h|cpp: ability to get registered color by name",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/ba7b49221af2752616f04e8be5bbe6097c72be56"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/6a887cdb-xray-16-wasm",
+    "sha": "4f67974d6ab55b527d95a7ef4775cf40880cefc4",
+    "sha_short": "4f67974",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-23T07:51:59Z",
+    "message": "Provide better overloads of CStringTable::translate",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/4f67974d6ab55b527d95a7ef4775cf40880cefc4"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "c9e51abdd50162c753e550e398cf0f7c747e0636",
+    "sha_short": "c9e51ab",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:41:39Z",
+    "message": "fix(web): include <type_traits> in xrMemory.h and pin Emscripten 6.0.13",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/c9e51abdd50162c753e550e398cf0f7c747e0636"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "d420f3f569f86419a5f7af58f7b0542f34c7dd0f",
+    "sha_short": "d420f3f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:38:32Z",
+    "message": "ci: streamline Emscripten Pages build and surface build errors",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/d420f3f569f86419a5f7af58f7b0542f34c7dd0f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "3e4d6a34bdc98ae52e3ceb4a019a49aeaaef4777",
+    "sha_short": "3e4d6a3",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:34:26Z",
+    "message": "ci: add GitHub Pages workflow for WebAssembly static hosting",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3e4d6a34bdc98ae52e3ceb4a019a49aeaaef4777"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "9947ed2015646a69a7ab0e782aeff4a6a8a24f31",
+    "sha_short": "9947ed2",
+    "author": "Dash",
+    "date": "2026-09-24T21:10:22Z",
+    "message": "chore: move web into misc folder, rename rgl_essl_rewrite to _web",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/9947ed2015646a69a7ab0e782aeff4a6a8a24f31"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "47f3927efd89f0f192df2b53bd5dc1499191347f",
+    "sha_short": "47f3927",
+    "author": "Dash",
+    "date": "2026-09-24T20:58:00Z",
+    "message": "refactor: guard more changes behind XR_PLATFORM_WEB, remove debug functions, follow contrib docs closer, merge dev",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/47f3927efd89f0f192df2b53bd5dc1499191347f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "a7055a4b9583d0111ea4026313e1b5a3828d7b4d",
+    "sha_short": "a7055a4",
+    "author": "Sultan Luchezarniy",
+    "date": "2026-09-22T12:58:54Z",
+    "message": "Merge pull request #2146 from q09009/feature/android-build",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/a7055a4b9583d0111ea4026313e1b5a3828d7b4d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "aa85eb55cc2ec7f25221d284c6e1ce31373bad6d",
+    "sha_short": "aa85eb5",
+    "author": "q09009",
+    "date": "2026-09-22T07:28:09Z",
+    "message": "handle stat failures during directory scanning",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/aa85eb55cc2ec7f25221d284c6e1ce31373bad6d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "8c74d74f8f0430b9cac51b6a49d3e03e8dfb326a",
+    "sha_short": "8c74d74",
+    "author": "q09009",
+    "date": "2026-09-22T07:17:34Z",
+    "message": "skip dot entries during Android directory traversal",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8c74d74f8f0430b9cac51b6a49d3e03e8dfb326a"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "ca6c3b2b583884a96e33f9631d632c8410e7f0cb",
+    "sha_short": "ca6c3b2",
+    "author": "q09009",
+    "date": "2026-09-15T09:49:09Z",
+    "message": "Avoid standalone pthread linkage on Android",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/ca6c3b2b583884a96e33f9631d632c8410e7f0cb"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "dda286c868042cbc3402d5021006b68cc3686019",
+    "sha_short": "dda286c",
+    "author": "q09009",
+    "date": "2026-09-15T09:18:06Z",
+    "message": "Use Android-safe GameSpy thread cleanup",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/dda286c868042cbc3402d5021006b68cc3686019"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "0d45a74e591e3896fd18e71fa3e0e078caaa8749",
+    "sha_short": "0d45a74",
+    "author": "Syrotenko Igor",
+    "date": "2026-09-13T07:31:50Z",
+    "message": "[FIX] Corrected limbs shift calculation in IKLimb. (#2118)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/0d45a74e591e3896fd18e71fa3e0e078caaa8749"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "5c2f5c26ceacac9c7f7847560c797409723f18b7",
+    "sha_short": "5c2f5c2",
+    "author": "Syrotenko Igor",
+    "date": "2026-09-13T07:26:21Z",
+    "message": "[FIX] Fix sound truncated / restarted from 0 after unpause. (#2117)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/5c2f5c26ceacac9c7f7847560c797409723f18b7"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "fd5baa6859561a2968098f829aeeb33975929c7e",
+    "sha_short": "fd5baa6",
+    "author": "Dash",
+    "date": "2026-09-12T06:11:18Z",
+    "message": "fix: lights, flashlights flickering at odd resolutions after resizing",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/fd5baa6859561a2968098f829aeeb33975929c7e"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "841317aab8d122f5701ba4f0bb4f1e46a7737dec",
+    "sha_short": "841317a",
+    "author": "Dash",
+    "date": "2026-09-11T05:50:11Z",
+    "message": "chore: performance pass, use requestAnimationFrame, wip flashlight bug",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/841317aab8d122f5701ba4f0bb4f1e46a7737dec"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "764e2cc5c5e6c70447803a69c2ad8cf2adae5edb",
+    "sha_short": "764e2cc",
+    "author": "Dash",
+    "date": "2026-09-10T18:02:34Z",
+    "message": "fix: broken UI icons in coc, water textures, sun shafts fix, ticking sound fix",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/764e2cc5c5e6c70447803a69c2ad8cf2adae5edb"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "18cf4498ef3f19b85c5d944c0d390fe99f45f450",
+    "sha_short": "18cf449",
+    "author": "Dash",
+    "date": "2026-09-07T17:01:27Z",
+    "message": "fix: audio, alpha textures, inputs, build",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/18cf4498ef3f19b85c5d944c0d390fe99f45f450"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "89ac54a0ed768d8cee5e1a7b151168ec87360693",
+    "sha_short": "89ac54a",
+    "author": "Dash",
+    "date": "2026-09-06T19:18:42Z",
+    "message": "initial",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/89ac54a0ed768d8cee5e1a7b151168ec87360693"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "29030f81b137f6ea5365b3d71f2b588490832f5b",
+    "sha_short": "29030f8",
+    "author": "ChugunovRoman",
+    "date": "2026-07-07T07:17:10Z",
+    "message": "Build fix",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/29030f81b137f6ea5365b3d71f2b588490832f5b"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "1e71a4b2c92c2b3cab1730142c506a3e6554d631",
+    "sha_short": "1e71a4b",
+    "author": "ChugunovRoman",
+    "date": "2026-07-07T07:07:23Z",
+    "message": "Build fix",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/1e71a4b2c92c2b3cab1730142c506a3e6554d631"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "11b8c4ecac4f249cf8b856389bd722cb421df787",
+    "sha_short": "11b8c4e",
+    "author": "dependabot[bot]",
+    "date": "2026-05-07T13:08:16Z",
+    "message": "build(deps): bump Externals/sse2neon from `f1bc16e` to `3b70b37` (#2083)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/11b8c4ecac4f249cf8b856389bd722cb421df787"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "cf1d818527c88e7cf45fc07b91a601f01e07fa48",
+    "sha_short": "cf1d818",
+    "author": "dependabot[bot]",
+    "date": "2026-02-17T00:06:16Z",
+    "message": "build(deps): bump Externals/imgui from `913a3c6` to `3fb22b8` (#2052)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/cf1d818527c88e7cf45fc07b91a601f01e07fa48"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "83ac6bbaa5f2c1248f30530b339426ce645832f7",
+    "sha_short": "83ac6bb",
+    "author": "AMS21",
+    "date": "2026-02-11T16:09:05Z",
+    "message": "fix: `m_opt_backup_value` not being initialized in `CUICheckButton` (#2049)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/83ac6bbaa5f2c1248f30530b339426ce645832f7"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "a8c0184221597e07a4b8915262bff83c6c4448e1",
+    "sha_short": "a8c0184",
+    "author": "dependabot[bot]",
+    "date": "2026-02-11T10:55:46Z",
+    "message": "build(deps): bump Externals/gli from `779b99a` to `7efdcf8` (#2048)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/a8c0184221597e07a4b8915262bff83c6c4448e1"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "3662a190778ce05051661b32816f92350df3634e",
+    "sha_short": "3662a19",
+    "author": "AMS21",
+    "date": "2026-02-10T10:29:56Z",
+    "message": "Add AppImage workflow to GitHub Actions (#1403) (#2047)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3662a190778ce05051661b32816f92350df3634e"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "04f58c0923398b86d55ea9e4da81cef2e90047a8",
+    "sha_short": "04f58c0",
+    "author": "Lev Khoroshansky",
+    "date": "2026-02-08T21:26:57Z",
+    "message": "ci: macOS artifacts (ZIP) + Intel runner + ccache (#2046)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/04f58c0923398b86d55ea9e4da81cef2e90047a8"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "2e63688a049e1262d6c5c3239ee6b4dd23914136",
+    "sha_short": "2e63688",
+    "author": "1therealcloud",
+    "date": "2026-02-06T20:04:33Z",
+    "message": "Removed eax.lib (#2043)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/2e63688a049e1262d6c5c3239ee6b4dd23914136"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "7e9b20d477981dc829d2437589d00e5ab01135fd",
+    "sha_short": "7e9b20d",
+    "author": "AMS21",
+    "date": "2026-02-06T14:42:37Z",
+    "message": "Add Flatpak manifest and workflow (#1403) (#2040)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/7e9b20d477981dc829d2437589d00e5ab01135fd"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "0baad7094b28fc2dc498e5831a401931385922c2",
+    "sha_short": "0baad70",
+    "author": "dependabot[bot]",
+    "date": "2026-02-03T10:58:23Z",
+    "message": "build(deps): bump Externals/imgui from `be2cfc2` to `913a3c6` (#2042)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/0baad7094b28fc2dc498e5831a401931385922c2"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "62b2e33e1ed7bdeefbcdf6de7840efa4956ec602",
+    "sha_short": "62b2e33",
+    "author": "AMS21",
+    "date": "2026-02-01T15:20:09Z",
+    "message": "fix: Mark rsqrt function as noexcept (#2041)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/62b2e33e1ed7bdeefbcdf6de7840efa4956ec602"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "138df3e8c755552efffc4ffb41fee2dbdda97fd4",
+    "sha_short": "138df3e",
+    "author": "dependabot[bot]",
+    "date": "2026-01-29T10:59:41Z",
+    "message": "build(deps): bump Externals/imgui from `396b33d` to `be2cfc2` (#2038)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/138df3e8c755552efffc4ffb41fee2dbdda97fd4"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "fdc7ead53db4d5027e46e2165d1a1fa2853aa68d",
+    "sha_short": "fdc7ead",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T19:04:28Z",
+    "message": "xrGame/ui/UIPdaWnd.cpp: work on SOC PDA (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/fdc7ead53db4d5027e46e2165d1a1fa2853aa68d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "6740e276056b116d8013053bd43dc4711df552a1",
+    "sha_short": "6740e27",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T18:57:35Z",
+    "message": "xrGame/ui/UIInventoryUtilities.h|cpp: ability to get the month in numeric format",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/6740e276056b116d8013053bd43dc4711df552a1"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "47fe6dc9d4b8ccdd235c5ae1db7efd72d5263ba7",
+    "sha_short": "47fe6dc",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T18:44:10Z",
+    "message": "xrGame/ui/UIInventoryUtilities.h: return non-const shared_str instance",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/47fe6dc9d4b8ccdd235c5ae1db7efd72d5263ba7"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "3d9f7d438a61da78f1c05658a7cea8b4d4914fe2",
+    "sha_short": "3d9f7d4",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T17:33:56Z",
+    "message": "Remove CUITextFrameLineWnd",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3d9f7d438a61da78f1c05658a7cea8b4d4914fe2"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "bc4ae7055b98cd5285426d49ed82fb237b0253db",
+    "sha_short": "bc4ae70",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T15:49:36Z",
+    "message": "Talk dialog now properly works in SOC (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/bc4ae7055b98cd5285426d49ed82fb237b0253db"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "b81ed7c774506cf354d130de5b0a9b5c4afab702",
+    "sha_short": "b81ed7c",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T15:35:12Z",
+    "message": "Work on SOC support: proper immunities and damage calculations (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/b81ed7c774506cf354d130de5b0a9b5c4afab702"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "d93455392a204dd463b481878b216c303bda8924",
+    "sha_short": "d934553",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T13:55:52Z",
+    "message": "Work on SOC inventory (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/d93455392a204dd463b481878b216c303bda8924"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "8fbc53e244656603b3add5b05de02bb9b3da689f",
+    "sha_short": "8fbc53e",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-24T13:36:54Z",
+    "message": "Support for SOC-style CUIItemInfo and CUIConditionParams (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8fbc53e244656603b3add5b05de02bb9b3da689f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "dc3c07ac29550e5c3c64c09975131f7e153d32a2",
+    "sha_short": "dc3c07a",
+    "author": "Рыбаев Илья",
+    "date": "2025-12-25T11:06:05Z",
+    "message": "Remove shared_str::operator* (#1948) (#2019)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/dc3c07ac29550e5c3c64c09975131f7e153d32a2"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "arena/215202cc-xray-16-wasm",
+    "sha": "8907fb958b038f45f1eac719455c77ea2ef6d368",
+    "sha_short": "8907fb9",
+    "author": "Igor Anpilogov",
+    "date": "2025-12-24T18:15:56Z",
+    "message": "xr_ini: add wildcard ltx imports (#2005)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8907fb958b038f45f1eac719455c77ea2ef6d368"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "b8aa0e01dc2048eb9aadc48aa1168033c88ac562",
+    "sha_short": "b8aa0e0",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:52:07Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/215202cc-xray-16-wasm",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/b8aa0e01dc2048eb9aadc48aa1168033c88ac562"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "c9e51abdd50162c753e550e398cf0f7c747e0636",
+    "sha_short": "c9e51ab",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:41:39Z",
+    "message": "fix(web): include <type_traits> in xrMemory.h and pin Emscripten 6.0.13",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/c9e51abdd50162c753e550e398cf0f7c747e0636"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "d420f3f569f86419a5f7af58f7b0542f34c7dd0f",
+    "sha_short": "d420f3f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:38:32Z",
+    "message": "ci: streamline Emscripten Pages build and surface build errors",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/d420f3f569f86419a5f7af58f7b0542f34c7dd0f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "3e4d6a34bdc98ae52e3ceb4a019a49aeaaef4777",
+    "sha_short": "3e4d6a3",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:34:26Z",
+    "message": "ci: add GitHub Pages workflow for WebAssembly static hosting",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3e4d6a34bdc98ae52e3ceb4a019a49aeaaef4777"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "3f2dd9aec5a448bcabec18dde1c9afd12b154809",
+    "sha_short": "3f2dd9a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:28:52Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/6a887cdb-xray-16-wasm",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3f2dd9aec5a448bcabec18dde1c9afd12b154809"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "8e8e1e2beb8f4fcb4a3bb0d8b3d60771d5a6e66d",
+    "sha_short": "8e8e1e2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:27:41Z",
+    "message": "perf(xrGame): use binary search in Load_GameSpecific_CFORM_SetMaterials O(T*M) -> O(T log M)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/8e8e1e2beb8f4fcb4a3bb0d8b3d60771d5a6e66d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "d86515852611d17f037e3302881f3165c329cda9",
+    "sha_short": "d865158",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:25:19Z",
+    "message": "Merge pull request #1 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/d86515852611d17f037e3302881f3165c329cda9"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "5ee3a6b35e5283e2497aec414d497ba474cb0088",
+    "sha_short": "5ee3a6b",
+    "author": "ImgBotApp",
+    "date": "2026-12-04T22:23:32Z",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/5ee3a6b35e5283e2497aec414d497ba474cb0088"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "9947ed2015646a69a7ab0e782aeff4a6a8a24f31",
+    "sha_short": "9947ed2",
+    "author": "Dash",
+    "date": "2026-09-24T21:10:22Z",
+    "message": "chore: move web into misc folder, rename rgl_essl_rewrite to _web",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/9947ed2015646a69a7ab0e782aeff4a6a8a24f31"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "47f3927efd89f0f192df2b53bd5dc1499191347f",
+    "sha_short": "47f3927",
+    "author": "Dash",
+    "date": "2026-09-24T20:58:00Z",
+    "message": "refactor: guard more changes behind XR_PLATFORM_WEB, remove debug functions, follow contrib docs closer, merge dev",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/47f3927efd89f0f192df2b53bd5dc1499191347f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "fad0294b64208d2af1a2d50491de4a8cde2ec1da",
+    "sha_short": "fad0294",
+    "author": "Xottab-DUTY",
+    "date": "2026-08-06T10:22:52Z",
+    "message": "Add nullptr protection for xrTime script functions",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/fad0294b64208d2af1a2d50491de4a8cde2ec1da"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "3968ee9b7d00d6cda5837f27e1563a0a4e7c527f",
+    "sha_short": "3968ee9",
+    "author": "Xottab-DUTY",
+    "date": "2026-08-06T10:17:37Z",
+    "message": "xrServerEntities/xrServer_Objects_ALife.cpp: added net packet debug aid logging in CSE_ALifeSpaceRestrictor::STATE_Read",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3968ee9b7d00d6cda5837f27e1563a0a4e7c527f"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "123b6663d0644ef7e8693a1644789e5c3fe3e908",
+    "sha_short": "123b666",
+    "author": "Xottab-DUTY",
+    "date": "2026-08-06T10:16:38Z",
+    "message": "xrServerEntities/xrServer_Objects_ALife_Monsters.cpp: support m_ini_string with more than 4096 symbols",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/123b6663d0644ef7e8693a1644789e5c3fe3e908"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "fa24565027e6359320c720f291e24b85491a7438",
+    "sha_short": "fa24565",
+    "author": "Xottab-DUTY",
+    "date": "2026-08-06T10:12:47Z",
+    "message": "xrCore/xrstring.cpp: removed 4096 max string size assertion.",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/fa24565027e6359320c720f291e24b85491a7438"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "963e5cc677f4d155f3a1d595a558893319b6f8cc",
+    "sha_short": "963e5cc",
+    "author": "Syrotenko Igor",
+    "date": "2026-09-13T07:44:16Z",
+    "message": "[FIX] Avoid multiplied hud release callback calls. (#2109)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/963e5cc677f4d155f3a1d595a558893319b6f8cc"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "0d45a74e591e3896fd18e71fa3e0e078caaa8749",
+    "sha_short": "0d45a74",
+    "author": "Syrotenko Igor",
+    "date": "2026-09-13T07:31:50Z",
+    "message": "[FIX] Corrected limbs shift calculation in IKLimb. (#2118)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/0d45a74e591e3896fd18e71fa3e0e078caaa8749"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "5c2f5c26ceacac9c7f7847560c797409723f18b7",
+    "sha_short": "5c2f5c2",
+    "author": "Syrotenko Igor",
+    "date": "2026-09-13T07:26:21Z",
+    "message": "[FIX] Fix sound truncated / restarted from 0 after unpause. (#2117)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/5c2f5c26ceacac9c7f7847560c797409723f18b7"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "fd5baa6859561a2968098f829aeeb33975929c7e",
+    "sha_short": "fd5baa6",
+    "author": "Dash",
+    "date": "2026-09-12T06:11:18Z",
+    "message": "fix: lights, flashlights flickering at odd resolutions after resizing",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/fd5baa6859561a2968098f829aeeb33975929c7e"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "841317aab8d122f5701ba4f0bb4f1e46a7737dec",
+    "sha_short": "841317a",
+    "author": "Dash",
+    "date": "2026-09-11T05:50:11Z",
+    "message": "chore: performance pass, use requestAnimationFrame, wip flashlight bug",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/841317aab8d122f5701ba4f0bb4f1e46a7737dec"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "764e2cc5c5e6c70447803a69c2ad8cf2adae5edb",
+    "sha_short": "764e2cc",
+    "author": "Dash",
+    "date": "2026-09-10T18:02:34Z",
+    "message": "fix: broken UI icons in coc, water textures, sun shafts fix, ticking sound fix",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/764e2cc5c5e6c70447803a69c2ad8cf2adae5edb"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "21e7f3a7f85c1df67d135c96cc44d21251b3e61b",
+    "sha_short": "21e7f3a",
+    "author": "Xottab-DUTY",
+    "date": "2026-02-17T09:45:20Z",
+    "message": "xrCore/xr_ini.h|cpp: allow to write includes into the file",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/21e7f3a7f85c1df67d135c96cc44d21251b3e61b"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "14468381846b75949553de139be560545b82a9b8",
+    "sha_short": "1446838",
+    "author": "Xottab-DUTY",
+    "date": "2026-02-17T09:44:37Z",
+    "message": "xrEngine/xr_efflensflare.h|cpp: use const shared_str&, use in-class initializer and emplace_back",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/14468381846b75949553de139be560545b82a9b8"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "c40683c35a7f80d22ca5e18f1e4ba64bd838f80a",
+    "sha_short": "c40683c",
+    "author": "Xottab-DUTY",
+    "date": "2026-02-17T09:30:45Z",
+    "message": "Correctly load sun flares and thunderbolts when CS/COP and SOC weathers are mixed in gamedata",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/c40683c35a7f80d22ca5e18f1e4ba64bd838f80a"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "ba28b510c1ad7dafb10080d37159dc30b268c5f5",
+    "sha_short": "ba28b51",
+    "author": "Xottab-DUTY",
+    "date": "2026-02-16T23:56:02Z",
+    "message": "Introduce Selector imgui control to be reused in few places",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/ba28b510c1ad7dafb10080d37159dc30b268c5f5"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "cdbaa45a151acc6ce5312a3c44f50a899c33b17e",
+    "sha_short": "cdbaa45",
+    "author": "Xottab-DUTY",
+    "date": "2026-02-16T23:09:03Z",
+    "message": "Introduce CascadindCollapsingHeader for ImGui to be used in the weather editor",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/cdbaa45a151acc6ce5312a3c44f50a899c33b17e"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "cf1d818527c88e7cf45fc07b91a601f01e07fa48",
+    "sha_short": "cf1d818",
+    "author": "dependabot[bot]",
+    "date": "2026-02-17T00:06:16Z",
+    "message": "build(deps): bump Externals/imgui from `913a3c6` to `3fb22b8` (#2052)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/cf1d818527c88e7cf45fc07b91a601f01e07fa48"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "83ac6bbaa5f2c1248f30530b339426ce645832f7",
+    "sha_short": "83ac6bb",
+    "author": "AMS21",
+    "date": "2026-02-11T16:09:05Z",
+    "message": "fix: `m_opt_backup_value` not being initialized in `CUICheckButton` (#2049)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/83ac6bbaa5f2c1248f30530b339426ce645832f7"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "a8c0184221597e07a4b8915262bff83c6c4448e1",
+    "sha_short": "a8c0184",
+    "author": "dependabot[bot]",
+    "date": "2026-02-11T10:55:46Z",
+    "message": "build(deps): bump Externals/gli from `779b99a` to `7efdcf8` (#2048)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/a8c0184221597e07a4b8915262bff83c6c4448e1"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "3662a190778ce05051661b32816f92350df3634e",
+    "sha_short": "3662a19",
+    "author": "AMS21",
+    "date": "2026-02-10T10:29:56Z",
+    "message": "Add AppImage workflow to GitHub Actions (#1403) (#2047)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3662a190778ce05051661b32816f92350df3634e"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "04f58c0923398b86d55ea9e4da81cef2e90047a8",
+    "sha_short": "04f58c0",
+    "author": "Lev Khoroshansky",
+    "date": "2026-02-08T21:26:57Z",
+    "message": "ci: macOS artifacts (ZIP) + Intel runner + ccache (#2046)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/04f58c0923398b86d55ea9e4da81cef2e90047a8"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "bf27fba43d15ee5df042c6a2c1d7d375de197a08",
+    "sha_short": "bf27fba",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-26T01:14:10Z",
+    "message": "Don't screw immunities and damage calculations (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/bf27fba43d15ee5df042c6a2c1d7d375de197a08"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "1d1c3b6c3c7696a744b9a3f3983a074112c020da",
+    "sha_short": "1d1c3b6",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-26T01:11:31Z",
+    "message": "Display differences between items in inventory in SOC (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/1d1c3b6c3c7696a744b9a3f3983a074112c020da"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "5fa6ab3fab0d42c6fd64396e2bd843d602100d5a",
+    "sha_short": "5fa6ab3",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-26T00:15:31Z",
+    "message": "Ability to debug CUIProgressBar and CUIDoubleProgressBar",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/5fa6ab3fab0d42c6fd64396e2bd843d602100d5a"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "4e0c378ef80acf6d0200083205bb4f696bd45de0",
+    "sha_short": "4e0c378",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T20:53:30Z",
+    "message": "xrRender/SkeletonAnimated.cpp: make assertion less annoying",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/4e0c378ef80acf6d0200083205bb4f696bd45de0"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "7539455bb37cd70592eec06da5832c1e2da187ed",
+    "sha_short": "7539455",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T19:40:45Z",
+    "message": "Proper talk dialog look in SOC (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/7539455bb37cd70592eec06da5832c1e2da187ed"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "fdc7ead53db4d5027e46e2165d1a1fa2853aa68d",
+    "sha_short": "fdc7ead",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T19:04:28Z",
+    "message": "xrGame/ui/UIPdaWnd.cpp: work on SOC PDA (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/fdc7ead53db4d5027e46e2165d1a1fa2853aa68d"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "6740e276056b116d8013053bd43dc4711df552a1",
+    "sha_short": "6740e27",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T18:57:35Z",
+    "message": "xrGame/ui/UIInventoryUtilities.h|cpp: ability to get the month in numeric format",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/6740e276056b116d8013053bd43dc4711df552a1"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "47fe6dc9d4b8ccdd235c5ae1db7efd72d5263ba7",
+    "sha_short": "47fe6dc",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T18:44:10Z",
+    "message": "xrGame/ui/UIInventoryUtilities.h: return non-const shared_str instance",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/47fe6dc9d4b8ccdd235c5ae1db7efd72d5263ba7"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "3d9f7d438a61da78f1c05658a7cea8b4d4914fe2",
+    "sha_short": "3d9f7d4",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T17:33:56Z",
+    "message": "Remove CUITextFrameLineWnd",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/3d9f7d438a61da78f1c05658a7cea8b4d4914fe2"
+  },
+  {
+    "repo": "xray-16-wasm",
+    "branch": "dev",
+    "sha": "bc4ae7055b98cd5285426d49ed82fb237b0253db",
+    "sha_short": "bc4ae70",
+    "author": "Xottab-DUTY",
+    "date": "2025-12-25T15:49:36Z",
+    "message": "Talk dialog now properly works in SOC (#392)",
+    "url": "https://github.com/havaianasdestruido/xray-16-wasm/commit/bc4ae7055b98cd5285426d49ed82fb237b0253db"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/07c4fdb0-zone-vm",
+    "sha": "7d2f4c6904e86cff6f0ea1869b1f5afd133201e8",
+    "sha_short": "7d2f4c6",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:27:58Z",
+    "message": "perf(ingest-worker): memoize OPFS directory handles O(N * D) -> O(M)",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/7d2f4c6904e86cff6f0ea1869b1f5afd133201e8"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/07c4fdb0-zone-vm",
+    "sha": "2e34d53f6d48d04833d8fba676669495619606ee",
+    "sha_short": "2e34d53",
+    "author": "Dash",
+    "date": "2026-09-13T12:38:48Z",
+    "message": "add resolution options",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/2e34d53f6d48d04833d8fba676669495619606ee"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/07c4fdb0-zone-vm",
+    "sha": "beb06cf6b5673ad011d9c7a464433a6f69a74b6a",
+    "sha_short": "beb06cf",
+    "author": "Dash",
+    "date": "2026-09-13T11:40:33Z",
+    "message": "chore: OPFS changes",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/beb06cf6b5673ad011d9c7a464433a6f69a74b6a"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/07c4fdb0-zone-vm",
+    "sha": "837d95398f8794a4e4f702d38ae0210601d7378f",
+    "sha_short": "837d953",
+    "author": "Dash",
+    "date": "2026-09-12T07:00:59Z",
+    "message": "caching wasm files",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/837d95398f8794a4e4f702d38ae0210601d7378f"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/07c4fdb0-zone-vm",
+    "sha": "a3ac3e968f633d3eaeb45f02931eddcb24e27671",
+    "sha_short": "a3ac3e9",
+    "author": "Dash",
+    "date": "2026-09-11T08:37:51Z",
+    "message": "fix: fullscreen bugs, udpate readme, layout changes",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/a3ac3e968f633d3eaeb45f02931eddcb24e27671"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/07c4fdb0-zone-vm",
+    "sha": "f8d48396fcc30944b6a1d04106376043efdf569d",
+    "sha_short": "f8d4839",
+    "author": "Dash",
+    "date": "2026-09-10T19:42:55Z",
+    "message": "chore: visuals, cleanup, start readme",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/f8d48396fcc30944b6a1d04106376043efdf569d"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/07c4fdb0-zone-vm",
+    "sha": "8d71f7c4e8de9302b1ef4c1c0211af079cd41f46",
+    "sha_short": "8d71f7c",
+    "author": "Dash",
+    "date": "2026-09-10T19:07:41Z",
+    "message": "chore: port example to ts, get wasm loading, opfs games",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/8d71f7c4e8de9302b1ef4c1c0211af079cd41f46"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/55ef4eb6-zone-vm",
+    "sha": "84263e624fba4c5df5a1232e5af6fe4abb0d5284",
+    "sha_short": "84263e6",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:50:41Z",
+    "message": "ci: deploy static site to GitHub Pages",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/84263e624fba4c5df5a1232e5af6fe4abb0d5284"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/55ef4eb6-zone-vm",
+    "sha": "2e34d53f6d48d04833d8fba676669495619606ee",
+    "sha_short": "2e34d53",
+    "author": "Dash",
+    "date": "2026-09-13T12:38:48Z",
+    "message": "add resolution options",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/2e34d53f6d48d04833d8fba676669495619606ee"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/55ef4eb6-zone-vm",
+    "sha": "beb06cf6b5673ad011d9c7a464433a6f69a74b6a",
+    "sha_short": "beb06cf",
+    "author": "Dash",
+    "date": "2026-09-13T11:40:33Z",
+    "message": "chore: OPFS changes",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/beb06cf6b5673ad011d9c7a464433a6f69a74b6a"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/55ef4eb6-zone-vm",
+    "sha": "837d95398f8794a4e4f702d38ae0210601d7378f",
+    "sha_short": "837d953",
+    "author": "Dash",
+    "date": "2026-09-12T07:00:59Z",
+    "message": "caching wasm files",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/837d95398f8794a4e4f702d38ae0210601d7378f"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/55ef4eb6-zone-vm",
+    "sha": "a3ac3e968f633d3eaeb45f02931eddcb24e27671",
+    "sha_short": "a3ac3e9",
+    "author": "Dash",
+    "date": "2026-09-11T08:37:51Z",
+    "message": "fix: fullscreen bugs, udpate readme, layout changes",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/a3ac3e968f633d3eaeb45f02931eddcb24e27671"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/55ef4eb6-zone-vm",
+    "sha": "f8d48396fcc30944b6a1d04106376043efdf569d",
+    "sha_short": "f8d4839",
+    "author": "Dash",
+    "date": "2026-09-10T19:42:55Z",
+    "message": "chore: visuals, cleanup, start readme",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/f8d48396fcc30944b6a1d04106376043efdf569d"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "arena/55ef4eb6-zone-vm",
+    "sha": "8d71f7c4e8de9302b1ef4c1c0211af079cd41f46",
+    "sha_short": "8d71f7c",
+    "author": "Dash",
+    "date": "2026-09-10T19:07:41Z",
+    "message": "chore: port example to ts, get wasm loading, opfs games",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/8d71f7c4e8de9302b1ef4c1c0211af079cd41f46"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "9b32fcaaa22647f3b5a69e68324c728041659ab0",
+    "sha_short": "9b32fca",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:50:49Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/55ef4eb6-zone-vm",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/9b32fcaaa22647f3b5a69e68324c728041659ab0"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "84263e624fba4c5df5a1232e5af6fe4abb0d5284",
+    "sha_short": "84263e6",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:50:41Z",
+    "message": "ci: deploy static site to GitHub Pages",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/84263e624fba4c5df5a1232e5af6fe4abb0d5284"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "097a2e6c88b03020ed9f0a4c87e8698d135371ad",
+    "sha_short": "097a2e6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-04T22:28:49Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/07c4fdb0-zone-vm",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/097a2e6c88b03020ed9f0a4c87e8698d135371ad"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "7d2f4c6904e86cff6f0ea1869b1f5afd133201e8",
+    "sha_short": "7d2f4c6",
+    "author": "havaianasdestruido",
+    "date": "2026-12-04T22:27:58Z",
+    "message": "perf(ingest-worker): memoize OPFS directory handles O(N * D) -> O(M)",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/7d2f4c6904e86cff6f0ea1869b1f5afd133201e8"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "2e34d53f6d48d04833d8fba676669495619606ee",
+    "sha_short": "2e34d53",
+    "author": "Dash",
+    "date": "2026-09-13T12:38:48Z",
+    "message": "add resolution options",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/2e34d53f6d48d04833d8fba676669495619606ee"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "beb06cf6b5673ad011d9c7a464433a6f69a74b6a",
+    "sha_short": "beb06cf",
+    "author": "Dash",
+    "date": "2026-09-13T11:40:33Z",
+    "message": "chore: OPFS changes",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/beb06cf6b5673ad011d9c7a464433a6f69a74b6a"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "837d95398f8794a4e4f702d38ae0210601d7378f",
+    "sha_short": "837d953",
+    "author": "Dash",
+    "date": "2026-09-12T07:00:59Z",
+    "message": "caching wasm files",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/837d95398f8794a4e4f702d38ae0210601d7378f"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "a3ac3e968f633d3eaeb45f02931eddcb24e27671",
+    "sha_short": "a3ac3e9",
+    "author": "Dash",
+    "date": "2026-09-11T08:37:51Z",
+    "message": "fix: fullscreen bugs, udpate readme, layout changes",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/a3ac3e968f633d3eaeb45f02931eddcb24e27671"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "f8d48396fcc30944b6a1d04106376043efdf569d",
+    "sha_short": "f8d4839",
+    "author": "Dash",
+    "date": "2026-09-10T19:42:55Z",
+    "message": "chore: visuals, cleanup, start readme",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/f8d48396fcc30944b6a1d04106376043efdf569d"
+  },
+  {
+    "repo": "zone-vm",
+    "branch": "master",
+    "sha": "8d71f7c4e8de9302b1ef4c1c0211af079cd41f46",
+    "sha_short": "8d71f7c",
+    "author": "Dash",
+    "date": "2026-09-10T19:07:41Z",
+    "message": "chore: port example to ts, get wasm loading, opfs games",
+    "url": "https://github.com/havaianasdestruido/zone-vm/commit/8d71f7c4e8de9302b1ef4c1c0211af079cd41f46"
   }
 ]

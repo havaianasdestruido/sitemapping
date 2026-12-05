@@ -1,4 +1,8 @@
 full_name,url,description
+malte0811/FerriteCore,https://github.com/malte0811/FerriteCore,
+luneflu/LagAssist,https://github.com/luneflu/LagAssist,"Tools to analyse, prevent and resolve lag"
+opencode-mobile/opencode-mobile,https://github.com/opencode-mobile/opencode-mobile,Unofficial iOS and Android client for opencode. Not affiliated with or endorsed by the opencode project.
+nvdriver/nvdriver,https://github.com/nvdriver/nvdriver,
 qoomon/starlines,https://github.com/qoomon/starlines,Create beautiful stargazers histograms of your repositories and gists
 vulnix0x4/a-better-antivirus,https://github.com/vulnix0x4/a-better-antivirus,"Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.1 s. Use it alongside your antivirus."
 openai/math,https://github.com/openai/math,
@@ -52,7 +56,7 @@ havaianasdestruido/FNF-Phoenix-Engine,https://github.com/havaianasdestruido/FNF-
 havaianasdestruido/WindowsMovieMakerDecomp,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp,"Full decompilation of Microsoft Windows Movie Maker, extracted from a 2012 Live Essentials setup."
 davila7/claude-code-templates,https://github.com/davila7/claude-code-templates,"Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods"
 mrexodia/ida-pro-mcp,https://github.com/mrexodia/ida-pro-mcp,AI-powered reverse engineering assistant that bridges IDA Pro with language models through MCP.
-morluto/rea,https://github.com/morluto/rea,"Reverse engineer anything with agents, from app behavior down to native binaries."
+morluto/rea,https://github.com/morluto/rea,"Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM"
 havaianasdestruido/R2K16,https://github.com/havaianasdestruido/R2K16,2K16 RBLX
 faressoft/terminalizer,https://github.com/faressoft/terminalizer,🦄 Record your terminal and generate animated gif images or share a web player
 TecharoHQ/anubis,https://github.com/TecharoHQ/anubis,Weighs the soul of incoming HTTP requests to stop AI crawlers
