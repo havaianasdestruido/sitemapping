@@ -1,5 +1,10 @@
 [
   {
+    "full_name": "Dante-Leoncini/Whisk3D-Editor",
+    "url": "https://github.com/Dante-Leoncini/Whisk3D-Editor",
+    "description": "Whisk 3D (ex Blendersito) es un Clon 100% libre de blender"
+  },
+  {
     "full_name": "malte0811/FerriteCore",
     "url": "https://github.com/malte0811/FerriteCore",
     "description": ""
@@ -23,11 +28,6 @@
     "full_name": "qoomon/starlines",
     "url": "https://github.com/qoomon/starlines",
     "description": "Create beautiful stargazers histograms of your repositories and gists"
-  },
-  {
-    "full_name": "vulnix0x4/a-better-antivirus",
-    "url": "https://github.com/vulnix0x4/a-better-antivirus",
-    "description": "Free, open-source infostealer detection for Windows, macOS and Linux. Plants fake passwords, crypto wallets, Discord tokens and browser logins and freezes any program that opens one, usually within 0.1 s. Use it alongside your antivirus."
   },
   {
     "full_name": "openai/math",
@@ -287,7 +287,7 @@
   {
     "full_name": "morluto/rea",
     "url": "https://github.com/morluto/rea",
-    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM"
+    "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools"
   },
   {
     "full_name": "havaianasdestruido/R2K16",

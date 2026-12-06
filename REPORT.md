@@ -4,8 +4,8 @@
 
 > fka\. PatoFlamejantetv\/UltimateQuack
 
-**Generated:** 2026-12-05 05:15:18 UTC
-**Public Repositories:** 167
+**Generated:** 2026-12-06 04:52:58 UTC
+**Public Repositories:** 168
 
 ---
 
@@ -13,10 +13,10 @@
 
 - ## [FNF\-Phoenix\-Engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine>) `🍴 Fork | 🗃️ Template`
   > Phoenix Engine is an enhanced fork of JSE, which in turn is a fork of Psych but
-  > ⭐ 5 | 🍴 0 | 👀 5 | 🐛 0 open issues | 💻 Haxe | 📅 Created: 2026-04-23 | 🔄 Updated: 2026-11-12
+  > ⭐ 5 | 🍴 0 | 👀 5 | 🐛 1 open issues | 💻 Haxe | 📅 Created: 2026-04-23 | 🔄 Updated: 2026-11-12
 
   - 🔗 Forked from: [JordanSantiagoYT\/FNF\-JS\-Engine](<https://github.com/JordanSantiagoYT/FNF-JS-Engine>)
-    - ### 🌿 Branches (14)
+    - ### 🌿 Branches (15)
       - [arena\/b86b28ba\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/b86b28ba-fnf-phoenix-engine>) — HEAD: `b55ef23`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b86b28ba-fnf-phoenix-engine>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b86b28ba-fnf-phoenix-engine>)
@@ -343,15 +343,21 @@
           - [b5d7f2a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b5d7f2a8a4ae625fb7f05508a22471024e7f0026>) Merge branch 'main' into arena\/fe7cb904\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-11\-14)
           - [b47629c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b47629ceeaaab60e579ef63b18709b2b610e9163>) feat\: window mode \/ fullscreen on start \(Windowed \/ Borderless \/ Fullscr — PatoFlamejanteTV (2026\-11\-14)
           - [1d21b57](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1d21b57a0c5d0e30b578cdd7235ec9d8876cae3e>) Merge origin\/main into arena\/8f8ddec5\-fnf\-phoenix\-engine — Arena Agent (2026\-11\-14)
-      - …and 6 more — [View all branches](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/branches>)
+      - …and 7 more — [View all branches](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
       - **Closed Issues** (0)
 
     - ### 🔀 Pull Requests
-      - **Open PRs** (0)
+      - **Open PRs** (1)
+        - 🟢 Open [\#417 build\(deps\)\: bump http\-proxy\-middleware from 2\.0\.10 to 2\.0\.1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/417>) — dependabot (2026\-12\-06) `dependabot/npm_and_yarn/website/http-proxy-middleware-2.0.12` → `main`
+          - 📝 1 commit(s) in this PR
+            - [50530cd](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50530cd8db613d7e298c75719188e0c309d98673>) build\(deps\)\: bump http\-proxy\-middleware in \/website
       - **Closed PRs** (20)
+        - ✅ Merged [\#416 docs\: add engine comparison page \(Psych, Kade, Codename\)](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/416>) — havaianasdestruido (2026\-12\-05) `arena/8bc2ebec-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [1823f05](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1823f056e1e0efd435184cdd9dc804a1f7c8fbec>) docs\: compare Phoenix with Psych, Kade and Codename
         - ✅ Merged [\#414 perf\: reduce algorithmic complexity in hot paths](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/414>) — havaianasdestruido (2026\-11\-29) `arena/e5ffbdf8-fnf-phoenix-engine` → `main`
           - 📝 5 commit(s) in this PR
             - [dcdea11](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/dcdea11c9825f8e852b11da1ee7acbd527cffc14>) perf\(modchart\)\: binary search lab keyframes and compact time
@@ -422,9 +428,6 @@
             - [8808273](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/880827315de5f667ba21e75c141f0cd664c355e4>) flash\: fit the SWF under neko's 256 MB limit and fix the boo
             - [70f964a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/70f964adbafccc2a47623d8293c4ae14b2275bdd>) Merge origin\/main into arena\/c4e4d790\-fnf\-phoenix\-engine
             - [0a1a847](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0a1a847070c8e98e7f98967188e3a64247aad63d>) fix\(mods\)\: restore the Flash asset\-library probe in director
-        - ✅ Merged [\#394 docs\: remove fake screen reconstructions from the wiki](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/394>) — havaianasdestruido (2026\-11\-23) `arena/f56d9574-fnf-phoenix-engine` → `main`
-          - 📝 1 commit(s) in this PR
-            - [7046872](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7046872e7108a8528b0122cdb78714a05bb69d84>) docs\: drop fake screen reconstructions from the wiki mirror
 
     - ### 🍴 Forks (0)
 
@@ -435,7 +438,7 @@
 
     - ### 👥 Contributors (30)
       - [@JordanSantiagoYT](<https://github.com/JordanSantiagoYT>) — 1227 commit(s)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 1102 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 1104 commit(s)
       - [@moxie\-coder](<https://github.com/moxie-coder>) — 487 commit(s)
       - [@ShadowMario](<https://github.com/ShadowMario>) — 363 commit(s)
       - [@TheStinkern](<https://github.com/TheStinkern>) — 122 commit(s)
@@ -468,7 +471,7 @@
     - ### 🏷️ Releases (12)
       - [v0\.0\.2\-beta](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-beta>) — 2026\-12\-03 _(pre-release)_
         - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk>) — 278.04 MB, 1 downloads
-        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip>) — 294.24 MB, 3 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip>) — 294.24 MB, 4 downloads
       - [v0\.0\.2\-prebeta](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-prebeta>) — 2026\-11\-25 _(pre-release)_
       - [v0\.0\.2\-alpha](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-alpha>) — 2026\-11\-21 _(pre-release)_
         - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-alpha/FNF-Phoenix-Engine-android.apk>) — 275.93 MB, 4 downloads
@@ -478,7 +481,7 @@
         - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-prealpha/FNF-Phoenix-Engine-windows.zip>) — 289.95 MB, 1 downloads
       - [0\.0\.1\-hotfix\.1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/0.0.1-hotfix.1>) — 2026\-11\-07
         - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-android.apk>) — 234.94 MB, 20 downloads
-        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-windows.zip>) — 194.15 MB, 13 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-windows.zip>) — 194.15 MB, 15 downloads
       - [\[HOTFIX PENDING\] finally, v0\.0\.1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.1-for-real>) — 2026\-11\-04
       - [v0\.0\.1\-release\-before\-i\-fix\-the\-changelog\-thing](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.1>) — 2026\-11\-03 _(pre-release)_
       - [v0\.0\.1\-pre1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.1-pre1>) — 2026\-10\-17 _(pre-release)_
@@ -502,6 +505,597 @@
       - `CSS` — 0.1% (8,799 bytes)
       - `Objective-C++` — 0.1% (4,906 bytes)
       - `HTML` — 0.0% (1,282 bytes)
+
+---
+
+- ## [WindowsMovieMakerDecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp>)
+  > Full decompilation of Microsoft Windows Movie Maker, extracted from a 2012 Live
+  > ⭐ 3 | 🍴 1 | 👀 3 | 🐛 0 open issues | 💻 C\+\+ | 📅 Created: 2026-07-15 | 🔄 Updated: 2026-12-05
+
+    - ### 🌿 Branches (31)
+      - [arena\/b2afcea8\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/b2afcea8-windowsmoviemakerdecomp>) — HEAD: `06026d0`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp>)
+          - [06026d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe>) Resolve all 14 TODO\(reconstruction\) audit annotations — havaianasdestruido (2026\-10\-09)
+          - [2dfe0ab](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2dfe0abd115312f7b9e7c139136ddb0d5e3f4e59>) Merge pull request \#5 from havaianasdestruido\/arena\/01a101a4\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
+          - [43f5c57](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5>) fix\(website\)\: address review feedback on workflow permissions, reduced m — havaianasdestruido (2026\-10\-03)
+          - [1bf19ea](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1bf19ea8727360b9dd4e8cb515a6b4af12938b50>) website\: use Jekyll for primary webpage and Docusaurus for \/docs — havaianasdestruido (2026\-10\-03)
+          - [df141b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/df141b4cac7d81e04701c04265ae402a8cc8ae4b>) Atualizar o build\-projects\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [484f021](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/484f021590c8647a764fceff93b6b2a0350b389b>) Merge pull request \#4 from havaianasdestruido\/arena\/01a0fe24\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
+          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
+          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp/?after=b7baaca3cf47e83c5debaa0755065ca6d1f5800b+34>)
+          - [3d63162](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3d6316222f68ce86e7163f39b301ed7b272c2c93>) submodules\: bump mmr\-gui to 86e9125 \(full 21\-DLL suite browser, CI, READ — UltimateQuack (2026\-08\-03)
+          - [9a9b90c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9a9b90c7b7533eab171d6259eecaccb782ca61e7>) submodules\: bump mmr\-gui to 2508d97 \(UxControlsCreateObject stdcall arit — UltimateQuack (2026\-08\-03)
+          - [063139b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/063139bafd0c471f6180a835cd7671bcb9802e13>) submodules\: add mmr\-cli, mmr\-gui, mmr\-python integration test harnesses — UltimateQuack (2026\-08\-03)
+          - [bc80745](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc80745a3c58c6efb7be68b2a2922f5b63ee3a13>) fix\: wlidcli WLGetEnvironment returns S\_OK after allocating env string — UltimateQuack (2026\-08\-01)
+          - [06739dd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06739dd035dd025d4821aa3609fc14557884a9f6>) test\: remove language\-stub test scripts \(rust\/node\/php\/csharp\/cpp\/batch\/ — UltimateQuack (2026\-08\-01)
+          - [63b5e74](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/63b5e74678f7722b81fd4df7e66e4877afd2b3fb>) test\: cpp — basic DLL load — UltimateQuack (2026\-08\-01)
+          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
+          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
+          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp/?after=185ecf7049f6cd09071c9a4aea6fe7c93ac99b45+34>)
+          - [0abf7b3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0abf7b3e5709ef636fe65e3fd2e9530dd6f2fcbe>) fix\: TimelineController — seek overflow guards, zero\-duration clamping, — UltimateQuack (2026\-07\-30)
+          - [875b13a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/875b13acd52e19d7d93e12f62d91a01e8118dcd2>) fix\: PreviewPresenter — stop race, pause render, remove dead callback — UltimateQuack (2026\-07\-30)
+          - [1c002b9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1c002b950478a122574b846ad84406f437f7e825>) fix\: PlaybackController \- prevent COM session leak on CreateSession fail — UltimateQuack (2026\-07\-30)
+          - [29e06fd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/29e06fd775731c4b8d0f4fa276a5fdb22aef35cd>) fix\: Theme\/Templates — memory leaks in ThemeMid \(default effect template — UltimateQuack (2026\-07\-30)
+          - [b25a68c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b25a68c161d3477616a7513cce7b43fc20f26aa8>) fix\: wlidcli\/DmxBici\/MetadataSys — thread\-safety fixes — UltimateQuack (2026\-07\-30)
+          - [aaaf468](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/aaaf468924fac9b1b6ecb742103d560ff2c8f229>) fix\: ThumbnailCache — thread safety, LRU eviction, staleness detection — UltimateQuack (2026\-07\-30)
+          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
+          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
+          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
+          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp/?after=4868658a46edaa3d6db2314200abc20c685f55d2+34>)
+          - [863d64a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/863d64a44c8f7cda5d34e80e2f0dcb0ce2838287>) cleanup\: remove debug artifact test\_minimal\.c — UltimateQuack (2026\-07\-28)
+          - [baaa467](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/baaa467748633fc755c3a29b32dd3f65e615b9e6>) test\(WLXVideoAcquireWizard\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [614f48e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/614f48ee102e9fc44b14965579e3cb8eea14abc2>) test\(wlxclip\.dll\)\: dedicated test harness for clipboard exports — UltimateQuack (2026\-07\-28)
+          - [cdae0f4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdae0f4052ef01644b9cb09cfe0b85ba874dcece>) Revert "test\(WLXCodecHost\.exe\)\: dedicated test harness" — UltimateQuack (2026\-07\-28)
+          - [81619d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/81619d06e7edd2a40903adc34659622265d6818d>) test\(WLXCodecHostPS\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [cfddcdf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cfddcdf0d036abbd5010ea85840386108ce4838a>) test\(WLXCodecHost\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
+          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
+          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
+          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
+      - [arena\/caeabdf4\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/caeabdf4-windowsmoviemakerdecomp>) — HEAD: `c7b123d`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp>)
+          - [c7b123d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c7b123d797cb40c86d9008a50dab6a44205d8ea8>) fix\: address review findings across inventory, datetime parsing, close f — havaianasdestruido (2026\-10\-10)
+          - [8e6ee45](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8e6ee45c5d70754847175dada6f6d5e8f950ae6e>) feat\: complete remaining decomp gaps \+ 1\:1 UI shell reconstruction — havaianasdestruido (2026\-10\-10)
+          - [14d018a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/14d018a6457044ea450a72d989de48e1a4034490>) Merge pull request \#8 from havaianasdestruido\/bolt\-x3dreader\-zero\-copy\-p — PatoFlamejanteTV (2026\-10\-10)
+          - [b955764](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b955764e7ba9ba8dcdcbadaa909b9a9bd799ff29>) Merge branch 'main' into bolt\-x3dreader\-zero\-copy\-parsing\-29826555327146 — PatoFlamejanteTV (2026\-10\-10)
+          - [797b47b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/797b47b8f4fe1b769423de2e08a447f2441d5ad7>) ⚡ Bolt\: Eliminate large string copies in X3DReader — google\-labs\-jules\[bot\] (2026\-10\-10)
+          - [b0f33e4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b0f33e472823362dea1217345e63442c79feaea6>) Merge pull request \#7 from havaianasdestruido\/arena\/3a45a1a0\-windowsmovi — PatoFlamejanteTV (2026\-10\-10)
+          - [d57aec6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57aec6abcdf206569dcbe76464e9982fcc667cf>) ⚡ Optimize homepage hero image transfer with WebP — havaianasdestruido (2026\-10\-10)
+          - [6eaae16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6eaae163e87df91898f299b30278dd2c3cdb013c>) Merge pull request \#6 from havaianasdestruido\/arena\/b2afcea8\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-09)
+          - [06026d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe>) Resolve all 14 TODO\(reconstruction\) audit annotations — havaianasdestruido (2026\-10\-09)
+          - [2dfe0ab](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2dfe0abd115312f7b9e7c139136ddb0d5e3f4e59>) Merge pull request \#5 from havaianasdestruido\/arena\/01a101a4\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp/?after=5fa9f564cbfbe902bb9bd17f7b371ceeb0a63e1d+34>)
+          - [af63df7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/af63df74bc3392b91e07d059b93803b71ecde26f>) feat\: real implementations for WLXMediaPublishSubscribe, WLXPipeline, WL — UltimateQuack (2026\-08\-05)
+          - [2e60efc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2e60efc6b2b75b3fa99be04cef6e21b5a2223f0c>) feat\: implement MetadataSys \+ WLXFaceRecognition, fix compile errors acr — UltimateQuack (2026\-08\-05)
+          - [887e185](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/887e185e2952963b5e906d5a3fd19f90e15fe9cb>) feat\: real implementations for supporting DLLs \+ add\-in ABI \+ build fixe — UltimateQuack (2026\-08\-05)
+          - [cf53c53](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cf53c536a9d90275974f95798d389ee0d6665317>) chore\: add all new apps as submodules — UltimateQuack (2026\-08\-03)
+          - [93ba32c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/93ba32cddc7fdc5f3ec7c95b976527b1061ba8f2>) Change Dependabot update interval to daily — havaianasdestruido (2026\-08\-03)
+          - [16ebf55](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/16ebf55f1daa9427535345da4dcc42ac0fb65d65>) refactor\: move integration test submodules under tests\/ — UltimateQuack (2026\-08\-03)
+          - [cdb3136](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdb313600bc88512993dabd6fc041a3d220c16f3>) chore\: point submodules at GitHub remotes — UltimateQuack (2026\-08\-03)
+          - [b7baaca](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b7baaca3cf47e83c5debaa0755065ca6d1f5800b>) submodules\: bump mmr\-cli to 0def37a and mmr\-python to 0dfddee \(full 21\-D — UltimateQuack (2026\-08\-03)
+          - [3d63162](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3d6316222f68ce86e7163f39b301ed7b272c2c93>) submodules\: bump mmr\-gui to 86e9125 \(full 21\-DLL suite browser, CI, READ — UltimateQuack (2026\-08\-03)
+          - [9a9b90c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9a9b90c7b7533eab171d6259eecaccb782ca61e7>) submodules\: bump mmr\-gui to 2508d97 \(UxControlsCreateObject stdcall arit — UltimateQuack (2026\-08\-03)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp/?after=4b66717c013872dd5ceddf4376d21e9bf96dd46f+34>)
+          - [d501108](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d5011083790d04b888110c92348f788e551a892d>) fix\: clean full\-solution Debug build — 25 binaries compile — UltimateQuack (2026\-07\-31)
+          - [a8bc47b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a8bc47bcc3701dcda3f28012b44bb2db0371e1d2>) fix\: Legacy UI — GDI\+ modernized for Win10 SDK \(Font\/Matrix are non\-copy — UltimateQuack (2026\-07\-31)
+          - [fde4194](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fde4194369b0da90bb2f41166d6e6c1e40c6900f>) fix\: SundanceAppDataContext — add connection\-point property notification — UltimateQuack (2026\-07\-31)
+          - [15c6919](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/15c691917238f000fd4df04079af10b1d0ae7182>) fix\: VideoProc\/TextureInterop\/SyncVideoSource — format\-aware frame pitch — UltimateQuack (2026\-07\-31)
+          - [71c58ac](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/71c58ac34c96dedf22063cf9b4060844233f0a9a>) fix\: PreviewDataContext — push property\-change notifications on presente — UltimateQuack (2026\-07\-31)
+          - [bf3b68d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bf3b68d3ff907784d92bd1b06d9f9b532477f754>) fix\: RibbonSites — Shutdown\(\) now resets all site state, CMRUSite guards — UltimateQuack (2026\-07\-31)
+          - [e11dec5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e11dec588183d07cf905c1894a8e252370a47caf>) fix\: MediaItem — type\-safe proxy transcode state machine, magic number r — UltimateQuack (2026\-07\-31)
+          - [185ecf7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/185ecf7049f6cd09071c9a4aea6fe7c93ac99b45>) fix\: AVCapture — added null HWND check in VideoCapture\:\:StartPreview — UltimateQuack (2026\-07\-31)
+          - [0abf7b3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0abf7b3e5709ef636fe65e3fd2e9530dd6f2fcbe>) fix\: TimelineController — seek overflow guards, zero\-duration clamping, — UltimateQuack (2026\-07\-30)
+          - [875b13a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/875b13acd52e19d7d93e12f62d91a01e8118dcd2>) fix\: PreviewPresenter — stop race, pause render, remove dead callback — UltimateQuack (2026\-07\-30)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp/?after=d5da6b40025df1e0df9c715fca060e832607b1c2+34>)
+          - [5a8fe6d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5a8fe6de5e0990345a4c4f1a2602283ab101c193>) WLXAlbumDownloadWizard\: add test harness — UltimateQuack (2026\-07\-28)
+          - [bc20aa3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc20aa3523e7e9910e917935403fa9064607ad65>) WLFacebookPlugin\: add analysis — UltimateQuack (2026\-07\-28)
+          - [4549eb7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4549eb77de66a3cf34e141df91e28e08731ea663>) wlidux \(Shared\)\: add analysis — UltimateQuack (2026\-07\-28)
+          - [f67702b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f67702be4f3599fa2aa1360dc81af325a699ec33>) Shared\: add test harness — UltimateQuack (2026\-07\-28)
+          - [3154b52](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3154b52dc92d7b108d0f58ca507058cf59721fd4>) WLAVRes \(Shared\)\: add analysis — UltimateQuack (2026\-07\-28)
+          - [a0c8c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a0c8c4c34459a33deb1957cfd48458006685c961>) PhotoViewerShimx64\: add analysis — UltimateQuack (2026\-07\-28)
+          - [473a2a3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/473a2a3bd0076c387c5cb820de396cd12db11488>) MovieMakerCore\: add raw data dumps — UltimateQuack (2026\-07\-28)
+          - [4868658](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4868658a46edaa3d6db2314200abc20c685f55d2>) MovieMakerExe\: update analysis\.md — UltimateQuack (2026\-07\-28)
+          - [863d64a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/863d64a44c8f7cda5d34e80e2f0dcb0ce2838287>) cleanup\: remove debug artifact test\_minimal\.c — UltimateQuack (2026\-07\-28)
+          - [baaa467](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/baaa467748633fc755c3a29b32dd3f65e615b9e6>) test\(WLXVideoAcquireWizard\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+      - [arena\/cb089b95\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/cb089b95-windowsmoviemakerdecomp>) — HEAD: `fa8dd5a`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp>)
+          - [fa8dd5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fa8dd5ac9e9c78a429dae5a3ddce5381361c4f01>) perf\(ui\)\: cull offscreen filmstrip clips O\(N\) \-&gt; O\(log N \+ visible\) — havaianasdestruido (2026\-11\-29)
+          - [c8b7c94](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c8b7c9432d4a5051f3c53d9628d783daa65ec120>) perf\(project\)\: index extent track lookup in ReadEffectsElement O\(F\*E\) \-&gt; — havaianasdestruido (2026\-11\-29)
+          - [18feabc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/18feabca72f56917118d25515650cd7dc245d4ac>) perf\(clipboard\)\: index media lookup in SerializeSelection O\(E\*M\) \-&gt; O\(E\+ — havaianasdestruido (2026\-11\-29)
+          - [7538719](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/753871985d29132d119db3656de4547051c6c2bc>) Merge pull request \#45 from havaianasdestruido\/arena\/70d0a622\-windowsmov — PatoFlamejanteTV (2026\-11\-28)
+          - [147acc6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/147acc6775a026d6b064fbbc45ee459d1bf0163e>) perf\(pe\-analyzer\)\: index export ordinals to avoid quadratic scans — havaianasdestruido (2026\-11\-28)
+          - [72c2988](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/72c2988e8ebd8c2cd3b337378b0195b020dd685d>) Merge pull request \#44 from havaianasdestruido\/bolt\/optimize\-x3dreader\-a — PatoFlamejanteTV (2026\-11\-11)
+          - [0160532](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0160532c270b6dbda6cf84ac1657fbc96dee2ce6>) Optimize X3DReader string allocations in parsing hot\-paths — google\-labs\-jules\[bot\] (2026\-11\-11)
+          - [476fc0a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/476fc0a15295ed7fa37bd20bc5578771988948bd>) Merge pull request \#43 from havaianasdestruido\/bolt\-optimize\-x3d\-scalar\- — PatoFlamejanteTV (2026\-11\-08)
+          - [79c02d2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/79c02d2749dec05968005bcf3105ed56abd757ff>) ⚡ Bolt\: \[performance improvement\] X3DReader zero\-allocation scalar parsi — google\-labs\-jules\[bot\] (2026\-11\-08)
+          - [295fbb9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/295fbb935ea5c3161ef2536ec3fe4399cdcb4633>) Merge pull request \#42 from havaianasdestruido\/bolt\/x3dreader\-zero\-copy\- — PatoFlamejanteTV (2026\-11\-07)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp/?after=14263d35d7bee1d6b67fc0b30a07cf2775f7de6b+34>)
+          - [7f709d3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7f709d3158feabdb4b1fe3b76c4d000d4a8279e3>) test\: add portable regressions for audit batch \(\#15, \#16, \#17, \#18, \#19, — havaianasdestruido (2026\-10\-16)
+          - [7d8ad9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7d8ad9a13b408e1a32c5522387be6f64d419188f>) build\: refresh docs dependencies and document remaining braces waiver \(\# — havaianasdestruido (2026\-10\-16)
+          - [1931998](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1931998515fe00d456d1e3bf0b991d2fad3e0444>) fix\: restore automatic builds and scope ephemeral mirror credentials \(\#2 — havaianasdestruido (2026\-10\-16)
+          - [2e446bb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2e446bbb2c6b64562b6ebc47da10ee631dc85f96>) fix\: make PE parity and runtime build tools trustworthy \(\#26, \#27, \#28, — havaianasdestruido (2026\-10\-16)
+          - [a80df7d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a80df7dfd4bfe5869b2cc0b20db7ba51d5d2a76b>) fix\: remove unused project model and defer dormant preview ownership \(\#2 — havaianasdestruido (2026\-10\-16)
+          - [0f3982d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0f3982d8f5de610933a9aafb35a366dc34e6ecc6>) fix\: negotiate RGB32 and safely upload bounded playback frames \(\#24\) — havaianasdestruido (2026\-10\-16)
+          - [2a4e44b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2a4e44b721e06a2269f18af830d72ea6d1c6170b>) fix\: preserve worker, queue, history and recovery invariants \(\#18, \#19, — havaianasdestruido (2026\-10\-16)
+          - [4dfcdff](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4dfcdff8fabb281d98bcb9e614a80898cac82e40>) fix\: bound MP4 boxes and truncated scene parsing \(\#15, \#16, \#17\) — havaianasdestruido (2026\-10\-16)
+          - [a0eccb3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a0eccb3fd1415846250049ef64177b9965890ff6>) Merge pull request \#33 from havaianasdestruido\/bolt\-performance\-reserve\- — PatoFlamejanteTV (2026\-10\-16)
+          - [dee50b6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/dee50b6fdc85c51f347a5e274aadc8d235d25f3f>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector in PatternMes — google\-labs\-jules\[bot\] (2026\-10\-16)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp/?after=484f021590c8647a764fceff93b6b2a0350b389b+34>)
+          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
+          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
+          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
+          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [a129e04](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a129e04a21227883e148e93ac852cf47054e71ae>) ci\: build each CMake project — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [313c023](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/313c023f9836d854d2fd05fe5b10b93667b67db3>) Merge pull request \#1 from havaianasdestruido\/codex\/add\-todos\-to\-unfinis — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [0587ed0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186>) Add reconstruction TODO audit annotations — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [6ade6bf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6ade6bf4e75edb026978b4779b11e6bfe622e087>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp/?after=63b5e74678f7722b81fd4df7e66e4877afd2b3fb+34>)
+          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
+          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
+          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
+          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
+          - [327e607](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/327e6072caef4364bbb4eb772bb9d3e9be7cf132>) test — UltimateQuack (2026\-08\-01)
+          - [6a1c6f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6a1c6f78c9460d44f7b2af4f67757dd8b13cda33>) fix\: WLXVideoTrim — abort DLL load if COM init fails — UltimateQuack (2026\-07\-31)
+          - [5294975](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5294975c3789df7114e4ff47bbeec58f8e5b1614>) fix\: WLXSlideshow — initialize GdiplusStartupInput to avoid uninitialize — UltimateQuack (2026\-07\-31)
+          - [567ee7a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/567ee7a870df0e8d7fc0aa689d50570cf0029b41>) fix\: WLXPhotoCinematic — prevent division by zero, init GDI\+ correctly, — UltimateQuack (2026\-07\-31)
+      - [arena\/01a0fd75\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a0fd75-windowsmoviemakerdecomp>) — HEAD: `4a2ece5`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp>)
+          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
+          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
+          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [a129e04](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a129e04a21227883e148e93ac852cf47054e71ae>) ci\: build each CMake project — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [313c023](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/313c023f9836d854d2fd05fe5b10b93667b67db3>) Merge pull request \#1 from havaianasdestruido\/codex\/add\-todos\-to\-unfinis — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [0587ed0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186>) Add reconstruction TODO audit annotations — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [6ade6bf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6ade6bf4e75edb026978b4779b11e6bfe622e087>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
+          - [18892fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/18892fc883f2e3d411384532a3baf6e95c2c06fd>) Add \.imgbotconfig for aggressive image compression — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
+          - [d570944](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57094460078a84b7616959b6c633dae90c07913>) docs\: add star history chart — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-20)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp/?after=30ddd9af6310ca14ff6c218be536d2b5e567e924+34>)
+          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
+          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
+          - [327e607](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/327e6072caef4364bbb4eb772bb9d3e9be7cf132>) test — UltimateQuack (2026\-08\-01)
+          - [6a1c6f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6a1c6f78c9460d44f7b2af4f67757dd8b13cda33>) fix\: WLXVideoTrim — abort DLL load if COM init fails — UltimateQuack (2026\-07\-31)
+          - [5294975](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5294975c3789df7114e4ff47bbeec58f8e5b1614>) fix\: WLXSlideshow — initialize GdiplusStartupInput to avoid uninitialize — UltimateQuack (2026\-07\-31)
+          - [567ee7a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/567ee7a870df0e8d7fc0aa689d50570cf0029b41>) fix\: WLXPhotoCinematic — prevent division by zero, init GDI\+ correctly, — UltimateQuack (2026\-07\-31)
+          - [3935677](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/393567714da9f0c5d05ea0dca24535e178645e29>) fix\: WLXMovieLibrary — invalidate thumbnail releases bitmap — UltimateQuack (2026\-07\-31)
+          - [8a634b2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8a634b2ee09e21921b19ebd744e66f5b01743a33>) fix\: WLXMediaPublishSubscribe — remove invalid WinInet cleanup — UltimateQuack (2026\-07\-31)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp/?after=2d5a0a0b55ad893979c505b3f41e1dc418558e39+34>)
+          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
+          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
+          - [75025ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/75025ce518daeb7c7d94fdb3f44dceedeb0d140f>) Phase 6\: Playback &amp; Rendering Pipeline — GPURenderer, PlaybackEngine, Ti — UltimateQuack (2026\-07\-30)
+          - [7702892](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7702892246bc6c653a289a0403d0061d9a36aa65>) Switch ProjectManager to pure C\+\+ XML serialization \(remove tinyxml2\), a — UltimateQuack (2026\-07\-30)
+          - [362e4b5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/362e4b523fd61c820d3f715eea4ce6f3c9a87660>) Full UI implementation – rendering, layout, event system, control text, — UltimateQuack (2026\-07\-30)
+          - [386fd6e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/386fd6eb3d0b22b4e141fa237d514c84ca07bcba>) Phase 4\: event system, control rendering, dialog hosting — UltimateQuack (2026\-07\-29)
+          - [f42bef2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f42bef2ba7ab98ea32f7ac8f7981bbf65944ae6e>) Phase 3\: UXCore rendering pipeline &amp; layout engine — UltimateQuack (2026\-07\-29)
+          - [9c9c6ba](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9c9c6ba4fdb49a56e242b16950beb81c781bcc49>) Full UXCore sprint\: DirectUI stub framework, build fixes, resource infra — UltimateQuack (2026\-07\-29)
+          - [e24afc2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e24afc23991f2f6f810350d347bd84f8458b1d81>) Add WLXPhotoSqm\.dll stub \(44 SQM telemetry exports\) — UltimateQuack (2026\-07\-29)
+          - [3cff752](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3cff7529fa5c79cf66f2b29b3d76bc035960a484>) Add wlidcli\.dll stub \(7 ordinal exports for Live ID auth\) — UltimateQuack (2026\-07\-29)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp/?after=5e8de77078afba4337fa32ee440799c56594935c+34>)
+          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
+          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
+          - [7dcb323](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7dcb32360677c59c404b88078925b54ca6e3ae4a>) test\(WLXPhotoGalleryRepair\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [88e16fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/88e16fcbdf4100e56afc12946768a42f76f75885>) test\(WLXVAFilt\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [4c15053](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4c150535406cb913cfb0d619bb9113f63816c15a>) test\(WLXPhotoViewer\.dll\)\: dedicated harness for 6 exports \+ COM probing — UltimateQuack (2026\-07\-28)
+          - [23bfa1a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/23bfa1a3f072230d822b72b724be79a8b505f482>) test\(AlbumDownloadProtocolHandler\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [2857f48](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2857f488f9e2ad250f8302bbbdab260b0c518a46>) test\(WLXImageTranscode\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [59ae83f](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/59ae83f6eb2a0e545cf72f46f3fbce13052b6ad6>) test\(WLXPhotoLibraryMain\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [986b4ee](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/986b4ee87de6b92e6ba083688ff4e990041019f1>) test\(WLXGrinderScheduler\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [8510a6a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8510a6a0c74dfec99bd050a71a083e41f472c747>) test\(WLXPhotoAcq\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+      - [arena\/01a0fe24\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a0fe24-windowsmoviemakerdecomp>) — HEAD: `b575d5a`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp>)
+          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
+          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
+          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
+          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [a129e04](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a129e04a21227883e148e93ac852cf47054e71ae>) ci\: build each CMake project — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [313c023](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/313c023f9836d854d2fd05fe5b10b93667b67db3>) Merge pull request \#1 from havaianasdestruido\/codex\/add\-todos\-to\-unfinis — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [0587ed0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186>) Add reconstruction TODO audit annotations — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [6ade6bf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6ade6bf4e75edb026978b4779b11e6bfe622e087>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp/?after=63b5e74678f7722b81fd4df7e66e4877afd2b3fb+34>)
+          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
+          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
+          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
+          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
+          - [327e607](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/327e6072caef4364bbb4eb772bb9d3e9be7cf132>) test — UltimateQuack (2026\-08\-01)
+          - [6a1c6f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6a1c6f78c9460d44f7b2af4f67757dd8b13cda33>) fix\: WLXVideoTrim — abort DLL load if COM init fails — UltimateQuack (2026\-07\-31)
+          - [5294975](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5294975c3789df7114e4ff47bbeec58f8e5b1614>) fix\: WLXSlideshow — initialize GdiplusStartupInput to avoid uninitialize — UltimateQuack (2026\-07\-31)
+          - [567ee7a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/567ee7a870df0e8d7fc0aa689d50570cf0029b41>) fix\: WLXPhotoCinematic — prevent division by zero, init GDI\+ correctly, — UltimateQuack (2026\-07\-31)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp/?after=aaaf468924fac9b1b6ecb742103d560ff2c8f229+34>)
+          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
+          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
+          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
+          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
+          - [75025ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/75025ce518daeb7c7d94fdb3f44dceedeb0d140f>) Phase 6\: Playback &amp; Rendering Pipeline — GPURenderer, PlaybackEngine, Ti — UltimateQuack (2026\-07\-30)
+          - [7702892](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7702892246bc6c653a289a0403d0061d9a36aa65>) Switch ProjectManager to pure C\+\+ XML serialization \(remove tinyxml2\), a — UltimateQuack (2026\-07\-30)
+          - [362e4b5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/362e4b523fd61c820d3f715eea4ce6f3c9a87660>) Full UI implementation – rendering, layout, event system, control text, — UltimateQuack (2026\-07\-30)
+          - [386fd6e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/386fd6eb3d0b22b4e141fa237d514c84ca07bcba>) Phase 4\: event system, control rendering, dialog hosting — UltimateQuack (2026\-07\-29)
+          - [f42bef2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f42bef2ba7ab98ea32f7ac8f7981bbf65944ae6e>) Phase 3\: UXCore rendering pipeline &amp; layout engine — UltimateQuack (2026\-07\-29)
+          - [9c9c6ba](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9c9c6ba4fdb49a56e242b16950beb81c781bcc49>) Full UXCore sprint\: DirectUI stub framework, build fixes, resource infra — UltimateQuack (2026\-07\-29)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp/?after=cfddcdf0d036abbd5010ea85840386108ce4838a+34>)
+          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
+          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
+          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
+          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
+          - [7dcb323](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7dcb32360677c59c404b88078925b54ca6e3ae4a>) test\(WLXPhotoGalleryRepair\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [88e16fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/88e16fcbdf4100e56afc12946768a42f76f75885>) test\(WLXVAFilt\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [4c15053](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4c150535406cb913cfb0d619bb9113f63816c15a>) test\(WLXPhotoViewer\.dll\)\: dedicated harness for 6 exports \+ COM probing — UltimateQuack (2026\-07\-28)
+          - [23bfa1a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/23bfa1a3f072230d822b72b724be79a8b505f482>) test\(AlbumDownloadProtocolHandler\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [2857f48](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2857f488f9e2ad250f8302bbbdab260b0c518a46>) test\(WLXImageTranscode\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [59ae83f](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/59ae83f6eb2a0e545cf72f46f3fbce13052b6ad6>) test\(WLXPhotoLibraryMain\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+      - [arena\/01a101a4\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a101a4-windowsmoviemakerdecomp>) — HEAD: `43f5c57`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp>)
+          - [43f5c57](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5>) fix\(website\)\: address review feedback on workflow permissions, reduced m — havaianasdestruido (2026\-10\-03)
+          - [1bf19ea](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1bf19ea8727360b9dd4e8cb515a6b4af12938b50>) website\: use Jekyll for primary webpage and Docusaurus for \/docs — havaianasdestruido (2026\-10\-03)
+          - [df141b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/df141b4cac7d81e04701c04265ae402a8cc8ae4b>) Atualizar o build\-projects\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [484f021](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/484f021590c8647a764fceff93b6b2a0350b389b>) Merge pull request \#4 from havaianasdestruido\/arena\/01a0fe24\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
+          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
+          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
+          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp/?after=9a9b90c7b7533eab171d6259eecaccb782ca61e7+34>)
+          - [063139b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/063139bafd0c471f6180a835cd7671bcb9802e13>) submodules\: add mmr\-cli, mmr\-gui, mmr\-python integration test harnesses — UltimateQuack (2026\-08\-03)
+          - [bc80745](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc80745a3c58c6efb7be68b2a2922f5b63ee3a13>) fix\: wlidcli WLGetEnvironment returns S\_OK after allocating env string — UltimateQuack (2026\-08\-01)
+          - [06739dd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06739dd035dd025d4821aa3609fc14557884a9f6>) test\: remove language\-stub test scripts \(rust\/node\/php\/csharp\/cpp\/batch\/ — UltimateQuack (2026\-08\-01)
+          - [63b5e74](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/63b5e74678f7722b81fd4df7e66e4877afd2b3fb>) test\: cpp — basic DLL load — UltimateQuack (2026\-08\-01)
+          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
+          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
+          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
+          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
+          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp/?after=875b13acd52e19d7d93e12f62d91a01e8118dcd2+34>)
+          - [1c002b9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1c002b950478a122574b846ad84406f437f7e825>) fix\: PlaybackController \- prevent COM session leak on CreateSession fail — UltimateQuack (2026\-07\-30)
+          - [29e06fd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/29e06fd775731c4b8d0f4fa276a5fdb22aef35cd>) fix\: Theme\/Templates — memory leaks in ThemeMid \(default effect template — UltimateQuack (2026\-07\-30)
+          - [b25a68c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b25a68c161d3477616a7513cce7b43fc20f26aa8>) fix\: wlidcli\/DmxBici\/MetadataSys — thread\-safety fixes — UltimateQuack (2026\-07\-30)
+          - [aaaf468](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/aaaf468924fac9b1b6ecb742103d560ff2c8f229>) fix\: ThumbnailCache — thread safety, LRU eviction, staleness detection — UltimateQuack (2026\-07\-30)
+          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
+          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
+          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
+          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
+          - [75025ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/75025ce518daeb7c7d94fdb3f44dceedeb0d140f>) Phase 6\: Playback &amp; Rendering Pipeline — GPURenderer, PlaybackEngine, Ti — UltimateQuack (2026\-07\-30)
+          - [7702892](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7702892246bc6c653a289a0403d0061d9a36aa65>) Switch ProjectManager to pure C\+\+ XML serialization \(remove tinyxml2\), a — UltimateQuack (2026\-07\-30)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp/?after=baaa467748633fc755c3a29b32dd3f65e615b9e6+34>)
+          - [614f48e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/614f48ee102e9fc44b14965579e3cb8eea14abc2>) test\(wlxclip\.dll\)\: dedicated test harness for clipboard exports — UltimateQuack (2026\-07\-28)
+          - [cdae0f4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdae0f4052ef01644b9cb09cfe0b85ba874dcece>) Revert "test\(WLXCodecHost\.exe\)\: dedicated test harness" — UltimateQuack (2026\-07\-28)
+          - [81619d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/81619d06e7edd2a40903adc34659622265d6818d>) test\(WLXCodecHostPS\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [cfddcdf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cfddcdf0d036abbd5010ea85840386108ce4838a>) test\(WLXCodecHost\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
+          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
+          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
+          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
+          - [7dcb323](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7dcb32360677c59c404b88078925b54ca6e3ae4a>) test\(WLXPhotoGalleryRepair\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [88e16fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/88e16fcbdf4100e56afc12946768a42f76f75885>) test\(WLXVAFilt\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+      - [arena\/3a45a1a0\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/3a45a1a0-windowsmoviemakerdecomp>) — HEAD: `d57aec6`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp>)
+          - [d57aec6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57aec6abcdf206569dcbe76464e9982fcc667cf>) ⚡ Optimize homepage hero image transfer with WebP — havaianasdestruido (2026\-10\-10)
+          - [6eaae16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6eaae163e87df91898f299b30278dd2c3cdb013c>) Merge pull request \#6 from havaianasdestruido\/arena\/b2afcea8\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-09)
+          - [06026d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe>) Resolve all 14 TODO\(reconstruction\) audit annotations — havaianasdestruido (2026\-10\-09)
+          - [2dfe0ab](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2dfe0abd115312f7b9e7c139136ddb0d5e3f4e59>) Merge pull request \#5 from havaianasdestruido\/arena\/01a101a4\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
+          - [43f5c57](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5>) fix\(website\)\: address review feedback on workflow permissions, reduced m — havaianasdestruido (2026\-10\-03)
+          - [1bf19ea](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1bf19ea8727360b9dd4e8cb515a6b4af12938b50>) website\: use Jekyll for primary webpage and Docusaurus for \/docs — havaianasdestruido (2026\-10\-03)
+          - [df141b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/df141b4cac7d81e04701c04265ae402a8cc8ae4b>) Atualizar o build\-projects\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [484f021](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/484f021590c8647a764fceff93b6b2a0350b389b>) Merge pull request \#4 from havaianasdestruido\/arena\/01a0fe24\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
+          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp/?after=16ebf55f1daa9427535345da4dcc42ac0fb65d65+34>)
+          - [cdb3136](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdb313600bc88512993dabd6fc041a3d220c16f3>) chore\: point submodules at GitHub remotes — UltimateQuack (2026\-08\-03)
+          - [b7baaca](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b7baaca3cf47e83c5debaa0755065ca6d1f5800b>) submodules\: bump mmr\-cli to 0def37a and mmr\-python to 0dfddee \(full 21\-D — UltimateQuack (2026\-08\-03)
+          - [3d63162](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3d6316222f68ce86e7163f39b301ed7b272c2c93>) submodules\: bump mmr\-gui to 86e9125 \(full 21\-DLL suite browser, CI, READ — UltimateQuack (2026\-08\-03)
+          - [9a9b90c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9a9b90c7b7533eab171d6259eecaccb782ca61e7>) submodules\: bump mmr\-gui to 2508d97 \(UxControlsCreateObject stdcall arit — UltimateQuack (2026\-08\-03)
+          - [063139b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/063139bafd0c471f6180a835cd7671bcb9802e13>) submodules\: add mmr\-cli, mmr\-gui, mmr\-python integration test harnesses — UltimateQuack (2026\-08\-03)
+          - [bc80745](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc80745a3c58c6efb7be68b2a2922f5b63ee3a13>) fix\: wlidcli WLGetEnvironment returns S\_OK after allocating env string — UltimateQuack (2026\-08\-01)
+          - [06739dd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06739dd035dd025d4821aa3609fc14557884a9f6>) test\: remove language\-stub test scripts \(rust\/node\/php\/csharp\/cpp\/batch\/ — UltimateQuack (2026\-08\-01)
+          - [63b5e74](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/63b5e74678f7722b81fd4df7e66e4877afd2b3fb>) test\: cpp — basic DLL load — UltimateQuack (2026\-08\-01)
+          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
+          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp/?after=bf3b68d3ff907784d92bd1b06d9f9b532477f754+34>)
+          - [e11dec5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e11dec588183d07cf905c1894a8e252370a47caf>) fix\: MediaItem — type\-safe proxy transcode state machine, magic number r — UltimateQuack (2026\-07\-31)
+          - [185ecf7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/185ecf7049f6cd09071c9a4aea6fe7c93ac99b45>) fix\: AVCapture — added null HWND check in VideoCapture\:\:StartPreview — UltimateQuack (2026\-07\-31)
+          - [0abf7b3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0abf7b3e5709ef636fe65e3fd2e9530dd6f2fcbe>) fix\: TimelineController — seek overflow guards, zero\-duration clamping, — UltimateQuack (2026\-07\-30)
+          - [875b13a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/875b13acd52e19d7d93e12f62d91a01e8118dcd2>) fix\: PreviewPresenter — stop race, pause render, remove dead callback — UltimateQuack (2026\-07\-30)
+          - [1c002b9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1c002b950478a122574b846ad84406f437f7e825>) fix\: PlaybackController \- prevent COM session leak on CreateSession fail — UltimateQuack (2026\-07\-30)
+          - [29e06fd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/29e06fd775731c4b8d0f4fa276a5fdb22aef35cd>) fix\: Theme\/Templates — memory leaks in ThemeMid \(default effect template — UltimateQuack (2026\-07\-30)
+          - [b25a68c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b25a68c161d3477616a7513cce7b43fc20f26aa8>) fix\: wlidcli\/DmxBici\/MetadataSys — thread\-safety fixes — UltimateQuack (2026\-07\-30)
+          - [aaaf468](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/aaaf468924fac9b1b6ecb742103d560ff2c8f229>) fix\: ThumbnailCache — thread safety, LRU eviction, staleness detection — UltimateQuack (2026\-07\-30)
+          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
+          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp/?after=a0c8c4c34459a33deb1957cfd48458006685c961+34>)
+          - [473a2a3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/473a2a3bd0076c387c5cb820de396cd12db11488>) MovieMakerCore\: add raw data dumps — UltimateQuack (2026\-07\-28)
+          - [4868658](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4868658a46edaa3d6db2314200abc20c685f55d2>) MovieMakerExe\: update analysis\.md — UltimateQuack (2026\-07\-28)
+          - [863d64a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/863d64a44c8f7cda5d34e80e2f0dcb0ce2838287>) cleanup\: remove debug artifact test\_minimal\.c — UltimateQuack (2026\-07\-28)
+          - [baaa467](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/baaa467748633fc755c3a29b32dd3f65e615b9e6>) test\(WLXVideoAcquireWizard\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [614f48e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/614f48ee102e9fc44b14965579e3cb8eea14abc2>) test\(wlxclip\.dll\)\: dedicated test harness for clipboard exports — UltimateQuack (2026\-07\-28)
+          - [cdae0f4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdae0f4052ef01644b9cb09cfe0b85ba874dcece>) Revert "test\(WLXCodecHost\.exe\)\: dedicated test harness" — UltimateQuack (2026\-07\-28)
+          - [81619d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/81619d06e7edd2a40903adc34659622265d6818d>) test\(WLXCodecHostPS\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [cfddcdf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cfddcdf0d036abbd5010ea85840386108ce4838a>) test\(WLXCodecHost\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
+          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
+          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
+      - [arena\/3e856fbd\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/3e856fbd-windowsmoviemakerdecomp>) — HEAD: `90a48ce`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp>)
+          - [90a48ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/90a48ce1bdf99197d7e7c42c819e2072c2c471d4>) docs\: refine phased 1\:1 clean\-room TODO plan and cite phase table in REA — havaianasdestruido (2026\-10\-15)
+          - [4555f37](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4555f3712e2f6e59f823d3cc2ce411d738539d04>) Merge pull request \#13 from havaianasdestruido\/arena\/5d2e6e67\-windowsmov — PatoFlamejanteTV (2026\-10\-14)
+          - [400c50e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/400c50e752e5d832ee9e94952396c886aab9e65a>) docs\: add phased 1\:1 clean\-room reconstruction plan \(TODO\.md\) — Arena Agent (2026\-10\-14)
+          - [9e95581](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9e955814f2ef8c34019b2d1980e491b5da8e5565>) Merge pull request \#12 from havaianasdestruido\/bolt\-mesh\-resource\-reserv — PatoFlamejanteTV (2026\-10\-13)
+          - [adedd88](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/adedd88f47de8b0b8f3b58fdaffbab3965eb9b65>) ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural mesh generatio — google\-labs\-jules\[bot\] (2026\-10\-13)
+          - [a7cdf95](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a7cdf9544047c00ee6efd632d9943e63e392ab58>) Merge pull request \#11 from havaianasdestruido\/optimize\-x3d\-parser\-16945 — PatoFlamejanteTV (2026\-10\-13)
+          - [2eb0281](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d>) Refactor X3D array parsing for zero\-allocation performance — google\-labs\-jules\[bot\] (2026\-10\-12)
+          - [388aa75](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/388aa75e00cf2c3b5aeafa914a973b105ac41a32>) Merge pull request \#10 from havaianasdestruido\/bolt\-perf\-x3dreader\-zeroc — PatoFlamejanteTV (2026\-10\-11)
+          - [5051b61](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5051b61da4e789f2a41dc2825cd80df273d97281>) ⚡ Bolt\: \[performance improvement\] — google\-labs\-jules\[bot\] (2026\-10\-11)
+          - [55cdc65](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/55cdc651b544996aba78ed692595cb20316b55a1>) Merge pull request \#9 from havaianasdestruido\/arena\/caeabdf4\-windowsmovi — PatoFlamejanteTV (2026\-10\-10)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=18892fc883f2e3d411384532a3baf6e95c2c06fd+34>)
+          - [d570944](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57094460078a84b7616959b6c633dae90c07913>) docs\: add star history chart — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-20)
+          - [fb99b15](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb99b156973ee401023b9fd8d2d76efb02d0196f>) Create sync\.yml — Pato \(new acc\) (2026\-09\-20)
+          - [60d0425](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/60d0425bb8edbdc09cf17c69ae37ebb00ea6ce38>) Create LICENSE — Pato \(new acc\) (2026\-09\-18)
+          - [7afcd87](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7afcd87f0f18ed9195664e37e7193b124a2995d9>) docs\: add canonical AGENTS\.md agent instructions plus CLAUDE\.md\/AI\.md po — havaianasdestruido (2026\-09\-17)
+          - [a86ba27](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a86ba2793d691bf6f04018fec0d88e2bf3d7af56>) feat\: harden untrusted input paths, DPAPI credential store, fix S\_FALSE — havaianasdestruido (2026\-09\-17)
+          - [e27f4f1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e27f4f14a20c2ec81d68b393bdc23d90b6eae26e>) Add comprehensive labeler configuration for massive decompilation projec — Pato \(new acc\) (2026\-09\-13)
+          - [db14118](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/db141182d3e37357f670b63568257fba11624596>) Create label\.yml — Pato \(new acc\) (2026\-09\-13)
+          - [1e8baa6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1e8baa6e3283444e5d3e2951ae91cdd500f97580>) Delete \.github\/workflows\/native\-cmake\-ci\.yml — Pato \(new acc\) (2026\-09\-13)
+          - [62351dc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/62351dc50d5fbb5857bf520dad23d128ddf65b47>) Create README\.md — Pato \(new acc\) (2026\-09\-13)
+          - [5fa9f56](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5fa9f564cbfbe902bb9bd17f7b371ceeb0a63e1d>) feat\: implement UXCore resource\/layout\/element stubs, export 4 DLL API s — havaianasdestruido (2026\-09\-13)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=393567714da9f0c5d05ea0dca24535e178645e29+34>)
+          - [8a634b2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8a634b2ee09e21921b19ebd744e66f5b01743a33>) fix\: WLXMediaPublishSubscribe — remove invalid WinInet cleanup — UltimateQuack (2026\-07\-31)
+          - [15d65d1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/15d65d18fd84a0f5e0bb8aa186863f9f2969893c>) fix\: WLXMP4Parser — proper box size handling and null check — UltimateQuack (2026\-07\-31)
+          - [be0ddbf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/be0ddbf853811bd1c1578248619f456dc17bd2df>) fix\: WLXFaceRecognition — initialize GdiplusStartupInput, guard histogra — UltimateQuack (2026\-07\-31)
+          - [2838048](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/283804800f570ed8ffa589256d4c3362b2d41ffa>) fix\: WLXCodecHost — added exit\-event failure handling and cleanup label — UltimateQuack (2026\-07\-31)
+          - [dd51b80](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/dd51b804cd9dce6bc14f5515ac9345113450575f>) fix\: MovieMakerLang — resolve resource ID conflicts, add missing string — UltimateQuack (2026\-07\-31)
+          - [5ee02eb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5ee02eb5907eb00dc96a5995f7fc78c84d819cfe>) fix\: MovieMakerCore — remove duplicate AppCommandIds enum — UltimateQuack (2026\-07\-31)
+          - [11a2369](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/11a23691d1cbef7134033cf9a303b5a1828f06da>) fix\: GPURenderer — added missing m\_pContext null checks — UltimateQuack (2026\-07\-31)
+          - [0f5dccc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0f5dccc479a8f73256e0ad9db18d6bfae55b552f>) fix\: DmxBici — clear resources on EndExperience — UltimateQuack (2026\-07\-31)
+          - [299cbbc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/299cbbc6d8e1daeb8737a7ff145e47f30bf2493a>) fix\: WLXPhotoBase — eliminate Exception allocation leak in Throw — UltimateQuack (2026\-07\-31)
+          - [4b66717](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4b66717c013872dd5ceddf4376d21e9bf96dd46f>) fix\: WLXCodecHost \- free argv in all paths, use nothrow new for bitmap — UltimateQuack (2026\-07\-31)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=e24afc23991f2f6f810350d347bd84f8458b1d81+34>)
+          - [3cff752](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3cff7529fa5c79cf66f2b29b3d76bc035960a484>) Add wlidcli\.dll stub \(7 ordinal exports for Live ID auth\) — UltimateQuack (2026\-07\-29)
+          - [6bf32c8](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6bf32c8c63edcbc6619139c9b8730e4a12a77646>) Add uxctl\.dll stub \(Windows Live UI Controls factory\) — UltimateQuack (2026\-07\-29)
+          - [7a6edee](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7a6edee567a39ea34eb95ea2ea0ff72749168632>) Add UXCore\.dll stub \(DirectUI framework init\/class factory\) — UltimateQuack (2026\-07\-29)
+          - [f923813](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f9238135b10eac26d292a5ed3f3e9f0e53adb6eb>) Add MetadataSys\.dll stub \(WLXPSGetItemPropertyHandler \+ COM\) — UltimateQuack (2026\-07\-29)
+          - [96befe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/96befe268dd5f7909e0d8ce47878e661425a596d>) Add DmxBici\.dll stub \(19 BICI telemetry exports\) — UltimateQuack (2026\-07\-29)
+          - [ae840f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ae840f7dba47969f0a8ef0318a485b7b487fb04b>) Fix \.def files and add delay\-load for UXCore\/uxctl — UltimateQuack (2026\-07\-29)
+          - [94fc8cb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/94fc8cbf8cd2f37dca1502583502d087b1b4ad0e>) wlsoxe\: add test harness — UltimateQuack (2026\-07\-29)
+          - [9f19df1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9f19df165a6ae1eb177de8da076906694980fb3f>) wlsoxe\: add test harness — UltimateQuack (2026\-07\-28)
+          - [7a4e55b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7a4e55bf28fe1039ef78adf3ecb6f2ee04d2e85b>) WLXPhotoBase\: add test harness — UltimateQuack (2026\-07\-28)
+          - [d5da6b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d5da6b40025df1e0df9c715fca060e832607b1c2>) WLXDSPA\: add test harness — UltimateQuack (2026\-07\-28)
+      - …and 23 more — [View all branches](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/branches>)
+
+    - ### 🐛 Issues
+      - **Open Issues** (0)
+      - **Closed Issues** (5)
+        - [\#32 build\: website lockfile carries 49 npm audit findings \(16 cr](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/32>) — havaianasdestruido (2026\-10\-16)
+        - [\#31 security\: sync\.yml embeds CODEBERG\_PAT in the remote URL \(pe](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/31>) — havaianasdestruido (2026\-10\-16)
+        - [\#30 build\: build\-projects\.yml automatic triggers \(push\/PR\) are c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/30>) — havaianasdestruido (2026\-10\-16)
+        - [\#29 build\: tools\/build\.ps1 resolves $ProjectRoot to the parent o](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/29>) — havaianasdestruido (2026\-10\-16)
+        - [\#28 tools\: test\_all\.py checks DLLs in \.\.\.\/build\/build\/bin\/Debug,](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/28>) — havaianasdestruido (2026\-10\-16)
+
+    - ### 🔀 Pull Requests
+      - **Open PRs** (0)
+      - **Closed PRs** (20)
+        - ✅ Merged [\#47 docs\(AGENTS\)\: require Conventional Commits for all commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/47>) — havaianasdestruido (2026\-12\-03) `arena/557ba241-windowsmoviemakerdecomp` → `main`
+          - 📝 1 commit(s) in this PR
+            - [19ab4b1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/19ab4b117444cbadfae6c6ca4343afe4e6cfe923>) docs\(AGENTS\)\: require Conventional Commits for all commits
+        - ✅ Merged [\#46 perf\: reduce algorithmic complexity in hot paths](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/46>) — havaianasdestruido (2026\-11\-29) `arena/cb089b95-windowsmoviemakerdecomp` → `main`
+          - 📝 3 commit(s) in this PR
+            - [18feabc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/18feabca72f56917118d25515650cd7dc245d4ac>) perf\(clipboard\)\: index media lookup in SerializeSelection O\(
+            - [c8b7c94](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c8b7c9432d4a5051f3c53d9628d783daa65ec120>) perf\(project\)\: index extent track lookup in ReadEffectsEleme
+            - [fa8dd5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fa8dd5ac9e9c78a429dae5a3ddce5381361c4f01>) perf\(ui\)\: cull offscreen filmstrip clips O\(N\) \-&gt; O\(log N \+ v
+        - ✅ Merged [\#45 perf\: reduce algorithmic complexity in hot paths](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/45>) — havaianasdestruido (2026\-11\-28) `arena/70d0a622-windowsmoviemakerdecomp` → `main`
+          - 📝 1 commit(s) in this PR
+            - [147acc6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/147acc6775a026d6b064fbbc45ee459d1bf0163e>) perf\(pe\-analyzer\)\: index export ordinals to avoid quadratic
+        - ✅ Merged [\#44 ⚡ Bolt\: \[performance improvement\] Optimize X3DReader string](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/44>) — havaianasdestruido (2026\-11\-11) `bolt/optimize-x3dreader-allocations-10593790342431362530` → `main`
+          - 📝 1 commit(s) in this PR
+            - [0160532](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0160532c270b6dbda6cf84ac1657fbc96dee2ce6>) Optimize X3DReader string allocations in parsing hot\-paths
+        - ✅ Merged [\#43 ⚡ Bolt\: \[performance improvement\] X3DReader zero\-allocation](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/43>) — havaianasdestruido (2026\-11\-08) `bolt-optimize-x3d-scalar-parsing-3596082139641781940` → `main`
+          - 📝 1 commit(s) in this PR
+            - [79c02d2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/79c02d2749dec05968005bcf3105ed56abd757ff>) ⚡ Bolt\: \[performance improvement\] X3DReader zero\-allocation
+        - ✅ Merged [\#42 ⚡ Bolt\: \[performance improvement\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/42>) — havaianasdestruido (2026\-11\-07) `bolt/x3dreader-zero-copy-xml-parsing-5899368673711069` → `main`
+          - 📝 1 commit(s) in this PR
+            - [4adf32e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4adf32eac81b5a8b8d6ed7a21efa154d19f10cbf>) ⚡ Bolt\: \[performance improvement\]
+        - ✅ Merged [\#41 ⚡ Bolt\: \[performance improvement\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/41>) — havaianasdestruido (2026\-11\-06) `bolt/opt-convline-unswitch-8890125276611882062` → `main`
+          - 📝 1 commit(s) in this PR
+            - [b219593](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b219593cf51ea1b2a05fd0f06fe6aa02c53d7a8a>) Optimize \`ConvLine\` via loop unswitching
+        - ✅ Merged [\#40 ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/40>) — havaianasdestruido (2026\-11\-04) `bolt-optimize-importfiles-realloc-13134874823412388322` → `main`
+          - 📝 1 commit(s) in this PR
+            - [52be772](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/52be77259344f025b2a595af26c414de3115e514>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i
+        - ✅ Merged [\#39 ⚡ Bolt\: \[AudioBoost performance optimizations\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/39>) — havaianasdestruido (2026\-11\-01) `bolt-audio-boost-perf-13093696693587653232` → `main`
+          - 📝 1 commit(s) in this PR
+            - [1d6d536](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1d6d5367cbdba0d32985495ebdb773b891d8ed77>) ⚡ Bolt\: AudioBoost Performance Optimizations
+        - ✅ Merged [\#38 ⚡ Bolt\: \[performance improvement\] Fast\-path un\-faded audio i](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/38>) — havaianasdestruido (2026\-10\-31) `bolt-audiofade-perf-12203350232136384059` → `main`
+          - 📝 1 commit(s) in this PR
+            - [32fcdfd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/32fcdfd90a8f1040ddb9ed50b08af6637b8c48d9>) ⚡ Bolt\: \[performance improvement\] AudioFadeProcessor early r
+        - ✅ Merged [\#37 ⚡ Bolt\: \[Audio Processing Optimization\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/37>) — havaianasdestruido (2026\-10\-30) `bolt-audio-processing-optimization-7212457455201335892` → `main`
+          - 📝 1 commit(s) in this PR
+            - [5b823cb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5b823cbb0d6373ff885a586393ce0184d8ff129d>) ⚡ Bolt\: \[Audio Processing Optimization\]
+        - ✅ Merged [\#36 ⚡ Bolt\: \[performance improvement\] Pre\-allocate TextVertex ve](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/36>) — havaianasdestruido (2026\-10\-20) `bolt-optimization-textimpl-reserve-13248190531657754807` → `main`
+          - 📝 1 commit(s) in this PR
+            - [bbdcbc6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bbdcbc69d67a95a76c78daa3edec41e5962b84fc>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate TextVertex ve
+        - ✅ Merged [\#35 ⚡ Bolt\: \[performance improvement\] Vector pre\-allocation in I](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/35>) — havaianasdestruido (2026\-10\-19) `bolt/optimize-indexedfaceset-triangulation-14883903517290725449` → `main`
+          - 📝 1 commit(s) in this PR
+            - [cbc4239](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cbc42391fe06f19320ae8b735e68049b121afadb>) ⚡ Bolt\: \[performance improvement\] Vector pre\-allocation in I
+        - ✅ Merged [\#34 fix\: resolve Arena audit batch across parsers, lifecycle, to](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/34>) — havaianasdestruido (2026\-10\-16) `arena/40eb75d7-windowsmoviemakerdecomp` → `main`
+          - 📝 17 commit(s) in this PR
+            - [4dfcdff](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4dfcdff8fabb281d98bcb9e614a80898cac82e40>) fix\: bound MP4 boxes and truncated scene parsing \(\#15, \#16,
+            - [2a4e44b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2a4e44b721e06a2269f18af830d72ea6d1c6170b>) fix\: preserve worker, queue, history and recovery invariants
+            - [0f3982d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0f3982d8f5de610933a9aafb35a366dc34e6ecc6>) fix\: negotiate RGB32 and safely upload bounded playback fram
+            - [a80df7d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a80df7dfd4bfe5869b2cc0b20db7ba51d5d2a76b>) fix\: remove unused project model and defer dormant preview o
+            - [2e446bb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2e446bbb2c6b64562b6ebc47da10ee631dc85f96>) fix\: make PE parity and runtime build tools trustworthy \(\#26
+        - ✅ Merged [\#33 ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/33>) — havaianasdestruido (2026\-10\-16) `bolt-performance-reserve-5163661042331718601` → `main`
+          - 📝 1 commit(s) in this PR
+            - [dee50b6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/dee50b6fdc85c51f347a5e274aadc8d235d25f3f>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i
+        - ✅ Merged [\#14 docs\: expand phased 1\:1 clean\-room TODO plan and add phase t](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/14>) — havaianasdestruido (2026\-10\-15) `arena/3e856fbd-windowsmoviemakerdecomp` → `main`
+          - 📝 1 commit(s) in this PR
+            - [90a48ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/90a48ce1bdf99197d7e7c42c819e2072c2c471d4>) docs\: refine phased 1\:1 clean\-room TODO plan and cite phase
+        - ✅ Merged [\#13 docs\: add phased TODO plan for the 1\:1 clean\-room reconstruc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/13>) — havaianasdestruido (2026\-10\-14) `arena/5d2e6e67-windowsmoviemakerdecomp` → `main`
+          - 📝 1 commit(s) in this PR
+            - [400c50e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/400c50e752e5d832ee9e94952396c886aab9e65a>) docs\: add phased 1\:1 clean\-room reconstruction plan \(TODO\.md
+        - ✅ Merged [\#12 ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural me](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/12>) — havaianasdestruido (2026\-10\-13) `bolt-mesh-resource-reserve-12858452736582120826` → `main`
+          - 📝 1 commit(s) in this PR
+            - [adedd88](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/adedd88f47de8b0b8f3b58fdaffbab3965eb9b65>) ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural me
+        - ✅ Merged [\#11 ⚡ Bolt\: \[performance improvement\] Optimize X3DReader array p](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/11>) — havaianasdestruido (2026\-10\-12) `optimize-x3d-parser-169458583323663978` → `main`
+          - 📝 1 commit(s) in this PR
+            - [2eb0281](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d>) Refactor X3D array parsing for zero\-allocation performance
+        - ✅ Merged [\#10 ⚡ Bolt\: \[performance improvement\] Optimize X3DReader format](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/10>) — havaianasdestruido (2026\-10\-11) `bolt-perf-x3dreader-zerocopy-16692937412937492192` → `main`
+          - 📝 1 commit(s) in this PR
+            - [5051b61](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5051b61da4e789f2a41dc2825cd80df273d97281>) ⚡ Bolt\: \[performance improvement\]
+
+    - ### 🍴 Forks (2)
+      - [teknologvolkanozdemir\/WindowsMovieMakerDecomp](<https://github.com/teknologvolkanozdemir/WindowsMovieMakerDecomp>) — forked on 2026\-11\-03 ⭐ 0
+      - [Jijjy\/WindowsMovieMakerDecomp](<https://github.com/Jijjy/WindowsMovieMakerDecomp>) — forked on 2026\-10\-17 ⭐ 0
+        - 🌿 Branch: `main`
+
+    - ### ⭐ Stargazers (0)
+
+    - ### 👀 Watchers / Subscribers (1)
+      - [@moxie\-coder](<https://github.com/moxie-coder>)
+
+    - ### 👥 Contributors (2)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 77 commit(s)
+      - [@google\-labs\-jules\[bot\]](<https://github.com/apps/google-labs-jules>) — 15 commit(s)
+
+    - ### 🏷️ Releases (0)
+
+    - ### 💻 Languages
+      - `C++` — 89.9% (6,413,828 bytes)
+      - `Python` — 5.0% (353,880 bytes)
+      - `C` — 2.4% (174,028 bytes)
+      - `HTML` — 0.9% (62,364 bytes)
+      - `CMake` — 0.6% (45,399 bytes)
+      - `CSS` — 0.6% (42,602 bytes)
+      - `C#` — 0.2% (15,287 bytes)
+      - `Batchfile` — 0.2% (13,954 bytes)
+      - `JavaScript` — 0.1% (10,107 bytes)
+      - `PowerShell` — 0.1% (3,807 bytes)
+      - `Ruby` — 0.0% (102 bytes)
+
+---
+
+- ## [CNLeaks](<https://github.com/havaianasdestruido/CNLeaks>) `🗃️ Template`
+  > for those who dont want to use torrents\.\.\.
+  > ⭐ 2 | 🍴 8 | 👀 2 | 🐛 0 open issues | 💻 PostScript | 📅 Created: 2026-10-16 | 🔄 Updated: 2026-12-05
+
+    - ### 🌿 Branches (4)
+      - [arena\/a55878c5\-cnleaks](<https://github.com/havaianasdestruido/CNLeaks/tree/arena/a55878c5-cnleaks>) — HEAD: `84cca75`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/a55878c5-cnleaks>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/a55878c5-cnleaks>)
+          - [84cca75](<https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1>) Add SEO\-optimized FAQ to README — havaianasdestruido (2026\-10\-16)
+          - [76d4d4c](<https://github.com/havaianasdestruido/CNLeaks/commit/76d4d4cbe86bd1c908c42c09450b86687714baa2>) Merge pull request \#2 from havaianasdestruido\/arena\/2d835c0e\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
+          - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list — havaianasdestruido (2026\-10\-16)
+          - [b7fc376](<https://github.com/havaianasdestruido/CNLeaks/commit/b7fc376583d54db6ee5d80c81981c384389b403c>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [92395c9](<https://github.com/havaianasdestruido/CNLeaks/commit/92395c985f15db3685891690da5c2ab7dc5e37af>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [49d1cba](<https://github.com/havaianasdestruido/CNLeaks/commit/49d1cbaf53d15dc1684ebac60d1800eff4e518bb>) Merge pull request \#1 from havaianasdestruido\/arena\/ffb0bb02\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
+          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
+          - [378a9c9](<https://github.com/havaianasdestruido/CNLeaks/commit/378a9c9df10498e4a247c9c3f9f66cb248a63254>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV (2026\-10\-16)
+          - [8e9566c](<https://github.com/havaianasdestruido/CNLeaks/commit/8e9566c3e24a43ba4bdb879d439944a6d0bfa444>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [563e015](<https://github.com/havaianasdestruido/CNLeaks/commit/563e015a45aca823343a7835fbb678c0afed6e1e>) notice — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+      - [arena\/ffb0bb02\-cnleaks](<https://github.com/havaianasdestruido/CNLeaks/tree/arena/ffb0bb02-cnleaks>) — HEAD: `cf0e67a`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/ffb0bb02-cnleaks>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/ffb0bb02-cnleaks>)
+          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
+          - [378a9c9](<https://github.com/havaianasdestruido/CNLeaks/commit/378a9c9df10498e4a247c9c3f9f66cb248a63254>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV (2026\-10\-16)
+          - [8e9566c](<https://github.com/havaianasdestruido/CNLeaks/commit/8e9566c3e24a43ba4bdb879d439944a6d0bfa444>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [563e015](<https://github.com/havaianasdestruido/CNLeaks/commit/563e015a45aca823343a7835fbb678c0afed6e1e>) notice — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+          - [a52b955](<https://github.com/havaianasdestruido/CNLeaks/commit/a52b955c1c8e7ea81b4db99b0b0bd4e88e4ef9eb>) TEEN TITANS — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+          - [96d1db2](<https://github.com/havaianasdestruido/CNLeaks/commit/96d1db2cb00a1c2ecab016bf615cea23075bd4cc>) Robot Chiken — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+          - [56ecc62](<https://github.com/havaianasdestruido/CNLeaks/commit/56ecc627b5bc03d938304a6a1958a484ee8e9ad6>) Regular Show — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+          - [92016ca](<https://github.com/havaianasdestruido/CNLeaks/commit/92016caeb3582af4afffa2a38af36a0818516095>) Gumball — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+      - [arena\/2d835c0e\-cnleaks](<https://github.com/havaianasdestruido/CNLeaks/tree/arena/2d835c0e-cnleaks>) — HEAD: `7406c73`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/2d835c0e-cnleaks>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/2d835c0e-cnleaks>)
+          - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list — havaianasdestruido (2026\-10\-16)
+          - [92395c9](<https://github.com/havaianasdestruido/CNLeaks/commit/92395c985f15db3685891690da5c2ab7dc5e37af>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [49d1cba](<https://github.com/havaianasdestruido/CNLeaks/commit/49d1cbaf53d15dc1684ebac60d1800eff4e518bb>) Merge pull request \#1 from havaianasdestruido\/arena\/ffb0bb02\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
+          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
+          - [378a9c9](<https://github.com/havaianasdestruido/CNLeaks/commit/378a9c9df10498e4a247c9c3f9f66cb248a63254>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV (2026\-10\-16)
+          - [8e9566c](<https://github.com/havaianasdestruido/CNLeaks/commit/8e9566c3e24a43ba4bdb879d439944a6d0bfa444>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [563e015](<https://github.com/havaianasdestruido/CNLeaks/commit/563e015a45aca823343a7835fbb678c0afed6e1e>) notice — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+          - [a52b955](<https://github.com/havaianasdestruido/CNLeaks/commit/a52b955c1c8e7ea81b4db99b0b0bd4e88e4ef9eb>) TEEN TITANS — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+          - [96d1db2](<https://github.com/havaianasdestruido/CNLeaks/commit/96d1db2cb00a1c2ecab016bf615cea23075bd4cc>) Robot Chiken — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+          - [56ecc62](<https://github.com/havaianasdestruido/CNLeaks/commit/56ecc627b5bc03d938304a6a1958a484ee8e9ad6>) Regular Show — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
+      - [main](<https://github.com/havaianasdestruido/CNLeaks/tree/main>) _(default)_ — HEAD: `ed519f1`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/main>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/main>)
+          - [ed519f1](<https://github.com/havaianasdestruido/CNLeaks/commit/ed519f16f1f19077671dee98f2eb1ab9db15e6f8>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [5762b2a](<https://github.com/havaianasdestruido/CNLeaks/commit/5762b2a7a25849d3ec7e625abe2fb30ea007df06>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [5704b3e](<https://github.com/havaianasdestruido/CNLeaks/commit/5704b3e8232303db54df88557e0aaa67c359b373>) Merge pull request \#3 from havaianasdestruido\/arena\/a55878c5\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
+          - [84cca75](<https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1>) Add SEO\-optimized FAQ to README — havaianasdestruido (2026\-10\-16)
+          - [76d4d4c](<https://github.com/havaianasdestruido/CNLeaks/commit/76d4d4cbe86bd1c908c42c09450b86687714baa2>) Merge pull request \#2 from havaianasdestruido\/arena\/2d835c0e\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
+          - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list — havaianasdestruido (2026\-10\-16)
+          - [b7fc376](<https://github.com/havaianasdestruido/CNLeaks/commit/b7fc376583d54db6ee5d80c81981c384389b403c>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [92395c9](<https://github.com/havaianasdestruido/CNLeaks/commit/92395c985f15db3685891690da5c2ab7dc5e37af>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
+          - [49d1cba](<https://github.com/havaianasdestruido/CNLeaks/commit/49d1cbaf53d15dc1684ebac60d1800eff4e518bb>) Merge pull request \#1 from havaianasdestruido\/arena\/ffb0bb02\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
+          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
+
+    - ### 🐛 Issues
+      - **Open Issues** (0)
+      - **Closed Issues** (0)
+
+    - ### 🔀 Pull Requests
+      - **Open PRs** (0)
+      - **Closed PRs** (3)
+        - ✅ Merged [\#3 Add SEO\-optimized FAQ to README](<https://github.com/havaianasdestruido/CNLeaks/pull/3>) — havaianasdestruido (2026\-10\-16) `arena/a55878c5-cnleaks` → `main`
+          - 📝 1 commit(s) in this PR
+            - [84cca75](<https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1>) Add SEO\-optimized FAQ to README
+        - ✅ Merged [\#2 Render repository tree as a Markdown list](<https://github.com/havaianasdestruido/CNLeaks/pull/2>) — havaianasdestruido (2026\-10\-16) `arena/2d835c0e-cnleaks` → `main`
+          - 📝 1 commit(s) in this PR
+            - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list
+        - ✅ Merged [\#1 Add TREE\.md with hyperlinked project file tree](<https://github.com/havaianasdestruido/CNLeaks/pull/1>) — havaianasdestruido (2026\-10\-16) `arena/ffb0bb02-cnleaks` → `main`
+          - 📝 1 commit(s) in this PR
+            - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks
+
+    - ### 🍴 Forks (8)
+      - [altyler24\/CNLeaks](<https://github.com/altyler24/CNLeaks>) — forked on 2026\-12\-05 ⭐ 0
+        - 🌿 Branch: `main`
+      - [IImjoodyDzn\/my\-gumball](<https://github.com/IImjoodyDzn/my-gumball>) — forked on 2026\-12\-03 ⭐ 0
+        - 🌿 Branch: `main`
+      - [erikjdm\/CNLeaks](<https://github.com/erikjdm/CNLeaks>) — forked on 2026\-12\-02 ⭐ 0
+        - 🌿 Branch: `main`
+      - [peahjsa\/CNLeaks](<https://github.com/peahjsa/CNLeaks>) — forked on 2026\-11\-30 ⭐ 0
+        - 🌿 Branch: `main`
+      - [w33ni3r\/CNLeaks](<https://github.com/w33ni3r/CNLeaks>) — forked on 2026\-11\-25 ⭐ 0
+        - 🌿 Branch: `main`
+      - [pixelatedconductor\/CNLeaks](<https://github.com/pixelatedconductor/CNLeaks>) — forked on 2026\-11\-25 ⭐ 0
+        - 🌿 Branch: `main`
+      - [thisguyQUACKS\/CNLeaks](<https://github.com/thisguyQUACKS/CNLeaks>) — forked on 2026\-11\-15 ⭐ 0
+        - 🌿 Branch: `main`
+      - [varejaoseguidores\-cloud\/CNLeaks](<https://github.com/varejaoseguidores-cloud/CNLeaks>) — forked on 2026\-10\-19 ⭐ 0
+        - 🌿 Branch: `main`
+
+    - ### ⭐ Stargazers (0)
+
+    - ### 👀 Watchers / Subscribers (0)
+
+    - ### 👥 Contributors (1)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 17 commit(s)
+
+    - ### 🏷️ Releases (1)
+      - [v1](<https://github.com/havaianasdestruido/CNLeaks/releases/tag/v1>) — 2026\-10\-16
+
+    - ### 💻 Languages
+      - `PostScript` — 100.0% (17,586,113 bytes)
 
 ---
 
@@ -1026,9 +1620,11 @@
           - [f1a1469](<https://github.com/havaianasdestruido/top100/commit/f1a1469b81b045a17a8eb7cdf87b51e4139ac5ba>) data\: update top repos data \(2026\-10\-09 23\:40 UTC\) — github\-actions\[bot\] (2026\-10\-09)
           - [20abff1](<https://github.com/havaianasdestruido/top100/commit/20abff1334fbad6a217f38747f1e86c7ea036de0>) data\: update top repos data \(2026\-10\-09 19\:09 UTC\) — github\-actions\[bot\] (2026\-10\-09)
           - [2ce745e](<https://github.com/havaianasdestruido/top100/commit/2ce745e7413c8139effce0b649bea661a593a7a8>) data\: update top repos data \(2026\-10\-09 13\:57 UTC\) — github\-actions\[bot\] (2026\-10\-09)
-      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `1322aaa`
+      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `b812f00`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/top100/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/top100/commits/main>)
+          - [b812f00](<https://github.com/havaianasdestruido/top100/commit/b812f00c1e734d06d7a058b7199226f7db6c386e>) data\: update top repos data \(2026\-12\-05 17\:03 UTC\) — github\-actions\[bot\] (2026\-12\-05)
+          - [5512018](<https://github.com/havaianasdestruido/top100/commit/5512018c2e06247425a6a4536542bd5704b44f7a>) data\: update top repos data \(2026\-12\-05 07\:19 UTC\) — github\-actions\[bot\] (2026\-12\-05)
           - [1322aaa](<https://github.com/havaianasdestruido/top100/commit/1322aaa9f9e80daf9a95a1b5dd58ddd1664c112c>) data\: update top repos data \(2026\-12\-04 23\:49 UTC\) — github\-actions\[bot\] (2026\-12\-04)
           - [6274f9f](<https://github.com/havaianasdestruido/top100/commit/6274f9fe4f7f5c860e1a69eddbebc0e2a5613646>) data\: update top repos data \(2026\-12\-04 16\:54 UTC\) — github\-actions\[bot\] (2026\-12\-04)
           - [39dae7c](<https://github.com/havaianasdestruido/top100/commit/39dae7c1c6f4e56ac138ea9e2fccfdf213756a5b>) data\: update top repos data \(2026\-12\-04 07\:46 UTC\) — github\-actions\[bot\] (2026\-12\-04)
@@ -1037,9 +1633,9 @@
           - [529030d](<https://github.com/havaianasdestruido/top100/commit/529030d9655089ac6a052f2ee37bdb92d17f43cf>) data\: update top repos data \(2026\-12\-01 10\:41 UTC\) — github\-actions\[bot\] (2026\-12\-01)
           - [d62434e](<https://github.com/havaianasdestruido/top100/commit/d62434e4f0719b8168b4d71e05c5148e1cd70df1>) data\: update top repos data \(2026\-11\-30 21\:13 UTC\) — github\-actions\[bot\] (2026\-11\-30)
           - [1cbf3a5](<https://github.com/havaianasdestruido/top100/commit/1cbf3a564df3b9e927443d421f0d1fa0a6d5b8d3>) data\: update top repos data \(2026\-11\-30 07\:48 UTC\) — github\-actions\[bot\] (2026\-11\-30)
-          - [d6bb730](<https://github.com/havaianasdestruido/top100/commit/d6bb73050cc3267b4a10afada5dd3089f197b8a3>) data\: update top repos data \(2026\-11\-29 23\:59 UTC\) — github\-actions\[bot\] (2026\-11\-29)
-          - [85cce3e](<https://github.com/havaianasdestruido/top100/commit/85cce3eb8237d2d68d77c550632852e7bae4942d>) data\: update top repos data \(2026\-11\-29 17\:41 UTC\) — github\-actions\[bot\] (2026\-11\-29)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=53488c6c6a4a583b0e791e23211483c423328d61+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=13c0ad0fc3cd482634799a74bc671e5337066589+34>)
+          - [0b32e47](<https://github.com/havaianasdestruido/top100/commit/0b32e477f65373f49d9ef84d65e081847fd3a3c9>) data\: update top repos data \(2026\-11\-21 16\:03 UTC\) — github\-actions\[bot\] (2026\-11\-21)
+          - [53488c6](<https://github.com/havaianasdestruido/top100/commit/53488c6c6a4a583b0e791e23211483c423328d61>) Merge pull request \#4 from havaianasdestruido\/arena\/eb58bd2f\-top100 — PatoFlamejanteTV (2026\-11\-21)
           - [b83e179](<https://github.com/havaianasdestruido/top100/commit/b83e179efa6edb11086764265e6187b084b7fd1a>) Add eight programming languages to Top100 — havaianasdestruido (2026\-11\-21)
           - [cd458d5](<https://github.com/havaianasdestruido/top100/commit/cd458d53ee3a2e7f3a28ae7f373eaa1e62be1ce0>) data\: update top repos data \(2026\-11\-21 09\:35 UTC\) — github\-actions\[bot\] (2026\-11\-21)
           - [812ac86](<https://github.com/havaianasdestruido/top100/commit/812ac8642bfe1c5761ab63c7f131e8f97294eae7>) data\: update top repos data \(2026\-11\-21 01\:22 UTC\) — github\-actions\[bot\] (2026\-11\-21)
@@ -1048,9 +1644,9 @@
           - [e6a7490](<https://github.com/havaianasdestruido/top100/commit/e6a7490701d98edc5260a722cb66f991f2729e59>) data\: update top repos data \(2026\-11\-20 02\:59 UTC\) — github\-actions\[bot\] (2026\-11\-20)
           - [e5f8797](<https://github.com/havaianasdestruido/top100/commit/e5f8797da2867b4f8129aa641d2725454618c427>) data\: update top repos data \(2026\-11\-19 21\:22 UTC\) — github\-actions\[bot\] (2026\-11\-19)
           - [d590ef8](<https://github.com/havaianasdestruido/top100/commit/d590ef8afb7cc79e6e0cfe3a0240fdd13d7f19c8>) data\: update top repos data \(2026\-11\-19 12\:49 UTC\) — github\-actions\[bot\] (2026\-11\-19)
-          - [d3667c6](<https://github.com/havaianasdestruido/top100/commit/d3667c6a4f40f86532aa127af9281a01c682fb18>) data\: update top repos data \(2026\-11\-19 03\:10 UTC\) — github\-actions\[bot\] (2026\-11\-19)
-          - [6423150](<https://github.com/havaianasdestruido/top100/commit/64231503f4ebd7f3098fd4d6e252f61b7d070b95>) data\: update top repos data \(2026\-11\-18 21\:49 UTC\) — github\-actions\[bot\] (2026\-11\-18)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=249003d5e1548f5d5af370dca04acd1d2bcfb17a+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=400cf325621769da9b39fafec2f18ebbfcbab55a+34>)
+          - [2f9ce84](<https://github.com/havaianasdestruido/top100/commit/2f9ce846d288561145b7074d50f48090ecae9753>) data\: update top repos data \(2026\-11\-13 00\:06 UTC\) — github\-actions\[bot\] (2026\-11\-13)
+          - [249003d](<https://github.com/havaianasdestruido/top100/commit/249003d5e1548f5d5af370dca04acd1d2bcfb17a>) data\: update top repos data \(2026\-11\-12 18\:08 UTC\) — github\-actions\[bot\] (2026\-11\-12)
           - [d43271f](<https://github.com/havaianasdestruido/top100/commit/d43271f62558d2ef1988c9b94ebffe92df8c2876>) data\: update top repos data \(2026\-11\-12 09\:40 UTC\) — github\-actions\[bot\] (2026\-11\-12)
           - [f3b81fe](<https://github.com/havaianasdestruido/top100/commit/f3b81feacda279edab57188b560cd82d7fd5171f>) data\: update top repos data \(2026\-11\-12 01\:29 UTC\) — github\-actions\[bot\] (2026\-11\-12)
           - [9c76d9c](<https://github.com/havaianasdestruido/top100/commit/9c76d9cbe20275e42baecc217c942068e449fcbc>) data\: update top repos data \(2026\-11\-11 18\:35 UTC\) — github\-actions\[bot\] (2026\-11\-11)
@@ -1059,9 +1655,9 @@
           - [77581d1](<https://github.com/havaianasdestruido/top100/commit/77581d11fa2c0b72289866e10b0c11d7b4a558ba>) data\: update top repos data \(2026\-11\-10 22\:19 UTC\) — github\-actions\[bot\] (2026\-11\-10)
           - [da9f211](<https://github.com/havaianasdestruido/top100/commit/da9f211aed6581909541795f35b63d6b38cdb80d>) data\: update top repos data \(2026\-11\-10 17\:00 UTC\) — github\-actions\[bot\] (2026\-11\-10)
           - [43665ac](<https://github.com/havaianasdestruido/top100/commit/43665acf8b03a34e35f689664950741cd983dee6>) data\: update top repos data \(2026\-11\-10 08\:14 UTC\) — github\-actions\[bot\] (2026\-11\-10)
-          - [08a4538](<https://github.com/havaianasdestruido/top100/commit/08a45381af37ecb9c93215213eba40744a006811>) data\: update top repos data \(2026\-11\-10 00\:09 UTC\) — github\-actions\[bot\] (2026\-11\-10)
-          - [a45951b](<https://github.com/havaianasdestruido/top100/commit/a45951b4e6c5fda3ce6162efb0948995c46fd14e>) data\: update top repos data \(2026\-11\-09 15\:58 UTC\) — github\-actions\[bot\] (2026\-11\-09)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=48650789e6a0107421e3277b9bc95f9798605c17+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=c382e92e054815128e24e856f439f72a23ff4da8+34>)
+          - [ac4062c](<https://github.com/havaianasdestruido/top100/commit/ac4062c58a8d1d1c24a388af0a498fafafe7ad32>) data\: update top repos data \(2026\-10\-20 14\:00 UTC\) — github\-actions\[bot\] (2026\-10\-20)
+          - [4865078](<https://github.com/havaianasdestruido/top100/commit/48650789e6a0107421e3277b9bc95f9798605c17>) data\: update top repos data \(2026\-10\-20 08\:59 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [2f99c1f](<https://github.com/havaianasdestruido/top100/commit/2f99c1f99f46fa18c33b5dd7020271e5c56e2b9e>) data\: update top repos data \(2026\-10\-20 03\:26 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [66494d8](<https://github.com/havaianasdestruido/top100/commit/66494d82a2c1eddabbce87132e0bc37759f6265b>) data\: update top repos data \(2026\-10\-20 00\:01 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [2903953](<https://github.com/havaianasdestruido/top100/commit/2903953de66b51f19133eca0a87f971314210f86>) data\: update top repos data \(2026\-10\-19 20\:49 UTC\) — github\-actions\[bot\] (2026\-10\-19)
@@ -1070,8 +1666,6 @@
           - [f97fff7](<https://github.com/havaianasdestruido/top100/commit/f97fff7cd376558c956eb6e0475fe38a198c0ce2>) data\: update top repos data \(2026\-10\-19 02\:03 UTC\) — github\-actions\[bot\] (2026\-10\-19)
           - [0c1d13a](<https://github.com/havaianasdestruido/top100/commit/0c1d13aa30e0062993be8a02725029081ec9908a>) data\: update top repos data \(2026\-10\-18 23\:55 UTC\) — github\-actions\[bot\] (2026\-10\-18)
           - [3791974](<https://github.com/havaianasdestruido/top100/commit/3791974d9fdefbdb8c849bb18aef766c8c3fa44f>) data\: update top repos data \(2026\-10\-18 22\:00 UTC\) — github\-actions\[bot\] (2026\-10\-18)
-          - [bf41832](<https://github.com/havaianasdestruido/top100/commit/bf418327b697d0db6b2a875e208f1540ee061a15>) data\: update top repos data \(2026\-10\-18 19\:48 UTC\) — github\-actions\[bot\] (2026\-10\-18)
-          - [dda9347](<https://github.com/havaianasdestruido/top100/commit/dda934746a95c3d331adf85b59d260fa7c09dce2>) data\: update top repos data \(2026\-10\-18 17\:45 UTC\) — github\-actions\[bot\] (2026\-10\-18)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -1103,500 +1697,16 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 263 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 265 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 30 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `HTML` — 95.7% (7,723,516 bytes)
+      - `HTML` — 95.7% (7,723,304 bytes)
       - `Python` — 2.2% (173,866 bytes)
       - `JavaScript` — 2.0% (162,741 bytes)
       - `CSS` — 0.1% (6,452 bytes)
-
----
-
-- ## [WindowsMovieMakerDecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp>)
-  > Full decompilation of Microsoft Windows Movie Maker, extracted from a 2012 Live
-  > ⭐ 2 | 🍴 1 | 👀 2 | 🐛 0 open issues | 💻 C\+\+ | 📅 Created: 2026-07-15 | 🔄 Updated: 2026-11-11
-
-    - ### 🌿 Branches (31)
-      - [arena\/b2afcea8\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/b2afcea8-windowsmoviemakerdecomp>) — HEAD: `06026d0`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp>)
-          - [06026d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe>) Resolve all 14 TODO\(reconstruction\) audit annotations — havaianasdestruido (2026\-10\-09)
-          - [2dfe0ab](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2dfe0abd115312f7b9e7c139136ddb0d5e3f4e59>) Merge pull request \#5 from havaianasdestruido\/arena\/01a101a4\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
-          - [43f5c57](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5>) fix\(website\)\: address review feedback on workflow permissions, reduced m — havaianasdestruido (2026\-10\-03)
-          - [1bf19ea](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1bf19ea8727360b9dd4e8cb515a6b4af12938b50>) website\: use Jekyll for primary webpage and Docusaurus for \/docs — havaianasdestruido (2026\-10\-03)
-          - [df141b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/df141b4cac7d81e04701c04265ae402a8cc8ae4b>) Atualizar o build\-projects\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [484f021](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/484f021590c8647a764fceff93b6b2a0350b389b>) Merge pull request \#4 from havaianasdestruido\/arena\/01a0fe24\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
-          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
-          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp/?after=b7baaca3cf47e83c5debaa0755065ca6d1f5800b+34>)
-          - [3d63162](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3d6316222f68ce86e7163f39b301ed7b272c2c93>) submodules\: bump mmr\-gui to 86e9125 \(full 21\-DLL suite browser, CI, READ — UltimateQuack (2026\-08\-03)
-          - [9a9b90c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9a9b90c7b7533eab171d6259eecaccb782ca61e7>) submodules\: bump mmr\-gui to 2508d97 \(UxControlsCreateObject stdcall arit — UltimateQuack (2026\-08\-03)
-          - [063139b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/063139bafd0c471f6180a835cd7671bcb9802e13>) submodules\: add mmr\-cli, mmr\-gui, mmr\-python integration test harnesses — UltimateQuack (2026\-08\-03)
-          - [bc80745](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc80745a3c58c6efb7be68b2a2922f5b63ee3a13>) fix\: wlidcli WLGetEnvironment returns S\_OK after allocating env string — UltimateQuack (2026\-08\-01)
-          - [06739dd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06739dd035dd025d4821aa3609fc14557884a9f6>) test\: remove language\-stub test scripts \(rust\/node\/php\/csharp\/cpp\/batch\/ — UltimateQuack (2026\-08\-01)
-          - [63b5e74](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/63b5e74678f7722b81fd4df7e66e4877afd2b3fb>) test\: cpp — basic DLL load — UltimateQuack (2026\-08\-01)
-          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
-          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
-          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp/?after=185ecf7049f6cd09071c9a4aea6fe7c93ac99b45+34>)
-          - [0abf7b3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0abf7b3e5709ef636fe65e3fd2e9530dd6f2fcbe>) fix\: TimelineController — seek overflow guards, zero\-duration clamping, — UltimateQuack (2026\-07\-30)
-          - [875b13a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/875b13acd52e19d7d93e12f62d91a01e8118dcd2>) fix\: PreviewPresenter — stop race, pause render, remove dead callback — UltimateQuack (2026\-07\-30)
-          - [1c002b9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1c002b950478a122574b846ad84406f437f7e825>) fix\: PlaybackController \- prevent COM session leak on CreateSession fail — UltimateQuack (2026\-07\-30)
-          - [29e06fd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/29e06fd775731c4b8d0f4fa276a5fdb22aef35cd>) fix\: Theme\/Templates — memory leaks in ThemeMid \(default effect template — UltimateQuack (2026\-07\-30)
-          - [b25a68c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b25a68c161d3477616a7513cce7b43fc20f26aa8>) fix\: wlidcli\/DmxBici\/MetadataSys — thread\-safety fixes — UltimateQuack (2026\-07\-30)
-          - [aaaf468](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/aaaf468924fac9b1b6ecb742103d560ff2c8f229>) fix\: ThumbnailCache — thread safety, LRU eviction, staleness detection — UltimateQuack (2026\-07\-30)
-          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
-          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
-          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
-          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp/?after=4868658a46edaa3d6db2314200abc20c685f55d2+34>)
-          - [863d64a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/863d64a44c8f7cda5d34e80e2f0dcb0ce2838287>) cleanup\: remove debug artifact test\_minimal\.c — UltimateQuack (2026\-07\-28)
-          - [baaa467](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/baaa467748633fc755c3a29b32dd3f65e615b9e6>) test\(WLXVideoAcquireWizard\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [614f48e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/614f48ee102e9fc44b14965579e3cb8eea14abc2>) test\(wlxclip\.dll\)\: dedicated test harness for clipboard exports — UltimateQuack (2026\-07\-28)
-          - [cdae0f4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdae0f4052ef01644b9cb09cfe0b85ba874dcece>) Revert "test\(WLXCodecHost\.exe\)\: dedicated test harness" — UltimateQuack (2026\-07\-28)
-          - [81619d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/81619d06e7edd2a40903adc34659622265d6818d>) test\(WLXCodecHostPS\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [cfddcdf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cfddcdf0d036abbd5010ea85840386108ce4838a>) test\(WLXCodecHost\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
-          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
-          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
-          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
-      - [arena\/caeabdf4\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/caeabdf4-windowsmoviemakerdecomp>) — HEAD: `c7b123d`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp>)
-          - [c7b123d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c7b123d797cb40c86d9008a50dab6a44205d8ea8>) fix\: address review findings across inventory, datetime parsing, close f — havaianasdestruido (2026\-10\-10)
-          - [8e6ee45](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8e6ee45c5d70754847175dada6f6d5e8f950ae6e>) feat\: complete remaining decomp gaps \+ 1\:1 UI shell reconstruction — havaianasdestruido (2026\-10\-10)
-          - [14d018a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/14d018a6457044ea450a72d989de48e1a4034490>) Merge pull request \#8 from havaianasdestruido\/bolt\-x3dreader\-zero\-copy\-p — PatoFlamejanteTV (2026\-10\-10)
-          - [b955764](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b955764e7ba9ba8dcdcbadaa909b9a9bd799ff29>) Merge branch 'main' into bolt\-x3dreader\-zero\-copy\-parsing\-29826555327146 — PatoFlamejanteTV (2026\-10\-10)
-          - [797b47b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/797b47b8f4fe1b769423de2e08a447f2441d5ad7>) ⚡ Bolt\: Eliminate large string copies in X3DReader — google\-labs\-jules\[bot\] (2026\-10\-10)
-          - [b0f33e4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b0f33e472823362dea1217345e63442c79feaea6>) Merge pull request \#7 from havaianasdestruido\/arena\/3a45a1a0\-windowsmovi — PatoFlamejanteTV (2026\-10\-10)
-          - [d57aec6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57aec6abcdf206569dcbe76464e9982fcc667cf>) ⚡ Optimize homepage hero image transfer with WebP — havaianasdestruido (2026\-10\-10)
-          - [6eaae16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6eaae163e87df91898f299b30278dd2c3cdb013c>) Merge pull request \#6 from havaianasdestruido\/arena\/b2afcea8\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-09)
-          - [06026d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe>) Resolve all 14 TODO\(reconstruction\) audit annotations — havaianasdestruido (2026\-10\-09)
-          - [2dfe0ab](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2dfe0abd115312f7b9e7c139136ddb0d5e3f4e59>) Merge pull request \#5 from havaianasdestruido\/arena\/01a101a4\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp/?after=5fa9f564cbfbe902bb9bd17f7b371ceeb0a63e1d+34>)
-          - [af63df7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/af63df74bc3392b91e07d059b93803b71ecde26f>) feat\: real implementations for WLXMediaPublishSubscribe, WLXPipeline, WL — UltimateQuack (2026\-08\-05)
-          - [2e60efc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2e60efc6b2b75b3fa99be04cef6e21b5a2223f0c>) feat\: implement MetadataSys \+ WLXFaceRecognition, fix compile errors acr — UltimateQuack (2026\-08\-05)
-          - [887e185](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/887e185e2952963b5e906d5a3fd19f90e15fe9cb>) feat\: real implementations for supporting DLLs \+ add\-in ABI \+ build fixe — UltimateQuack (2026\-08\-05)
-          - [cf53c53](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cf53c536a9d90275974f95798d389ee0d6665317>) chore\: add all new apps as submodules — UltimateQuack (2026\-08\-03)
-          - [93ba32c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/93ba32cddc7fdc5f3ec7c95b976527b1061ba8f2>) Change Dependabot update interval to daily — havaianasdestruido (2026\-08\-03)
-          - [16ebf55](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/16ebf55f1daa9427535345da4dcc42ac0fb65d65>) refactor\: move integration test submodules under tests\/ — UltimateQuack (2026\-08\-03)
-          - [cdb3136](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdb313600bc88512993dabd6fc041a3d220c16f3>) chore\: point submodules at GitHub remotes — UltimateQuack (2026\-08\-03)
-          - [b7baaca](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b7baaca3cf47e83c5debaa0755065ca6d1f5800b>) submodules\: bump mmr\-cli to 0def37a and mmr\-python to 0dfddee \(full 21\-D — UltimateQuack (2026\-08\-03)
-          - [3d63162](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3d6316222f68ce86e7163f39b301ed7b272c2c93>) submodules\: bump mmr\-gui to 86e9125 \(full 21\-DLL suite browser, CI, READ — UltimateQuack (2026\-08\-03)
-          - [9a9b90c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9a9b90c7b7533eab171d6259eecaccb782ca61e7>) submodules\: bump mmr\-gui to 2508d97 \(UxControlsCreateObject stdcall arit — UltimateQuack (2026\-08\-03)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp/?after=4b66717c013872dd5ceddf4376d21e9bf96dd46f+34>)
-          - [d501108](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d5011083790d04b888110c92348f788e551a892d>) fix\: clean full\-solution Debug build — 25 binaries compile — UltimateQuack (2026\-07\-31)
-          - [a8bc47b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a8bc47bcc3701dcda3f28012b44bb2db0371e1d2>) fix\: Legacy UI — GDI\+ modernized for Win10 SDK \(Font\/Matrix are non\-copy — UltimateQuack (2026\-07\-31)
-          - [fde4194](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fde4194369b0da90bb2f41166d6e6c1e40c6900f>) fix\: SundanceAppDataContext — add connection\-point property notification — UltimateQuack (2026\-07\-31)
-          - [15c6919](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/15c691917238f000fd4df04079af10b1d0ae7182>) fix\: VideoProc\/TextureInterop\/SyncVideoSource — format\-aware frame pitch — UltimateQuack (2026\-07\-31)
-          - [71c58ac](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/71c58ac34c96dedf22063cf9b4060844233f0a9a>) fix\: PreviewDataContext — push property\-change notifications on presente — UltimateQuack (2026\-07\-31)
-          - [bf3b68d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bf3b68d3ff907784d92bd1b06d9f9b532477f754>) fix\: RibbonSites — Shutdown\(\) now resets all site state, CMRUSite guards — UltimateQuack (2026\-07\-31)
-          - [e11dec5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e11dec588183d07cf905c1894a8e252370a47caf>) fix\: MediaItem — type\-safe proxy transcode state machine, magic number r — UltimateQuack (2026\-07\-31)
-          - [185ecf7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/185ecf7049f6cd09071c9a4aea6fe7c93ac99b45>) fix\: AVCapture — added null HWND check in VideoCapture\:\:StartPreview — UltimateQuack (2026\-07\-31)
-          - [0abf7b3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0abf7b3e5709ef636fe65e3fd2e9530dd6f2fcbe>) fix\: TimelineController — seek overflow guards, zero\-duration clamping, — UltimateQuack (2026\-07\-30)
-          - [875b13a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/875b13acd52e19d7d93e12f62d91a01e8118dcd2>) fix\: PreviewPresenter — stop race, pause render, remove dead callback — UltimateQuack (2026\-07\-30)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/caeabdf4-windowsmoviemakerdecomp/?after=d5da6b40025df1e0df9c715fca060e832607b1c2+34>)
-          - [5a8fe6d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5a8fe6de5e0990345a4c4f1a2602283ab101c193>) WLXAlbumDownloadWizard\: add test harness — UltimateQuack (2026\-07\-28)
-          - [bc20aa3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc20aa3523e7e9910e917935403fa9064607ad65>) WLFacebookPlugin\: add analysis — UltimateQuack (2026\-07\-28)
-          - [4549eb7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4549eb77de66a3cf34e141df91e28e08731ea663>) wlidux \(Shared\)\: add analysis — UltimateQuack (2026\-07\-28)
-          - [f67702b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f67702be4f3599fa2aa1360dc81af325a699ec33>) Shared\: add test harness — UltimateQuack (2026\-07\-28)
-          - [3154b52](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3154b52dc92d7b108d0f58ca507058cf59721fd4>) WLAVRes \(Shared\)\: add analysis — UltimateQuack (2026\-07\-28)
-          - [a0c8c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a0c8c4c34459a33deb1957cfd48458006685c961>) PhotoViewerShimx64\: add analysis — UltimateQuack (2026\-07\-28)
-          - [473a2a3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/473a2a3bd0076c387c5cb820de396cd12db11488>) MovieMakerCore\: add raw data dumps — UltimateQuack (2026\-07\-28)
-          - [4868658](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4868658a46edaa3d6db2314200abc20c685f55d2>) MovieMakerExe\: update analysis\.md — UltimateQuack (2026\-07\-28)
-          - [863d64a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/863d64a44c8f7cda5d34e80e2f0dcb0ce2838287>) cleanup\: remove debug artifact test\_minimal\.c — UltimateQuack (2026\-07\-28)
-          - [baaa467](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/baaa467748633fc755c3a29b32dd3f65e615b9e6>) test\(WLXVideoAcquireWizard\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-      - [arena\/cb089b95\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/cb089b95-windowsmoviemakerdecomp>) — HEAD: `fa8dd5a`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp>)
-          - [fa8dd5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fa8dd5ac9e9c78a429dae5a3ddce5381361c4f01>) perf\(ui\)\: cull offscreen filmstrip clips O\(N\) \-&gt; O\(log N \+ visible\) — havaianasdestruido (2026\-11\-29)
-          - [c8b7c94](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c8b7c9432d4a5051f3c53d9628d783daa65ec120>) perf\(project\)\: index extent track lookup in ReadEffectsElement O\(F\*E\) \-&gt; — havaianasdestruido (2026\-11\-29)
-          - [18feabc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/18feabca72f56917118d25515650cd7dc245d4ac>) perf\(clipboard\)\: index media lookup in SerializeSelection O\(E\*M\) \-&gt; O\(E\+ — havaianasdestruido (2026\-11\-29)
-          - [7538719](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/753871985d29132d119db3656de4547051c6c2bc>) Merge pull request \#45 from havaianasdestruido\/arena\/70d0a622\-windowsmov — PatoFlamejanteTV (2026\-11\-28)
-          - [147acc6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/147acc6775a026d6b064fbbc45ee459d1bf0163e>) perf\(pe\-analyzer\)\: index export ordinals to avoid quadratic scans — havaianasdestruido (2026\-11\-28)
-          - [72c2988](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/72c2988e8ebd8c2cd3b337378b0195b020dd685d>) Merge pull request \#44 from havaianasdestruido\/bolt\/optimize\-x3dreader\-a — PatoFlamejanteTV (2026\-11\-11)
-          - [0160532](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0160532c270b6dbda6cf84ac1657fbc96dee2ce6>) Optimize X3DReader string allocations in parsing hot\-paths — google\-labs\-jules\[bot\] (2026\-11\-11)
-          - [476fc0a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/476fc0a15295ed7fa37bd20bc5578771988948bd>) Merge pull request \#43 from havaianasdestruido\/bolt\-optimize\-x3d\-scalar\- — PatoFlamejanteTV (2026\-11\-08)
-          - [79c02d2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/79c02d2749dec05968005bcf3105ed56abd757ff>) ⚡ Bolt\: \[performance improvement\] X3DReader zero\-allocation scalar parsi — google\-labs\-jules\[bot\] (2026\-11\-08)
-          - [295fbb9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/295fbb935ea5c3161ef2536ec3fe4399cdcb4633>) Merge pull request \#42 from havaianasdestruido\/bolt\/x3dreader\-zero\-copy\- — PatoFlamejanteTV (2026\-11\-07)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp/?after=14263d35d7bee1d6b67fc0b30a07cf2775f7de6b+34>)
-          - [7f709d3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7f709d3158feabdb4b1fe3b76c4d000d4a8279e3>) test\: add portable regressions for audit batch \(\#15, \#16, \#17, \#18, \#19, — havaianasdestruido (2026\-10\-16)
-          - [7d8ad9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7d8ad9a13b408e1a32c5522387be6f64d419188f>) build\: refresh docs dependencies and document remaining braces waiver \(\# — havaianasdestruido (2026\-10\-16)
-          - [1931998](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1931998515fe00d456d1e3bf0b991d2fad3e0444>) fix\: restore automatic builds and scope ephemeral mirror credentials \(\#2 — havaianasdestruido (2026\-10\-16)
-          - [2e446bb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2e446bbb2c6b64562b6ebc47da10ee631dc85f96>) fix\: make PE parity and runtime build tools trustworthy \(\#26, \#27, \#28, — havaianasdestruido (2026\-10\-16)
-          - [a80df7d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a80df7dfd4bfe5869b2cc0b20db7ba51d5d2a76b>) fix\: remove unused project model and defer dormant preview ownership \(\#2 — havaianasdestruido (2026\-10\-16)
-          - [0f3982d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0f3982d8f5de610933a9aafb35a366dc34e6ecc6>) fix\: negotiate RGB32 and safely upload bounded playback frames \(\#24\) — havaianasdestruido (2026\-10\-16)
-          - [2a4e44b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2a4e44b721e06a2269f18af830d72ea6d1c6170b>) fix\: preserve worker, queue, history and recovery invariants \(\#18, \#19, — havaianasdestruido (2026\-10\-16)
-          - [4dfcdff](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4dfcdff8fabb281d98bcb9e614a80898cac82e40>) fix\: bound MP4 boxes and truncated scene parsing \(\#15, \#16, \#17\) — havaianasdestruido (2026\-10\-16)
-          - [a0eccb3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a0eccb3fd1415846250049ef64177b9965890ff6>) Merge pull request \#33 from havaianasdestruido\/bolt\-performance\-reserve\- — PatoFlamejanteTV (2026\-10\-16)
-          - [dee50b6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/dee50b6fdc85c51f347a5e274aadc8d235d25f3f>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector in PatternMes — google\-labs\-jules\[bot\] (2026\-10\-16)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp/?after=484f021590c8647a764fceff93b6b2a0350b389b+34>)
-          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
-          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
-          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
-          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [a129e04](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a129e04a21227883e148e93ac852cf47054e71ae>) ci\: build each CMake project — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [313c023](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/313c023f9836d854d2fd05fe5b10b93667b67db3>) Merge pull request \#1 from havaianasdestruido\/codex\/add\-todos\-to\-unfinis — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [0587ed0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186>) Add reconstruction TODO audit annotations — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [6ade6bf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6ade6bf4e75edb026978b4779b11e6bfe622e087>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/cb089b95-windowsmoviemakerdecomp/?after=63b5e74678f7722b81fd4df7e66e4877afd2b3fb+34>)
-          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
-          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
-          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
-          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
-          - [327e607](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/327e6072caef4364bbb4eb772bb9d3e9be7cf132>) test — UltimateQuack (2026\-08\-01)
-          - [6a1c6f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6a1c6f78c9460d44f7b2af4f67757dd8b13cda33>) fix\: WLXVideoTrim — abort DLL load if COM init fails — UltimateQuack (2026\-07\-31)
-          - [5294975](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5294975c3789df7114e4ff47bbeec58f8e5b1614>) fix\: WLXSlideshow — initialize GdiplusStartupInput to avoid uninitialize — UltimateQuack (2026\-07\-31)
-          - [567ee7a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/567ee7a870df0e8d7fc0aa689d50570cf0029b41>) fix\: WLXPhotoCinematic — prevent division by zero, init GDI\+ correctly, — UltimateQuack (2026\-07\-31)
-      - [arena\/01a0fd75\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a0fd75-windowsmoviemakerdecomp>) — HEAD: `4a2ece5`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp>)
-          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
-          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
-          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [a129e04](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a129e04a21227883e148e93ac852cf47054e71ae>) ci\: build each CMake project — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [313c023](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/313c023f9836d854d2fd05fe5b10b93667b67db3>) Merge pull request \#1 from havaianasdestruido\/codex\/add\-todos\-to\-unfinis — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [0587ed0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186>) Add reconstruction TODO audit annotations — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [6ade6bf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6ade6bf4e75edb026978b4779b11e6bfe622e087>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
-          - [18892fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/18892fc883f2e3d411384532a3baf6e95c2c06fd>) Add \.imgbotconfig for aggressive image compression — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
-          - [d570944](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57094460078a84b7616959b6c633dae90c07913>) docs\: add star history chart — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-20)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp/?after=30ddd9af6310ca14ff6c218be536d2b5e567e924+34>)
-          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
-          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
-          - [327e607](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/327e6072caef4364bbb4eb772bb9d3e9be7cf132>) test — UltimateQuack (2026\-08\-01)
-          - [6a1c6f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6a1c6f78c9460d44f7b2af4f67757dd8b13cda33>) fix\: WLXVideoTrim — abort DLL load if COM init fails — UltimateQuack (2026\-07\-31)
-          - [5294975](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5294975c3789df7114e4ff47bbeec58f8e5b1614>) fix\: WLXSlideshow — initialize GdiplusStartupInput to avoid uninitialize — UltimateQuack (2026\-07\-31)
-          - [567ee7a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/567ee7a870df0e8d7fc0aa689d50570cf0029b41>) fix\: WLXPhotoCinematic — prevent division by zero, init GDI\+ correctly, — UltimateQuack (2026\-07\-31)
-          - [3935677](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/393567714da9f0c5d05ea0dca24535e178645e29>) fix\: WLXMovieLibrary — invalidate thumbnail releases bitmap — UltimateQuack (2026\-07\-31)
-          - [8a634b2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8a634b2ee09e21921b19ebd744e66f5b01743a33>) fix\: WLXMediaPublishSubscribe — remove invalid WinInet cleanup — UltimateQuack (2026\-07\-31)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp/?after=2d5a0a0b55ad893979c505b3f41e1dc418558e39+34>)
-          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
-          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
-          - [75025ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/75025ce518daeb7c7d94fdb3f44dceedeb0d140f>) Phase 6\: Playback &amp; Rendering Pipeline — GPURenderer, PlaybackEngine, Ti — UltimateQuack (2026\-07\-30)
-          - [7702892](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7702892246bc6c653a289a0403d0061d9a36aa65>) Switch ProjectManager to pure C\+\+ XML serialization \(remove tinyxml2\), a — UltimateQuack (2026\-07\-30)
-          - [362e4b5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/362e4b523fd61c820d3f715eea4ce6f3c9a87660>) Full UI implementation – rendering, layout, event system, control text, — UltimateQuack (2026\-07\-30)
-          - [386fd6e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/386fd6eb3d0b22b4e141fa237d514c84ca07bcba>) Phase 4\: event system, control rendering, dialog hosting — UltimateQuack (2026\-07\-29)
-          - [f42bef2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f42bef2ba7ab98ea32f7ac8f7981bbf65944ae6e>) Phase 3\: UXCore rendering pipeline &amp; layout engine — UltimateQuack (2026\-07\-29)
-          - [9c9c6ba](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9c9c6ba4fdb49a56e242b16950beb81c781bcc49>) Full UXCore sprint\: DirectUI stub framework, build fixes, resource infra — UltimateQuack (2026\-07\-29)
-          - [e24afc2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e24afc23991f2f6f810350d347bd84f8458b1d81>) Add WLXPhotoSqm\.dll stub \(44 SQM telemetry exports\) — UltimateQuack (2026\-07\-29)
-          - [3cff752](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3cff7529fa5c79cf66f2b29b3d76bc035960a484>) Add wlidcli\.dll stub \(7 ordinal exports for Live ID auth\) — UltimateQuack (2026\-07\-29)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fd75-windowsmoviemakerdecomp/?after=5e8de77078afba4337fa32ee440799c56594935c+34>)
-          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
-          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
-          - [7dcb323](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7dcb32360677c59c404b88078925b54ca6e3ae4a>) test\(WLXPhotoGalleryRepair\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [88e16fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/88e16fcbdf4100e56afc12946768a42f76f75885>) test\(WLXVAFilt\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [4c15053](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4c150535406cb913cfb0d619bb9113f63816c15a>) test\(WLXPhotoViewer\.dll\)\: dedicated harness for 6 exports \+ COM probing — UltimateQuack (2026\-07\-28)
-          - [23bfa1a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/23bfa1a3f072230d822b72b724be79a8b505f482>) test\(AlbumDownloadProtocolHandler\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [2857f48](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2857f488f9e2ad250f8302bbbdab260b0c518a46>) test\(WLXImageTranscode\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [59ae83f](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/59ae83f6eb2a0e545cf72f46f3fbce13052b6ad6>) test\(WLXPhotoLibraryMain\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [986b4ee](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/986b4ee87de6b92e6ba083688ff4e990041019f1>) test\(WLXGrinderScheduler\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [8510a6a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8510a6a0c74dfec99bd050a71a083e41f472c747>) test\(WLXPhotoAcq\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-      - [arena\/01a0fe24\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a0fe24-windowsmoviemakerdecomp>) — HEAD: `b575d5a`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp>)
-          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
-          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
-          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
-          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [a129e04](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a129e04a21227883e148e93ac852cf47054e71ae>) ci\: build each CMake project — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [313c023](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/313c023f9836d854d2fd05fe5b10b93667b67db3>) Merge pull request \#1 from havaianasdestruido\/codex\/add\-todos\-to\-unfinis — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [0587ed0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0587ed0e3fa7c578dfba5e54ec0f5f2dfcacc186>) Add reconstruction TODO audit annotations — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [6ade6bf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6ade6bf4e75edb026978b4779b11e6bfe622e087>) Set imgbot schedule to weekly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-21)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp/?after=63b5e74678f7722b81fd4df7e66e4877afd2b3fb+34>)
-          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
-          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
-          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
-          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
-          - [327e607](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/327e6072caef4364bbb4eb772bb9d3e9be7cf132>) test — UltimateQuack (2026\-08\-01)
-          - [6a1c6f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6a1c6f78c9460d44f7b2af4f67757dd8b13cda33>) fix\: WLXVideoTrim — abort DLL load if COM init fails — UltimateQuack (2026\-07\-31)
-          - [5294975](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5294975c3789df7114e4ff47bbeec58f8e5b1614>) fix\: WLXSlideshow — initialize GdiplusStartupInput to avoid uninitialize — UltimateQuack (2026\-07\-31)
-          - [567ee7a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/567ee7a870df0e8d7fc0aa689d50570cf0029b41>) fix\: WLXPhotoCinematic — prevent division by zero, init GDI\+ correctly, — UltimateQuack (2026\-07\-31)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp/?after=aaaf468924fac9b1b6ecb742103d560ff2c8f229+34>)
-          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
-          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
-          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
-          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
-          - [75025ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/75025ce518daeb7c7d94fdb3f44dceedeb0d140f>) Phase 6\: Playback &amp; Rendering Pipeline — GPURenderer, PlaybackEngine, Ti — UltimateQuack (2026\-07\-30)
-          - [7702892](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7702892246bc6c653a289a0403d0061d9a36aa65>) Switch ProjectManager to pure C\+\+ XML serialization \(remove tinyxml2\), a — UltimateQuack (2026\-07\-30)
-          - [362e4b5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/362e4b523fd61c820d3f715eea4ce6f3c9a87660>) Full UI implementation – rendering, layout, event system, control text, — UltimateQuack (2026\-07\-30)
-          - [386fd6e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/386fd6eb3d0b22b4e141fa237d514c84ca07bcba>) Phase 4\: event system, control rendering, dialog hosting — UltimateQuack (2026\-07\-29)
-          - [f42bef2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f42bef2ba7ab98ea32f7ac8f7981bbf65944ae6e>) Phase 3\: UXCore rendering pipeline &amp; layout engine — UltimateQuack (2026\-07\-29)
-          - [9c9c6ba](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9c9c6ba4fdb49a56e242b16950beb81c781bcc49>) Full UXCore sprint\: DirectUI stub framework, build fixes, resource infra — UltimateQuack (2026\-07\-29)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a0fe24-windowsmoviemakerdecomp/?after=cfddcdf0d036abbd5010ea85840386108ce4838a+34>)
-          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
-          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
-          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
-          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
-          - [7dcb323](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7dcb32360677c59c404b88078925b54ca6e3ae4a>) test\(WLXPhotoGalleryRepair\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [88e16fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/88e16fcbdf4100e56afc12946768a42f76f75885>) test\(WLXVAFilt\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [4c15053](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4c150535406cb913cfb0d619bb9113f63816c15a>) test\(WLXPhotoViewer\.dll\)\: dedicated harness for 6 exports \+ COM probing — UltimateQuack (2026\-07\-28)
-          - [23bfa1a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/23bfa1a3f072230d822b72b724be79a8b505f482>) test\(AlbumDownloadProtocolHandler\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [2857f48](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2857f488f9e2ad250f8302bbbdab260b0c518a46>) test\(WLXImageTranscode\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [59ae83f](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/59ae83f6eb2a0e545cf72f46f3fbce13052b6ad6>) test\(WLXPhotoLibraryMain\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-      - [arena\/01a101a4\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a101a4-windowsmoviemakerdecomp>) — HEAD: `43f5c57`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp>)
-          - [43f5c57](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5>) fix\(website\)\: address review feedback on workflow permissions, reduced m — havaianasdestruido (2026\-10\-03)
-          - [1bf19ea](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1bf19ea8727360b9dd4e8cb515a6b4af12938b50>) website\: use Jekyll for primary webpage and Docusaurus for \/docs — havaianasdestruido (2026\-10\-03)
-          - [df141b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/df141b4cac7d81e04701c04265ae402a8cc8ae4b>) Atualizar o build\-projects\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [484f021](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/484f021590c8647a764fceff93b6b2a0350b389b>) Merge pull request \#4 from havaianasdestruido\/arena\/01a0fe24\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
-          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [4a2ece5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4a2ece5e92fa5b08abf32cd91eb407f25df39972>) docs\: apply review fixes — accuracy corrections across the docs site — Arena Agent (2026\-10\-02)
-          - [66f7a72](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/66f7a725e8010b29ca8e312b82b6f4a32628fdea>) docs\: add full\-codebase Docusaurus documentation site — Arena Agent (2026\-10\-02)
-          - [a398542](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a39854215baf5cff17271aeaffeff3617c931100>) Merge pull request \#2 from havaianasdestruido\/codex\/add\-workflows\-for\-pr — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-          - [8b29433](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8b29433062320266ed913539ec6848fd1f2690b8>) ci\: pin Visual Studio 2022 runner — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-22)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp/?after=9a9b90c7b7533eab171d6259eecaccb782ca61e7+34>)
-          - [063139b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/063139bafd0c471f6180a835cd7671bcb9802e13>) submodules\: add mmr\-cli, mmr\-gui, mmr\-python integration test harnesses — UltimateQuack (2026\-08\-03)
-          - [bc80745](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc80745a3c58c6efb7be68b2a2922f5b63ee3a13>) fix\: wlidcli WLGetEnvironment returns S\_OK after allocating env string — UltimateQuack (2026\-08\-01)
-          - [06739dd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06739dd035dd025d4821aa3609fc14557884a9f6>) test\: remove language\-stub test scripts \(rust\/node\/php\/csharp\/cpp\/batch\/ — UltimateQuack (2026\-08\-01)
-          - [63b5e74](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/63b5e74678f7722b81fd4df7e66e4877afd2b3fb>) test\: cpp — basic DLL load — UltimateQuack (2026\-08\-01)
-          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
-          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
-          - [44f438d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/44f438dea44a9219555a71a3b10f34f995ff37d8>) test\: php — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [30cc6c6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30cc6c65019a371da0a4007d3ec61cd07413fd0e>) test\: nodejs — basic DLL ffi — UltimateQuack (2026\-08\-01)
-          - [f033f2d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f033f2dd972960a4d643688ec037abd59b232cf4>) test\: csharp — basic DLL interop — UltimateQuack (2026\-08\-01)
-          - [ef9b0c4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ef9b0c474f8f3af2591dd3cd36e7381a33f6e6c2>) test\: rust — basic DLL loading — UltimateQuack (2026\-08\-01)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp/?after=875b13acd52e19d7d93e12f62d91a01e8118dcd2+34>)
-          - [1c002b9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1c002b950478a122574b846ad84406f437f7e825>) fix\: PlaybackController \- prevent COM session leak on CreateSession fail — UltimateQuack (2026\-07\-30)
-          - [29e06fd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/29e06fd775731c4b8d0f4fa276a5fdb22aef35cd>) fix\: Theme\/Templates — memory leaks in ThemeMid \(default effect template — UltimateQuack (2026\-07\-30)
-          - [b25a68c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b25a68c161d3477616a7513cce7b43fc20f26aa8>) fix\: wlidcli\/DmxBici\/MetadataSys — thread\-safety fixes — UltimateQuack (2026\-07\-30)
-          - [aaaf468](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/aaaf468924fac9b1b6ecb742103d560ff2c8f229>) fix\: ThumbnailCache — thread safety, LRU eviction, staleness detection — UltimateQuack (2026\-07\-30)
-          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
-          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
-          - [bc1bbe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc1bbe27c04e1676bcf856a591e149004b6e14d4>) fix\: CommandLineParser — guard IsSwitch against empty strings, handle NU — UltimateQuack (2026\-07\-30)
-          - [735d9c0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/735d9c00ceeff235cf5350d1113b19f5b67aac34>) Phase 7\: Integrate new engines into MovieMakerCore\/SundanceAppMain — UltimateQuack (2026\-07\-30)
-          - [75025ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/75025ce518daeb7c7d94fdb3f44dceedeb0d140f>) Phase 6\: Playback &amp; Rendering Pipeline — GPURenderer, PlaybackEngine, Ti — UltimateQuack (2026\-07\-30)
-          - [7702892](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7702892246bc6c653a289a0403d0061d9a36aa65>) Switch ProjectManager to pure C\+\+ XML serialization \(remove tinyxml2\), a — UltimateQuack (2026\-07\-30)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/01a101a4-windowsmoviemakerdecomp/?after=baaa467748633fc755c3a29b32dd3f65e615b9e6+34>)
-          - [614f48e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/614f48ee102e9fc44b14965579e3cb8eea14abc2>) test\(wlxclip\.dll\)\: dedicated test harness for clipboard exports — UltimateQuack (2026\-07\-28)
-          - [cdae0f4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdae0f4052ef01644b9cb09cfe0b85ba874dcece>) Revert "test\(WLXCodecHost\.exe\)\: dedicated test harness" — UltimateQuack (2026\-07\-28)
-          - [81619d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/81619d06e7edd2a40903adc34659622265d6818d>) test\(WLXCodecHostPS\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [cfddcdf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cfddcdf0d036abbd5010ea85840386108ce4838a>) test\(WLXCodecHost\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
-          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
-          - [3794c4c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3794c4ca875164ebeaff78577f240aa2efedc176>) test\(WLXTranscode\.exe\)\: dedicated test harness with CLI arg fuzzing — UltimateQuack (2026\-07\-28)
-          - [31a2573](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/31a25736832fbe892ddf4b416f5e99056cd0defd>) test\(WLXQuickTime\)\: dedicated harness for QuickTime control host \+ proxy — UltimateQuack (2026\-07\-28)
-          - [7dcb323](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7dcb32360677c59c404b88078925b54ca6e3ae4a>) test\(WLXPhotoGalleryRepair\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [88e16fc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/88e16fcbdf4100e56afc12946768a42f76f75885>) test\(WLXVAFilt\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-      - [arena\/3a45a1a0\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/3a45a1a0-windowsmoviemakerdecomp>) — HEAD: `d57aec6`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp>)
-          - [d57aec6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57aec6abcdf206569dcbe76464e9982fcc667cf>) ⚡ Optimize homepage hero image transfer with WebP — havaianasdestruido (2026\-10\-10)
-          - [6eaae16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6eaae163e87df91898f299b30278dd2c3cdb013c>) Merge pull request \#6 from havaianasdestruido\/arena\/b2afcea8\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-09)
-          - [06026d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe>) Resolve all 14 TODO\(reconstruction\) audit annotations — havaianasdestruido (2026\-10\-09)
-          - [2dfe0ab](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2dfe0abd115312f7b9e7c139136ddb0d5e3f4e59>) Merge pull request \#5 from havaianasdestruido\/arena\/01a101a4\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
-          - [43f5c57](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5>) fix\(website\)\: address review feedback on workflow permissions, reduced m — havaianasdestruido (2026\-10\-03)
-          - [1bf19ea](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1bf19ea8727360b9dd4e8cb515a6b4af12938b50>) website\: use Jekyll for primary webpage and Docusaurus for \/docs — havaianasdestruido (2026\-10\-03)
-          - [df141b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/df141b4cac7d81e04701c04265ae402a8cc8ae4b>) Atualizar o build\-projects\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [484f021](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/484f021590c8647a764fceff93b6b2a0350b389b>) Merge pull request \#4 from havaianasdestruido\/arena\/01a0fe24\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-          - [b575d5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b575d5a7e88392d7228b9c33bc7a17caf3d63eb5>) website\: redesign docs homepage and theme tokens \(taste\-skill pass\) — havaianasdestruido (2026\-10\-02)
-          - [fb5d537](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb5d53705b93409cdbd987da29cc51d91e6a5558>) Merge pull request \#3 from havaianasdestruido\/arena\/01a0fd75\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp/?after=16ebf55f1daa9427535345da4dcc42ac0fb65d65+34>)
-          - [cdb3136](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdb313600bc88512993dabd6fc041a3d220c16f3>) chore\: point submodules at GitHub remotes — UltimateQuack (2026\-08\-03)
-          - [b7baaca](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b7baaca3cf47e83c5debaa0755065ca6d1f5800b>) submodules\: bump mmr\-cli to 0def37a and mmr\-python to 0dfddee \(full 21\-D — UltimateQuack (2026\-08\-03)
-          - [3d63162](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3d6316222f68ce86e7163f39b301ed7b272c2c93>) submodules\: bump mmr\-gui to 86e9125 \(full 21\-DLL suite browser, CI, READ — UltimateQuack (2026\-08\-03)
-          - [9a9b90c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9a9b90c7b7533eab171d6259eecaccb782ca61e7>) submodules\: bump mmr\-gui to 2508d97 \(UxControlsCreateObject stdcall arit — UltimateQuack (2026\-08\-03)
-          - [063139b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/063139bafd0c471f6180a835cd7671bcb9802e13>) submodules\: add mmr\-cli, mmr\-gui, mmr\-python integration test harnesses — UltimateQuack (2026\-08\-03)
-          - [bc80745](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bc80745a3c58c6efb7be68b2a2922f5b63ee3a13>) fix\: wlidcli WLGetEnvironment returns S\_OK after allocating env string — UltimateQuack (2026\-08\-01)
-          - [06739dd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06739dd035dd025d4821aa3609fc14557884a9f6>) test\: remove language\-stub test scripts \(rust\/node\/php\/csharp\/cpp\/batch\/ — UltimateQuack (2026\-08\-01)
-          - [63b5e74](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/63b5e74678f7722b81fd4df7e66e4877afd2b3fb>) test\: cpp — basic DLL load — UltimateQuack (2026\-08\-01)
-          - [4757d16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4757d166db22ea06136b15fdb0051eaa240c1120>) test\: batch — basic rundll32 call — UltimateQuack (2026\-08\-01)
-          - [30ddd9a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/30ddd9af6310ca14ff6c218be536d2b5e567e924>) test\: powershell — basic DLL call — UltimateQuack (2026\-08\-01)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp/?after=bf3b68d3ff907784d92bd1b06d9f9b532477f754+34>)
-          - [e11dec5](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e11dec588183d07cf905c1894a8e252370a47caf>) fix\: MediaItem — type\-safe proxy transcode state machine, magic number r — UltimateQuack (2026\-07\-31)
-          - [185ecf7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/185ecf7049f6cd09071c9a4aea6fe7c93ac99b45>) fix\: AVCapture — added null HWND check in VideoCapture\:\:StartPreview — UltimateQuack (2026\-07\-31)
-          - [0abf7b3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0abf7b3e5709ef636fe65e3fd2e9530dd6f2fcbe>) fix\: TimelineController — seek overflow guards, zero\-duration clamping, — UltimateQuack (2026\-07\-30)
-          - [875b13a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/875b13acd52e19d7d93e12f62d91a01e8118dcd2>) fix\: PreviewPresenter — stop race, pause render, remove dead callback — UltimateQuack (2026\-07\-30)
-          - [1c002b9](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1c002b950478a122574b846ad84406f437f7e825>) fix\: PlaybackController \- prevent COM session leak on CreateSession fail — UltimateQuack (2026\-07\-30)
-          - [29e06fd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/29e06fd775731c4b8d0f4fa276a5fdb22aef35cd>) fix\: Theme\/Templates — memory leaks in ThemeMid \(default effect template — UltimateQuack (2026\-07\-30)
-          - [b25a68c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b25a68c161d3477616a7513cce7b43fc20f26aa8>) fix\: wlidcli\/DmxBici\/MetadataSys — thread\-safety fixes — UltimateQuack (2026\-07\-30)
-          - [aaaf468](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/aaaf468924fac9b1b6ecb742103d560ff2c8f229>) fix\: ThumbnailCache — thread safety, LRU eviction, staleness detection — UltimateQuack (2026\-07\-30)
-          - [50e0756](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/50e0756315add0ff5d64d46ba3c20e3433bc24ce>) fix\: SundanceAppMain — null checks for engine allocs, ctor init all ptrs — UltimateQuack (2026\-07\-30)
-          - [2d5a0a0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2d5a0a0b55ad893979c505b3f41e1dc418558e39>) fix\: Audio subsystem — shutdown CS race in AudioQueue, zero\-frame WriteS — UltimateQuack (2026\-07\-30)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3a45a1a0-windowsmoviemakerdecomp/?after=a0c8c4c34459a33deb1957cfd48458006685c961+34>)
-          - [473a2a3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/473a2a3bd0076c387c5cb820de396cd12db11488>) MovieMakerCore\: add raw data dumps — UltimateQuack (2026\-07\-28)
-          - [4868658](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4868658a46edaa3d6db2314200abc20c685f55d2>) MovieMakerExe\: update analysis\.md — UltimateQuack (2026\-07\-28)
-          - [863d64a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/863d64a44c8f7cda5d34e80e2f0dcb0ce2838287>) cleanup\: remove debug artifact test\_minimal\.c — UltimateQuack (2026\-07\-28)
-          - [baaa467](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/baaa467748633fc755c3a29b32dd3f65e615b9e6>) test\(WLXVideoAcquireWizard\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [614f48e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/614f48ee102e9fc44b14965579e3cb8eea14abc2>) test\(wlxclip\.dll\)\: dedicated test harness for clipboard exports — UltimateQuack (2026\-07\-28)
-          - [cdae0f4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdae0f4052ef01644b9cb09cfe0b85ba874dcece>) Revert "test\(WLXCodecHost\.exe\)\: dedicated test harness" — UltimateQuack (2026\-07\-28)
-          - [81619d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/81619d06e7edd2a40903adc34659622265d6818d>) test\(WLXCodecHostPS\.dll\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [cfddcdf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cfddcdf0d036abbd5010ea85840386108ce4838a>) test\(WLXCodecHost\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
-          - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
-          - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
-      - [arena\/3e856fbd\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/3e856fbd-windowsmoviemakerdecomp>) — HEAD: `90a48ce`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp>)
-          - [90a48ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/90a48ce1bdf99197d7e7c42c819e2072c2c471d4>) docs\: refine phased 1\:1 clean\-room TODO plan and cite phase table in REA — havaianasdestruido (2026\-10\-15)
-          - [4555f37](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4555f3712e2f6e59f823d3cc2ce411d738539d04>) Merge pull request \#13 from havaianasdestruido\/arena\/5d2e6e67\-windowsmov — PatoFlamejanteTV (2026\-10\-14)
-          - [400c50e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/400c50e752e5d832ee9e94952396c886aab9e65a>) docs\: add phased 1\:1 clean\-room reconstruction plan \(TODO\.md\) — Arena Agent (2026\-10\-14)
-          - [9e95581](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9e955814f2ef8c34019b2d1980e491b5da8e5565>) Merge pull request \#12 from havaianasdestruido\/bolt\-mesh\-resource\-reserv — PatoFlamejanteTV (2026\-10\-13)
-          - [adedd88](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/adedd88f47de8b0b8f3b58fdaffbab3965eb9b65>) ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural mesh generatio — google\-labs\-jules\[bot\] (2026\-10\-13)
-          - [a7cdf95](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a7cdf9544047c00ee6efd632d9943e63e392ab58>) Merge pull request \#11 from havaianasdestruido\/optimize\-x3d\-parser\-16945 — PatoFlamejanteTV (2026\-10\-13)
-          - [2eb0281](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d>) Refactor X3D array parsing for zero\-allocation performance — google\-labs\-jules\[bot\] (2026\-10\-12)
-          - [388aa75](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/388aa75e00cf2c3b5aeafa914a973b105ac41a32>) Merge pull request \#10 from havaianasdestruido\/bolt\-perf\-x3dreader\-zeroc — PatoFlamejanteTV (2026\-10\-11)
-          - [5051b61](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5051b61da4e789f2a41dc2825cd80df273d97281>) ⚡ Bolt\: \[performance improvement\] — google\-labs\-jules\[bot\] (2026\-10\-11)
-          - [55cdc65](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/55cdc651b544996aba78ed692595cb20316b55a1>) Merge pull request \#9 from havaianasdestruido\/arena\/caeabdf4\-windowsmovi — PatoFlamejanteTV (2026\-10\-10)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=18892fc883f2e3d411384532a3baf6e95c2c06fd+34>)
-          - [d570944](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57094460078a84b7616959b6c633dae90c07913>) docs\: add star history chart — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-20)
-          - [fb99b15](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb99b156973ee401023b9fd8d2d76efb02d0196f>) Create sync\.yml — Pato \(new acc\) (2026\-09\-20)
-          - [60d0425](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/60d0425bb8edbdc09cf17c69ae37ebb00ea6ce38>) Create LICENSE — Pato \(new acc\) (2026\-09\-18)
-          - [7afcd87](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7afcd87f0f18ed9195664e37e7193b124a2995d9>) docs\: add canonical AGENTS\.md agent instructions plus CLAUDE\.md\/AI\.md po — havaianasdestruido (2026\-09\-17)
-          - [a86ba27](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a86ba2793d691bf6f04018fec0d88e2bf3d7af56>) feat\: harden untrusted input paths, DPAPI credential store, fix S\_FALSE — havaianasdestruido (2026\-09\-17)
-          - [e27f4f1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e27f4f14a20c2ec81d68b393bdc23d90b6eae26e>) Add comprehensive labeler configuration for massive decompilation projec — Pato \(new acc\) (2026\-09\-13)
-          - [db14118](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/db141182d3e37357f670b63568257fba11624596>) Create label\.yml — Pato \(new acc\) (2026\-09\-13)
-          - [1e8baa6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1e8baa6e3283444e5d3e2951ae91cdd500f97580>) Delete \.github\/workflows\/native\-cmake\-ci\.yml — Pato \(new acc\) (2026\-09\-13)
-          - [62351dc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/62351dc50d5fbb5857bf520dad23d128ddf65b47>) Create README\.md — Pato \(new acc\) (2026\-09\-13)
-          - [5fa9f56](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5fa9f564cbfbe902bb9bd17f7b371ceeb0a63e1d>) feat\: implement UXCore resource\/layout\/element stubs, export 4 DLL API s — havaianasdestruido (2026\-09\-13)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=393567714da9f0c5d05ea0dca24535e178645e29+34>)
-          - [8a634b2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8a634b2ee09e21921b19ebd744e66f5b01743a33>) fix\: WLXMediaPublishSubscribe — remove invalid WinInet cleanup — UltimateQuack (2026\-07\-31)
-          - [15d65d1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/15d65d18fd84a0f5e0bb8aa186863f9f2969893c>) fix\: WLXMP4Parser — proper box size handling and null check — UltimateQuack (2026\-07\-31)
-          - [be0ddbf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/be0ddbf853811bd1c1578248619f456dc17bd2df>) fix\: WLXFaceRecognition — initialize GdiplusStartupInput, guard histogra — UltimateQuack (2026\-07\-31)
-          - [2838048](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/283804800f570ed8ffa589256d4c3362b2d41ffa>) fix\: WLXCodecHost — added exit\-event failure handling and cleanup label — UltimateQuack (2026\-07\-31)
-          - [dd51b80](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/dd51b804cd9dce6bc14f5515ac9345113450575f>) fix\: MovieMakerLang — resolve resource ID conflicts, add missing string — UltimateQuack (2026\-07\-31)
-          - [5ee02eb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5ee02eb5907eb00dc96a5995f7fc78c84d819cfe>) fix\: MovieMakerCore — remove duplicate AppCommandIds enum — UltimateQuack (2026\-07\-31)
-          - [11a2369](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/11a23691d1cbef7134033cf9a303b5a1828f06da>) fix\: GPURenderer — added missing m\_pContext null checks — UltimateQuack (2026\-07\-31)
-          - [0f5dccc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0f5dccc479a8f73256e0ad9db18d6bfae55b552f>) fix\: DmxBici — clear resources on EndExperience — UltimateQuack (2026\-07\-31)
-          - [299cbbc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/299cbbc6d8e1daeb8737a7ff145e47f30bf2493a>) fix\: WLXPhotoBase — eliminate Exception allocation leak in Throw — UltimateQuack (2026\-07\-31)
-          - [4b66717](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4b66717c013872dd5ceddf4376d21e9bf96dd46f>) fix\: WLXCodecHost \- free argv in all paths, use nothrow new for bitmap — UltimateQuack (2026\-07\-31)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=e24afc23991f2f6f810350d347bd84f8458b1d81+34>)
-          - [3cff752](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3cff7529fa5c79cf66f2b29b3d76bc035960a484>) Add wlidcli\.dll stub \(7 ordinal exports for Live ID auth\) — UltimateQuack (2026\-07\-29)
-          - [6bf32c8](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6bf32c8c63edcbc6619139c9b8730e4a12a77646>) Add uxctl\.dll stub \(Windows Live UI Controls factory\) — UltimateQuack (2026\-07\-29)
-          - [7a6edee](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7a6edee567a39ea34eb95ea2ea0ff72749168632>) Add UXCore\.dll stub \(DirectUI framework init\/class factory\) — UltimateQuack (2026\-07\-29)
-          - [f923813](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f9238135b10eac26d292a5ed3f3e9f0e53adb6eb>) Add MetadataSys\.dll stub \(WLXPSGetItemPropertyHandler \+ COM\) — UltimateQuack (2026\-07\-29)
-          - [96befe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/96befe268dd5f7909e0d8ce47878e661425a596d>) Add DmxBici\.dll stub \(19 BICI telemetry exports\) — UltimateQuack (2026\-07\-29)
-          - [ae840f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ae840f7dba47969f0a8ef0318a485b7b487fb04b>) Fix \.def files and add delay\-load for UXCore\/uxctl — UltimateQuack (2026\-07\-29)
-          - [94fc8cb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/94fc8cbf8cd2f37dca1502583502d087b1b4ad0e>) wlsoxe\: add test harness — UltimateQuack (2026\-07\-29)
-          - [9f19df1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9f19df165a6ae1eb177de8da076906694980fb3f>) wlsoxe\: add test harness — UltimateQuack (2026\-07\-28)
-          - [7a4e55b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7a4e55bf28fe1039ef78adf3ecb6f2ee04d2e85b>) WLXPhotoBase\: add test harness — UltimateQuack (2026\-07\-28)
-          - [d5da6b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d5da6b40025df1e0df9c715fca060e832607b1c2>) WLXDSPA\: add test harness — UltimateQuack (2026\-07\-28)
-      - …and 23 more — [View all branches](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/branches>)
-
-    - ### 🐛 Issues
-      - **Open Issues** (0)
-      - **Closed Issues** (5)
-        - [\#32 build\: website lockfile carries 49 npm audit findings \(16 cr](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/32>) — havaianasdestruido (2026\-10\-16)
-        - [\#31 security\: sync\.yml embeds CODEBERG\_PAT in the remote URL \(pe](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/31>) — havaianasdestruido (2026\-10\-16)
-        - [\#30 build\: build\-projects\.yml automatic triggers \(push\/PR\) are c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/30>) — havaianasdestruido (2026\-10\-16)
-        - [\#29 build\: tools\/build\.ps1 resolves $ProjectRoot to the parent o](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/29>) — havaianasdestruido (2026\-10\-16)
-        - [\#28 tools\: test\_all\.py checks DLLs in \.\.\.\/build\/build\/bin\/Debug,](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/28>) — havaianasdestruido (2026\-10\-16)
-
-    - ### 🔀 Pull Requests
-      - **Open PRs** (0)
-      - **Closed PRs** (20)
-        - ✅ Merged [\#47 docs\(AGENTS\)\: require Conventional Commits for all commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/47>) — havaianasdestruido (2026\-12\-03) `arena/557ba241-windowsmoviemakerdecomp` → `main`
-          - 📝 1 commit(s) in this PR
-            - [19ab4b1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/19ab4b117444cbadfae6c6ca4343afe4e6cfe923>) docs\(AGENTS\)\: require Conventional Commits for all commits
-        - ✅ Merged [\#46 perf\: reduce algorithmic complexity in hot paths](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/46>) — havaianasdestruido (2026\-11\-29) `arena/cb089b95-windowsmoviemakerdecomp` → `main`
-          - 📝 3 commit(s) in this PR
-            - [18feabc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/18feabca72f56917118d25515650cd7dc245d4ac>) perf\(clipboard\)\: index media lookup in SerializeSelection O\(
-            - [c8b7c94](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c8b7c9432d4a5051f3c53d9628d783daa65ec120>) perf\(project\)\: index extent track lookup in ReadEffectsEleme
-            - [fa8dd5a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fa8dd5ac9e9c78a429dae5a3ddce5381361c4f01>) perf\(ui\)\: cull offscreen filmstrip clips O\(N\) \-&gt; O\(log N \+ v
-        - ✅ Merged [\#45 perf\: reduce algorithmic complexity in hot paths](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/45>) — havaianasdestruido (2026\-11\-28) `arena/70d0a622-windowsmoviemakerdecomp` → `main`
-          - 📝 1 commit(s) in this PR
-            - [147acc6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/147acc6775a026d6b064fbbc45ee459d1bf0163e>) perf\(pe\-analyzer\)\: index export ordinals to avoid quadratic
-        - ✅ Merged [\#44 ⚡ Bolt\: \[performance improvement\] Optimize X3DReader string](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/44>) — havaianasdestruido (2026\-11\-11) `bolt/optimize-x3dreader-allocations-10593790342431362530` → `main`
-          - 📝 1 commit(s) in this PR
-            - [0160532](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0160532c270b6dbda6cf84ac1657fbc96dee2ce6>) Optimize X3DReader string allocations in parsing hot\-paths
-        - ✅ Merged [\#43 ⚡ Bolt\: \[performance improvement\] X3DReader zero\-allocation](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/43>) — havaianasdestruido (2026\-11\-08) `bolt-optimize-x3d-scalar-parsing-3596082139641781940` → `main`
-          - 📝 1 commit(s) in this PR
-            - [79c02d2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/79c02d2749dec05968005bcf3105ed56abd757ff>) ⚡ Bolt\: \[performance improvement\] X3DReader zero\-allocation
-        - ✅ Merged [\#42 ⚡ Bolt\: \[performance improvement\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/42>) — havaianasdestruido (2026\-11\-07) `bolt/x3dreader-zero-copy-xml-parsing-5899368673711069` → `main`
-          - 📝 1 commit(s) in this PR
-            - [4adf32e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4adf32eac81b5a8b8d6ed7a21efa154d19f10cbf>) ⚡ Bolt\: \[performance improvement\]
-        - ✅ Merged [\#41 ⚡ Bolt\: \[performance improvement\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/41>) — havaianasdestruido (2026\-11\-06) `bolt/opt-convline-unswitch-8890125276611882062` → `main`
-          - 📝 1 commit(s) in this PR
-            - [b219593](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b219593cf51ea1b2a05fd0f06fe6aa02c53d7a8a>) Optimize \`ConvLine\` via loop unswitching
-        - ✅ Merged [\#40 ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/40>) — havaianasdestruido (2026\-11\-04) `bolt-optimize-importfiles-realloc-13134874823412388322` → `main`
-          - 📝 1 commit(s) in this PR
-            - [52be772](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/52be77259344f025b2a595af26c414de3115e514>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i
-        - ✅ Merged [\#39 ⚡ Bolt\: \[AudioBoost performance optimizations\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/39>) — havaianasdestruido (2026\-11\-01) `bolt-audio-boost-perf-13093696693587653232` → `main`
-          - 📝 1 commit(s) in this PR
-            - [1d6d536](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1d6d5367cbdba0d32985495ebdb773b891d8ed77>) ⚡ Bolt\: AudioBoost Performance Optimizations
-        - ✅ Merged [\#38 ⚡ Bolt\: \[performance improvement\] Fast\-path un\-faded audio i](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/38>) — havaianasdestruido (2026\-10\-31) `bolt-audiofade-perf-12203350232136384059` → `main`
-          - 📝 1 commit(s) in this PR
-            - [32fcdfd](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/32fcdfd90a8f1040ddb9ed50b08af6637b8c48d9>) ⚡ Bolt\: \[performance improvement\] AudioFadeProcessor early r
-        - ✅ Merged [\#37 ⚡ Bolt\: \[Audio Processing Optimization\]](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/37>) — havaianasdestruido (2026\-10\-30) `bolt-audio-processing-optimization-7212457455201335892` → `main`
-          - 📝 1 commit(s) in this PR
-            - [5b823cb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5b823cbb0d6373ff885a586393ce0184d8ff129d>) ⚡ Bolt\: \[Audio Processing Optimization\]
-        - ✅ Merged [\#36 ⚡ Bolt\: \[performance improvement\] Pre\-allocate TextVertex ve](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/36>) — havaianasdestruido (2026\-10\-20) `bolt-optimization-textimpl-reserve-13248190531657754807` → `main`
-          - 📝 1 commit(s) in this PR
-            - [bbdcbc6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bbdcbc69d67a95a76c78daa3edec41e5962b84fc>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate TextVertex ve
-        - ✅ Merged [\#35 ⚡ Bolt\: \[performance improvement\] Vector pre\-allocation in I](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/35>) — havaianasdestruido (2026\-10\-19) `bolt/optimize-indexedfaceset-triangulation-14883903517290725449` → `main`
-          - 📝 1 commit(s) in this PR
-            - [cbc4239](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cbc42391fe06f19320ae8b735e68049b121afadb>) ⚡ Bolt\: \[performance improvement\] Vector pre\-allocation in I
-        - ✅ Merged [\#34 fix\: resolve Arena audit batch across parsers, lifecycle, to](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/34>) — havaianasdestruido (2026\-10\-16) `arena/40eb75d7-windowsmoviemakerdecomp` → `main`
-          - 📝 17 commit(s) in this PR
-            - [4dfcdff](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4dfcdff8fabb281d98bcb9e614a80898cac82e40>) fix\: bound MP4 boxes and truncated scene parsing \(\#15, \#16,
-            - [2a4e44b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2a4e44b721e06a2269f18af830d72ea6d1c6170b>) fix\: preserve worker, queue, history and recovery invariants
-            - [0f3982d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0f3982d8f5de610933a9aafb35a366dc34e6ecc6>) fix\: negotiate RGB32 and safely upload bounded playback fram
-            - [a80df7d](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a80df7dfd4bfe5869b2cc0b20db7ba51d5d2a76b>) fix\: remove unused project model and defer dormant preview o
-            - [2e446bb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2e446bbb2c6b64562b6ebc47da10ee631dc85f96>) fix\: make PE parity and runtime build tools trustworthy \(\#26
-        - ✅ Merged [\#33 ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/33>) — havaianasdestruido (2026\-10\-16) `bolt-performance-reserve-5163661042331718601` → `main`
-          - 📝 1 commit(s) in this PR
-            - [dee50b6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/dee50b6fdc85c51f347a5e274aadc8d235d25f3f>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate std\:\:vector i
-        - ✅ Merged [\#14 docs\: expand phased 1\:1 clean\-room TODO plan and add phase t](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/14>) — havaianasdestruido (2026\-10\-15) `arena/3e856fbd-windowsmoviemakerdecomp` → `main`
-          - 📝 1 commit(s) in this PR
-            - [90a48ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/90a48ce1bdf99197d7e7c42c819e2072c2c471d4>) docs\: refine phased 1\:1 clean\-room TODO plan and cite phase
-        - ✅ Merged [\#13 docs\: add phased TODO plan for the 1\:1 clean\-room reconstruc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/13>) — havaianasdestruido (2026\-10\-14) `arena/5d2e6e67-windowsmoviemakerdecomp` → `main`
-          - 📝 1 commit(s) in this PR
-            - [400c50e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/400c50e752e5d832ee9e94952396c886aab9e65a>) docs\: add phased 1\:1 clean\-room reconstruction plan \(TODO\.md
-        - ✅ Merged [\#12 ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural me](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/12>) — havaianasdestruido (2026\-10\-13) `bolt-mesh-resource-reserve-12858452736582120826` → `main`
-          - 📝 1 commit(s) in this PR
-            - [adedd88](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/adedd88f47de8b0b8f3b58fdaffbab3965eb9b65>) ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural me
-        - ✅ Merged [\#11 ⚡ Bolt\: \[performance improvement\] Optimize X3DReader array p](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/11>) — havaianasdestruido (2026\-10\-12) `optimize-x3d-parser-169458583323663978` → `main`
-          - 📝 1 commit(s) in this PR
-            - [2eb0281](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d>) Refactor X3D array parsing for zero\-allocation performance
-        - ✅ Merged [\#10 ⚡ Bolt\: \[performance improvement\] Optimize X3DReader format](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/10>) — havaianasdestruido (2026\-10\-11) `bolt-perf-x3dreader-zerocopy-16692937412937492192` → `main`
-          - 📝 1 commit(s) in this PR
-            - [5051b61](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5051b61da4e789f2a41dc2825cd80df273d97281>) ⚡ Bolt\: \[performance improvement\]
-
-    - ### 🍴 Forks (2)
-      - [teknologvolkanozdemir\/WindowsMovieMakerDecomp](<https://github.com/teknologvolkanozdemir/WindowsMovieMakerDecomp>) — forked on 2026\-11\-03 ⭐ 0
-      - [Jijjy\/WindowsMovieMakerDecomp](<https://github.com/Jijjy/WindowsMovieMakerDecomp>) — forked on 2026\-10\-17 ⭐ 0
-        - 🌿 Branch: `main`
-
-    - ### ⭐ Stargazers (0)
-
-    - ### 👀 Watchers / Subscribers (0)
-
-    - ### 👥 Contributors (2)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 77 commit(s)
-      - [@google\-labs\-jules\[bot\]](<https://github.com/apps/google-labs-jules>) — 15 commit(s)
-
-    - ### 🏷️ Releases (0)
-
-    - ### 💻 Languages
-      - `C++` — 89.9% (6,413,828 bytes)
-      - `Python` — 5.0% (353,880 bytes)
-      - `C` — 2.4% (174,028 bytes)
-      - `HTML` — 0.9% (62,364 bytes)
-      - `CMake` — 0.6% (45,399 bytes)
-      - `CSS` — 0.6% (42,602 bytes)
-      - `C#` — 0.2% (15,287 bytes)
-      - `Batchfile` — 0.2% (13,954 bytes)
-      - `JavaScript` — 0.1% (10,107 bytes)
-      - `PowerShell` — 0.1% (3,807 bytes)
-      - `Ruby` — 0.0% (102 bytes)
 
 ---
 
@@ -2179,110 +2289,6 @@
 
 ---
 
-- ## [CNLeaks](<https://github.com/havaianasdestruido/CNLeaks>) `🗃️ Template`
-  > for those who dont want to use torrents\.\.\.
-  > ⭐ 1 | 🍴 7 | 👀 1 | 🐛 0 open issues | 💻 PostScript | 📅 Created: 2026-10-16 | 🔄 Updated: 2026-11-25
-
-    - ### 🌿 Branches (4)
-      - [arena\/a55878c5\-cnleaks](<https://github.com/havaianasdestruido/CNLeaks/tree/arena/a55878c5-cnleaks>) — HEAD: `84cca75`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/a55878c5-cnleaks>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/a55878c5-cnleaks>)
-          - [84cca75](<https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1>) Add SEO\-optimized FAQ to README — havaianasdestruido (2026\-10\-16)
-          - [76d4d4c](<https://github.com/havaianasdestruido/CNLeaks/commit/76d4d4cbe86bd1c908c42c09450b86687714baa2>) Merge pull request \#2 from havaianasdestruido\/arena\/2d835c0e\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
-          - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list — havaianasdestruido (2026\-10\-16)
-          - [b7fc376](<https://github.com/havaianasdestruido/CNLeaks/commit/b7fc376583d54db6ee5d80c81981c384389b403c>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [92395c9](<https://github.com/havaianasdestruido/CNLeaks/commit/92395c985f15db3685891690da5c2ab7dc5e37af>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [49d1cba](<https://github.com/havaianasdestruido/CNLeaks/commit/49d1cbaf53d15dc1684ebac60d1800eff4e518bb>) Merge pull request \#1 from havaianasdestruido\/arena\/ffb0bb02\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
-          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
-          - [378a9c9](<https://github.com/havaianasdestruido/CNLeaks/commit/378a9c9df10498e4a247c9c3f9f66cb248a63254>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV (2026\-10\-16)
-          - [8e9566c](<https://github.com/havaianasdestruido/CNLeaks/commit/8e9566c3e24a43ba4bdb879d439944a6d0bfa444>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [563e015](<https://github.com/havaianasdestruido/CNLeaks/commit/563e015a45aca823343a7835fbb678c0afed6e1e>) notice — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-      - [arena\/ffb0bb02\-cnleaks](<https://github.com/havaianasdestruido/CNLeaks/tree/arena/ffb0bb02-cnleaks>) — HEAD: `cf0e67a`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/ffb0bb02-cnleaks>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/ffb0bb02-cnleaks>)
-          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
-          - [378a9c9](<https://github.com/havaianasdestruido/CNLeaks/commit/378a9c9df10498e4a247c9c3f9f66cb248a63254>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV (2026\-10\-16)
-          - [8e9566c](<https://github.com/havaianasdestruido/CNLeaks/commit/8e9566c3e24a43ba4bdb879d439944a6d0bfa444>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [563e015](<https://github.com/havaianasdestruido/CNLeaks/commit/563e015a45aca823343a7835fbb678c0afed6e1e>) notice — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-          - [a52b955](<https://github.com/havaianasdestruido/CNLeaks/commit/a52b955c1c8e7ea81b4db99b0b0bd4e88e4ef9eb>) TEEN TITANS — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-          - [96d1db2](<https://github.com/havaianasdestruido/CNLeaks/commit/96d1db2cb00a1c2ecab016bf615cea23075bd4cc>) Robot Chiken — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-          - [56ecc62](<https://github.com/havaianasdestruido/CNLeaks/commit/56ecc627b5bc03d938304a6a1958a484ee8e9ad6>) Regular Show — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-          - [92016ca](<https://github.com/havaianasdestruido/CNLeaks/commit/92016caeb3582af4afffa2a38af36a0818516095>) Gumball — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-      - [arena\/2d835c0e\-cnleaks](<https://github.com/havaianasdestruido/CNLeaks/tree/arena/2d835c0e-cnleaks>) — HEAD: `7406c73`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/2d835c0e-cnleaks>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/arena/2d835c0e-cnleaks>)
-          - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list — havaianasdestruido (2026\-10\-16)
-          - [92395c9](<https://github.com/havaianasdestruido/CNLeaks/commit/92395c985f15db3685891690da5c2ab7dc5e37af>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [49d1cba](<https://github.com/havaianasdestruido/CNLeaks/commit/49d1cbaf53d15dc1684ebac60d1800eff4e518bb>) Merge pull request \#1 from havaianasdestruido\/arena\/ffb0bb02\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
-          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
-          - [378a9c9](<https://github.com/havaianasdestruido/CNLeaks/commit/378a9c9df10498e4a247c9c3f9f66cb248a63254>) Create jekyll\-gh\-pages\.yml — PatoFlamejanteTV (2026\-10\-16)
-          - [8e9566c](<https://github.com/havaianasdestruido/CNLeaks/commit/8e9566c3e24a43ba4bdb879d439944a6d0bfa444>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [563e015](<https://github.com/havaianasdestruido/CNLeaks/commit/563e015a45aca823343a7835fbb678c0afed6e1e>) notice — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-          - [a52b955](<https://github.com/havaianasdestruido/CNLeaks/commit/a52b955c1c8e7ea81b4db99b0b0bd4e88e4ef9eb>) TEEN TITANS — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-          - [96d1db2](<https://github.com/havaianasdestruido/CNLeaks/commit/96d1db2cb00a1c2ecab016bf615cea23075bd4cc>) Robot Chiken — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-          - [56ecc62](<https://github.com/havaianasdestruido/CNLeaks/commit/56ecc627b5bc03d938304a6a1958a484ee8e9ad6>) Regular Show — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-16)
-      - [main](<https://github.com/havaianasdestruido/CNLeaks/tree/main>) _(default)_ — HEAD: `ed519f1`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/CNLeaks/commits/main>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/CNLeaks/commits/main>)
-          - [ed519f1](<https://github.com/havaianasdestruido/CNLeaks/commit/ed519f16f1f19077671dee98f2eb1ab9db15e6f8>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [5762b2a](<https://github.com/havaianasdestruido/CNLeaks/commit/5762b2a7a25849d3ec7e625abe2fb30ea007df06>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [5704b3e](<https://github.com/havaianasdestruido/CNLeaks/commit/5704b3e8232303db54df88557e0aaa67c359b373>) Merge pull request \#3 from havaianasdestruido\/arena\/a55878c5\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
-          - [84cca75](<https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1>) Add SEO\-optimized FAQ to README — havaianasdestruido (2026\-10\-16)
-          - [76d4d4c](<https://github.com/havaianasdestruido/CNLeaks/commit/76d4d4cbe86bd1c908c42c09450b86687714baa2>) Merge pull request \#2 from havaianasdestruido\/arena\/2d835c0e\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
-          - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list — havaianasdestruido (2026\-10\-16)
-          - [b7fc376](<https://github.com/havaianasdestruido/CNLeaks/commit/b7fc376583d54db6ee5d80c81981c384389b403c>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [92395c9](<https://github.com/havaianasdestruido/CNLeaks/commit/92395c985f15db3685891690da5c2ab7dc5e37af>) Update README\.md — PatoFlamejanteTV (2026\-10\-16)
-          - [49d1cba](<https://github.com/havaianasdestruido/CNLeaks/commit/49d1cbaf53d15dc1684ebac60d1800eff4e518bb>) Merge pull request \#1 from havaianasdestruido\/arena\/ffb0bb02\-cnleaks — PatoFlamejanteTV (2026\-10\-16)
-          - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks — havaianasdestruido (2026\-10\-16)
-
-    - ### 🐛 Issues
-      - **Open Issues** (0)
-      - **Closed Issues** (0)
-
-    - ### 🔀 Pull Requests
-      - **Open PRs** (0)
-      - **Closed PRs** (3)
-        - ✅ Merged [\#3 Add SEO\-optimized FAQ to README](<https://github.com/havaianasdestruido/CNLeaks/pull/3>) — havaianasdestruido (2026\-10\-16) `arena/a55878c5-cnleaks` → `main`
-          - 📝 1 commit(s) in this PR
-            - [84cca75](<https://github.com/havaianasdestruido/CNLeaks/commit/84cca7554244bf01102228187388a234ab0f8dd1>) Add SEO\-optimized FAQ to README
-        - ✅ Merged [\#2 Render repository tree as a Markdown list](<https://github.com/havaianasdestruido/CNLeaks/pull/2>) — havaianasdestruido (2026\-10\-16) `arena/2d835c0e-cnleaks` → `main`
-          - 📝 1 commit(s) in this PR
-            - [7406c73](<https://github.com/havaianasdestruido/CNLeaks/commit/7406c7323355740d3cab8948a0726dc987db4651>) Render repository tree as nested Markdown list
-        - ✅ Merged [\#1 Add TREE\.md with hyperlinked project file tree](<https://github.com/havaianasdestruido/CNLeaks/pull/1>) — havaianasdestruido (2026\-10\-16) `arena/ffb0bb02-cnleaks` → `main`
-          - 📝 1 commit(s) in this PR
-            - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks
-
-    - ### 🍴 Forks (7)
-      - [IImjoodyDzn\/my\-gumball](<https://github.com/IImjoodyDzn/my-gumball>) — forked on 2026\-12\-03 ⭐ 0
-        - 🌿 Branch: `main`
-      - [erikjdm\/CNLeaks](<https://github.com/erikjdm/CNLeaks>) — forked on 2026\-12\-02 ⭐ 0
-        - 🌿 Branch: `main`
-      - [peahjsa\/CNLeaks](<https://github.com/peahjsa/CNLeaks>) — forked on 2026\-11\-30 ⭐ 0
-        - 🌿 Branch: `main`
-      - [w33ni3r\/CNLeaks](<https://github.com/w33ni3r/CNLeaks>) — forked on 2026\-11\-25 ⭐ 0
-        - 🌿 Branch: `main`
-      - [pixelatedconductor\/CNLeaks](<https://github.com/pixelatedconductor/CNLeaks>) — forked on 2026\-11\-25 ⭐ 0
-        - 🌿 Branch: `main`
-      - [thisguyQUACKS\/CNLeaks](<https://github.com/thisguyQUACKS/CNLeaks>) — forked on 2026\-11\-15 ⭐ 0
-        - 🌿 Branch: `main`
-      - [varejaoseguidores\-cloud\/CNLeaks](<https://github.com/varejaoseguidores-cloud/CNLeaks>) — forked on 2026\-10\-19 ⭐ 0
-        - 🌿 Branch: `main`
-
-    - ### ⭐ Stargazers (0)
-
-    - ### 👀 Watchers / Subscribers (0)
-
-    - ### 👥 Contributors (1)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 17 commit(s)
-
-    - ### 🏷️ Releases (1)
-      - [v1](<https://github.com/havaianasdestruido/CNLeaks/releases/tag/v1>) — 2026\-10\-16
-
-    - ### 💻 Languages
-      - `PostScript` — 100.0% (17,586,113 bytes)
-
----
-
 - ## [haxeopenflhaxeflixel\-skill](<https://github.com/havaianasdestruido/haxeopenflhaxeflixel-skill>)
   > No description
   > ⭐ 1 | 🍴 0 | 👀 1 | 🐛 0 open issues | 💻 unknown | 📅 Created: 2026-09-24 | 🔄 Updated: 2026-11-08
@@ -2751,10 +2757,10 @@
 
 - ## [Kuack\-1\.8](<https://github.com/havaianasdestruido/Kuack-1.8>) `🍴 Fork`
   > EaglercraftX 1\.8 fork, now with mods and new performance patches\.
-  > ⭐ 1 | 🍴 0 | 👀 1 | 🐛 1 open issues | 💻 Java | 📅 Created: 2026-11-25 | 🔄 Updated: 2026-11-26
+  > ⭐ 1 | 🍴 0 | 👀 1 | 🐛 3 open issues | 💻 Java | 📅 Created: 2026-11-25 | 🔄 Updated: 2026-11-26
 
   - 🔗 Forked from: [3kh0\/eaglercraft\-1\.8](<https://github.com/3kh0/eaglercraft-1.8>)
-    - ### 🌿 Branches (74)
+    - ### 🌿 Branches (76)
       - [arena\/a1bb2a02\-kuack\-1\-8](<https://github.com/havaianasdestruido/Kuack-1.8/tree/arena/a1bb2a02-kuack-1-8>) — HEAD: `e9b77dd`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/Kuack-1.8/commits/arena/a1bb2a02-kuack-1-8>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/Kuack-1.8/commits/arena/a1bb2a02-kuack-1-8>)
@@ -3104,14 +3110,20 @@
           - [0aeb0cc](<https://github.com/havaianasdestruido/Kuack-1.8/commit/0aeb0ccac56fc19ca871b6e6c8262e24f2103e94>) Update \#8 \- Added ayunami's seamless fullscreen controls — LAX1DUDE (2023\-01\-04)
           - [93eb1f5](<https://github.com/havaianasdestruido/Kuack-1.8/commit/93eb1f51ebb74abc1dabc2b16abbc6d8eba4af83>) Fixed mistake with the copyright dates — LAX1DUDE (2023\-01\-04)
           - [0f6f976](<https://github.com/havaianasdestruido/Kuack-1.8/commit/0f6f976d85002009a2facf9cedf7e35adc47156d>) Added \/domain command to EaglerXBungee \(1\.0\.2\) — LAX1DUDE (2023\-01\-04)
-      - …and 66 more — [View all branches](<https://github.com/havaianasdestruido/Kuack-1.8/branches>)
+      - …and 68 more — [View all branches](<https://github.com/havaianasdestruido/Kuack-1.8/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
       - **Closed Issues** (0)
 
     - ### 🔀 Pull Requests
-      - **Open PRs** (1)
+      - **Open PRs** (3)
+        - 🟢 Open [\#76 feat\: native Xaero's Minimap port \(map, caves, radar, waypoi](<https://github.com/havaianasdestruido/Kuack-1.8/pull/76>) — havaianasdestruido (2026\-12\-05) `arena/27d93d22-kuack-1-8` → `main`
+          - 📝 1 commit(s) in this PR
+            - [088c04d](<https://github.com/havaianasdestruido/Kuack-1.8/commit/088c04d176c92b59e81bbf012ac3d312af1edeaf>) feat\: port Xaero's Minimap natively into Kuack\-1\.8
+        - 🟢 Open [\#75 Add a built\-in Xaero's Minimap port with its config menus](<https://github.com/havaianasdestruido/Kuack-1.8/pull/75>) — havaianasdestruido (2026\-12\-05) `arena/22a9afa8-kuack-1-8` → `main`
+          - 📝 1 commit(s) in this PR
+            - [642cb4a](<https://github.com/havaianasdestruido/Kuack-1.8/commit/642cb4ae4972fe600dada2a2ab7a1000e14d8170>) Add a built\-in Xaero's Minimap port with its config menus
         - 🟢 Open [\#74 Add built\-in Xaero's Minimap \(1\.8\.8\) support](<https://github.com/havaianasdestruido/Kuack-1.8/pull/74>) — havaianasdestruido (2026\-12\-05) `arena/d6404138-kuack-1-8` → `main`
           - 📝 1 commit(s) in this PR
             - [49beb4a](<https://github.com/havaianasdestruido/Kuack-1.8/commit/49beb4a7fa7bcdf9d17b7f33f6128bed38c99290>) Add built\-in Xaero's Minimap \(1\.8\.8\) support
@@ -3204,6 +3216,9 @@
       - [build\-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290](<https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290>) — 2026\-12\-05 _(pre-release)_
         - 📦 [EaglercraftX\_1\.8\_Offline\_en\_US\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290/EaglercraftX_1.8_Offline_en_US.html>) — 27.11 MB, 1 downloads
         - 📦 [EaglercraftX\_1\.8\_Offline\_International\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290/EaglercraftX_1.8_Offline_International.html>) — 29.81 MB, 1 downloads
+      - [build\-088c04d176c92b59e81bbf012ac3d312af1edeaf](<https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-088c04d176c92b59e81bbf012ac3d312af1edeaf>) — 2026\-12\-05 _(pre-release)_
+        - 📦 [EaglercraftX\_1\.8\_Offline\_en\_US\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-088c04d176c92b59e81bbf012ac3d312af1edeaf/EaglercraftX_1.8_Offline_en_US.html>) — 27.99 MB, 1 downloads
+        - 📦 [EaglercraftX\_1\.8\_Offline\_International\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-088c04d176c92b59e81bbf012ac3d312af1edeaf/EaglercraftX_1.8_Offline_International.html>) — 30.83 MB, 1 downloads
       - [build\-f2b991f1c8af774e09eda97db3611c29aabc4a2c](<https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-f2b991f1c8af774e09eda97db3611c29aabc4a2c>) — 2026\-12\-04 _(pre-release)_
         - 📦 [EaglercraftX\_1\.8\_Offline\_en\_US\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-f2b991f1c8af774e09eda97db3611c29aabc4a2c/EaglercraftX_1.8_Offline_en_US.html>) — 26.93 MB, 1 downloads
         - 📦 [EaglercraftX\_1\.8\_Offline\_International\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-f2b991f1c8af774e09eda97db3611c29aabc4a2c/EaglercraftX_1.8_Offline_International.html>) — 29.55 MB, 2 downloads
@@ -3285,9 +3300,6 @@
       - [build\-e094dc0233a54846077b00ebed0b19cda3609e17](<https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-e094dc0233a54846077b00ebed0b19cda3609e17>) — 2026\-12\-03 _(pre-release)_
         - 📦 [EaglercraftX\_1\.8\_Offline\_en\_US\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-e094dc0233a54846077b00ebed0b19cda3609e17/EaglercraftX_1.8_Offline_en_US.html>) — 34.55 MB, 1 downloads
         - 📦 [EaglercraftX\_1\.8\_Offline\_International\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-e094dc0233a54846077b00ebed0b19cda3609e17/EaglercraftX_1.8_Offline_International.html>) — 37.03 MB, 1 downloads
-      - [build\-bb72dd52a77f1369e76b33ad3311b828e1136e92](<https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-bb72dd52a77f1369e76b33ad3311b828e1136e92>) — 2026\-12\-03 _(pre-release)_
-        - 📦 [EaglercraftX\_1\.8\_Offline\_en\_US\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-bb72dd52a77f1369e76b33ad3311b828e1136e92/EaglercraftX_1.8_Offline_en_US.html>) — 46.08 MB, 1 downloads
-        - 📦 [EaglercraftX\_1\.8\_Offline\_International\.html](<https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-bb72dd52a77f1369e76b33ad3311b828e1136e92/EaglercraftX_1.8_Offline_International.html>) — 48.56 MB, 1 downloads
 
     - ### 💻 Languages
       - `Java` — 96.8% (19,907,895 bytes)
@@ -3732,9 +3744,10 @@
           - [783b78a](<https://github.com/havaianasdestruido/sitemapping/commit/783b78ae71506c097fc8ad65e981819917b7abda>) 📊 \[2026\-09\-25 09\:19\:05 UTC\] — GitHub Action Bot (2026\-09\-25)
           - [cc16745](<https://github.com/havaianasdestruido/sitemapping/commit/cc16745125e692db6671d90fd9388171dcffa0aa>) 📊 \[2026\-09\-25 02\:35\:41 UTC\] — GitHub Action Bot (2026\-09\-25)
           - [4b5856c](<https://github.com/havaianasdestruido/sitemapping/commit/4b5856ca80911a4343ef9f62e444dcc7dbdd49c6>) 📊 \[2026\-09\-24 22\:54\:09 UTC\] — GitHub Action Bot (2026\-09\-24)
-      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `9673b7e`
+      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `9223af0`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
+          - [9223af0](<https://github.com/havaianasdestruido/sitemapping/commit/9223af0a7435190b274409d826007b6049ed9265>) 📊 \[2026\-12\-05 05\:20\:21 UTC\] — GitHub Action Bot (2026\-12\-05)
           - [9673b7e](<https://github.com/havaianasdestruido/sitemapping/commit/9673b7e7200294d1bd4a835f70798b2634a41f1f>) 📊 \[2026\-12\-04 12\:09\:21 UTC\] — GitHub Action Bot (2026\-12\-04)
           - [6db0c02](<https://github.com/havaianasdestruido/sitemapping/commit/6db0c02546b84e9a0ab26c19fda5ab601fffa383>) 📊 \[2026\-12\-03 22\:57\:34 UTC\] — GitHub Action Bot (2026\-12\-03)
           - [37383bf](<https://github.com/havaianasdestruido/sitemapping/commit/37383bfab321c3d2d653682c884f1764949b26eb>) 📊 \[2026\-12\-02 19\:18\:58 UTC\] — GitHub Action Bot (2026\-12\-02)
@@ -3744,8 +3757,8 @@
           - [e3fe325](<https://github.com/havaianasdestruido/sitemapping/commit/e3fe3257d7cc2f59a8e8894e54d137c95fefdcb9>) 📊 \[2026\-11\-28 19\:44\:40 UTC\] — GitHub Action Bot (2026\-11\-28)
           - [a50bb5c](<https://github.com/havaianasdestruido/sitemapping/commit/a50bb5c038f0b05e3692a7e73cfe83fd7ba68f80>) Merge pull request \#2 from havaianasdestruido\/arena\/28fbdcc4\-sitemapping — PatoFlamejanteTV (2026\-11\-28)
           - [12feefe](<https://github.com/havaianasdestruido/sitemapping/commit/12feefe28f2dc695ce1910e82a44475ef50710b5>) Batch repository reads to reduce GitHub API usage — havaianasdestruido (2026\-11\-28)
-          - [7520bbe](<https://github.com/havaianasdestruido/sitemapping/commit/7520bbe7343b83c1ec41e92e146a87825c8c03ed>) 📊 \[2026\-11\-28 19\:18\:26 UTC\] — GitHub Action Bot (2026\-11\-28)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=f29967a57bcb096bee303cac935db9ab0167f13f+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=34bfc519b95b7757c36e0e5a9ab8bd4f69968715+34>)
+          - [f29967a](<https://github.com/havaianasdestruido/sitemapping/commit/f29967a57bcb096bee303cac935db9ab0167f13f>) 📊 \[2026\-10\-17 14\:50\:07 UTC\] — GitHub Action Bot (2026\-10\-17)
           - [45199d7](<https://github.com/havaianasdestruido/sitemapping/commit/45199d75eddb6dd047692b72ca5fbaad8bec162c>) 📊 \[2026\-10\-17 08\:22\:02 UTC\] — GitHub Action Bot (2026\-10\-17)
           - [e78ba01](<https://github.com/havaianasdestruido/sitemapping/commit/e78ba01d83c1f0e5601cae75f5c649a12f370e39>) 📊 \[2026\-10\-17 02\:19\:16 UTC\] — GitHub Action Bot (2026\-10\-17)
           - [821006e](<https://github.com/havaianasdestruido/sitemapping/commit/821006e52cef6ff361addf2ad286ed2dda2ceb02>) 📊 \[2026\-10\-16 22\:30\:56 UTC\] — GitHub Action Bot (2026\-10\-16)
@@ -3755,8 +3768,8 @@
           - [282ee1d](<https://github.com/havaianasdestruido/sitemapping/commit/282ee1dc8d15b5c524ac23d37b47829ef6d249e9>) 📊 \[2026\-10\-16 02\:25\:37 UTC\] — GitHub Action Bot (2026\-10\-16)
           - [7949581](<https://github.com/havaianasdestruido/sitemapping/commit/794958197dddfbbf97837c4e1e432228e3cb068e>) 📊 \[2026\-10\-15 22\:56\:59 UTC\] — GitHub Action Bot (2026\-10\-15)
           - [4627d2e](<https://github.com/havaianasdestruido/sitemapping/commit/4627d2eb51bdd1baec8d61d213060d8e84e7b25b>) 📊 \[2026\-10\-15 19\:55\:31 UTC\] — GitHub Action Bot (2026\-10\-15)
-          - [17d6ad9](<https://github.com/havaianasdestruido/sitemapping/commit/17d6ad9b2a0c9b61118731f59f487143e8ba2398>) 📊 \[2026\-10\-15 16\:10\:48 UTC\] — GitHub Action Bot (2026\-10\-15)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=9e32092a408301d37c563e0655e937da5a5675ff+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=d426b919374d8cf6000b15e149e2612f15462842+34>)
+          - [9e32092](<https://github.com/havaianasdestruido/sitemapping/commit/9e32092a408301d37c563e0655e937da5a5675ff>) 📊 \[2026\-10\-08 19\:23\:50 UTC\] — GitHub Action Bot (2026\-10\-08)
           - [2adbc6e](<https://github.com/havaianasdestruido/sitemapping/commit/2adbc6ee7117a82c375da2d71ca7d510d64ef47a>) Merge pull request \#1 from havaianasdestruido\/arena\/6a1ac155\-sitemapping — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-08)
           - [a63fb24](<https://github.com/havaianasdestruido/sitemapping/commit/a63fb24f0350fb2099eaa99501410f1c43c9e5b2>) Implement secure WebMCP report explorer — havaianasdestruido (2026\-10\-08)
           - [57b03e8](<https://github.com/havaianasdestruido/sitemapping/commit/57b03e84f1b6c83b073d82732643d530a05e14ff>) 📊 \[2026\-10\-08 18\:19\:13 UTC\] — GitHub Action Bot (2026\-10\-08)
@@ -3766,8 +3779,8 @@
           - [84a12ab](<https://github.com/havaianasdestruido/sitemapping/commit/84a12abf4a03fe1904c744e0159e198906a285e4>) 📊 \[2026\-10\-07 03\:28\:48 UTC\] — GitHub Action Bot (2026\-10\-07)
           - [1c6e399](<https://github.com/havaianasdestruido/sitemapping/commit/1c6e3995c52b825d4f703014a889d9428cf94486>) 📊 \[2026\-10\-06 23\:32\:26 UTC\] — GitHub Action Bot (2026\-10\-06)
           - [6082483](<https://github.com/havaianasdestruido/sitemapping/commit/60824837146cc2022932d7eeb8bbe8c5d854b87c>) 📊 \[2026\-10\-06 17\:42\:08 UTC\] — GitHub Action Bot (2026\-10\-06)
-          - [bb9bc20](<https://github.com/havaianasdestruido/sitemapping/commit/bb9bc20417d496535ecaecb4322a5466d6f969e4>) 📊 \[2026\-10\-06 01\:12\:56 UTC\] — GitHub Action Bot (2026\-10\-06)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=ed85bf197e83f53b1c3247c1b67b63151c85a491+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=c8eabd67db9ed31999c85bacd5dc98839f438f8f+34>)
+          - [ed85bf1](<https://github.com/havaianasdestruido/sitemapping/commit/ed85bf197e83f53b1c3247c1b67b63151c85a491>) 📊 \[2026\-09\-29 17\:21\:44 UTC\] — GitHub Action Bot (2026\-09\-29)
           - [026ac8c](<https://github.com/havaianasdestruido/sitemapping/commit/026ac8cc975a2e24a2885633842142d1ee516c05>) 📊 \[2026\-09\-29 10\:20\:25 UTC\] — GitHub Action Bot (2026\-09\-29)
           - [5503f13](<https://github.com/havaianasdestruido/sitemapping/commit/5503f13b1bbe70157abbde3b764ccad913d09f99>) 📊 \[2026\-09\-29 00\:10\:46 UTC\] — GitHub Action Bot (2026\-09\-29)
           - [1cafda7](<https://github.com/havaianasdestruido/sitemapping/commit/1cafda728e4c10d10556283d3878e091f8421420>) 📊 \[2026\-09\-28 19\:04\:43 UTC\] — GitHub Action Bot (2026\-09\-28)
@@ -3777,7 +3790,6 @@
           - [7c8b61b](<https://github.com/havaianasdestruido/sitemapping/commit/7c8b61b6b22d501a3adaebf44c1217a443b036b9>) 📊 \[2026\-09\-27 16\:05\:10 UTC\] — GitHub Action Bot (2026\-09\-27)
           - [3bd85f1](<https://github.com/havaianasdestruido/sitemapping/commit/3bd85f1c5ce5ad5384f3c6941636e2eabd2c20cc>) 📊 \[2026\-09\-27 09\:42\:42 UTC\] — GitHub Action Bot (2026\-09\-27)
           - [4652927](<https://github.com/havaianasdestruido/sitemapping/commit/4652927517292e24f3e68a33018df8a383f18f2b>) 📊 \[2026\-09\-27 02\:36\:47 UTC\] — GitHub Action Bot (2026\-09\-27)
-          - [644506f](<https://github.com/havaianasdestruido/sitemapping/commit/644506f518735e6e45a081648bdf1078f7cba406>) 📊 \[2026\-09\-26 22\:20\:35 UTC\] — GitHub Action Bot (2026\-09\-26)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -3801,7 +3813,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@actions\-user](<https://github.com/actions-user>) — 153 commit(s)
+      - [@actions\-user](<https://github.com/actions-user>) — 154 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 28 commit(s)
 
     - ### 🏷️ Releases (2)
@@ -7754,9 +7766,10 @@
           - [142c8b0](<https://github.com/havaianasdestruido/ftping/commit/142c8b05c030beb189df97ff43e858374df0fcfa>) Merge pull request \#1 from havaianasdestruido\/arena\/1b8691df\-ftping — PatoFlamejanteTV (2026\-10\-13)
           - [52a3b2e](<https://github.com/havaianasdestruido/ftping/commit/52a3b2ed292a9c8c3d57a64b8610fe3e9153c5b1>) Add daily FTP reachability reports — havaianasdestruido (2026\-10\-13)
           - [2db46a8](<https://github.com/havaianasdestruido/ftping/commit/2db46a8d9c1651feaa71d4d2eabcba9a27d374fb>) Initial commit — PatoFlamejanteTV (2026\-10\-13)
-      - [main](<https://github.com/havaianasdestruido/ftping/tree/main>) _(default)_ — HEAD: `cc35b54`
+      - [main](<https://github.com/havaianasdestruido/ftping/tree/main>) _(default)_ — HEAD: `61e84fe`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/ftping/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/ftping/commits/main>)
+          - [61e84fe](<https://github.com/havaianasdestruido/ftping/commit/61e84fe0586994dca7e7a807e63a5b176195b90a>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-05)
           - [cc35b54](<https://github.com/havaianasdestruido/ftping/commit/cc35b5448b3e9ef84a3be0d3987d88f841345316>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-04)
           - [7d3602e](<https://github.com/havaianasdestruido/ftping/commit/7d3602ecfae36add5035ed211fc9d3687594329d>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-03)
           - [535c2b4](<https://github.com/havaianasdestruido/ftping/commit/535c2b4d7e2778552db3c6366ff3e8f7471f1504>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-02)
@@ -7766,8 +7779,8 @@
           - [1f7dbfd](<https://github.com/havaianasdestruido/ftping/commit/1f7dbfd7bbcda632fb6f9c60831810021e1f5d7d>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-28)
           - [5d3408e](<https://github.com/havaianasdestruido/ftping/commit/5d3408e781ca430e7f69a1a0bd763270baa53d76>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-27)
           - [eee136c](<https://github.com/havaianasdestruido/ftping/commit/eee136cedd25fd723764e3ed15182c6bdf1a7f87>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-26)
-          - [31292f3](<https://github.com/havaianasdestruido/ftping/commit/31292f3add95370f178882b52eba77d66df66b02>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-25)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/ftping/commits/main/?after=4a3c04866988b1d2998cf7b48bceaa41fff8ba65+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/ftping/commits/main/?after=13a215bb06019159a59e8627067b021b94d3be31+34>)
+          - [4a3c048](<https://github.com/havaianasdestruido/ftping/commit/4a3c04866988b1d2998cf7b48bceaa41fff8ba65>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-18)
           - [0de0ded](<https://github.com/havaianasdestruido/ftping/commit/0de0dedf0e8bc7b647f4bafd597bfec8245b5203>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-17)
           - [c7e3d01](<https://github.com/havaianasdestruido/ftping/commit/c7e3d0155fe0fb04076eabef64f859635480b44f>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-16)
           - [284c698](<https://github.com/havaianasdestruido/ftping/commit/284c698941df27f2adc385d165b1e70988cd5004>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-15)
@@ -7777,7 +7790,6 @@
           - [2bf8f11](<https://github.com/havaianasdestruido/ftping/commit/2bf8f11c81efa6cdf29ae7abef232a40211b77f3>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-14)
           - [811577b](<https://github.com/havaianasdestruido/ftping/commit/811577b081af477ea22eaf74c5c15e31bbee589f>) Merge pull request \#5 from havaianasdestruido\/arena\/bf661f11\-ftping — PatoFlamejanteTV (2026\-10\-13)
           - [240c3ce](<https://github.com/havaianasdestruido/ftping/commit/240c3ceb1b199f82c1ad91510c89167cf5574f26>) Log full metadata in the root directory listings — Arena Agent (2026\-10\-13)
-          - [721dea2](<https://github.com/havaianasdestruido/ftping/commit/721dea2ce0e2fb98ee49e0d751fdcfa10bcdd007>) Merge pull request \#4 from havaianasdestruido\/arena\/9105ecaa\-ftping — PatoFlamejanteTV (2026\-10\-13)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -7812,7 +7824,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 39 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 40 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 15 commit(s)
 
     - ### 🏷️ Releases (0)
@@ -10727,19 +10739,19 @@
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commits/arena/f08fffe0-mc-client-26-4-rc-1>)
           - [a7c300d](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a7c300da609edc4d0f0da9ecbfc212265b2bd6f4>) Set up Gradle build and CI — havaianasdestruido (2026\-12\-05)
           - [308bc38](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/308bc38f9e6666461dd48b14da21cdc637dc227a>) init — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-04)
-      - [arena\/4fb88049\-mc\-client\-26\-4\-rc\-1](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/tree/arena/4fb88049-mc-client-26-4-rc-1>) — HEAD: `70e0d79`
+      - [arena\/4fb88049\-mc\-client\-26\-4\-rc\-1](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/tree/arena/4fb88049-mc-client-26-4-rc-1>) — HEAD: `8a55162`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commits/arena/4fb88049-mc-client-26-4-rc-1>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commits/arena/4fb88049-mc-client-26-4-rc-1>)
+          - [8a55162](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/8a55162b92c6302f9f5a167cbc32a66f2a7cb62c>) docs\: record repair applied \(0 extends Record\), 1,697 files left, interf — Arena Agent (2026\-12\-05)
+          - [c658807](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/c6588076676a79f081af1ae574c9af81ed30ff71>) ci\: temporary javac diagnostics over sources\/ \(non\-gating\) — Arena Agent (2026\-12\-05)
+          - [6c7051b](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/6c7051b1c0a8c70534f46e1d1b0680e4957e4f23>) sources\: rewrite JADX's class\-extends\-Record rendering — Arena Agent (2026\-12\-05)
+          - [7ec7d14](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/7ec7d14a8dbb41c9dd758354fe1448b954e41915>) docs\: document the record repair tool and what it does not fix — Arena Agent (2026\-12\-05)
+          - [f26cd1f](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/f26cd1f051da059392d3384d0cb22c27293c1be2>) build\: drop the unused\-resource report \(O\(files x corpus\) scan, too slow — Arena Agent (2026\-12\-05)
+          - [0d0ffda](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/0d0ffdaa48432a7427d5524d35a1165a2368285b>) tools\: fix fixture \(initialised\+assigned final field is not valid Java\) — Arena Agent (2026\-12\-05)
+          - [d0af791](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/d0af791fe1c19f40b66c3a02a722cbe403aa5177>) tools\: add JADX record repair \+ javac\-verified fixture test — Arena Agent (2026\-12\-05)
           - [70e0d79](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/70e0d79b810fd537f74178738d9fdcdc496fb48e>) docs\: exact audit numbers \(1,702 files\) and verified CI status — Arena Agent (2026\-12\-05)
           - [6f362fe](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/6f362fe533dfa6568da559b80d09286619814d38>) repos\: allow org\.lwjgl through Mojang's repository \(freetype mojang buil — Arena Agent (2026\-12\-05)
           - [e13d61e](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/e13d61eeb81516c8af356cfe38af3118f00dbc1e>) deps\: use verified Minecraft 26\.x coordinates — Arena Agent (2026\-12\-05)
-          - [f071cad](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/f071cad660d892246f4a9a3c86a179d72ededd48>) deps\: drop com\.mojang\:osx\-util \(not referenced, not published\); log unre — Arena Agent (2026\-12\-05)
-          - [37039bb](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/37039bbef02fea44aaaba61739be2d3a8172774d>) ci\: setup\-java v5, show the javac failure detail — Arena Agent (2026\-12\-05)
-          - [6487bb4](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/6487bb42691972724f0533e12aa6d42f3fde28f7>) ci\: report source\-audit summary and packaging status as notices — Arena Agent (2026\-12\-05)
-          - [721a561](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/721a561916fb46973261c44d53a6e0b525880d69>) build\: replace @Field state with methods \(fields initialise before the s — Arena Agent (2026\-12\-05)
-          - [b8f1000](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/b8f100089a3ff05c391590b0f09e87b57c6a7d71>) build\: make script methods see sourcesDir\/decompiledMarkers via @Field — Arena Agent (2026\-12\-05)
-          - [561dcc7](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/561dcc7cc066fab0b349ede6dd5effc6a9ce0c69>) build\: avoid Groovy compiler bug — Arena Agent (2026\-12\-05)
-          - [3c6b01e](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/3c6b01e07b5c1140fb7cd871c753c5151b1f1212>) settings\: pluginManagement must be the first statement — Arena Agent (2026\-12\-05)
       - [main](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/tree/main>) _(default)_ — HEAD: `a38a1f9`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commits/main>)
@@ -10753,7 +10765,7 @@
     - ### 🔀 Pull Requests
       - **Open PRs** (3)
         - 🟢 Open [\#3 Convert the client tree into a Gradle project with GitHub Ac](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/pull/3>) — havaianasdestruido (2026\-12\-05) `arena/4fb88049-mc-client-26-4-rc-1` → `main`
-          - 📝 25 commit(s) in this PR
+          - 📝 32 commit(s) in this PR
             - [4ebe057](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/4ebe057eef99cc060a6e72cd07a0519054044f62>) Add Gradle build, wrapper and GitHub Actions CI
             - [92a4679](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/92a4679d7a783c2d0062fe7c1575523c94f16f0a>) ci\: isolate build failures and surface them on the PR
             - [fe1a1a8](<https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/fe1a1a83fbedcac60a69548a6a16b8b71324895f>) ci\: surface Gradle failures as API\-readable annotations
@@ -17914,6 +17926,121 @@
 
 ---
 
+- ## [Whisk3D\-Editor](<https://github.com/havaianasdestruido/Whisk3D-Editor>) `🍴 Fork`
+  > Whisk 3D \(ex Blendersito\) es un Clon 100% libre de blender
+  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 1 open issues | 💻 unknown | 📅 Created: 2026-12-05 | 🔄 Updated: 2026-12-05
+
+  - 🔗 Forked from: [Dante\-Leoncini\/Whisk3D\-Editor](<https://github.com/Dante-Leoncini/Whisk3D-Editor>)
+    - ### 🌿 Branches (2)
+      - [imgbot](<https://github.com/havaianasdestruido/Whisk3D-Editor/tree/imgbot>) — HEAD: `8462fb8`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/imgbot>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/imgbot>)
+          - [8462fb8](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8462fb873f99ac90414c2488435ad71290e4be30>) \[ImgBot\] Optimize images — ImgBotApp (2026\-12\-05)
+          - [adcb30d](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/adcb30d83039770de88cc704df59c948cb6c5672>) multiples arreglos del modo pintura — Dante Leoncini (2026\-12\-02)
+          - [dcc22f1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/dcc22f1840553d6c541f47a558648dfc90bb9a73>) multiples arreglos del modo pintura — Dante Leoncini (2026\-12\-02)
+          - [5b4066f](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5b4066f6b835b67afb05da1d2a0b010ee29a026e>) multiples arreglos del modo pintura — Dante Leoncini (2026\-11\-29)
+          - [1fc8653](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/1fc8653f0f0997498c165244f39c6435f8b2f22f>) se agregaron sintetizadores de sonido entre otras mejoras — Dante Leoncini (2026\-11\-28)
+          - [31d6d4b](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/31d6d4b313ea88700c470acc6717c7469fafdfdb>) se movieron multiples cosas del editor al core que es donde correspóndia — Dante Leoncini (2026\-11\-28)
+          - [75a7e38](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/75a7e38b12248367c9aff9e1274e68c935db4318>) se movieron multiples cosas del editor al core que es donde correspóndia — Dante Leoncini (2026\-11\-28)
+          - [334e8fa](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/334e8fa7abcb4dd3847e405ad04f317e4bb44037>) mejroas en el codigo\. reduccion del uso de memoria ram\. reduccion de lla — Dante Leoncini (2026\-11\-26)
+          - [4ef6a10](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/4ef6a107c89167ef7e3cc91821a4c51ef6a8c165>) simplificaciond el codigo para que sea mas facil de entender, menos codi — Dante Leoncini (2026\-11\-25)
+          - [2e4d062](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/2e4d06232fe3356b4ecd7a2ed58d245ac75f26fa>) mejoras y arreglos para windows y symbian — Dante Leoncini (2026\-11\-22)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/imgbot/?after=69176416f2edc15c4b9cc27a21d9c2e60520c9d2+34>)
+          - [e555dd7](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/e555dd7a4b3608d9cb7d95e977b0eb03e6c69af3>) tutoriales\: "Con el mouse" sin la aclaracion de la rueda en la Vista 3D — Dante Leoncini (2026\-11\-05)
+          - [0fc766e](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/0fc766ec8769d1381a8719d238ec19e11be96f7c>) tutoriales\: mantener presionado \/ toque simple, la tecla verde del Nokia — Dante Leoncini (2026\-11\-05)
+          - [cd5353e](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/cd5353e881da449cfdc49b1da0bb11d46bcd04ca>) tutoriales\: la captura del editor recien abierto al principio de "Los vi — Dante Leoncini (2026\-11\-05)
+          - [99c7ee5](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/99c7ee59b10ea9120a5a32751813a187b78f1e4f>) tutoriales\: el indice dice que es y donde consultar \(Discord y Telegram\) — Dante Leoncini (2026\-11\-05)
+          - [9306f2f](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/9306f2f958f800be2534732d04e12299e8dbb785>) tutoriales\: "Los viewports" en los otros 9 idiomas — Dante Leoncini (2026\-11\-05)
+          - [69bc4b6](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/69bc4b666edd933a914e7b4c22d04d230600bffe>) tutoriales\: capturas generadas desde el editor y el primero \(los viewpor — Dante Leoncini (2026\-11\-05)
+          - [6bf232c](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/6bf232c7124e50ba47b005eddca098e752b082a5>) harness\: 'escala' para las capturas \(1 \= la interfaz como en el N95\) — Dante Leoncini (2026\-11\-05)
+          - [1ce50f7](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/1ce50f7681fd4db05d72473e5e743950665f3be3>) harness\: comandos para las capturas de los tutoriales \(mouse, dedo, rued — Dante Leoncini (2026\-11\-05)
+          - [f17ae90](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/f17ae905cf66c86b5d127aa16b90e66448ad5ada>) mejoras de rendimiento — Dante Leoncini (2026\-11\-05)
+          - [7241237](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7241237814bca17a050fdcaf961534ffc240b2ab>) version de windows 7 32bit — Dante Leoncini (2026\-11\-05)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/imgbot/?after=89e2d73215ef4d93f2454580c91f4696a05e5782+34>)
+          - [5b197fc](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5b197fc0965b358e10ed1e4aaf8cb65ec10224dd>) arreglos para symbian — Dante Leoncini (2026\-09\-24)
+          - [fd96a98](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/fd96a9842d7b5faed73a6beb581851527e3e656a>) mejoras para animacion de juegos e iluminacion\. nuevo constraint, arregl — Dante Leoncini (2026\-09\-24)
+          - [33262db](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/33262db66030f1761c988a03df6c4288d21fa5a3>) trazado de rayos — Dante Leoncini (2026\-09\-14)
+          - [9b3b9e1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/9b3b9e1d2bc319c043b21233a56b17cd407d9432>) mejoras para android — Dante Leoncini (2026\-09\-05)
+          - [b25b8f1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/b25b8f13c02a492c7e1b09a29176c2ccd6ce2584>) mejoras en el modo edicion, pintado de vertices y pintado de pesos — Dante Leoncini (2026\-09\-04)
+          - [8ef12e5](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8ef12e5e9cd808636a9e1fea020dfca4d6460c6b>) se agrego el box select — Dante Leoncini (2026\-09\-04)
+          - [a045f64](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/a045f64fcc4b342f1691da5e48997337fa8e7280>) mejora en edicion de vertex color y peso de vertices — Dante Leoncini (2026\-09\-03)
+          - [990e391](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/990e39185f98ca619b1adcfbc4d099d9eccfe675>) lo ultimo para juegos — Dante Leoncini (2026\-08\-31)
+          - [6340fc9](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/6340fc947181d4f2b8b1b1d188cb7d7d207433b0>) arreglos para symbian y el resto de sistemas tambien — Dante Leoncini (2026\-08\-17)
+          - [bae645e](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/bae645e21d2621d26fbd9f5d97f2b236824e28e8>) arreglos para symbian — Dante Leoncini (2026\-08\-16)
+      - [main](<https://github.com/havaianasdestruido/Whisk3D-Editor/tree/main>) _(default)_ — HEAD: `adcb30d`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/main>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/main>)
+          - [adcb30d](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/adcb30d83039770de88cc704df59c948cb6c5672>) multiples arreglos del modo pintura — Dante Leoncini (2026\-12\-02)
+          - [dcc22f1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/dcc22f1840553d6c541f47a558648dfc90bb9a73>) multiples arreglos del modo pintura — Dante Leoncini (2026\-12\-02)
+          - [5b4066f](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5b4066f6b835b67afb05da1d2a0b010ee29a026e>) multiples arreglos del modo pintura — Dante Leoncini (2026\-11\-29)
+          - [1fc8653](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/1fc8653f0f0997498c165244f39c6435f8b2f22f>) se agregaron sintetizadores de sonido entre otras mejoras — Dante Leoncini (2026\-11\-28)
+          - [31d6d4b](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/31d6d4b313ea88700c470acc6717c7469fafdfdb>) se movieron multiples cosas del editor al core que es donde correspóndia — Dante Leoncini (2026\-11\-28)
+          - [75a7e38](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/75a7e38b12248367c9aff9e1274e68c935db4318>) se movieron multiples cosas del editor al core que es donde correspóndia — Dante Leoncini (2026\-11\-28)
+          - [334e8fa](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/334e8fa7abcb4dd3847e405ad04f317e4bb44037>) mejroas en el codigo\. reduccion del uso de memoria ram\. reduccion de lla — Dante Leoncini (2026\-11\-26)
+          - [4ef6a10](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/4ef6a107c89167ef7e3cc91821a4c51ef6a8c165>) simplificaciond el codigo para que sea mas facil de entender, menos codi — Dante Leoncini (2026\-11\-25)
+          - [2e4d062](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/2e4d06232fe3356b4ecd7a2ed58d245ac75f26fa>) mejoras y arreglos para windows y symbian — Dante Leoncini (2026\-11\-22)
+          - [5c0e32d](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5c0e32d23e69991c2a41b0044105194bd659765c>) cambio GIGANTE en el core, en el W3D format y en LUA\. para que el codigo — Dante Leoncini (2026\-11\-22)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/main/?after=e555dd7a4b3608d9cb7d95e977b0eb03e6c69af3+34>)
+          - [0fc766e](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/0fc766ec8769d1381a8719d238ec19e11be96f7c>) tutoriales\: mantener presionado \/ toque simple, la tecla verde del Nokia — Dante Leoncini (2026\-11\-05)
+          - [cd5353e](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/cd5353e881da449cfdc49b1da0bb11d46bcd04ca>) tutoriales\: la captura del editor recien abierto al principio de "Los vi — Dante Leoncini (2026\-11\-05)
+          - [99c7ee5](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/99c7ee59b10ea9120a5a32751813a187b78f1e4f>) tutoriales\: el indice dice que es y donde consultar \(Discord y Telegram\) — Dante Leoncini (2026\-11\-05)
+          - [9306f2f](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/9306f2f958f800be2534732d04e12299e8dbb785>) tutoriales\: "Los viewports" en los otros 9 idiomas — Dante Leoncini (2026\-11\-05)
+          - [69bc4b6](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/69bc4b666edd933a914e7b4c22d04d230600bffe>) tutoriales\: capturas generadas desde el editor y el primero \(los viewpor — Dante Leoncini (2026\-11\-05)
+          - [6bf232c](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/6bf232c7124e50ba47b005eddca098e752b082a5>) harness\: 'escala' para las capturas \(1 \= la interfaz como en el N95\) — Dante Leoncini (2026\-11\-05)
+          - [1ce50f7](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/1ce50f7681fd4db05d72473e5e743950665f3be3>) harness\: comandos para las capturas de los tutoriales \(mouse, dedo, rued — Dante Leoncini (2026\-11\-05)
+          - [f17ae90](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/f17ae905cf66c86b5d127aa16b90e66448ad5ada>) mejoras de rendimiento — Dante Leoncini (2026\-11\-05)
+          - [7241237](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7241237814bca17a050fdcaf961534ffc240b2ab>) version de windows 7 32bit — Dante Leoncini (2026\-11\-05)
+          - [7a9cc3b](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7a9cc3be2f8745ead16856b493a40f765761bce2>) multiples arreglos para symbian y en el la experiencia de usuario\. mejor — Dante Leoncini (2026\-11\-05)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/Whisk3D-Editor/commits/main/?after=5b197fc0965b358e10ed1e4aaf8cb65ec10224dd+34>)
+          - [fd96a98](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/fd96a9842d7b5faed73a6beb581851527e3e656a>) mejoras para animacion de juegos e iluminacion\. nuevo constraint, arregl — Dante Leoncini (2026\-09\-24)
+          - [33262db](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/33262db66030f1761c988a03df6c4288d21fa5a3>) trazado de rayos — Dante Leoncini (2026\-09\-14)
+          - [9b3b9e1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/9b3b9e1d2bc319c043b21233a56b17cd407d9432>) mejoras para android — Dante Leoncini (2026\-09\-05)
+          - [b25b8f1](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/b25b8f13c02a492c7e1b09a29176c2ccd6ce2584>) mejoras en el modo edicion, pintado de vertices y pintado de pesos — Dante Leoncini (2026\-09\-04)
+          - [8ef12e5](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8ef12e5e9cd808636a9e1fea020dfca4d6460c6b>) se agrego el box select — Dante Leoncini (2026\-09\-04)
+          - [a045f64](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/a045f64fcc4b342f1691da5e48997337fa8e7280>) mejora en edicion de vertex color y peso de vertices — Dante Leoncini (2026\-09\-03)
+          - [990e391](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/990e39185f98ca619b1adcfbc4d099d9eccfe675>) lo ultimo para juegos — Dante Leoncini (2026\-08\-31)
+          - [6340fc9](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/6340fc947181d4f2b8b1b1d188cb7d7d207433b0>) arreglos para symbian y el resto de sistemas tambien — Dante Leoncini (2026\-08\-17)
+          - [bae645e](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/bae645e21d2621d26fbd9f5d97f2b236824e28e8>) arreglos para symbian — Dante Leoncini (2026\-08\-16)
+          - [a6a6883](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/a6a688384ea15e60698de8fd8ad98d30b6ecf7fe>) arreglos para symbian — Dante Leoncini (2026\-08\-16)
+
+    - ### 🐛 Issues
+      - **Open Issues** (0)
+      - **Closed Issues** (0)
+
+    - ### 🔀 Pull Requests
+      - **Open PRs** (1)
+        - 🟢 Open [\#1 \[ImgBot\] Optimize images](<https://github.com/havaianasdestruido/Whisk3D-Editor/pull/1>) — imgbot (2026\-12\-05) `imgbot` → `main`
+          - 📝 1 commit(s) in this PR
+            - [8462fb8](<https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8462fb873f99ac90414c2488435ad71290e4be30>) \[ImgBot\] Optimize images
+      - **Closed PRs** (0)
+
+    - ### 🍴 Forks (0)
+
+    - ### ⭐ Stargazers (0)
+
+    - ### 👀 Watchers / Subscribers (0)
+
+    - ### 👥 Contributors (1)
+      - [@Dante\-Leoncini](<https://github.com/Dante-Leoncini>) — 85 commit(s)
+
+    - ### 🏷️ Releases (0)
+
+    - ### 💻 Languages
+      - `C++` — 92.4% (12,563,014 bytes)
+      - `Python` — 2.8% (378,357 bytes)
+      - `Java` — 2.0% (267,385 bytes)
+      - `C` — 0.9% (115,643 bytes)
+      - `Shell` — 0.7% (91,695 bytes)
+      - `Makefile` — 0.4% (53,096 bytes)
+      - `Lua` — 0.3% (44,099 bytes)
+      - `HTML` — 0.3% (42,669 bytes)
+      - `CMake` — 0.3% (34,972 bytes)
+      - `Batchfile` — 0.0% (3,210 bytes)
+      - `GLSL` — 0.0% (2,510 bytes)
+      - `PowerShell` — 0.0% (2,355 bytes)
+
+---
+
 - ## [Win\-AmIOnline](<https://github.com/havaianasdestruido/Win-AmIOnline>)
   > No description
   > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 0 open issues | 💻 PowerShell | 📅 Created: 2026-11-23 | 🔄 Updated: 2026-11-23
@@ -18879,7 +19006,7 @@
 - [@zuzu181192\-z13z](<https://github.com/zuzu181192-z13z>)
   - 📦 1 public repos | 👥 follows 74 people
 
-### Following (41)
+### Following (42)
 
 - [@claude](<https://github.com/claude>)
 - [@metabrainz](<https://github.com/metabrainz>)
@@ -18890,6 +19017,7 @@
 - [@WamWooWam](<https://github.com/WamWooWam>)
 - [@cheat\-engine](<https://github.com/cheat-engine>)
 - [@brave](<https://github.com/brave>)
+- [@Dante\-Leoncini](<https://github.com/Dante-Leoncini>)
 - [@microsoftarchive](<https://github.com/microsoftarchive>)
 - [@pakieFNF](<https://github.com/pakieFNF>)
 - [@android](<https://github.com/android>)
@@ -18925,12 +19053,12 @@
 
 ### ⭐ Repos Starred by @havaianasdestruido (232)
 
+- [Dante\-Leoncini\/Whisk3D\-Editor](<https://github.com/Dante-Leoncini/Whisk3D-Editor>) — Whisk 3D \(ex Blendersito\) es un Clon 100% libre de blender
 - [malte0811\/FerriteCore](<https://github.com/malte0811/FerriteCore>) — 
 - [luneflu\/LagAssist](<https://github.com/luneflu/LagAssist>) — Tools to analyse, prevent and resolve lag
 - [opencode\-mobile\/opencode\-mobile](<https://github.com/opencode-mobile/opencode-mobile>) — Unofficial iOS and Android client for opencode\. Not affiliat
 - [nvdriver\/nvdriver](<https://github.com/nvdriver/nvdriver>) — 
 - [qoomon\/starlines](<https://github.com/qoomon/starlines>) — Create beautiful stargazers histograms of your repositories
-- [vulnix0x4\/a\-better\-antivirus](<https://github.com/vulnix0x4/a-better-antivirus>) — Free, open\-source infostealer detection for Windows, macOS a
 - [openai\/math](<https://github.com/openai/math>) — 
 - [coastdigitalgroup\/coastai\-skills](<https://github.com/coastdigitalgroup/coastai-skills>) — MCP server with a portable skill library for AI coding agent
 - [havaianasdestruido\/arduino\-roadmap](<https://github.com/havaianasdestruido/arduino-roadmap>) — 3D Roadmap of all Arduino versions, from prototypes, to late
@@ -19159,4 +19287,4 @@
 - [opa334\/darksword\-kexploit](<https://github.com/opa334/darksword-kexploit>) — iOS &lt;\=26\.0\.1 DarkSword Kernel Exploit reimplemented in Objec
 
 ---
-Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-12\-05 05\:15\:18 UTC
+Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-12\-06 04\:52\:58 UTC
