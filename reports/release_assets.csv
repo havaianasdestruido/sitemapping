@@ -1,12 +1,14 @@
 repo,release_name,asset_name,downloads,size_mb,url
-FNF-Phoenix-Engine,v0.0.2-beta,FNF-Phoenix-Engine-android.apk,1,278.04,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk
-FNF-Phoenix-Engine,v0.0.2-beta,FNF-Phoenix-Engine-windows.zip,4,294.24,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip
-FNF-Phoenix-Engine,v0.0.2-alpha,FNF-Phoenix-Engine-android.apk,4,275.93,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-alpha/FNF-Phoenix-Engine-android.apk
+FNF-Phoenix-Engine,v0.0.2-beta,FNF-Phoenix-Engine-android.apk,3,278.04,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk
+FNF-Phoenix-Engine,v0.0.2-beta,FNF-Phoenix-Engine-windows.zip,5,294.24,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip
+FNF-Phoenix-Engine,v0.0.2-alpha,FNF-Phoenix-Engine-android.apk,5,275.93,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-alpha/FNF-Phoenix-Engine-android.apk
 FNF-Phoenix-Engine,v0.0.2-alpha,FNF-Phoenix-Engine-windows.zip,5,289.63,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-alpha/FNF-Phoenix-Engine-windows.zip
 FNF-Phoenix-Engine,v0.0.2-prealpha,FNF-Phoenix-Engine-android.apk,3,275.92,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-prealpha/FNF-Phoenix-Engine-android.apk
 FNF-Phoenix-Engine,v0.0.2-prealpha,FNF-Phoenix-Engine-windows.zip,1,289.95,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-prealpha/FNF-Phoenix-Engine-windows.zip
-FNF-Phoenix-Engine,0.0.1-hotfix.1,FNF-Phoenix-Engine-android.apk,20,234.94,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-android.apk
+FNF-Phoenix-Engine,0.0.1-hotfix.1,FNF-Phoenix-Engine-android.apk,22,234.94,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-android.apk
 FNF-Phoenix-Engine,0.0.1-hotfix.1,FNF-Phoenix-Engine-windows.zip,15,194.15,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-windows.zip
+Kuack-1.8,build-5979d219f5718e32b64a728af0b9b241c39b2461,EaglercraftX_1.8_Offline_en_US.html,1,27.99,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-5979d219f5718e32b64a728af0b9b241c39b2461/EaglercraftX_1.8_Offline_en_US.html
+Kuack-1.8,build-5979d219f5718e32b64a728af0b9b241c39b2461,EaglercraftX_1.8_Offline_International.html,1,30.83,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-5979d219f5718e32b64a728af0b9b241c39b2461/EaglercraftX_1.8_Offline_International.html
 Kuack-1.8,build-846ff32980faefe03bcd2d02b66982f3cdf095b6,EaglercraftX_1.8_Offline_en_US.html,1,26.93,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-846ff32980faefe03bcd2d02b66982f3cdf095b6/EaglercraftX_1.8_Offline_en_US.html
 Kuack-1.8,build-846ff32980faefe03bcd2d02b66982f3cdf095b6,EaglercraftX_1.8_Offline_International.html,1,29.55,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-846ff32980faefe03bcd2d02b66982f3cdf095b6/EaglercraftX_1.8_Offline_International.html
 Kuack-1.8,build-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290,EaglercraftX_1.8_Offline_en_US.html,1,27.11,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290/EaglercraftX_1.8_Offline_en_US.html
@@ -65,7 +67,5 @@ Kuack-1.8,build-fda8f85c1602440cc7376fd4da363caeb94cb13b,EaglercraftX_1.8_Offlin
 Kuack-1.8,build-fda8f85c1602440cc7376fd4da363caeb94cb13b,EaglercraftX_1.8_Offline_International.html,1,48.56,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-fda8f85c1602440cc7376fd4da363caeb94cb13b/EaglercraftX_1.8_Offline_International.html
 Kuack-1.8,build-e6cc30d389b424c34e2ded3f0322326d849b15b1,EaglercraftX_1.8_Offline_en_US.html,1,46.09,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-e6cc30d389b424c34e2ded3f0322326d849b15b1/EaglercraftX_1.8_Offline_en_US.html
 Kuack-1.8,build-e6cc30d389b424c34e2ded3f0322326d849b15b1,EaglercraftX_1.8_Offline_International.html,1,48.56,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-e6cc30d389b424c34e2ded3f0322326d849b15b1/EaglercraftX_1.8_Offline_International.html
-Kuack-1.8,build-e094dc0233a54846077b00ebed0b19cda3609e17,EaglercraftX_1.8_Offline_en_US.html,1,34.55,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-e094dc0233a54846077b00ebed0b19cda3609e17/EaglercraftX_1.8_Offline_en_US.html
-Kuack-1.8,build-e094dc0233a54846077b00ebed0b19cda3609e17,EaglercraftX_1.8_Offline_International.html,1,37.03,https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-e094dc0233a54846077b00ebed0b19cda3609e17/EaglercraftX_1.8_Offline_International.html
 AmIOnline,v0.0.1-beta,app-debug.zip,1,4.63,https://github.com/havaianasdestruido/AmIOnline/releases/download/v0.0.1-beta/app-debug.zip
 AmIOnline,v1.0.0,app-debug.zip,1,4.59,https://github.com/havaianasdestruido/AmIOnline/releases/download/v1.0.0/app-debug.zip

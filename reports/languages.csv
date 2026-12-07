@@ -89,7 +89,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,7723304,95.7
+top100,HTML,7724249,95.7
 top100,Python,173866,2.2
 top100,JavaScript,162741,2.0
 top100,CSS,6452,0.1
@@ -120,9 +120,9 @@ KaukaMed,TypeScript,22175,41.1
 KaukaMed,PLpgSQL,21380,39.6
 KaukaMed,JavaScript,6363,11.8
 KaukaMed,CSS,4067,7.5
-Kuack-1.8,Java,19907895,96.8
-Kuack-1.8,GLSL,281104,1.4
-Kuack-1.8,Python,189032,0.9
+Kuack-1.8,Java,20350432,95.2
+Kuack-1.8,Python,560118,2.6
+Kuack-1.8,GLSL,281104,1.3
 Kuack-1.8,JavaScript,70860,0.3
 Kuack-1.8,C,62920,0.3
 Kuack-1.8,Shell,29155,0.1
@@ -338,8 +338,10 @@ LetterPad,CMake,20491,5.4
 LetterPad,C,15459,4.1
 manimce-claude,JavaScript,2462,70.0
 manimce-claude,HTML,1054,30.0
-MC-Client-26.4-rc-1,Java,62545790,99.9
+MC-Client-26.4-rc-1,Java,62036661,99.8
 MC-Client-26.4-rc-1,GLSL,82297,0.1
+MC-Client-26.4-rc-1,Python,18704,0.0
+MC-Client-26.4-rc-1,Shell,1173,0.0
 MeatyMod,C#,228404,82.6
 MeatyMod,HTML,16492,6.0
 MeatyMod,CSS,14140,5.1
@@ -520,6 +522,8 @@ PhonkHub,Python,785,0.2
 photoviewer,C#,54276,100.0
 pipeline-graph,C#,46926,100.0
 plainhtml-me,HTML,24884,100.0
+PlayPhoenix,Java,45946461,100.0
+PlayPhoenix,HTML,3016,0.0
 playsrc,TypeScript,14272286,59.5
 playsrc,Rust,9614478,40.1
 playsrc,C#,36893,0.2
@@ -567,6 +571,7 @@ PWSV,Batchfile,4421,3.2
 PWSV,Ruby,78,0.1
 pybot-rs,Python,40988313,98.7
 pybot-rs,Rust,520501,1.3
+pys60_chatAI,Python,16970,100.0
 Quack3DMM,SWIG,28864788,77.2
 Quack3DMM,C++,6891160,18.4
 Quack3DMM,C,1495027,4.0
@@ -650,7 +655,7 @@ Theseus-wasm,Python,2286,0.0
 Theseus-wasm,SuperCollider,516,0.0
 transition-plugin,Rust,3910,87.9
 transition-plugin,C#,538,12.1
-TSOS,TypeScript,11606,100.0
+TSOS,TypeScript,159069,100.0
 video-trimmer,C#,19619,100.0
 VineMEMZ,C++,51130,81.7
 VineMEMZ,C,6698,10.7
@@ -727,8 +732,8 @@ webXash-gamepad,CSS,13921,16.1
 webXash-gamepad,JavaScript,2299,2.7
 webXash-gamepad,HTML,370,0.4
 webXash-gamepad,Shell,159,0.2
-Whisk3D-Editor,C++,12563014,92.4
-Whisk3D-Editor,Python,378357,2.8
+Whisk3D-Editor,C++,12563552,92.3
+Whisk3D-Editor,Python,383231,2.8
 Whisk3D-Editor,Java,267385,2.0
 Whisk3D-Editor,C,115643,0.9
 Whisk3D-Editor,Shell,91695,0.7
@@ -739,6 +744,14 @@ Whisk3D-Editor,CMake,34972,0.3
 Whisk3D-Editor,Batchfile,3210,0.0
 Whisk3D-Editor,GLSL,2510,0.0
 Whisk3D-Editor,PowerShell,2355,0.0
+Whisk3D-Examples,Java,210941,59.5
+Whisk3D-Examples,C++,103077,29.1
+Whisk3D-Examples,Lua,27741,7.8
+Whisk3D-Examples,Makefile,5054,1.4
+Whisk3D-Examples,Shell,3462,1.0
+Whisk3D-Examples,CMake,3207,0.9
+Whisk3D-Examples,HTML,889,0.3
+Whisk3D-Examples,C,232,0.1
 Win-AmIOnline,PowerShell,2074,100.0
 Win7Defender-Decomp,C,8430854,98.5
 Win7Defender-Decomp,Python,125674,1.5

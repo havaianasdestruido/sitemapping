@@ -1,6 +1,38 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 421,
+    "sha": "101b33327d86804ed8c99905773b76217c46937d",
+    "sha_short": "101b333",
+    "message": "docs(todo): add Python Scripting API native stdlib & security roadmap",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/101b33327d86804ed8c99905773b76217c46937d"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 420,
+    "sha": "fb02b1a024a8126c3f4f18d8a83e4a6941545f57",
+    "sha_short": "fb02b1a",
+    "message": "build(deps): bump terser from 5.51.2 to 5.51.4 in /website",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/fb02b1a024a8126c3f4f18d8a83e4a6941545f57"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 419,
+    "sha": "679593a84a02aa2c2c079f5ee4aae1d6af77e58b",
+    "sha_short": "679593a",
+    "message": "build(deps): bump cross-spawn from 7.0.6 to 7.1.2 in /website",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/679593a84a02aa2c2c079f5ee4aae1d6af77e58b"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 418,
+    "sha": "65abc72d834002e5dc1973b8918917805bafa819",
+    "sha_short": "65abc72",
+    "message": "build(deps): bump ws from 7.5.13 to 7.5.14 in /website",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/65abc72d834002e5dc1973b8918917805bafa819"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 417,
     "sha": "50530cd8db613d7e298c75719188e0c309d98673",
     "sha_short": "50530cd",
@@ -206,70 +238,6 @@
     "sha_short": "62ab802",
     "message": "feat(debug): add stdfire self-test page to the Super Secret Debug Menu",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/62ab8029a8677cdc950d83b900e14ada9255a150"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 400,
-    "sha": "a4331a0adf997258cb3a55763dbd25ce34914f3b",
-    "sha_short": "a4331a0",
-    "message": "fix: conditionally import openfl.utils.AssetType in Mods.hx",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/a4331a0adf997258cb3a55763dbd25ce34914f3b"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 398,
-    "sha": "3caec934f58119e0071ae5da4dbdc3e7f97e103b",
-    "sha_short": "3caec93",
-    "message": "Clarify Etterna WIFE3 variable names",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/3caec934f58119e0071ae5da4dbdc3e7f97e103b"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 397,
-    "sha": "8a9640aa96e9086ea1ac957557fe67e7f8b3631a",
-    "sha_short": "8a9640a",
-    "message": "fix(ci): update cache policy test for HAXELIB_CACHE_SCHEMA and tolerate tool compile failures",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8a9640aa96e9086ea1ac957557fe67e7f8b3631a"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 396,
-    "sha": "4edd5941a23af3ee675617b0e26209528eb93a24",
-    "sha_short": "4edd594",
-    "message": "fix(html5): fix web black-screen freeze, NoteSplash crash, and WebGL/XHR errors",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/4edd5941a23af3ee675617b0e26209528eb93a24"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 396,
-    "sha": "2f968d3a782021a8fcb2f56afed6d986fa8f72cc",
-    "sha_short": "2f968d3",
-    "message": "Merge branch 'main' into arena/f45a489a-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/2f968d3a782021a8fcb2f56afed6d986fa8f72cc"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 395,
-    "sha": "880827315de5f667ba21e75c141f0cd664c355e4",
-    "sha_short": "8808273",
-    "message": "flash: fit the SWF under neko's 256 MB limit and fix the boot/runtime crashes",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/880827315de5f667ba21e75c141f0cd664c355e4"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 395,
-    "sha": "70f964adbafccc2a47623d8293c4ae14b2275bdd",
-    "sha_short": "70f964a",
-    "message": "Merge origin/main into arena/c4e4d790-fnf-phoenix-engine",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/70f964adbafccc2a47623d8293c4ae14b2275bdd"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 395,
-    "sha": "0a1a847070c8e98e7f98967188e3a64247aad63d",
-    "sha_short": "0a1a847",
-    "message": "fix(mods): restore the Flash asset-library probe in directoriesWithFile",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0a1a847070c8e98e7f98967188e3a64247aad63d"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -1774,38 +1742,6 @@
     "sha_short": "5829240",
     "message": "Add Google Tag Manager tag to all HTML pages including offline clients",
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/58292406f36e4ba58f10c46556e468b985f9d05c"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 56,
-    "sha": "40831e4dc2fbcb85bbc1a4f46431f522a367d42c",
-    "sha_short": "40831e4",
-    "message": "feat: add Distant Horizons baked-in integration (Sodium port pattern)",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/40831e4dc2fbcb85bbc1a4f46431f522a367d42c"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 56,
-    "sha": "2680c54e3d99776f76899c764cc86a2d492414cf",
-    "sha_short": "2680c54",
-    "message": "Restore renderSky method and PerformancePresets.shouldRenderSkyExtras hook to fix CI failures",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/2680c54e3d99776f76899c764cc86a2d492414cf"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 55,
-    "sha": "db02c220e004ce85fe59427095a73d930819166c",
-    "sha_short": "db02c22",
-    "message": "Bundle Nitro 8x resource pack",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/db02c220e004ce85fe59427095a73d930819166c"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 54,
-    "sha": "0017aed3c347047ba142ffdf47171c8091de084b",
-    "sha_short": "0017aed",
-    "message": "ci: stop the Pages deploy racing the artifact upload",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/0017aed3c347047ba142ffdf47171c8091de084b"
   },
   {
     "repo": "PersonaDB",
@@ -4224,22 +4160,6 @@
     "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/fa2e7074b91260c915bac432bd75338d032e10e9"
   },
   {
-    "repo": "MC-Client-26.4-rc-1",
-    "pr_number": 2,
-    "sha": "a7c300da609edc4d0f0da9ecbfc212265b2bd6f4",
-    "sha_short": "a7c300d",
-    "message": "Set up Gradle build and CI",
-    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a7c300da609edc4d0f0da9ecbfc212265b2bd6f4"
-  },
-  {
-    "repo": "MC-Client-26.4-rc-1",
-    "pr_number": 1,
-    "sha": "e8b8fd77bc865697a1d033edb660d89ed82a769e",
-    "sha_short": "e8b8fd7",
-    "message": "Add Gradle source distribution and CI",
-    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/e8b8fd77bc865697a1d033edb660d89ed82a769e"
-  },
-  {
     "repo": "MeatyMod",
     "pr_number": 2,
     "sha": "52bd204d913c834fea5c06b440dd0dc9458e8881",
@@ -5142,6 +5062,54 @@
     "sha_short": "c16e8d8",
     "message": "Add plainhtml skill: css-less complex front ends with plain HTML",
     "url": "https://github.com/havaianasdestruido/plainhtml-me/commit/c16e8d89d729bb2af68759765f5ad5a4c57214ef"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 6,
+    "sha": "4335749491bc6240c1abca97223a97254d6355f6",
+    "sha_short": "4335749",
+    "message": "docs(phase00): complete baseline inventory, audit tooling, and local-playback acceptance plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/4335749491bc6240c1abca97223a97254d6355f6"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 5,
+    "sha": "35dd90f82385924ba09bc6023b0092e4311668ae",
+    "sha_short": "35dd90f",
+    "message": "docs(phase00): establish reproducible snapshot baseline, risk register, and LP-01 acceptance spec",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/35dd90f82385924ba09bc6023b0092e4311668ae"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 4,
+    "sha": "9b3ed599be105532815b9b8c0f6bdf30f12c9c06",
+    "sha_short": "9b3ed59",
+    "message": "PHASE 00: reproducible baseline inventory, risk list and playback acceptance flow",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/9b3ed599be105532815b9b8c0f6bdf30f12c9c06"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 3,
+    "sha": "42af12f659b4435608a6c6b93223c946e133749a",
+    "sha_short": "42af12f",
+    "message": "docs: establish Phase 00 recovery inventory",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/42af12f659b4435608a6c6b93223c946e133749a"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 2,
+    "sha": "94adb5d48922a877c0d678d836a0bdcc25666464",
+    "sha_short": "94adb5d",
+    "message": "docs: add phased project recovery plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/94adb5d48922a877c0d678d836a0bdcc25666464"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 1,
+    "sha": "76ca3748def708e721fc2f482b9d1036ba4c8878",
+    "sha_short": "76ca374",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/76ca3748def708e721fc2f482b9d1036ba4c8878"
   },
   {
     "repo": "Portugol-Studio",
@@ -6777,11 +6745,35 @@
   },
   {
     "repo": "Whisk3D-Editor",
+    "pr_number": 3,
+    "sha": "366f5f32b0a2b7f617bbd85697a4b350fdb0bad2",
+    "sha_short": "366f5f3",
+    "message": "perf(timeline): reduce selection membership scans",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/366f5f32b0a2b7f617bbd85697a4b350fdb0bad2"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "pr_number": 2,
+    "sha": "7bb385bf82a4297f20a4d5c7ddeeb11e4de38ea6",
+    "sha_short": "7bb385b",
+    "message": "perf(meshes): reduce pending validation O(n²) -> O(n log n)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7bb385bf82a4297f20a4d5c7ddeeb11e4de38ea6"
+  },
+  {
+    "repo": "Whisk3D-Editor",
     "pr_number": 1,
     "sha": "8462fb873f99ac90414c2488435ad71290e4be30",
     "sha_short": "8462fb8",
     "message": "[ImgBot] Optimize images",
     "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8462fb873f99ac90414c2488435ad71290e4be30"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "pr_number": 1,
+    "sha": "3204b2d4198f8bd1c021ef3c78219bab70654aa4",
+    "sha_short": "3204b2d",
+    "message": "perf(game): reduce spawned-object lookup O(S) to O(log S)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/3204b2d4198f8bd1c021ef3c78219bab70654aa4"
   },
   {
     "repo": "Win7Defender-Decomp",

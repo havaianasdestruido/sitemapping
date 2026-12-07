@@ -542,7 +542,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 7723304,
+    "bytes": 7724249,
     "percent": 95.7
   },
   {
@@ -728,20 +728,20 @@
   {
     "repo": "Kuack-1.8",
     "language": "Java",
-    "bytes": 19907895,
-    "percent": 96.8
+    "bytes": 20350432,
+    "percent": 95.2
+  },
+  {
+    "repo": "Kuack-1.8",
+    "language": "Python",
+    "bytes": 560118,
+    "percent": 2.6
   },
   {
     "repo": "Kuack-1.8",
     "language": "GLSL",
     "bytes": 281104,
-    "percent": 1.4
-  },
-  {
-    "repo": "Kuack-1.8",
-    "language": "Python",
-    "bytes": 189032,
-    "percent": 0.9
+    "percent": 1.3
   },
   {
     "repo": "Kuack-1.8",
@@ -2036,14 +2036,26 @@
   {
     "repo": "MC-Client-26.4-rc-1",
     "language": "Java",
-    "bytes": 62545790,
-    "percent": 99.9
+    "bytes": 62036661,
+    "percent": 99.8
   },
   {
     "repo": "MC-Client-26.4-rc-1",
     "language": "GLSL",
     "bytes": 82297,
     "percent": 0.1
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "language": "Python",
+    "bytes": 18704,
+    "percent": 0.0
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "language": "Shell",
+    "bytes": 1173,
+    "percent": 0.0
   },
   {
     "repo": "MeatyMod",
@@ -3126,6 +3138,18 @@
     "percent": 100.0
   },
   {
+    "repo": "PlayPhoenix",
+    "language": "Java",
+    "bytes": 45946461,
+    "percent": 100.0
+  },
+  {
+    "repo": "PlayPhoenix",
+    "language": "HTML",
+    "bytes": 3016,
+    "percent": 0.0
+  },
+  {
     "repo": "playsrc",
     "language": "TypeScript",
     "bytes": 14272286,
@@ -3406,6 +3430,12 @@
     "language": "Rust",
     "bytes": 520501,
     "percent": 1.3
+  },
+  {
+    "repo": "pys60_chatAI",
+    "language": "Python",
+    "bytes": 16970,
+    "percent": 100.0
   },
   {
     "repo": "Quack3DMM",
@@ -3908,7 +3938,7 @@
   {
     "repo": "TSOS",
     "language": "TypeScript",
-    "bytes": 11606,
+    "bytes": 159069,
     "percent": 100.0
   },
   {
@@ -4370,13 +4400,13 @@
   {
     "repo": "Whisk3D-Editor",
     "language": "C++",
-    "bytes": 12563014,
-    "percent": 92.4
+    "bytes": 12563552,
+    "percent": 92.3
   },
   {
     "repo": "Whisk3D-Editor",
     "language": "Python",
-    "bytes": 378357,
+    "bytes": 383231,
     "percent": 2.8
   },
   {
@@ -4438,6 +4468,54 @@
     "language": "PowerShell",
     "bytes": 2355,
     "percent": 0.0
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "Java",
+    "bytes": 210941,
+    "percent": 59.5
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "C++",
+    "bytes": 103077,
+    "percent": 29.1
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "Lua",
+    "bytes": 27741,
+    "percent": 7.8
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "Makefile",
+    "bytes": 5054,
+    "percent": 1.4
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "Shell",
+    "bytes": 3462,
+    "percent": 1.0
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "CMake",
+    "bytes": 3207,
+    "percent": 0.9
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "HTML",
+    "bytes": 889,
+    "percent": 0.3
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "language": "C",
+    "bytes": 232,
+    "percent": 0.1
   },
   {
     "repo": "Win-AmIOnline",

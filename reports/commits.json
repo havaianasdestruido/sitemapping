@@ -9252,6 +9252,36 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "3291528b3e039348ab2480e0748601d5b663bda0",
+    "sha_short": "3291528",
+    "author": "github-actions[bot]",
+    "date": "2026-12-06T23:16:58Z",
+    "message": "data: update top repos data (2026-12-06 23:16 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/3291528b3e039348ab2480e0748601d5b663bda0"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
+    "sha": "f25ed232e1bc211e3612c2637687fc29c12cc116",
+    "sha_short": "f25ed23",
+    "author": "github-actions[bot]",
+    "date": "2026-12-06T17:00:54Z",
+    "message": "data: update top repos data (2026-12-06 17:00 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/f25ed232e1bc211e3612c2637687fc29c12cc116"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
+    "sha": "5eac74b798ff7a657719056b4d3611041e83fccd",
+    "sha_short": "5eac74b",
+    "author": "github-actions[bot]",
+    "date": "2026-12-06T07:06:18Z",
+    "message": "data: update top repos data (2026-12-06 07:06 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/5eac74b798ff7a657719056b4d3611041e83fccd"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "b812f00c1e734d06d7a058b7199226f7db6c386e",
     "sha_short": "b812f00",
     "author": "github-actions[bot]",
@@ -9322,32 +9352,32 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "529030d9655089ac6a052f2ee37bdb92d17f43cf",
-    "sha_short": "529030d",
+    "sha": "b7815754cdc2b1acbc6f4d9791ced681b8e2c6d5",
+    "sha_short": "b781575",
     "author": "github-actions[bot]",
-    "date": "2026-12-01T10:41:15Z",
-    "message": "data: update top repos data (2026-12-01 10:41 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/529030d9655089ac6a052f2ee37bdb92d17f43cf"
+    "date": "2026-11-22T03:04:11Z",
+    "message": "data: update top repos data (2026-11-22 03:04 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/b7815754cdc2b1acbc6f4d9791ced681b8e2c6d5"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "d62434e4f0719b8168b4d71e05c5148e1cd70df1",
-    "sha_short": "d62434e",
+    "sha": "2ab012844a933d5e217b6ae43e78bdaff7cfe22a",
+    "sha_short": "2ab0128",
     "author": "github-actions[bot]",
-    "date": "2026-11-30T21:13:17Z",
-    "message": "data: update top repos data (2026-11-30 21:13 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/d62434e4f0719b8168b4d71e05c5148e1cd70df1"
+    "date": "2026-11-21T23:03:48Z",
+    "message": "data: update top repos data (2026-11-21 23:03 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/2ab012844a933d5e217b6ae43e78bdaff7cfe22a"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "1cbf3a564df3b9e927443d421f0d1fa0a6d5b8d3",
-    "sha_short": "1cbf3a5",
+    "sha": "13c0ad0fc3cd482634799a74bc671e5337066589",
+    "sha_short": "13c0ad0",
     "author": "github-actions[bot]",
-    "date": "2026-11-30T07:48:47Z",
-    "message": "data: update top repos data (2026-11-30 07:48 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/1cbf3a564df3b9e927443d421f0d1fa0a6d5b8d3"
+    "date": "2026-11-21T17:21:01Z",
+    "message": "data: update top repos data (2026-11-21 17:21 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/13c0ad0fc3cd482634799a74bc671e5337066589"
   },
   {
     "repo": "top100",
@@ -9422,32 +9452,32 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "e6a7490701d98edc5260a722cb66f991f2729e59",
-    "sha_short": "e6a7490",
+    "sha": "f7dfaf172f2339c605eeea453fa173564db1206f",
+    "sha_short": "f7dfaf1",
     "author": "github-actions[bot]",
-    "date": "2026-11-20T02:59:57Z",
-    "message": "data: update top repos data (2026-11-20 02:59 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/e6a7490701d98edc5260a722cb66f991f2729e59"
+    "date": "2026-11-13T22:30:35Z",
+    "message": "data: update top repos data (2026-11-13 22:30 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/f7dfaf172f2339c605eeea453fa173564db1206f"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "e5f8797da2867b4f8129aa641d2725454618c427",
-    "sha_short": "e5f8797",
+    "sha": "3b23da0de48253baa3550791a09277b12b3810ef",
+    "sha_short": "3b23da0",
     "author": "github-actions[bot]",
-    "date": "2026-11-19T21:22:59Z",
-    "message": "data: update top repos data (2026-11-19 21:22 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/e5f8797da2867b4f8129aa641d2725454618c427"
+    "date": "2026-11-13T16:07:31Z",
+    "message": "data: update top repos data (2026-11-13 16:07 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/3b23da0de48253baa3550791a09277b12b3810ef"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "d590ef8afb7cc79e6e0cfe3a0240fdd13d7f19c8",
-    "sha_short": "d590ef8",
+    "sha": "400cf325621769da9b39fafec2f18ebbfcbab55a",
+    "sha_short": "400cf32",
     "author": "github-actions[bot]",
-    "date": "2026-11-19T12:49:42Z",
-    "message": "data: update top repos data (2026-11-19 12:49 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/d590ef8afb7cc79e6e0cfe3a0240fdd13d7f19c8"
+    "date": "2026-11-13T07:48:36Z",
+    "message": "data: update top repos data (2026-11-13 07:48 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/400cf325621769da9b39fafec2f18ebbfcbab55a"
   },
   {
     "repo": "top100",
@@ -9522,32 +9552,32 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "77581d11fa2c0b72289866e10b0c11d7b4a558ba",
-    "sha_short": "77581d1",
+    "sha": "c4ab0d9486eb690f016e5b048eca60db131625c3",
+    "sha_short": "c4ab0d9",
     "author": "github-actions[bot]",
-    "date": "2026-11-10T22:19:57Z",
-    "message": "data: update top repos data (2026-11-10 22:19 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/77581d11fa2c0b72289866e10b0c11d7b4a558ba"
+    "date": "2026-10-21T00:23:10Z",
+    "message": "data: update top repos data (2026-10-21 00:23 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/c4ab0d9486eb690f016e5b048eca60db131625c3"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "da9f211aed6581909541795f35b63d6b38cdb80d",
-    "sha_short": "da9f211",
+    "sha": "296edc69357106b670ab72faa65bd5e184eb0344",
+    "sha_short": "296edc6",
     "author": "github-actions[bot]",
-    "date": "2026-11-10T17:00:17Z",
-    "message": "data: update top repos data (2026-11-10 17:00 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/da9f211aed6581909541795f35b63d6b38cdb80d"
+    "date": "2026-10-20T22:00:40Z",
+    "message": "data: update top repos data (2026-10-20 22:00 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/296edc69357106b670ab72faa65bd5e184eb0344"
   },
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "43665acf8b03a34e35f689664950741cd983dee6",
-    "sha_short": "43665ac",
+    "sha": "c382e92e054815128e24e856f439f72a23ff4da8",
+    "sha_short": "c382e92",
     "author": "github-actions[bot]",
-    "date": "2026-11-10T08:14:52Z",
-    "message": "data: update top repos data (2026-11-10 08:14 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/43665acf8b03a34e35f689664950741cd983dee6"
+    "date": "2026-10-20T18:16:58Z",
+    "message": "data: update top repos data (2026-10-20 18:16 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/c382e92e054815128e24e856f439f72a23ff4da8"
   },
   {
     "repo": "top100",
@@ -9618,36 +9648,6 @@
     "date": "2026-10-19T08:11:47Z",
     "message": "data: update top repos data (2026-10-19 08:11 UTC)",
     "url": "https://github.com/havaianasdestruido/top100/commit/ee15d4cf3489827a40bd45c5a27254ee43575420"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "f97fff7cd376558c956eb6e0475fe38a198c0ce2",
-    "sha_short": "f97fff7",
-    "author": "github-actions[bot]",
-    "date": "2026-10-19T02:03:30Z",
-    "message": "data: update top repos data (2026-10-19 02:03 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/f97fff7cd376558c956eb6e0475fe38a198c0ce2"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "0c1d13aa30e0062993be8a02725029081ec9908a",
-    "sha_short": "0c1d13a",
-    "author": "github-actions[bot]",
-    "date": "2026-10-18T23:55:53Z",
-    "message": "data: update top repos data (2026-10-18 23:55 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/0c1d13aa30e0062993be8a02725029081ec9908a"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "3791974d9fdefbdb8c849bb18aef766c8c3fa44f",
-    "sha_short": "3791974",
-    "author": "github-actions[bot]",
-    "date": "2026-10-18T22:00:58Z",
-    "message": "data: update top repos data (2026-10-18 22:00 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/3791974d9fdefbdb8c849bb18aef766c8c3fa44f"
   },
   {
     "repo": "abnt-skill",
@@ -19342,6 +19342,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "1bfb6c7280b30ee801df8cd23309cd71146d40e5",
+    "sha_short": "1bfb6c7",
+    "author": "GitHub Action Bot",
+    "date": "2026-12-06T04:56:47Z",
+    "message": "📊 [2026-12-06 04:56:47 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/1bfb6c7280b30ee801df8cd23309cd71146d40e5"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "9223af0a7435190b274409d826007b6049ed9265",
     "sha_short": "9223af0",
     "author": "GitHub Action Bot",
@@ -19432,12 +19442,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "12feefe28f2dc695ce1910e82a44475ef50710b5",
-    "sha_short": "12feefe",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T19:40:20Z",
-    "message": "Batch repository reads to reduce GitHub API usage",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/12feefe28f2dc695ce1910e82a44475ef50710b5"
+    "sha": "34bfc519b95b7757c36e0e5a9ab8bd4f69968715",
+    "sha_short": "34bfc51",
+    "author": "GitHub Action Bot",
+    "date": "2026-10-17T18:10:47Z",
+    "message": "📊 [2026-10-17 18:10:47 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/34bfc519b95b7757c36e0e5a9ab8bd4f69968715"
   },
   {
     "repo": "sitemapping",
@@ -19532,12 +19542,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "4627d2eb51bdd1baec8d61d213060d8e84e7b25b",
-    "sha_short": "4627d2e",
+    "sha": "d426b919374d8cf6000b15e149e2612f15462842",
+    "sha_short": "d426b91",
     "author": "GitHub Action Bot",
-    "date": "2026-10-15T19:55:31Z",
-    "message": "📊 [2026-10-15 19:55:31 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/4627d2eb51bdd1baec8d61d213060d8e84e7b25b"
+    "date": "2026-10-09T00:10:55Z",
+    "message": "📊 [2026-10-09 00:10:55 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/d426b919374d8cf6000b15e149e2612f15462842"
   },
   {
     "repo": "sitemapping",
@@ -19632,12 +19642,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "60824837146cc2022932d7eeb8bbe8c5d854b87c",
-    "sha_short": "6082483",
+    "sha": "c8eabd67db9ed31999c85bacd5dc98839f438f8f",
+    "sha_short": "c8eabd6",
     "author": "GitHub Action Bot",
-    "date": "2026-10-06T17:42:08Z",
-    "message": "📊 [2026-10-06 17:42:08 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/60824837146cc2022932d7eeb8bbe8c5d854b87c"
+    "date": "2026-09-29T23:23:31Z",
+    "message": "📊 [2026-09-29 23:23:31 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/c8eabd67db9ed31999c85bacd5dc98839f438f8f"
   },
   {
     "repo": "sitemapping",
@@ -19728,16 +19738,6 @@
     "date": "2026-09-27T09:42:42Z",
     "message": "📊 [2026-09-27 09:42:42 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/3bd85f1c5ce5ad5384f3c6941636e2eabd2c20cc"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "4652927517292e24f3e68a33018df8a383f18f2b",
-    "sha_short": "4652927",
-    "author": "GitHub Action Bot",
-    "date": "2026-09-27T02:36:47Z",
-    "message": "📊 [2026-09-27 02:36:47 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/4652927517292e24f3e68a33018df8a383f18f2b"
   },
   {
     "repo": "WAL-skill",
@@ -37152,6 +37152,16 @@
   {
     "repo": "ftping",
     "branch": "main",
+    "sha": "220a3caacabb4a04ca1b8b16caf7f3033be07a17",
+    "sha_short": "220a3ca",
+    "author": "github-actions[bot]",
+    "date": "2026-12-06T05:56:58Z",
+    "message": "Add daily FTP reachability report",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/220a3caacabb4a04ca1b8b16caf7f3033be07a17"
+  },
+  {
+    "repo": "ftping",
+    "branch": "main",
     "sha": "61e84fe0586994dca7e7a807e63a5b176195b90a",
     "sha_short": "61e84fe",
     "author": "github-actions[bot]",
@@ -37242,12 +37252,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "eee136cedd25fd723764e3ed15182c6bdf1a7f87",
-    "sha_short": "eee136c",
+    "sha": "13a215bb06019159a59e8627067b021b94d3be31",
+    "sha_short": "13a215b",
     "author": "github-actions[bot]",
-    "date": "2026-11-26T06:58:49Z",
+    "date": "2026-10-19T03:28:51Z",
     "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/eee136cedd25fd723764e3ed15182c6bdf1a7f87"
+    "url": "https://github.com/havaianasdestruido/ftping/commit/13a215bb06019159a59e8627067b021b94d3be31"
   },
   {
     "repo": "ftping",
@@ -37338,16 +37348,6 @@
     "date": "2026-10-13T13:22:39Z",
     "message": "Merge pull request #5 from havaianasdestruido/arena/bf661f11-ftping",
     "url": "https://github.com/havaianasdestruido/ftping/commit/811577b081af477ea22eaf74c5c15e31bbee589f"
-  },
-  {
-    "repo": "ftping",
-    "branch": "main",
-    "sha": "240c3ceb1b199f82c1ad91510c89167cf5574f26",
-    "sha_short": "240c3ce",
-    "author": "Arena Agent",
-    "date": "2026-10-13T13:21:27Z",
-    "message": "Log full metadata in the root directory listings",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/240c3ceb1b199f82c1ad91510c89167cf5574f26"
   },
   {
     "repo": "g1",
@@ -37552,6 +37552,16 @@
   {
     "repo": "gh-pages",
     "branch": "main",
+    "sha": "fa8cb3535f3b120b2201375737dc487a21e7e7d5",
+    "sha_short": "fa8cb35",
+    "author": "github-actions[bot]",
+    "date": "2026-12-07T05:17:31Z",
+    "message": "chore: update URL.MD (repo website index)",
+    "url": "https://github.com/havaianasdestruido/gh-pages/commit/fa8cb3535f3b120b2201375737dc487a21e7e7d5"
+  },
+  {
+    "repo": "gh-pages",
+    "branch": "main",
     "sha": "b1bcde38b6a16a834abcf99bb9ab62ee3acbfe83",
     "sha_short": "b1bcde3",
     "author": "github-actions[bot]",
@@ -37638,16 +37648,6 @@
     "date": "2026-10-03T18:23:41Z",
     "message": "chore: update URL.MD (repo website index)",
     "url": "https://github.com/havaianasdestruido/gh-pages/commit/75135b660ec510df0d18adb9e8513603bed3e6d4"
-  },
-  {
-    "repo": "gh-pages",
-    "branch": "main",
-    "sha": "f53c60da7d0a6398d6253ed0069ff382d6959d85",
-    "sha_short": "f53c60d",
-    "author": "github-actions[bot]",
-    "date": "2026-10-03T00:43:08Z",
-    "message": "chore: update URL.MD (repo website index)",
-    "url": "https://github.com/havaianasdestruido/gh-pages/commit/f53c60da7d0a6398d6253ed0069ff382d6959d85"
   },
   {
     "repo": "GH7zMAGNET",
@@ -51152,12 +51152,32 @@
   {
     "repo": "MC-Client-26.4-rc-1",
     "branch": "arena/d22e8273-mc-client-26-4-rc-1",
+    "sha": "b932493bafa658628af9d403586c5baabfa43091",
+    "sha_short": "b932493",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T18:15:38Z",
+    "message": "Merge branch 'main' into arena/d22e8273-mc-client-26-4-rc-1",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/b932493bafa658628af9d403586c5baabfa43091"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/d22e8273-mc-client-26-4-rc-1",
     "sha": "e8b8fd77bc865697a1d033edb660d89ed82a769e",
     "sha_short": "e8b8fd7",
     "author": "havaianasdestruido",
     "date": "2026-12-05T00:08:30Z",
     "message": "Add Gradle source distribution and CI",
     "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/e8b8fd77bc865697a1d033edb660d89ed82a769e"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/d22e8273-mc-client-26-4-rc-1",
+    "sha": "a38a1f9b58e4b16b0136828324f7bb1013a05448",
+    "sha_short": "a38a1f9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-05T00:05:43Z",
+    "message": "Add initial README with project information",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a38a1f9b58e4b16b0136828324f7bb1013a05448"
   },
   {
     "repo": "MC-Client-26.4-rc-1",
@@ -51188,6 +51208,26 @@
     "date": "2026-12-04T23:36:45Z",
     "message": "init",
     "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/308bc38f9e6666461dd48b14da21cdc637dc227a"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "a5f770f563a807433c4103a8b223f9ce1111427c",
+    "sha_short": "a5f770f",
+    "author": "Arena Agent",
+    "date": "2026-12-06T18:14:13Z",
+    "message": "Merge main into the Gradle/repair branch",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a5f770f563a807433c4103a8b223f9ce1111427c"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
+    "sha": "56da1d6fdfb8570758b3e761db38617af313d2ee",
+    "sha_short": "56da1d6",
+    "author": "Arena Agent",
+    "date": "2026-12-06T18:13:24Z",
+    "message": "README: keep the original JADX attribution; stop tracking tools/__pycache__",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/56da1d6fdfb8570758b3e761db38617af313d2ee"
   },
   {
     "repo": "MC-Client-26.4-rc-1",
@@ -51272,22 +51312,112 @@
   {
     "repo": "MC-Client-26.4-rc-1",
     "branch": "arena/4fb88049-mc-client-26-4-rc-1",
-    "sha": "6f362fe533dfa6568da559b80d09286619814d38",
-    "sha_short": "6f362fe",
-    "author": "Arena Agent",
-    "date": "2026-12-05T01:28:56Z",
-    "message": "repos: allow org.lwjgl through Mojang's repository (freetype mojang build)",
-    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/6f362fe533dfa6568da559b80d09286619814d38"
+    "sha": "308bc38f9e6666461dd48b14da21cdc637dc227a",
+    "sha_short": "308bc38",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-04T23:36:45Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/308bc38f9e6666461dd48b14da21cdc637dc227a"
   },
   {
     "repo": "MC-Client-26.4-rc-1",
-    "branch": "arena/4fb88049-mc-client-26-4-rc-1",
-    "sha": "e13d61eeb81516c8af356cfe38af3118f00dbc1e",
-    "sha_short": "e13d61e",
+    "branch": "main",
+    "sha": "a427d9a9dd15585a01e72b42bace4d46147c11c4",
+    "sha_short": "a427d9a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T18:18:15Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/4fb88049-mc-client-26-4-rc-1",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a427d9a9dd15585a01e72b42bace4d46147c11c4"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "a5f770f563a807433c4103a8b223f9ce1111427c",
+    "sha_short": "a5f770f",
     "author": "Arena Agent",
-    "date": "2026-12-05T01:25:38Z",
-    "message": "deps: use verified Minecraft 26.x coordinates",
-    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/e13d61eeb81516c8af356cfe38af3118f00dbc1e"
+    "date": "2026-12-06T18:14:13Z",
+    "message": "Merge main into the Gradle/repair branch",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/a5f770f563a807433c4103a8b223f9ce1111427c"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "56da1d6fdfb8570758b3e761db38617af313d2ee",
+    "sha_short": "56da1d6",
+    "author": "Arena Agent",
+    "date": "2026-12-06T18:13:24Z",
+    "message": "README: keep the original JADX attribution; stop tracking tools/__pycache__",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/56da1d6fdfb8570758b3e761db38617af313d2ee"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "8a55162b92c6302f9f5a167cbc32a66f2a7cb62c",
+    "sha_short": "8a55162",
+    "author": "Arena Agent",
+    "date": "2026-12-05T13:55:48Z",
+    "message": "docs: record repair applied (0 extends Record), 1,697 files left, interface-lambda artifact",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/8a55162b92c6302f9f5a167cbc32a66f2a7cb62c"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "c6588076676a79f081af1ae574c9af81ed30ff71",
+    "sha_short": "c658807",
+    "author": "Arena Agent",
+    "date": "2026-12-05T13:49:38Z",
+    "message": "ci: temporary javac diagnostics over sources/ (non-gating)",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/c6588076676a79f081af1ae574c9af81ed30ff71"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "6c7051b1c0a8c70534f46e1d1b0680e4957e4f23",
+    "sha_short": "6c7051b",
+    "author": "Arena Agent",
+    "date": "2026-12-05T13:45:27Z",
+    "message": "sources: rewrite JADX's class-extends-Record rendering",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/6c7051b1c0a8c70534f46e1d1b0680e4957e4f23"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "7ec7d14a8dbb41c9dd758354fe1448b954e41915",
+    "sha_short": "7ec7d14",
+    "author": "Arena Agent",
+    "date": "2026-12-05T11:48:37Z",
+    "message": "docs: document the record repair tool and what it does not fix",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/7ec7d14a8dbb41c9dd758354fe1448b954e41915"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "f26cd1f051da059392d3384d0cb22c27293c1be2",
+    "sha_short": "f26cd1f",
+    "author": "Arena Agent",
+    "date": "2026-12-05T11:48:28Z",
+    "message": "build: drop the unused-resource report (O(files x corpus) scan, too slow for CI)",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/f26cd1f051da059392d3384d0cb22c27293c1be2"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "0d0ffdaa48432a7427d5524d35a1165a2368285b",
+    "sha_short": "0d0ffda",
+    "author": "Arena Agent",
+    "date": "2026-12-05T11:41:50Z",
+    "message": "tools: fix fixture (initialised+assigned final field is not valid Java) and tidy spacing",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/0d0ffdaa48432a7427d5524d35a1165a2368285b"
+  },
+  {
+    "repo": "MC-Client-26.4-rc-1",
+    "branch": "main",
+    "sha": "d0af791fe1c19f40b66c3a02a722cbe403aa5177",
+    "sha_short": "d0af791",
+    "author": "Arena Agent",
+    "date": "2026-12-05T11:38:09Z",
+    "message": "tools: add JADX record repair + javac-verified fixture test",
+    "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/d0af791fe1c19f40b66c3a02a722cbe403aa5177"
   },
   {
     "repo": "MC-Client-26.4-rc-1",
@@ -62740,6 +62870,336 @@
     "url": "https://github.com/havaianasdestruido/plainhtml-me/commit/d10834f44673c4873244aae5c7fd7468e1d94f85"
   },
   {
+    "repo": "PlayPhoenix",
+    "branch": "arena/0fc1a118-playphoenix",
+    "sha": "4335749491bc6240c1abca97223a97254d6355f6",
+    "sha_short": "4335749",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T23:18:26Z",
+    "message": "docs(phase00): complete baseline inventory, audit tooling, and local-playback acceptance plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/4335749491bc6240c1abca97223a97254d6355f6"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/0fc1a118-playphoenix",
+    "sha": "33a516d88c0c4c1490ebc37a6491a1042535b9f9",
+    "sha_short": "33a516d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T19:38:26Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/04502774-playphoenix",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/33a516d88c0c4c1490ebc37a6491a1042535b9f9"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/0fc1a118-playphoenix",
+    "sha": "94adb5d48922a877c0d678d836a0bdcc25666464",
+    "sha_short": "94adb5d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T19:37:31Z",
+    "message": "docs: add phased project recovery plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/94adb5d48922a877c0d678d836a0bdcc25666464"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/0fc1a118-playphoenix",
+    "sha": "356d53831846c7d79e73d8f85b8c2bd22cb84a26",
+    "sha_short": "356d538",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:31:03Z",
+    "message": "wrong ver.. oops",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/356d53831846c7d79e73d8f85b8c2bd22cb84a26"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/0fc1a118-playphoenix",
+    "sha": "c131410a876475cd49fd8d21f694b0c2c7c8c152",
+    "sha_short": "c131410",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:20:14Z",
+    "message": "apk",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/c131410a876475cd49fd8d21f694b0c2c7c8c152"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/0fc1a118-playphoenix",
+    "sha": "962d7f752e2a35c8bf055d2ab9a5d492a1f2d001",
+    "sha_short": "962d7f7",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:16:25Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/962d7f752e2a35c8bf055d2ab9a5d492a1f2d001"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/4ac7d6c9-playphoenix",
+    "sha": "9b3ed599be105532815b9b8c0f6bdf30f12c9c06",
+    "sha_short": "9b3ed59",
+    "author": "Arena Agent",
+    "date": "2026-12-06T20:42:11Z",
+    "message": "PHASE 00: reproducible baseline inventory, risk list and playback acceptance flow",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/9b3ed599be105532815b9b8c0f6bdf30f12c9c06"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/4ac7d6c9-playphoenix",
+    "sha": "33a516d88c0c4c1490ebc37a6491a1042535b9f9",
+    "sha_short": "33a516d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T19:38:26Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/04502774-playphoenix",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/33a516d88c0c4c1490ebc37a6491a1042535b9f9"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/4ac7d6c9-playphoenix",
+    "sha": "94adb5d48922a877c0d678d836a0bdcc25666464",
+    "sha_short": "94adb5d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T19:37:31Z",
+    "message": "docs: add phased project recovery plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/94adb5d48922a877c0d678d836a0bdcc25666464"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/4ac7d6c9-playphoenix",
+    "sha": "356d53831846c7d79e73d8f85b8c2bd22cb84a26",
+    "sha_short": "356d538",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:31:03Z",
+    "message": "wrong ver.. oops",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/356d53831846c7d79e73d8f85b8c2bd22cb84a26"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/4ac7d6c9-playphoenix",
+    "sha": "c131410a876475cd49fd8d21f694b0c2c7c8c152",
+    "sha_short": "c131410",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:20:14Z",
+    "message": "apk",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/c131410a876475cd49fd8d21f694b0c2c7c8c152"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/4ac7d6c9-playphoenix",
+    "sha": "962d7f752e2a35c8bf055d2ab9a5d492a1f2d001",
+    "sha_short": "962d7f7",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:16:25Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/962d7f752e2a35c8bf055d2ab9a5d492a1f2d001"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/6fefcf3f-playphoenix",
+    "sha": "42af12f659b4435608a6c6b93223c946e133749a",
+    "sha_short": "42af12f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T19:41:54Z",
+    "message": "docs: establish Phase 00 recovery inventory",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/42af12f659b4435608a6c6b93223c946e133749a"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/6fefcf3f-playphoenix",
+    "sha": "33a516d88c0c4c1490ebc37a6491a1042535b9f9",
+    "sha_short": "33a516d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T19:38:26Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/04502774-playphoenix",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/33a516d88c0c4c1490ebc37a6491a1042535b9f9"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/6fefcf3f-playphoenix",
+    "sha": "94adb5d48922a877c0d678d836a0bdcc25666464",
+    "sha_short": "94adb5d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T19:37:31Z",
+    "message": "docs: add phased project recovery plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/94adb5d48922a877c0d678d836a0bdcc25666464"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/6fefcf3f-playphoenix",
+    "sha": "356d53831846c7d79e73d8f85b8c2bd22cb84a26",
+    "sha_short": "356d538",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:31:03Z",
+    "message": "wrong ver.. oops",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/356d53831846c7d79e73d8f85b8c2bd22cb84a26"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/6fefcf3f-playphoenix",
+    "sha": "c131410a876475cd49fd8d21f694b0c2c7c8c152",
+    "sha_short": "c131410",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:20:14Z",
+    "message": "apk",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/c131410a876475cd49fd8d21f694b0c2c7c8c152"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/6fefcf3f-playphoenix",
+    "sha": "962d7f752e2a35c8bf055d2ab9a5d492a1f2d001",
+    "sha_short": "962d7f7",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:16:25Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/962d7f752e2a35c8bf055d2ab9a5d492a1f2d001"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/91d46345-playphoenix",
+    "sha": "35dd90f82385924ba09bc6023b0092e4311668ae",
+    "sha_short": "35dd90f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T23:04:45Z",
+    "message": "docs(phase00): establish reproducible snapshot baseline, risk register, and LP-01 acceptance spec",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/35dd90f82385924ba09bc6023b0092e4311668ae"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/91d46345-playphoenix",
+    "sha": "33a516d88c0c4c1490ebc37a6491a1042535b9f9",
+    "sha_short": "33a516d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T19:38:26Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/04502774-playphoenix",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/33a516d88c0c4c1490ebc37a6491a1042535b9f9"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/91d46345-playphoenix",
+    "sha": "94adb5d48922a877c0d678d836a0bdcc25666464",
+    "sha_short": "94adb5d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T19:37:31Z",
+    "message": "docs: add phased project recovery plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/94adb5d48922a877c0d678d836a0bdcc25666464"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/91d46345-playphoenix",
+    "sha": "356d53831846c7d79e73d8f85b8c2bd22cb84a26",
+    "sha_short": "356d538",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:31:03Z",
+    "message": "wrong ver.. oops",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/356d53831846c7d79e73d8f85b8c2bd22cb84a26"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/91d46345-playphoenix",
+    "sha": "c131410a876475cd49fd8d21f694b0c2c7c8c152",
+    "sha_short": "c131410",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:20:14Z",
+    "message": "apk",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/c131410a876475cd49fd8d21f694b0c2c7c8c152"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/91d46345-playphoenix",
+    "sha": "962d7f752e2a35c8bf055d2ab9a5d492a1f2d001",
+    "sha_short": "962d7f7",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:16:25Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/962d7f752e2a35c8bf055d2ab9a5d492a1f2d001"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/04502774-playphoenix",
+    "sha": "94adb5d48922a877c0d678d836a0bdcc25666464",
+    "sha_short": "94adb5d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T19:37:31Z",
+    "message": "docs: add phased project recovery plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/94adb5d48922a877c0d678d836a0bdcc25666464"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/04502774-playphoenix",
+    "sha": "356d53831846c7d79e73d8f85b8c2bd22cb84a26",
+    "sha_short": "356d538",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:31:03Z",
+    "message": "wrong ver.. oops",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/356d53831846c7d79e73d8f85b8c2bd22cb84a26"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/04502774-playphoenix",
+    "sha": "c131410a876475cd49fd8d21f694b0c2c7c8c152",
+    "sha_short": "c131410",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:20:14Z",
+    "message": "apk",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/c131410a876475cd49fd8d21f694b0c2c7c8c152"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "arena/04502774-playphoenix",
+    "sha": "962d7f752e2a35c8bf055d2ab9a5d492a1f2d001",
+    "sha_short": "962d7f7",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:16:25Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/962d7f752e2a35c8bf055d2ab9a5d492a1f2d001"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "main",
+    "sha": "33a516d88c0c4c1490ebc37a6491a1042535b9f9",
+    "sha_short": "33a516d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T19:38:26Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/04502774-playphoenix",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/33a516d88c0c4c1490ebc37a6491a1042535b9f9"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "main",
+    "sha": "94adb5d48922a877c0d678d836a0bdcc25666464",
+    "sha_short": "94adb5d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T19:37:31Z",
+    "message": "docs: add phased project recovery plan",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/94adb5d48922a877c0d678d836a0bdcc25666464"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "main",
+    "sha": "356d53831846c7d79e73d8f85b8c2bd22cb84a26",
+    "sha_short": "356d538",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:31:03Z",
+    "message": "wrong ver.. oops",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/356d53831846c7d79e73d8f85b8c2bd22cb84a26"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "main",
+    "sha": "c131410a876475cd49fd8d21f694b0c2c7c8c152",
+    "sha_short": "c131410",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:20:14Z",
+    "message": "apk",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/c131410a876475cd49fd8d21f694b0c2c7c8c152"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "branch": "main",
+    "sha": "962d7f752e2a35c8bf055d2ab9a5d492a1f2d001",
+    "sha_short": "962d7f7",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-06T19:16:25Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/962d7f752e2a35c8bf055d2ab9a5d492a1f2d001"
+  },
+  {
     "repo": "playsrc",
     "branch": "main",
     "sha": "12f36e63d74bce228a4d65d4d8c700883a044b33",
@@ -71170,6 +71630,66 @@
     "url": "https://github.com/havaianasdestruido/pybot-rs/commit/de76192afad03aaab6f3fd0b19dd549d9935bd2c"
   },
   {
+    "repo": "pys60_chatAI",
+    "branch": "main",
+    "sha": "b5100bd8c7a5e697c1313dc8aae81facc8a0ca07",
+    "sha_short": "b5100bd",
+    "author": "Dante Leoncini",
+    "date": "2024-11-14T05:58:23Z",
+    "message": "la version de voz ahora es mas facil y rapida de usar",
+    "url": "https://github.com/havaianasdestruido/pys60_chatAI/commit/b5100bd8c7a5e697c1313dc8aae81facc8a0ca07"
+  },
+  {
+    "repo": "pys60_chatAI",
+    "branch": "main",
+    "sha": "c7761a170f1d946f076b0a7052b1733d2ba90375",
+    "sha_short": "c7761a1",
+    "author": "Dante Leoncini",
+    "date": "2024-11-14T04:56:20Z",
+    "message": "ahora ya ni hace falta escribir! se puede hablar al telefono y genera la imagen!",
+    "url": "https://github.com/havaianasdestruido/pys60_chatAI/commit/c7761a170f1d946f076b0a7052b1733d2ba90375"
+  },
+  {
+    "repo": "pys60_chatAI",
+    "branch": "main",
+    "sha": "cbb52ff2323a69ff6f57434aba5092f7f6538641",
+    "sha_short": "cbb52ff",
+    "author": "Dante leoncini",
+    "date": "2024-11-13T03:42:52Z",
+    "message": "Merge pull request #1 from Dante-Leoncini/master",
+    "url": "https://github.com/havaianasdestruido/pys60_chatAI/commit/cbb52ff2323a69ff6f57434aba5092f7f6538641"
+  },
+  {
+    "repo": "pys60_chatAI",
+    "branch": "main",
+    "sha": "6237d81ad39d7db50d4cdefb0c55924592fe4ef0",
+    "sha_short": "6237d81",
+    "author": "Dante Leoncini",
+    "date": "2024-11-13T03:41:30Z",
+    "message": "ahora puede generar imagenes tambiengit add .!",
+    "url": "https://github.com/havaianasdestruido/pys60_chatAI/commit/6237d81ad39d7db50d4cdefb0c55924592fe4ef0"
+  },
+  {
+    "repo": "pys60_chatAI",
+    "branch": "main",
+    "sha": "615b9d47f4eb8c2ad0736db12e1ecdfdd9e90bfc",
+    "sha_short": "615b9d4",
+    "author": "Dante leoncini",
+    "date": "2024-11-13T03:40:52Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/pys60_chatAI/commit/615b9d47f4eb8c2ad0736db12e1ecdfdd9e90bfc"
+  },
+  {
+    "repo": "pys60_chatAI",
+    "branch": "main",
+    "sha": "2d3d898a45200448b69360a288034b2ddd724dbe",
+    "sha_short": "2d3d898",
+    "author": "Dante Leoncini",
+    "date": "2024-11-13T03:30:57Z",
+    "message": "Estado limpio del repositorio",
+    "url": "https://github.com/havaianasdestruido/pys60_chatAI/commit/2d3d898a45200448b69360a288034b2ddd724dbe"
+  },
+  {
     "repo": "Quack3DMM",
     "branch": "arena/b1153da9-quack3dmm",
     "sha": "90e1137b143dbceadb285a2688928f0a92390f6e",
@@ -78062,6 +78582,56 @@
   {
     "repo": "TSOS",
     "branch": "main",
+    "sha": "724c5e1415ddd80b8cfd850fe95aea4fbf67cb97",
+    "sha_short": "724c5e1",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T18:21:11Z",
+    "message": "Merge pull request #5 from havaianasdestruido/arena/ced0d6a7-tsos",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/724c5e1415ddd80b8cfd850fe95aea4fbf67cb97"
+  },
+  {
+    "repo": "TSOS",
+    "branch": "main",
+    "sha": "6daf764a7706117139254697e9ccece6845f074c",
+    "sha_short": "6daf764",
+    "author": "havaianasdestruido",
+    "date": "2026-12-03T16:38:58Z",
+    "message": "docs: document TSOS_QEMU for the boot tests",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/6daf764a7706117139254697e9ccece6845f074c"
+  },
+  {
+    "repo": "TSOS",
+    "branch": "main",
+    "sha": "fdb409accec11bf3caf08da3309d369175f46d27",
+    "sha_short": "fdb409a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-03T16:38:58Z",
+    "message": "step 06: long mode — PML4 bootstrap, 64-bit assembler mode, BootInfo, kmain",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/fdb409accec11bf3caf08da3309d369175f46d27"
+  },
+  {
+    "repo": "TSOS",
+    "branch": "main",
+    "sha": "64f182938620c49e99bd9a66d3866559798240b3",
+    "sha_short": "64f1829",
+    "author": "havaianasdestruido",
+    "date": "2026-12-03T16:38:58Z",
+    "message": "step 05: GDT and protected mode with the 32-bit assembler mode",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/64f182938620c49e99bd9a66d3866559798240b3"
+  },
+  {
+    "repo": "TSOS",
+    "branch": "main",
+    "sha": "c9a4ab22f48940c6a4aeb0dd2b42376122866fdc",
+    "sha_short": "c9a4ab2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-03T16:38:58Z",
+    "message": "step 04: stage 2 loader — extended read, A20 and the E820 memory map",
+    "url": "https://github.com/havaianasdestruido/TSOS/commit/c9a4ab22f48940c6a4aeb0dd2b42376122866fdc"
+  },
+  {
+    "repo": "TSOS",
+    "branch": "main",
     "sha": "d76e8d45c67e26c2f4fe770cbf5b61d08b967fc9",
     "sha_short": "d76e8d4",
     "author": "PatoFlamejanteTV",
@@ -78108,16 +78678,6 @@
     "date": "2026-10-05T13:32:47Z",
     "message": "step 01: scaffold repo — Node test runner, tsc typecheck, purity meter",
     "url": "https://github.com/havaianasdestruido/TSOS/commit/9c29de2c6d8ed4243dde0144de7b828d15991a07"
-  },
-  {
-    "repo": "TSOS",
-    "branch": "main",
-    "sha": "98c80e9437ca327e8692970e027ab0dbc1ce67cd",
-    "sha_short": "98c80e9",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-05T13:32:15Z",
-    "message": "step 00: spec for a TypeScript-only OS (architecture, toolchain, boot, memory, ABI, BusyBox plan)",
-    "url": "https://github.com/havaianasdestruido/TSOS/commit/98c80e9437ca327e8692970e027ab0dbc1ce67cd"
   },
   {
     "repo": "UILess",
@@ -81741,7 +82301,27 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
+    "sha": "366f5f32b0a2b7f617bbd85697a4b350fdb0bad2",
+    "sha_short": "366f5f3",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T18:35:25Z",
+    "message": "perf(timeline): reduce selection membership scans",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/366f5f32b0a2b7f617bbd85697a4b350fdb0bad2"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/2eacb507-whisk3d-editor",
+    "sha": "b9bf63bf398616ffba431a938dc49e38ee091bbb",
+    "sha_short": "b9bf63b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T18:31:57Z",
+    "message": "Merge pull request #1 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/b9bf63bf398616ffba431a938dc49e38ee091bbb"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "8462fb873f99ac90414c2488435ad71290e4be30",
     "sha_short": "8462fb8",
     "author": "ImgBotApp",
@@ -81751,7 +82331,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "adcb30d83039770de88cc704df59c948cb6c5672",
     "sha_short": "adcb30d",
     "author": "Dante Leoncini",
@@ -81761,7 +82341,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "dcc22f1840553d6c541f47a558648dfc90bb9a73",
     "sha_short": "dcc22f1",
     "author": "Dante Leoncini",
@@ -81771,7 +82351,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "5b4066f6b835b67afb05da1d2a0b010ee29a026e",
     "sha_short": "5b4066f",
     "author": "Dante Leoncini",
@@ -81781,7 +82361,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "1fc8653f0f0997498c165244f39c6435f8b2f22f",
     "sha_short": "1fc8653",
     "author": "Dante Leoncini",
@@ -81791,7 +82371,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "31d6d4b313ea88700c470acc6717c7469fafdfdb",
     "sha_short": "31d6d4b",
     "author": "Dante Leoncini",
@@ -81801,7 +82381,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "75a7e38b12248367c9aff9e1274e68c935db4318",
     "sha_short": "75a7e38",
     "author": "Dante Leoncini",
@@ -81811,7 +82391,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "334e8fa7abcb4dd3847e405ad04f317e4bb44037",
     "sha_short": "334e8fa",
     "author": "Dante Leoncini",
@@ -81821,27 +82401,27 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
-    "sha": "4ef6a107c89167ef7e3cc91821a4c51ef6a8c165",
-    "sha_short": "4ef6a10",
+    "branch": "arena/2eacb507-whisk3d-editor",
+    "sha": "ff5e83f60dffb411cebfc01c055bb39fc7d9bbec",
+    "sha_short": "ff5e83f",
     "author": "Dante Leoncini",
-    "date": "2026-11-25T02:57:54Z",
-    "message": "simplificaciond el codigo para que sea mas facil de entender, menos codigo repetido, mas facil y menor consumo de memoria ram en todos los sistemas. arreglo de bugs y documentacion",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/4ef6a107c89167ef7e3cc91821a4c51ef6a8c165"
+    "date": "2026-11-06T19:05:39Z",
+    "message": "tutoriales: navegar en la Vista 3D (mouse, dedos y el N95 parado con su teclado)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/ff5e83f60dffb411cebfc01c055bb39fc7d9bbec"
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
-    "sha": "2e4d06232fe3356b4ecd7a2ed58d245ac75f26fa",
-    "sha_short": "2e4d062",
+    "branch": "arena/2eacb507-whisk3d-editor",
+    "sha": "69176416f2edc15c4b9cc27a21d9c2e60520c9d2",
+    "sha_short": "6917641",
     "author": "Dante Leoncini",
-    "date": "2026-11-22T21:31:56Z",
-    "message": "mejoras y arreglos para windows y symbian",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/2e4d06232fe3356b4ecd7a2ed58d245ac75f26fa"
+    "date": "2026-11-05T20:15:03Z",
+    "message": "tutoriales: el viewport activo (borde verde) y las demos del N95 adentro del telefono",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/69176416f2edc15c4b9cc27a21d9c2e60520c9d2"
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "e555dd7a4b3608d9cb7d95e977b0eb03e6c69af3",
     "sha_short": "e555dd7",
     "author": "Dante Leoncini",
@@ -81851,7 +82431,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "0fc766ec8769d1381a8719d238ec19e11be96f7c",
     "sha_short": "0fc766e",
     "author": "Dante Leoncini",
@@ -81861,7 +82441,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "cd5353e881da449cfdc49b1da0bb11d46bcd04ca",
     "sha_short": "cd5353e",
     "author": "Dante Leoncini",
@@ -81871,7 +82451,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "99c7ee59b10ea9120a5a32751813a187b78f1e4f",
     "sha_short": "99c7ee5",
     "author": "Dante Leoncini",
@@ -81881,7 +82461,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "9306f2f958f800be2534732d04e12299e8dbb785",
     "sha_short": "9306f2f",
     "author": "Dante Leoncini",
@@ -81891,7 +82471,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "69bc4b666edd933a914e7b4c22d04d230600bffe",
     "sha_short": "69bc4b6",
     "author": "Dante Leoncini",
@@ -81901,7 +82481,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "6bf232c7124e50ba47b005eddca098e752b082a5",
     "sha_short": "6bf232c",
     "author": "Dante Leoncini",
@@ -81911,7 +82491,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "1ce50f7681fd4db05d72473e5e743950665f3be3",
     "sha_short": "1ce50f7",
     "author": "Dante Leoncini",
@@ -81921,27 +82501,27 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
-    "sha": "f17ae905cf66c86b5d127aa16b90e66448ad5ada",
-    "sha_short": "f17ae90",
+    "branch": "arena/2eacb507-whisk3d-editor",
+    "sha": "e4fac2f08a85f9b3a3c7fa83fce69d51f9ab8bfe",
+    "sha_short": "e4fac2f",
     "author": "Dante Leoncini",
-    "date": "2026-11-05T05:20:33Z",
-    "message": "mejoras de rendimiento",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/f17ae905cf66c86b5d127aa16b90e66448ad5ada"
+    "date": "2026-10-02T14:34:16Z",
+    "message": "arreglos para symbian, mejoras de velocidad",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/e4fac2f08a85f9b3a3c7fa83fce69d51f9ab8bfe"
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
-    "sha": "7241237814bca17a050fdcaf961534ffc240b2ab",
-    "sha_short": "7241237",
+    "branch": "arena/2eacb507-whisk3d-editor",
+    "sha": "89e2d73215ef4d93f2454580c91f4696a05e5782",
+    "sha_short": "89e2d73",
     "author": "Dante Leoncini",
-    "date": "2026-11-05T04:38:08Z",
-    "message": "version de windows 7 32bit",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7241237814bca17a050fdcaf961534ffc240b2ab"
+    "date": "2026-10-01T14:24:47Z",
+    "message": "1) arreglar las mallas 3d para que pesen y carguen mas rapido. paso de 1.8 segundos. a 0,18 segundos la carga en formato binario 2) las mallas 3d ahora son recursos compartidos siempre y pueden quedar huerfanas (se puede borrar desde outliner) 3) las animaciones son ahora binarias.(w3da) y tambien se pueden compartir. en la demo de resident evil 4 bajo de 105mb a solo 2mb. es lo que necesitaba para el nokia 4) el outliner ahora es como una biblioteca. tiene carpetas, acceso a otros w3d, cuadricula con miniaturas, permite arrastrar materiales, texturas, prefabs a la escena, etc. 5) ya estan los hitbox y en lua se pueden usar con: alEntrar, alQuedarse, alSalir y alTocar. (si, esta en español) 6) existen distintas 'escenas' las escenas pueden tener animaciones y son las que podes renderizar. Prefabs: podes entrar en un prebab, editarlo y cambiar sus modelos, animaciones, etc. despues esta 'juego' el juego no tiene animaciones y solo se puede renderizar el ultimo frame o si guardaron el cache del gameplay. pero usa animaciones de escena y prebabs combinadas nota: debido a que las animaciones de una 'escena' las quiero reutilizar. una escena podria ser un personaje donde no hay un armature... sino que son objetos flotando con una jerarquia y tienen distintas animaciones... bueno. se puede hacer un retarget de esas escenas/animaciones y asi podes tener multiples objetos compartiendo animaciones 7) se pueden crear y destruir prefabs desde el editor o con lua usando 'instanciar' y 'destruir' 8) se puede usar un w3d externo como proxy NO editable 9) se puede cargar y descargar assets estilo mundo abierto (steaming)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/89e2d73215ef4d93f2454580c91f4696a05e5782"
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "5b197fc0965b358e10ed1e4aaf8cb65ec10224dd",
     "sha_short": "5b197fc",
     "author": "Dante Leoncini",
@@ -81951,7 +82531,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "fd96a9842d7b5faed73a6beb581851527e3e656a",
     "sha_short": "fd96a98",
     "author": "Dante Leoncini",
@@ -81961,7 +82541,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "33262db66030f1761c988a03df6c4288d21fa5a3",
     "sha_short": "33262db",
     "author": "Dante Leoncini",
@@ -81971,7 +82551,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "9b3b9e1d2bc319c043b21233a56b17cd407d9432",
     "sha_short": "9b3b9e1",
     "author": "Dante Leoncini",
@@ -81981,7 +82561,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "b25b8f13c02a492c7e1b09a29176c2ccd6ce2584",
     "sha_short": "b25b8f1",
     "author": "Dante Leoncini",
@@ -81991,7 +82571,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "8ef12e5e9cd808636a9e1fea020dfca4d6460c6b",
     "sha_short": "8ef12e5",
     "author": "Dante Leoncini",
@@ -82001,7 +82581,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "a045f64fcc4b342f1691da5e48997337fa8e7280",
     "sha_short": "a045f64",
     "author": "Dante Leoncini",
@@ -82011,7 +82591,7 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
+    "branch": "arena/2eacb507-whisk3d-editor",
     "sha": "990e39185f98ca619b1adcfbc4d099d9eccfe675",
     "sha_short": "990e391",
     "author": "Dante Leoncini",
@@ -82021,23 +82601,333 @@
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
-    "sha": "6340fc947181d4f2b8b1b1d188cb7d7d207433b0",
-    "sha_short": "6340fc9",
-    "author": "Dante Leoncini",
-    "date": "2026-08-17T05:12:42Z",
-    "message": "arreglos para symbian y el resto de sistemas tambien",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/6340fc947181d4f2b8b1b1d188cb7d7d207433b0"
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "7bb385bf82a4297f20a4d5c7ddeeb11e4de38ea6",
+    "sha_short": "7bb385b",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T18:35:35Z",
+    "message": "perf(meshes): reduce pending validation O(n²) -> O(n log n)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7bb385bf82a4297f20a4d5c7ddeeb11e4de38ea6"
   },
   {
     "repo": "Whisk3D-Editor",
-    "branch": "imgbot",
-    "sha": "bae645e21d2621d26fbd9f5d97f2b236824e28e8",
-    "sha_short": "bae645e",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "b9bf63bf398616ffba431a938dc49e38ee091bbb",
+    "sha_short": "b9bf63b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T18:31:57Z",
+    "message": "Merge pull request #1 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/b9bf63bf398616ffba431a938dc49e38ee091bbb"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "8462fb873f99ac90414c2488435ad71290e4be30",
+    "sha_short": "8462fb8",
+    "author": "ImgBotApp",
+    "date": "2026-12-05T11:48:35Z",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8462fb873f99ac90414c2488435ad71290e4be30"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "adcb30d83039770de88cc704df59c948cb6c5672",
+    "sha_short": "adcb30d",
     "author": "Dante Leoncini",
-    "date": "2026-08-16T23:03:15Z",
+    "date": "2026-12-02T21:04:09Z",
+    "message": "multiples arreglos del modo pintura",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/adcb30d83039770de88cc704df59c948cb6c5672"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "dcc22f1840553d6c541f47a558648dfc90bb9a73",
+    "sha_short": "dcc22f1",
+    "author": "Dante Leoncini",
+    "date": "2026-12-02T03:56:08Z",
+    "message": "multiples arreglos del modo pintura",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/dcc22f1840553d6c541f47a558648dfc90bb9a73"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "5b4066f6b835b67afb05da1d2a0b010ee29a026e",
+    "sha_short": "5b4066f",
+    "author": "Dante Leoncini",
+    "date": "2026-11-29T15:23:28Z",
+    "message": "multiples arreglos del modo pintura",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5b4066f6b835b67afb05da1d2a0b010ee29a026e"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "1fc8653f0f0997498c165244f39c6435f8b2f22f",
+    "sha_short": "1fc8653",
+    "author": "Dante Leoncini",
+    "date": "2026-11-28T17:03:47Z",
+    "message": "se agregaron sintetizadores de sonido entre otras mejoras",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/1fc8653f0f0997498c165244f39c6435f8b2f22f"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "31d6d4b313ea88700c470acc6717c7469fafdfdb",
+    "sha_short": "31d6d4b",
+    "author": "Dante Leoncini",
+    "date": "2026-11-28T05:01:53Z",
+    "message": "se movieron multiples cosas del editor al core que es donde correspóndian para hacer jeugos de forma independiente dele ditor. mejoras en lua. mejoras de rendimiento. cambios en el rtx. nuevas herramientas, carga de archivos mas rapida, etc",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/31d6d4b313ea88700c470acc6717c7469fafdfdb"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "75a7e38b12248367c9aff9e1274e68c935db4318",
+    "sha_short": "75a7e38",
+    "author": "Dante Leoncini",
+    "date": "2026-11-28T04:34:04Z",
+    "message": "se movieron multiples cosas del editor al core que es donde correspóndian para hacer jeugos de forma independiente dele ditor. mejoras en lua. mejoras de rendimiento. cambios en el rtx. nuevas herramientas, carga de archivos mas rapida, etc",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/75a7e38b12248367c9aff9e1274e68c935db4318"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "334e8fa7abcb4dd3847e405ad04f317e4bb44037",
+    "sha_short": "334e8fa",
+    "author": "Dante Leoncini",
+    "date": "2026-11-26T18:25:53Z",
+    "message": "mejroas en el codigo. reduccion del uso de memoria ram. reduccion de llamas de dibujo par aun mejor rendimiento, arreglos de bugs",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/334e8fa7abcb4dd3847e405ad04f317e4bb44037"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "ff5e83f60dffb411cebfc01c055bb39fc7d9bbec",
+    "sha_short": "ff5e83f",
+    "author": "Dante Leoncini",
+    "date": "2026-11-06T19:05:39Z",
+    "message": "tutoriales: navegar en la Vista 3D (mouse, dedos y el N95 parado con su teclado)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/ff5e83f60dffb411cebfc01c055bb39fc7d9bbec"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "69176416f2edc15c4b9cc27a21d9c2e60520c9d2",
+    "sha_short": "6917641",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T20:15:03Z",
+    "message": "tutoriales: el viewport activo (borde verde) y las demos del N95 adentro del telefono",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/69176416f2edc15c4b9cc27a21d9c2e60520c9d2"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "e555dd7a4b3608d9cb7d95e977b0eb03e6c69af3",
+    "sha_short": "e555dd7",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T19:50:41Z",
+    "message": "tutoriales: \"Con el mouse\" sin la aclaracion de la rueda en la Vista 3D",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/e555dd7a4b3608d9cb7d95e977b0eb03e6c69af3"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "0fc766ec8769d1381a8719d238ec19e11be96f7c",
+    "sha_short": "0fc766e",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T19:50:11Z",
+    "message": "tutoriales: mantener presionado / toque simple, la tecla verde del Nokia y el menu animado",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/0fc766ec8769d1381a8719d238ec19e11be96f7c"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "cd5353e881da449cfdc49b1da0bb11d46bcd04ca",
+    "sha_short": "cd5353e",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T18:19:29Z",
+    "message": "tutoriales: la captura del editor recien abierto al principio de \"Los viewports\"",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/cd5353e881da449cfdc49b1da0bb11d46bcd04ca"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "99c7ee59b10ea9120a5a32751813a187b78f1e4f",
+    "sha_short": "99c7ee5",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T18:18:34Z",
+    "message": "tutoriales: el indice dice que es y donde consultar (Discord y Telegram)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/99c7ee59b10ea9120a5a32751813a187b78f1e4f"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "9306f2f958f800be2534732d04e12299e8dbb785",
+    "sha_short": "9306f2f",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T18:03:13Z",
+    "message": "tutoriales: \"Los viewports\" en los otros 9 idiomas",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/9306f2f958f800be2534732d04e12299e8dbb785"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "69bc4b666edd933a914e7b4c22d04d230600bffe",
+    "sha_short": "69bc4b6",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T17:56:07Z",
+    "message": "tutoriales: capturas generadas desde el editor y el primero (los viewports)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/69bc4b666edd933a914e7b4c22d04d230600bffe"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "6bf232c7124e50ba47b005eddca098e752b082a5",
+    "sha_short": "6bf232c",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T17:46:49Z",
+    "message": "harness: 'escala' para las capturas (1 = la interfaz como en el N95)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/6bf232c7124e50ba47b005eddca098e752b082a5"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "1ce50f7681fd4db05d72473e5e743950665f3be3",
+    "sha_short": "1ce50f7",
+    "author": "Dante Leoncini",
+    "date": "2026-11-05T17:45:22Z",
+    "message": "harness: comandos para las capturas de los tutoriales (mouse, dedo, rueda y teclas reales)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/1ce50f7681fd4db05d72473e5e743950665f3be3"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "e4fac2f08a85f9b3a3c7fa83fce69d51f9ab8bfe",
+    "sha_short": "e4fac2f",
+    "author": "Dante Leoncini",
+    "date": "2026-10-02T14:34:16Z",
+    "message": "arreglos para symbian, mejoras de velocidad",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/e4fac2f08a85f9b3a3c7fa83fce69d51f9ab8bfe"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "89e2d73215ef4d93f2454580c91f4696a05e5782",
+    "sha_short": "89e2d73",
+    "author": "Dante Leoncini",
+    "date": "2026-10-01T14:24:47Z",
+    "message": "1) arreglar las mallas 3d para que pesen y carguen mas rapido. paso de 1.8 segundos. a 0,18 segundos la carga en formato binario 2) las mallas 3d ahora son recursos compartidos siempre y pueden quedar huerfanas (se puede borrar desde outliner) 3) las animaciones son ahora binarias.(w3da) y tambien se pueden compartir. en la demo de resident evil 4 bajo de 105mb a solo 2mb. es lo que necesitaba para el nokia 4) el outliner ahora es como una biblioteca. tiene carpetas, acceso a otros w3d, cuadricula con miniaturas, permite arrastrar materiales, texturas, prefabs a la escena, etc. 5) ya estan los hitbox y en lua se pueden usar con: alEntrar, alQuedarse, alSalir y alTocar. (si, esta en español) 6) existen distintas 'escenas' las escenas pueden tener animaciones y son las que podes renderizar. Prefabs: podes entrar en un prebab, editarlo y cambiar sus modelos, animaciones, etc. despues esta 'juego' el juego no tiene animaciones y solo se puede renderizar el ultimo frame o si guardaron el cache del gameplay. pero usa animaciones de escena y prebabs combinadas nota: debido a que las animaciones de una 'escena' las quiero reutilizar. una escena podria ser un personaje donde no hay un armature... sino que son objetos flotando con una jerarquia y tienen distintas animaciones... bueno. se puede hacer un retarget de esas escenas/animaciones y asi podes tener multiples objetos compartiendo animaciones 7) se pueden crear y destruir prefabs desde el editor o con lua usando 'instanciar' y 'destruir' 8) se puede usar un w3d externo como proxy NO editable 9) se puede cargar y descargar assets estilo mundo abierto (steaming)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/89e2d73215ef4d93f2454580c91f4696a05e5782"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "5b197fc0965b358e10ed1e4aaf8cb65ec10224dd",
+    "sha_short": "5b197fc",
+    "author": "Dante Leoncini",
+    "date": "2026-09-24T03:35:17Z",
     "message": "arreglos para symbian",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/bae645e21d2621d26fbd9f5d97f2b236824e28e8"
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5b197fc0965b358e10ed1e4aaf8cb65ec10224dd"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "fd96a9842d7b5faed73a6beb581851527e3e656a",
+    "sha_short": "fd96a98",
+    "author": "Dante Leoncini",
+    "date": "2026-09-24T01:50:40Z",
+    "message": "mejoras para animacion de juegos e iluminacion. nuevo constraint, arreglos de errores en el w3d estilo zip",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/fd96a9842d7b5faed73a6beb581851527e3e656a"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "33262db66030f1761c988a03df6c4288d21fa5a3",
+    "sha_short": "33262db",
+    "author": "Dante Leoncini",
+    "date": "2026-09-14T15:30:47Z",
+    "message": "trazado de rayos",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/33262db66030f1761c988a03df6c4288d21fa5a3"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "9b3b9e1d2bc319c043b21233a56b17cd407d9432",
+    "sha_short": "9b3b9e1",
+    "author": "Dante Leoncini",
+    "date": "2026-09-05T14:08:19Z",
+    "message": "mejoras para android",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/9b3b9e1d2bc319c043b21233a56b17cd407d9432"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "b25b8f13c02a492c7e1b09a29176c2ccd6ce2584",
+    "sha_short": "b25b8f1",
+    "author": "Dante Leoncini",
+    "date": "2026-09-04T23:18:27Z",
+    "message": "mejoras en el modo edicion, pintado de vertices y pintado de pesos",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/b25b8f13c02a492c7e1b09a29176c2ccd6ce2584"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "8ef12e5e9cd808636a9e1fea020dfca4d6460c6b",
+    "sha_short": "8ef12e5",
+    "author": "Dante Leoncini",
+    "date": "2026-09-04T00:34:11Z",
+    "message": "se agrego el box select",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8ef12e5e9cd808636a9e1fea020dfca4d6460c6b"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "a045f64fcc4b342f1691da5e48997337fa8e7280",
+    "sha_short": "a045f64",
+    "author": "Dante Leoncini",
+    "date": "2026-09-03T20:28:53Z",
+    "message": "mejora en edicion de vertex color y peso de vertices",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/a045f64fcc4b342f1691da5e48997337fa8e7280"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "arena/10c4be3a-whisk3d-editor",
+    "sha": "990e39185f98ca619b1adcfbc4d099d9eccfe675",
+    "sha_short": "990e391",
+    "author": "Dante Leoncini",
+    "date": "2026-08-31T14:00:31Z",
+    "message": "lo ultimo para juegos",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/990e39185f98ca619b1adcfbc4d099d9eccfe675"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "main",
+    "sha": "47059c22c60b9e451337af30b7885d8b9c16cfaa",
+    "sha_short": "47059c2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T19:01:10Z",
+    "message": "perf(meshes): reduce pending validation O(n²) -> O(n log n) (#2)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/47059c22c60b9e451337af30b7885d8b9c16cfaa"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "main",
+    "sha": "b9bf63bf398616ffba431a938dc49e38ee091bbb",
+    "sha_short": "b9bf63b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-06T18:31:57Z",
+    "message": "Merge pull request #1 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/b9bf63bf398616ffba431a938dc49e38ee091bbb"
+  },
+  {
+    "repo": "Whisk3D-Editor",
+    "branch": "main",
+    "sha": "8462fb873f99ac90414c2488435ad71290e4be30",
+    "sha_short": "8462fb8",
+    "author": "ImgBotApp",
+    "date": "2026-12-05T11:48:35Z",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/8462fb873f99ac90414c2488435ad71290e4be30"
   },
   {
     "repo": "Whisk3D-Editor",
@@ -82112,32 +83002,32 @@
   {
     "repo": "Whisk3D-Editor",
     "branch": "main",
-    "sha": "4ef6a107c89167ef7e3cc91821a4c51ef6a8c165",
-    "sha_short": "4ef6a10",
+    "sha": "ff5e83f60dffb411cebfc01c055bb39fc7d9bbec",
+    "sha_short": "ff5e83f",
     "author": "Dante Leoncini",
-    "date": "2026-11-25T02:57:54Z",
-    "message": "simplificaciond el codigo para que sea mas facil de entender, menos codigo repetido, mas facil y menor consumo de memoria ram en todos los sistemas. arreglo de bugs y documentacion",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/4ef6a107c89167ef7e3cc91821a4c51ef6a8c165"
+    "date": "2026-11-06T19:05:39Z",
+    "message": "tutoriales: navegar en la Vista 3D (mouse, dedos y el N95 parado con su teclado)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/ff5e83f60dffb411cebfc01c055bb39fc7d9bbec"
   },
   {
     "repo": "Whisk3D-Editor",
     "branch": "main",
-    "sha": "2e4d06232fe3356b4ecd7a2ed58d245ac75f26fa",
-    "sha_short": "2e4d062",
+    "sha": "69176416f2edc15c4b9cc27a21d9c2e60520c9d2",
+    "sha_short": "6917641",
     "author": "Dante Leoncini",
-    "date": "2026-11-22T21:31:56Z",
-    "message": "mejoras y arreglos para windows y symbian",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/2e4d06232fe3356b4ecd7a2ed58d245ac75f26fa"
+    "date": "2026-11-05T20:15:03Z",
+    "message": "tutoriales: el viewport activo (borde verde) y las demos del N95 adentro del telefono",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/69176416f2edc15c4b9cc27a21d9c2e60520c9d2"
   },
   {
     "repo": "Whisk3D-Editor",
     "branch": "main",
-    "sha": "5c0e32d23e69991c2a41b0044105194bd659765c",
-    "sha_short": "5c0e32d",
+    "sha": "e555dd7a4b3608d9cb7d95e977b0eb03e6c69af3",
+    "sha_short": "e555dd7",
     "author": "Dante Leoncini",
-    "date": "2026-11-22T15:52:16Z",
-    "message": "cambio GIGANTE en el core, en el W3D format y en LUA. para que el codigo no quede en español-ingle. ahora esta todo en ingles y cambia la base de todo. dejando los proyectos viejos obsoletos. hay que actualzar todo",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5c0e32d23e69991c2a41b0044105194bd659765c"
+    "date": "2026-11-05T19:50:41Z",
+    "message": "tutoriales: \"Con el mouse\" sin la aclaracion de la rueda en la Vista 3D",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/e555dd7a4b3608d9cb7d95e977b0eb03e6c69af3"
   },
   {
     "repo": "Whisk3D-Editor",
@@ -82212,32 +83102,32 @@
   {
     "repo": "Whisk3D-Editor",
     "branch": "main",
-    "sha": "f17ae905cf66c86b5d127aa16b90e66448ad5ada",
-    "sha_short": "f17ae90",
+    "sha": "e4fac2f08a85f9b3a3c7fa83fce69d51f9ab8bfe",
+    "sha_short": "e4fac2f",
     "author": "Dante Leoncini",
-    "date": "2026-11-05T05:20:33Z",
-    "message": "mejoras de rendimiento",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/f17ae905cf66c86b5d127aa16b90e66448ad5ada"
+    "date": "2026-10-02T14:34:16Z",
+    "message": "arreglos para symbian, mejoras de velocidad",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/e4fac2f08a85f9b3a3c7fa83fce69d51f9ab8bfe"
   },
   {
     "repo": "Whisk3D-Editor",
     "branch": "main",
-    "sha": "7241237814bca17a050fdcaf961534ffc240b2ab",
-    "sha_short": "7241237",
+    "sha": "89e2d73215ef4d93f2454580c91f4696a05e5782",
+    "sha_short": "89e2d73",
     "author": "Dante Leoncini",
-    "date": "2026-11-05T04:38:08Z",
-    "message": "version de windows 7 32bit",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7241237814bca17a050fdcaf961534ffc240b2ab"
+    "date": "2026-10-01T14:24:47Z",
+    "message": "1) arreglar las mallas 3d para que pesen y carguen mas rapido. paso de 1.8 segundos. a 0,18 segundos la carga en formato binario 2) las mallas 3d ahora son recursos compartidos siempre y pueden quedar huerfanas (se puede borrar desde outliner) 3) las animaciones son ahora binarias.(w3da) y tambien se pueden compartir. en la demo de resident evil 4 bajo de 105mb a solo 2mb. es lo que necesitaba para el nokia 4) el outliner ahora es como una biblioteca. tiene carpetas, acceso a otros w3d, cuadricula con miniaturas, permite arrastrar materiales, texturas, prefabs a la escena, etc. 5) ya estan los hitbox y en lua se pueden usar con: alEntrar, alQuedarse, alSalir y alTocar. (si, esta en español) 6) existen distintas 'escenas' las escenas pueden tener animaciones y son las que podes renderizar. Prefabs: podes entrar en un prebab, editarlo y cambiar sus modelos, animaciones, etc. despues esta 'juego' el juego no tiene animaciones y solo se puede renderizar el ultimo frame o si guardaron el cache del gameplay. pero usa animaciones de escena y prebabs combinadas nota: debido a que las animaciones de una 'escena' las quiero reutilizar. una escena podria ser un personaje donde no hay un armature... sino que son objetos flotando con una jerarquia y tienen distintas animaciones... bueno. se puede hacer un retarget de esas escenas/animaciones y asi podes tener multiples objetos compartiendo animaciones 7) se pueden crear y destruir prefabs desde el editor o con lua usando 'instanciar' y 'destruir' 8) se puede usar un w3d externo como proxy NO editable 9) se puede cargar y descargar assets estilo mundo abierto (steaming)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/89e2d73215ef4d93f2454580c91f4696a05e5782"
   },
   {
     "repo": "Whisk3D-Editor",
     "branch": "main",
-    "sha": "7a9cc3be2f8745ead16856b493a40f765761bce2",
-    "sha_short": "7a9cc3b",
+    "sha": "5b197fc0965b358e10ed1e4aaf8cb65ec10224dd",
+    "sha_short": "5b197fc",
     "author": "Dante Leoncini",
-    "date": "2026-11-05T03:33:38Z",
-    "message": "multiples arreglos para symbian y en el la experiencia de usuario. mejoras en el editor de curvas y timeline",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/7a9cc3be2f8745ead16856b493a40f765761bce2"
+    "date": "2026-09-24T03:35:17Z",
+    "message": "arreglos para symbian",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/5b197fc0965b358e10ed1e4aaf8cb65ec10224dd"
   },
   {
     "repo": "Whisk3D-Editor",
@@ -82310,34 +83200,204 @@
     "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/990e39185f98ca619b1adcfbc4d099d9eccfe675"
   },
   {
-    "repo": "Whisk3D-Editor",
-    "branch": "main",
-    "sha": "6340fc947181d4f2b8b1b1d188cb7d7d207433b0",
-    "sha_short": "6340fc9",
-    "author": "Dante Leoncini",
-    "date": "2026-08-17T05:12:42Z",
-    "message": "arreglos para symbian y el resto de sistemas tambien",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/6340fc947181d4f2b8b1b1d188cb7d7d207433b0"
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "3204b2d4198f8bd1c021ef3c78219bab70654aa4",
+    "sha_short": "3204b2d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-06T18:38:20Z",
+    "message": "perf(game): reduce spawned-object lookup O(S) to O(log S)",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/3204b2d4198f8bd1c021ef3c78219bab70654aa4"
   },
   {
-    "repo": "Whisk3D-Editor",
-    "branch": "main",
-    "sha": "bae645e21d2621d26fbd9f5d97f2b236824e28e8",
-    "sha_short": "bae645e",
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "615633c3fe82a4e7d5fe81edbe03a1f93783f310",
+    "sha_short": "615633c",
     "author": "Dante Leoncini",
-    "date": "2026-08-16T23:03:15Z",
-    "message": "arreglos para symbian",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/bae645e21d2621d26fbd9f5d97f2b236824e28e8"
+    "date": "2026-11-26T05:28:33Z",
+    "message": "Runtime de juegos: el vector de posiciones del overlay se reusa entre cuadros",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/615633c3fe82a4e7d5fe81edbe03a1f93783f310"
   },
   {
-    "repo": "Whisk3D-Editor",
-    "branch": "main",
-    "sha": "a6a688384ea15e60698de8fd8ad98d30b6ecf7fe",
-    "sha_short": "a6a6883",
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "87830e47f6b6ef1a5350b8cb0de629199aec9211",
+    "sha_short": "87830e4",
     "author": "Dante Leoncini",
-    "date": "2026-08-16T04:44:42Z",
-    "message": "arreglos para symbian",
-    "url": "https://github.com/havaianasdestruido/Whisk3D-Editor/commit/a6a688384ea15e60698de8fd8ad98d30b6ecf7fe"
+    "date": "2026-11-26T02:55:59Z",
+    "message": "Ejemplos al dia con la API en ingles (22/11/2026): Lua, escenas, proyectos y core/",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/87830e47f6b6ef1a5350b8cb0de629199aec9211"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "569f2ca72920c7fedced1e48bbcc050878172202",
+    "sha_short": "569f2ca",
+    "author": "Dante Leoncini",
+    "date": "2026-07-31T17:49:56Z",
+    "message": "mejoras para lua, mejoras en el editor, arreglos de errores y usabilidad. nuevas funciones para compilar desde el editor",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/569f2ca72920c7fedced1e48bbcc050878172202"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "ba5f70ab9358fb89c20d38f5b4abcdd23e136638",
+    "sha_short": "ba5f70a",
+    "author": "Dante Leoncini",
+    "date": "2026-07-26T18:48:26Z",
+    "message": "mejoras, arreglos de la interfaz, demo mas completa de pong",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/ba5f70ab9358fb89c20d38f5b4abcdd23e136638"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "923206f06d4427ab298afc7106fa96010fb909c7",
+    "sha_short": "923206f",
+    "author": "Dante Leoncini",
+    "date": "2026-07-24T08:23:32Z",
+    "message": "soporte de scripts de lua. ejemplo de pong",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/923206f06d4427ab298afc7106fa96010fb909c7"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "f7d43428d5d0853faa134b32431778016e9da89c",
+    "sha_short": "f7d4342",
+    "author": "Dante Leoncini",
+    "date": "2026-07-19T06:42:33Z",
+    "message": "ejemplo nuevo de como cargar un modelo glb con materiales, textura y aniamcion",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/f7d43428d5d0853faa134b32431778016e9da89c"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "3eff56a092cb7ef042c24366625b1966399b20f3",
+    "sha_short": "3eff56a",
+    "author": "Dante Leoncini",
+    "date": "2026-07-18T15:14:59Z",
+    "message": "limpieza de codigo, soporte de videos y seguridad extra para los assets",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/3eff56a092cb7ef042c24366625b1966399b20f3"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "d5d2d31801399ba092a860276374aad8982573cf",
+    "sha_short": "d5d2d31",
+    "author": "Dante Leoncini",
+    "date": "2026-07-05T23:44:46Z",
+    "message": "Sacar core/web del tracking y arreglar su regla en .gitignore",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/d5d2d31801399ba092a860276374aad8982573cf"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "arena/046692b3-whisk3d-examples",
+    "sha": "e7d98253555233a73da96349a776f87eb9611ac1",
+    "sha_short": "e7d9825",
+    "author": "Dante Leoncini",
+    "date": "2026-07-05T02:14:29Z",
+    "message": "ejemplos de PC y WebGl",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/e7d98253555233a73da96349a776f87eb9611ac1"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "615633c3fe82a4e7d5fe81edbe03a1f93783f310",
+    "sha_short": "615633c",
+    "author": "Dante Leoncini",
+    "date": "2026-11-26T05:28:33Z",
+    "message": "Runtime de juegos: el vector de posiciones del overlay se reusa entre cuadros",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/615633c3fe82a4e7d5fe81edbe03a1f93783f310"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "87830e47f6b6ef1a5350b8cb0de629199aec9211",
+    "sha_short": "87830e4",
+    "author": "Dante Leoncini",
+    "date": "2026-11-26T02:55:59Z",
+    "message": "Ejemplos al dia con la API en ingles (22/11/2026): Lua, escenas, proyectos y core/",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/87830e47f6b6ef1a5350b8cb0de629199aec9211"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "569f2ca72920c7fedced1e48bbcc050878172202",
+    "sha_short": "569f2ca",
+    "author": "Dante Leoncini",
+    "date": "2026-07-31T17:49:56Z",
+    "message": "mejoras para lua, mejoras en el editor, arreglos de errores y usabilidad. nuevas funciones para compilar desde el editor",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/569f2ca72920c7fedced1e48bbcc050878172202"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "ba5f70ab9358fb89c20d38f5b4abcdd23e136638",
+    "sha_short": "ba5f70a",
+    "author": "Dante Leoncini",
+    "date": "2026-07-26T18:48:26Z",
+    "message": "mejoras, arreglos de la interfaz, demo mas completa de pong",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/ba5f70ab9358fb89c20d38f5b4abcdd23e136638"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "923206f06d4427ab298afc7106fa96010fb909c7",
+    "sha_short": "923206f",
+    "author": "Dante Leoncini",
+    "date": "2026-07-24T08:23:32Z",
+    "message": "soporte de scripts de lua. ejemplo de pong",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/923206f06d4427ab298afc7106fa96010fb909c7"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "f7d43428d5d0853faa134b32431778016e9da89c",
+    "sha_short": "f7d4342",
+    "author": "Dante Leoncini",
+    "date": "2026-07-19T06:42:33Z",
+    "message": "ejemplo nuevo de como cargar un modelo glb con materiales, textura y aniamcion",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/f7d43428d5d0853faa134b32431778016e9da89c"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "3eff56a092cb7ef042c24366625b1966399b20f3",
+    "sha_short": "3eff56a",
+    "author": "Dante Leoncini",
+    "date": "2026-07-18T15:14:59Z",
+    "message": "limpieza de codigo, soporte de videos y seguridad extra para los assets",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/3eff56a092cb7ef042c24366625b1966399b20f3"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "d5d2d31801399ba092a860276374aad8982573cf",
+    "sha_short": "d5d2d31",
+    "author": "Dante Leoncini",
+    "date": "2026-07-05T23:44:46Z",
+    "message": "Sacar core/web del tracking y arreglar su regla en .gitignore",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/d5d2d31801399ba092a860276374aad8982573cf"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "e7d98253555233a73da96349a776f87eb9611ac1",
+    "sha_short": "e7d9825",
+    "author": "Dante Leoncini",
+    "date": "2026-07-05T02:14:29Z",
+    "message": "ejemplos de PC y WebGl",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/e7d98253555233a73da96349a776f87eb9611ac1"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "branch": "main",
+    "sha": "b8d2987ec0a6c4559e83eb7c1187bf9f2071cb85",
+    "sha_short": "b8d2987",
+    "author": "Dante Leoncini",
+    "date": "2026-07-04T06:36:12Z",
+    "message": "ejemplos: error de carga con w3dLogE (nivel error), info con w3dLog",
+    "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/b8d2987ec0a6c4559e83eb7c1187bf9f2071cb85"
   },
   {
     "repo": "Win-AmIOnline",
