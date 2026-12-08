@@ -753,6 +753,22 @@
   },
   {
     "repo": "top100",
+    "pr_number": 6,
+    "sha": "9334393b3bb5120f33b9c80d49fc3654c6b48720",
+    "sha_short": "9334393",
+    "message": "fix(ci): stop the data workflow crashing on PL/I and empty languages",
+    "url": "https://github.com/havaianasdestruido/top100/commit/9334393b3bb5120f33b9c80d49fc3654c6b48720"
+  },
+  {
+    "repo": "top100",
+    "pr_number": 5,
+    "sha": "3e4592840a951b6c3ea3b5f8cbb07392550eeea0",
+    "sha_short": "3e45928",
+    "message": "Support publishing newly fetched languages",
+    "url": "https://github.com/havaianasdestruido/top100/commit/3e4592840a951b6c3ea3b5f8cbb07392550eeea0"
+  },
+  {
+    "repo": "top100",
     "pr_number": 4,
     "sha": "b83e179efa6edb11086764265e6187b084b7fd1a",
     "sha_short": "b83e179",
@@ -1337,67 +1353,67 @@
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 15,
-    "sha": "acfdbc0635bdcbfec9742c886738b3f7acb7395c",
-    "sha_short": "acfdbc0",
-    "message": "chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/acfdbc0635bdcbfec9742c886738b3f7acb7395c"
+    "pr_number": 24,
+    "sha": "f6f880f2af2e70b25626657f17ac844223a80740",
+    "sha_short": "f6f880f",
+    "message": "chore(deps): bump multer and @nestjs/platform-express",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/f6f880f2af2e70b25626657f17ac844223a80740"
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 14,
-    "sha": "ac7f96aa740e8f834207322baabc00f870f0a8b4",
-    "sha_short": "ac7f96a",
-    "message": "chore(deps): bump next from 16.3.6 to 16.4.5",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ac7f96aa740e8f834207322baabc00f870f0a8b4"
+    "pr_number": 23,
+    "sha": "18b243fba416ef590805ecb741dac3e344862f4f",
+    "sha_short": "18b243f",
+    "message": "chore(deps): bump launch-editor from 2.14.1 to 2.14.2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/18b243fba416ef590805ecb741dac3e344862f4f"
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 13,
-    "sha": "2a4ac19a6011e62c115a503a805011598b8c0bb3",
-    "sha_short": "2a4ac19",
-    "message": "chore(deps): bump joi from 17.13.8 to 17.13.9",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/2a4ac19a6011e62c115a503a805011598b8c0bb3"
+    "pr_number": 22,
+    "sha": "afaf67be28c38ee1e32d02f28c01686fd460abd0",
+    "sha_short": "afaf67b",
+    "message": "chore(deps): bump qs from 6.16.0 to 6.16.2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/afaf67be28c38ee1e32d02f28c01686fd460abd0"
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 12,
-    "sha": "b14ce07716a44fc209bbab5009f1a0ed5e57a56e",
-    "sha_short": "b14ce07",
-    "message": "chore(deps): bump follow-redirects from 1.16.1 to 1.16.2",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/b14ce07716a44fc209bbab5009f1a0ed5e57a56e"
+    "pr_number": 21,
+    "sha": "40dba21d6f2cfbd08e772f667ef40841b7da92a5",
+    "sha_short": "40dba21",
+    "message": "chore(deps): bump ws from 8.22.0 to 8.23.1",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/40dba21d6f2cfbd08e772f667ef40841b7da92a5"
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 11,
-    "sha": "beb692d20720586b0c8224544482e75bd049f84c",
-    "sha_short": "beb692d",
-    "message": "chore(deps): bump zod from 4.6.5 to 4.6.7",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/beb692d20720586b0c8224544482e75bd049f84c"
+    "pr_number": 20,
+    "sha": "d4b89232103c2d45cb944e5974714209924c3f2c",
+    "sha_short": "d4b8923",
+    "message": "chore(deps): bump postcss-selector-parser from 6.1.4 to 6.1.6",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/d4b89232103c2d45cb944e5974714209924c3f2c"
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 9,
-    "sha": "74db569b415154c936332339d24028d686846af4",
-    "sha_short": "74db569",
-    "message": "chore(deps): bump body-parser",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/74db569b415154c936332339d24028d686846af4"
+    "pr_number": 19,
+    "sha": "7fd76e282b4333d2d94837bdac10b3b25a2e18dd",
+    "sha_short": "7fd76e2",
+    "message": "chore(deps): bump source-map-js from 1.2.1 to 1.3.0",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7fd76e282b4333d2d94837bdac10b3b25a2e18dd"
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 8,
-    "sha": "47b6023dc53f5470f98dfeba28299005799d266d",
-    "sha_short": "47b6023",
-    "message": "chore(deps): bump fast-uri from 3.1.8 to 3.1.9",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/47b6023dc53f5470f98dfeba28299005799d266d"
+    "pr_number": 18,
+    "sha": "2a30232ea279e41fb383d4b88623354518ebd2cf",
+    "sha_short": "2a30232",
+    "message": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/2a30232ea279e41fb383d4b88623354518ebd2cf"
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 6,
-    "sha": "8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5",
-    "sha_short": "8f2c545",
-    "message": "chore(deps): bump shell-quote and concurrently",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5"
+    "pr_number": 17,
+    "sha": "d89687b63a573ddeca708cb8111cdd4f8b521ee4",
+    "sha_short": "d89687b",
+    "message": "chore(deps): bump terser from 5.51.2 to 5.51.4",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/d89687b63a573ddeca708cb8111cdd4f8b521ee4"
   },
   {
     "repo": "KaukaMed",
@@ -1465,6 +1481,46 @@
   },
   {
     "repo": "KaukaMed",
+    "pr_number": 15,
+    "sha": "acfdbc0635bdcbfec9742c886738b3f7acb7395c",
+    "sha_short": "acfdbc0",
+    "message": "chore(deps): bump http-proxy-middleware from 2.0.10 to 2.0.12",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/acfdbc0635bdcbfec9742c886738b3f7acb7395c"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 14,
+    "sha": "ac7f96aa740e8f834207322baabc00f870f0a8b4",
+    "sha_short": "ac7f96a",
+    "message": "chore(deps): bump next from 16.3.6 to 16.4.5",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ac7f96aa740e8f834207322baabc00f870f0a8b4"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 13,
+    "sha": "2a4ac19a6011e62c115a503a805011598b8c0bb3",
+    "sha_short": "2a4ac19",
+    "message": "chore(deps): bump joi from 17.13.8 to 17.13.9",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/2a4ac19a6011e62c115a503a805011598b8c0bb3"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 12,
+    "sha": "b14ce07716a44fc209bbab5009f1a0ed5e57a56e",
+    "sha_short": "b14ce07",
+    "message": "chore(deps): bump follow-redirects from 1.16.1 to 1.16.2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/b14ce07716a44fc209bbab5009f1a0ed5e57a56e"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 11,
+    "sha": "beb692d20720586b0c8224544482e75bd049f84c",
+    "sha_short": "beb692d",
+    "message": "chore(deps): bump zod from 4.6.5 to 4.6.7",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/beb692d20720586b0c8224544482e75bd049f84c"
+  },
+  {
+    "repo": "KaukaMed",
     "pr_number": 10,
     "sha": "19413b68f39b687efc746416b5afdd8a6a99f6c6",
     "sha_short": "19413b6",
@@ -1473,11 +1529,35 @@
   },
   {
     "repo": "KaukaMed",
+    "pr_number": 9,
+    "sha": "74db569b415154c936332339d24028d686846af4",
+    "sha_short": "74db569",
+    "message": "chore(deps): bump body-parser",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/74db569b415154c936332339d24028d686846af4"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 8,
+    "sha": "47b6023dc53f5470f98dfeba28299005799d266d",
+    "sha_short": "47b6023",
+    "message": "chore(deps): bump fast-uri from 3.1.8 to 3.1.9",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/47b6023dc53f5470f98dfeba28299005799d266d"
+  },
+  {
+    "repo": "KaukaMed",
     "pr_number": 7,
     "sha": "a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a",
     "sha_short": "a636500",
     "message": "chore(deps): bump next from 16.3.6 to 16.3.8",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 6,
+    "sha": "8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5",
+    "sha_short": "8f2c545",
+    "message": "chore(deps): bump shell-quote and concurrently",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5"
   },
   {
     "repo": "KaukaMed",
@@ -1534,6 +1614,86 @@
     "sha_short": "7d30615",
     "message": "chore(docker): adiciona Docker Compose com PostgreSQL e Redis para dev local",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7d306155d5da9b37dab4b57f476cd8deee096807"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 83,
+    "sha": "d817ee17c854c182ed99d4d559e07a5273c48f29",
+    "sha_short": "d817ee1",
+    "message": "Replace Google Analytics with GameAnalytics",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/d817ee17c854c182ed99d4d559e07a5273c48f29"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 82,
+    "sha": "3ebfa32b5f8da00a194bc29986e8f632fbbd0c46",
+    "sha_short": "3ebfa32",
+    "message": "Add 'wow, is this some kind of flex?' max performance preset",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/3ebfa32b5f8da00a194bc29986e8f632fbbd0c46"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 81,
+    "sha": "1856c745ed0819096f58b6476047c6bfd8c66dc1",
+    "sha_short": "1856c74",
+    "message": "Integrate native entity culling",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/1856c745ed0819096f58b6476047c6bfd8c66dc1"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 81,
+    "sha": "b0687d06169d402307bb833aae78fe9b001d0f3f",
+    "sha_short": "b0687d0",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/5edca853-kuack-1-8",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/b0687d06169d402307bb833aae78fe9b001d0f3f"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 81,
+    "sha": "e1e5486051c13546ed3cf2555930428ebb6b69dc",
+    "sha_short": "e1e5486",
+    "message": "Fix minimap radar preset option round-trip",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/e1e5486051c13546ed3cf2555930428ebb6b69dc"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 80,
+    "sha": "38f70030a64656e142c5b18f6ba3762d352d5656",
+    "sha_short": "38f7003",
+    "message": "Add native Entity Culling support (sync, TeaVM-safe port of tr7zw/EntityCulling)",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/38f70030a64656e142c5b18f6ba3762d352d5656"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 80,
+    "sha": "430ca204799bd888805a1717bdd557c488dfe519",
+    "sha_short": "430ca20",
+    "message": "Localize Entity Culling keys (en_US + pt_BR) and regenerate lang",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/430ca204799bd888805a1717bdd557c488dfe519"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 79,
+    "sha": "bb84b23e6356a332939d4648e860b8ae49154426",
+    "sha_short": "bb84b23",
+    "message": "Add native entity occlusion culling",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/bb84b23e6356a332939d4648e860b8ae49154426"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 78,
+    "sha": "474fc13cbf9881c8aeee69eba7f6dd224fe9dd19",
+    "sha_short": "474fc13",
+    "message": "Add native entity culling",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/474fc13cbf9881c8aeee69eba7f6dd224fe9dd19"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 77,
+    "sha": "26507a72f8a42e24356b6cce34659c80029620a8",
+    "sha_short": "26507a7",
+    "message": "Add entity radar presets to Xaero's Minimap",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/26507a72f8a42e24356b6cce34659c80029620a8"
   },
   {
     "repo": "Kuack-1.8",
@@ -1662,86 +1822,6 @@
     "sha_short": "a1b4b59",
     "message": "feat: add native Distant Horizons-style terrain settings",
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/a1b4b59b8b34cc05349b4d6393f30533d7ba8be0"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 62,
-    "sha": "5ea3098a2599b4a825e2b35c0d301bc50eb18a66",
-    "sha_short": "5ea3098",
-    "message": "Speed up the client build with compiler/JVM flags and CI caching",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/5ea3098a2599b4a825e2b35c0d301bc50eb18a66"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 62,
-    "sha": "043f2305898cd4e5b2ee7dfed2d3c40017a88c66",
-    "sha_short": "043f230",
-    "message": "Record the real CI timings for the build-speed change",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/043f2305898cd4e5b2ee7dfed2d3c40017a88c66"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 61,
-    "sha": "72e01bc2c774bcbec7799fb3583200268cdc0b4f",
-    "sha_short": "72e01bc",
-    "message": "fix: make gtag id a secret replaced from GTAG repository secret in HTML templates",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/72e01bc2c774bcbec7799fb3583200268cdc0b4f"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 61,
-    "sha": "7914ffd2566e06eaf0161363222e7085787aa67a",
-    "sha_short": "7914ffd",
-    "message": "fix: inject GA4 ID from repository secret in build artifacts",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7914ffd2566e06eaf0161363222e7085787aa67a"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 61,
-    "sha": "b706a3911d07fa8bce1e8a4c608de65307cb3247",
-    "sha_short": "b706a39",
-    "message": "fix: avoid failing builds for unavailable GA4 secret",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/b706a3911d07fa8bce1e8a4c608de65307cb3247"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 61,
-    "sha": "03225276873a16a11504966c541a445b0c4f32ab",
-    "sha_short": "0322527",
-    "message": "fix: accept common analytics tag identifiers",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/03225276873a16a11504966c541a445b0c4f32ab"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 60,
-    "sha": "68e9c7260cc383565efdae4e9af23fbba113c5e5",
-    "sha_short": "68e9c72",
-    "message": "Fix web client build crash on inline <script> tags",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/68e9c7260cc383565efdae4e9af23fbba113c5e5"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 59,
-    "sha": "3d41fe7050aaefa9a64cb880ff3dff6b18d30192",
-    "sha_short": "3d41fe7",
-    "message": "Add Google Analytics event tracking via GTM",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/3d41fe7050aaefa9a64cb880ff3dff6b18d30192"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 58,
-    "sha": "7d95b87b41534306f9ecc207120ed8e1e1744187",
-    "sha_short": "7d95b87",
-    "message": "Add missing pt_BR translations for new strings",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7d95b87b41534306f9ecc207120ed8e1e1744187"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "pr_number": 57,
-    "sha": "58292406f36e4ba58f10c46556e468b985f9d05c",
-    "sha_short": "5829240",
-    "message": "Add Google Tag Manager tag to all HTML pages including offline clients",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/58292406f36e4ba58f10c46556e468b985f9d05c"
   },
   {
     "repo": "PersonaDB",
@@ -3328,6 +3408,46 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine-fork/commit/7546f12d7be80298db5e6d334dfc59b74dd49fd6"
   },
   {
+    "repo": "fortran-on-deathbed",
+    "pr_number": 5,
+    "sha": "d7776088b59d91dd88ecdf2215fbdf28242ff2de",
+    "sha_short": "d777608",
+    "message": "feat: scaffold Phase 00 foundation",
+    "url": "https://github.com/havaianasdestruido/fortran-on-deathbed/commit/d7776088b59d91dd88ecdf2215fbdf28242ff2de"
+  },
+  {
+    "repo": "fortran-on-deathbed",
+    "pr_number": 4,
+    "sha": "fa530016d450facd53f8ef8523bf817519db919d",
+    "sha_short": "fa53001",
+    "message": "Implement Phase 00 foundation skeleton, CI, and Pages workflow",
+    "url": "https://github.com/havaianasdestruido/fortran-on-deathbed/commit/fa530016d450facd53f8ef8523bf817519db919d"
+  },
+  {
+    "repo": "fortran-on-deathbed",
+    "pr_number": 3,
+    "sha": "878687b83549563870ace88a3e3103dc6741c869",
+    "sha_short": "878687b",
+    "message": "Add Phase 00 project foundation",
+    "url": "https://github.com/havaianasdestruido/fortran-on-deathbed/commit/878687b83549563870ace88a3e3103dc6741c869"
+  },
+  {
+    "repo": "fortran-on-deathbed",
+    "pr_number": 2,
+    "sha": "2a91e98afeec6a23f89cdbbff2aa4c06c28a75c9",
+    "sha_short": "2a91e98",
+    "message": "Add Phase 00 project foundation",
+    "url": "https://github.com/havaianasdestruido/fortran-on-deathbed/commit/2a91e98afeec6a23f89cdbbff2aa4c06c28a75c9"
+  },
+  {
+    "repo": "fortran-on-deathbed",
+    "pr_number": 1,
+    "sha": "04dbb33da3ead1c456cb9bde82d5151de0fc5c81",
+    "sha_short": "04dbb33",
+    "message": "Add Phase 00 project foundation",
+    "url": "https://github.com/havaianasdestruido/fortran-on-deathbed/commit/04dbb33da3ead1c456cb9bde82d5151de0fc5c81"
+  },
+  {
     "repo": "freellmapi",
     "pr_number": 2,
     "sha": "3b9aa4cb201af8cb2a35e2236d59d62d7b7181a0",
@@ -3993,6 +4113,118 @@
   },
   {
     "repo": "Kuack-Multi",
+    "pr_number": 18,
+    "sha": "c3b40c9f5463298b38acd874978bccf736dc9df0",
+    "sha_short": "c3b40c9",
+    "message": "ci: rebuild só com fila > 10 ou na segunda 00:00 UTC, cobrindo todas as versões do site",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/c3b40c9f5463298b38acd874978bccf736dc9df0"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 17,
+    "sha": "bc433ab4de8b9ec5a77644d52500fc59f6c121c1",
+    "sha_short": "bc433ab",
+    "message": "fix(catalogo): PATCHES.md regredia a cada run (artifact copiava o arquivo velho)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/bc433ab4de8b9ec5a77644d52500fc59f6c121c1"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 16,
+    "sha": "86321e9cf7e8664563a8dffae31b852fcd4ba3cb",
+    "sha_short": "86321e9",
+    "message": "docs: Fase 4 com o desenho real (deploy monta, publish publica)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/86321e9cf7e8664563a8dffae31b852fcd4ba3cb"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 15,
+    "sha": "0d829e85e47736d07f988caa5b17d2fe4ebdca5b",
+    "sha_short": "0d829e8",
+    "message": "docs: evidência real de publicação no Pages + os 5 bugs de CI encontrados",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/0d829e85e47736d07f988caa5b17d2fe4ebdca5b"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 14,
+    "sha": "20bc98f99e7bef78a72ef759500ede39e5feb311",
+    "sha_short": "20bc98f",
+    "message": "ci(ppages)!: deploy-pages sem environment não publica (passava verde em silêncio)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/20bc98f99e7bef78a72ef759500ede39e5feb311"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 14,
+    "sha": "3cd8c51f0643d619418fcdb560d4dee624b48c69",
+    "sha_short": "3cd8c51",
+    "message": "test: guarda de rede obrigatória em todos os módulos (2 testes dependiam de rede)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/3cd8c51f0643d619418fcdb560d4dee624b48c69"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 13,
+    "sha": "63a44793e466df07f1ff9b33a9be677121410845",
+    "sha_short": "63a4479",
+    "message": "Fases 1-5: pipeline completo, cron corrigido e status honesto",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/63a44793e466df07f1ff9b33a9be677121410845"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 13,
+    "sha": "0d2c82d77aeb84d12920dabcdb78d1eeb3c8081c",
+    "sha_short": "0d2c82d",
+    "message": "ci: deploy no Pages só é obrigatório em main; smoke do dispatch respeitado",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/0d2c82d77aeb84d12920dabcdb78d1eeb3c8081c"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 13,
+    "sha": "f341f68642f4c6042e97e005eb0905c4627be295",
+    "sha_short": "f341f68",
+    "message": "ci: Pages por step/ref (branch policy só permite main) + notas curadas",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/f341f68642f4c6042e97e005eb0905c4627be295"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 13,
+    "sha": "01fe6210e0a9f912662376d85b3dd54d08ce2d34",
+    "sha_short": "01fe621",
+    "message": "ci(pages): re-publicação manual só de main, environment no step do deploy",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/01fe6210e0a9f912662376d85b3dd54d08ce2d34"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 13,
+    "sha": "cc3913989fec846229efdec29529083cd7e4520f",
+    "sha_short": "cc39139",
+    "message": "ci: environment não existe em step (o parse recusa) — volta ao nível do job",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/cc3913989fec846229efdec29529083cd7e4520f"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 12,
+    "sha": "f336f513d6c3b39f87653eccef4cc7c366d076b5",
+    "sha_short": "f336f51",
+    "message": "feat(fase-1): build real do 1.8.8 fiel ao upstream, hook override completo, patches honestos",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/f336f513d6c3b39f87653eccef4cc7c366d076b5"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 11,
+    "sha": "bccb59d8d938ea39c178a5dad00f7eec2574f09c",
+    "sha_short": "bccb59d",
+    "message": "test: cover phase one build paths and status contracts",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/bccb59d8d938ea39c178a5dad00f7eec2574f09c"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 10,
+    "sha": "873197183fb34e8c5e9b7c0b47ef706407668ef1",
+    "sha_short": "8731971",
+    "message": "Harden phase 1 build and patch orchestration",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/873197183fb34e8c5e9b7c0b47ef706407668ef1"
+  },
+  {
+    "repo": "Kuack-Multi",
     "pr_number": 9,
     "sha": "4778acc00300b488f8191423e09b5e37c8ad422d",
     "sha_short": "4778acc",
@@ -4369,6 +4601,110 @@
   },
   {
     "repo": "neo-nt5",
+    "pr_number": 67,
+    "sha": "84ad774f940aaf1cb8e598e96fc56e336bcefe7b",
+    "sha_short": "84ad774",
+    "message": "fix(win32): accept modern image subsystem versions at process creation",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/84ad774f940aaf1cb8e598e96fc56e336bcefe7b"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 66,
+    "sha": "b4d3a99b74328b52d4d0ae6fca8da277140001e7",
+    "sha_short": "b4d3a99",
+    "message": "fix(smss): keep OS=Windows_NT independent of branding",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b4d3a99b74328b52d4d0ae6fca8da277140001e7"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 65,
+    "sha": "522036076d00349736533bfa530d655f6ffee52e",
+    "sha_short": "5220360",
+    "message": "fix(acpi): keep ACPI _OS string at Microsoft Windows NT",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/522036076d00349736533bfa530d655f6ffee52e"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 63,
+    "sha": "0eeb2bfd36b2b37a26fb2ea99cc8d85614666763",
+    "sha_short": "0eeb2bf",
+    "message": "fix(acpi): keep _OS at \"Microsoft Windows NT\" in every build mode",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0eeb2bfd36b2b37a26fb2ea99cc8d85614666763"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 62,
+    "sha": "61b1be43fcdd013718dafb759faf54ed7e6e1296",
+    "sha_short": "61b1be4",
+    "message": "tools/genbldno.pl: parse VER_PRODUCTBUILD by value, not by comment text (VER-006 / F-01)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/61b1be43fcdd013718dafb759faf54ed7e6e1296"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 61,
+    "sha": "486d0183a5e713b9a3a2fb781ad70aec33dbb935",
+    "sha_short": "486d018",
+    "message": "fix(build): parse ntverp.h build numbers by value in genbldno.pl",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/486d0183a5e713b9a3a2fb781ad70aec33dbb935"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 60,
+    "sha": "afcefdd9ffc7fbfe45542ebc043bc594dfc1cdf5",
+    "sha_short": "afcefdd",
+    "message": "Fix ACPI _OS firmware identity",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/afcefdd9ffc7fbfe45542ebc043bc594dfc1cdf5"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 59,
+    "sha": "5ca36c851dc566de5b81ab172b770c4e00e7bc47",
+    "sha_short": "5ca36c8",
+    "message": "fix(loader): accept subsystem versions through 10.0",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/5ca36c851dc566de5b81ab172b770c4e00e7bc47"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 58,
+    "sha": "0c219a378ce24d97bae42254a576b931563b90c9",
+    "sha_short": "0c219a3",
+    "message": "Fix OS environment branding compatibility",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0c219a378ce24d97bae42254a576b931563b90c9"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 57,
+    "sha": "3fece85e5b8136d4fb7f3fba99a002eb2a5ed89d",
+    "sha_short": "3fece85",
+    "message": "fix(tools): parse build numbers from branded headers",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3fece85e5b8136d4fb7f3fba99a002eb2a5ed89d"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 56,
+    "sha": "855dd6bce7377b0375aaa0271e7005f2ea026f69",
+    "sha_short": "855dd6b",
+    "message": "Decouple OS platform variable from branding",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/855dd6bce7377b0375aaa0271e7005f2ea026f69"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 55,
+    "sha": "af1dc07dfa56f44e2ba168a6b035afa189eaabf2",
+    "sha_short": "af1dc07",
+    "message": "Raise Win32 subsystem version ceiling",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/af1dc07dfa56f44e2ba168a6b035afa189eaabf2"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 64,
+    "sha": "c62de87b11ec532a6f57d3ae7e29105ad48e7cc0",
+    "sha_short": "c62de87",
+    "message": "Add recursive directory README maps",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/c62de87b11ec532a6f57d3ae7e29105ad48e7cc0"
+  },
+  {
+    "repo": "neo-nt5",
     "pr_number": 54,
     "sha": "6a984099a62d78f8a4529a8f2e31a025fba02409",
     "sha_short": "6a98409",
@@ -4558,14 +4894,6 @@
     "sha_short": "8ba6a5c",
     "message": "🛡️ Sentinel: Fix SrvSmbWriteRaw bounds check underflow (NT-AUDIT-006)",
     "url": "https://github.com/havaianasdestruido/neo-nt5/commit/8ba6a5c45ee9a70f258ba6c78f68f613870b10f0"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 34,
-    "sha": "3855f2afc0f25691ea6dcf1b055f8cb2c3646fff",
-    "sha_short": "3855f2a",
-    "message": "⚡ Bolt: optimize link parsing and path splitting in verify.py",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3855f2afc0f25691ea6dcf1b055f8cb2c3646fff"
   },
   {
     "repo": "Neo-Order-project",
@@ -5065,6 +5393,214 @@
   },
   {
     "repo": "PlayPhoenix",
+    "pr_number": 12,
+    "sha": "d9b1dd666baac3b8dc7e37d9b43a4bac637149c1",
+    "sha_short": "d9b1dd6",
+    "message": "Phase 01: ECJ 12,957 → 2,390 (syntax 0) — fix-to-zero pass 1",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/d9b1dd666baac3b8dc7e37d9b43a4bac637149c1"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 12,
+    "sha": "a747878bfaf0d3c45f40b4327303bd2756736771",
+    "sha_short": "a747878",
+    "message": "Phase 01: CI workflow (ECJ gate), PHASE_01_BUILD doc, README status",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/a747878bfaf0d3c45f40b4327303bd2756736771"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 12,
+    "sha": "b6e11f40447481436bd1e1a990bcd32e432994ae",
+    "sha_short": "b6e11f4",
+    "message": "Phase 01: ECJ 2,390 → 2,284 — must-impl root causes (self-extends, nested-type headers, rename fallout)",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/b6e11f40447481436bd1e1a990bcd32e432994ae"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 12,
+    "sha": "f107d3254d394f414e104017502b38bcc9ab6c06",
+    "sha_short": "f107d32",
+    "message": "Phase 01: ECJ 2,284 → 2,235 — type-mismatch cluster pass",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/f107d3254d394f414e104017502b38bcc9ab6c06"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 12,
+    "sha": "81a1eda07a62215f26c67db1ebc64e23ce6cd549",
+    "sha_short": "81a1eda",
+    "message": "Phase 01: ECJ 2,235 → 2,207 — array2D, string-cast, initializer-return, Offer/Image type fixes",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/81a1eda07a62215f26c67db1ebc64e23ce6cd549"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 11,
+    "sha": "0bd2255adb80ca78a6b9466faed4e0e0d5a52365",
+    "sha_short": "0bd2255",
+    "message": "docs: record Phase 00 inventory and local playback acceptance",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/0bd2255adb80ca78a6b9466faed4e0e0d5a52365"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 10,
+    "sha": "72d7c932031c9f5c7f20e00cae0ffb06cd88541a",
+    "sha_short": "72d7c93",
+    "message": "chore(phase01): scaffold Android Gradle project, wrapper, resource overlays, and CI workflow",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/72d7c932031c9f5c7f20e00cae0ffb06cd88541a"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 10,
+    "sha": "a37eaee3d264d8122f185897a18076319b483da2",
+    "sha_short": "a37eaee",
+    "message": "ci: install Android SDK via sdkmanager and upgrade actions to Node 24 versions",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/a37eaee3d264d8122f185897a18076319b483da2"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 10,
+    "sha": "897a315e65733b93695e7d42e97c804163be8edf",
+    "sha_short": "897a315",
+    "message": "build(phase01): use volley 1.2.1 from Maven Central, keep ExoPlayer 1.5.16 in-tree, move buildConfig to DSL",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/897a315e65733b93695e7d42e97c804163be8edf"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 10,
+    "sha": "df957c030a1c62496a31ea2de891a7814b98fa60",
+    "sha_short": "df957c0",
+    "message": "build(phase01): losslessly merge values-ldrtl and values-ldrtl-v17 styles for AGP resource merger",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/df957c030a1c62496a31ea2de891a7814b98fa60"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 10,
+    "sha": "3c03195a8ad45fb4744ab799896918a218fb39cf",
+    "sha_short": "3c03195",
+    "message": "build(phase01): normalize JADX resource escaping, ATTR_MIN, and ms-rMY format string in syncDecodedResources",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/3c03195a8ad45fb4744ab799896918a218fb39cf"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 9,
+    "sha": "65954702cdc3c542a659a2fe8d9d522ba454bb3c",
+    "sha_short": "6595470",
+    "message": "Phase 01: add Gradle Android project scaffold, wrapper, resources, and CI",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/65954702cdc3c542a659a2fe8d9d522ba454bb3c"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 9,
+    "sha": "9e66e7a4f08ebc15bf432d5b21765255823a9cdc",
+    "sha_short": "9e66e7a",
+    "message": "ci: upgrade actions to Node 24 versions and annotate Gradle failures",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/9e66e7a4f08ebc15bf432d5b21765255823a9cdc"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 9,
+    "sha": "54d6f10569f2687e830455c7ab789a30b12f1ee5",
+    "sha_short": "54d6f10",
+    "message": "Phase 01: deduplicate implicit values-ldrtl-v17 style overlap without losing unique styles",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/54d6f10569f2687e830455c7ab789a30b12f1ee5"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 9,
+    "sha": "a70cf108703a522ca00865278cb2c3bb151a4f28",
+    "sha_short": "a70cf10",
+    "message": "Phase 01: escape unescaped quotes in JADX arrays.xml/plurals.xml and preserve npTc PNGs",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/a70cf108703a522ca00865278cb2c3bb151a4f28"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 9,
+    "sha": "46d5ac39713ad4c67f33e8058402234c563d276d",
+    "sha_short": "46d5ac3",
+    "message": "Phase 01: normalize JADX itemMaxLines ATTR_MIN and values-ms-rMY percent format",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/46d5ac39713ad4c67f33e8058402234c563d276d"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 8,
+    "sha": "81932a2ac89b6191d02e36f09b73a196e9d6942d",
+    "sha_short": "81932a2",
+    "message": "build: scaffold Phase 01 Android Gradle project, wrapper, overlays, and CI",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/81932a2ac89b6191d02e36f09b73a196e9d6942d"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 8,
+    "sha": "9aa9cbc1c38fe824dd5cd7d4a12f6f1bfd1a4a98",
+    "sha_short": "9aa9cbc",
+    "message": "ci: use preinstalled sdkmanager and Node 24 action versions",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/9aa9cbc1c38fe824dd5cd7d4a12f6f1bfd1a4a98"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 8,
+    "sha": "3790207a2bd71d2c13cfed7829d68bd310751c9b",
+    "sha_short": "3790207",
+    "message": "build: merge values-ldrtl and values-ldrtl-v17 styles for AGP resource merger",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/3790207a2bd71d2c13cfed7829d68bd310751c9b"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 8,
+    "sha": "89022cd95c7210c15b8c2caa371489ba6ba32bf9",
+    "sha_short": "89022cd",
+    "message": "build: normalize JADX resource escapes, itemMaxLines min attr, and format strings",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/89022cd95c7210c15b8c2caa371489ba6ba32bf9"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 8,
+    "sha": "ecc191f359fc0d9eed25cdc1b62f6d98d72b8e83",
+    "sha_short": "ecc191f",
+    "message": "build: map raw 0x7fffffff layout_flmMargin style items to declared enum 'undefined'",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/ecc191f359fc0d9eed25cdc1b62f6d98d72b8e83"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 7,
+    "sha": "ba820d58c34d528d382beb9eede492f2f024883c",
+    "sha_short": "ba820d5",
+    "message": "Add Phase 01 Gradle Android project scaffold",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/ba820d58c34d528d382beb9eede492f2f024883c"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 7,
+    "sha": "9950dd7cb4765e3c71d92dab0ec8a6b327ed6a8f",
+    "sha_short": "9950dd7",
+    "message": "Use runner Android SDK for CI builds",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/9950dd7cb4765e3c71d92dab0ec8a6b327ed6a8f"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 7,
+    "sha": "d6ef2bb8fd4379c9d0a2dff453dce16085ec250f",
+    "sha_short": "d6ef2bb",
+    "message": "Use preinstalled Android SDK in CI",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/d6ef2bb8fd4379c9d0a2dff453dce16085ec250f"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 7,
+    "sha": "ff1ce886bda023bb8ba0ec20c9c50caee5c3a3db",
+    "sha_short": "ff1ce88",
+    "message": "Install pinned Android SDK in CI",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/ff1ce886bda023bb8ba0ec20c9c50caee5c3a3db"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 7,
+    "sha": "e7910d663064db4cb1d1beb37716db728bd6403b",
+    "sha_short": "e7910d6",
+    "message": "Publish Gradle build diagnostics in CI",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/e7910d663064db4cb1d1beb37716db728bd6403b"
+  },
+  {
+    "repo": "PlayPhoenix",
     "pr_number": 6,
     "sha": "4335749491bc6240c1abca97223a97254d6355f6",
     "sha_short": "4335749",
@@ -5126,6 +5662,102 @@
     "sha_short": "1e10d36",
     "message": ":memo: Adiciona ISSUES.md com a triagem do backlog aberto",
     "url": "https://github.com/havaianasdestruido/Portugol-Studio/commit/1e10d36b7646c38acdbf9a0ed67b113b299b9b3b"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 13,
+    "sha": "74c011c7be90a6cdbb167c7936a2a29041807ec4",
+    "sha_short": "74c011c",
+    "message": "feat(phase07): audio (WebAudio+AudioWorklet/.uax/.ogg/3D/reverb), UE2 input & fixed-step loop",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/74c011c7be90a6cdbb167c7936a2a29041807ec4"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 13,
+    "sha": "fdfaf82191f527f0dbb204d36c5d10ced811bd95",
+    "sha_short": "fdfaf82",
+    "message": "fix(phase07): align AudioEngine/ListenerPose/WebAudioBackend signatures across game & vm",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/fdfaf82191f527f0dbb204d36c5d10ced811bd95"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 13,
+    "sha": "4ae8f75e8156d9f64becae3e75aee6ed763a077c",
+    "sha_short": "4ae8f75",
+    "message": "fix(phase07): single-pass UE2 alias expansion, Promise::catch closure & warning-free build",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/4ae8f75e8156d9f64becae3e75aee6ed763a077c"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 13,
+    "sha": "2c508b2aaf50896828837e35b9128727da8ffda5",
+    "sha_short": "2c508b2",
+    "message": "test(phase07): walk-then-jump physics sequence & offscreen smoke capture",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/2c508b2aaf50896828837e35b9128727da8ffda5"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 13,
+    "sha": "967c3f461f4260c420e0a46dc514eed7801eeff0",
+    "sha_short": "967c3f4",
+    "message": "fix(smoke,gpu): preserve mapped capture buffer across resize & close Playwright contexts sequentially",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/967c3f461f4260c420e0a46dc514eed7801eeff0"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 12,
+    "sha": "70a9e65f760aff0c73cccee736a56a255ea82430",
+    "sha_short": "70a9e65",
+    "message": "feat(phase07): audio Web Audio + AudioWorklet, input WASD e loop fixo",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/70a9e65f760aff0c73cccee736a56a255ea82430"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 11,
+    "sha": "1d6e41811db25bd2fcfb6cc8a3bc7147e1bce524",
+    "sha_short": "1d6e418",
+    "message": "Fase 07: audio Web Audio + input base + loop de jogo fixo",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/1d6e41811db25bd2fcfb6cc8a3bc7147e1bce524"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 11,
+    "sha": "958cfffeb6553b1faa4e43a551910e3f5429243f",
+    "sha_short": "958cfff",
+    "message": "ci: workflow temporario de diagnostico (cargo check em modo curto)",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/958cfffeb6553b1faa4e43a551910e3f5429243f"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 11,
+    "sha": "68a44a7f0512af23d70f183ea7ad392ef0cbeffd",
+    "sha_short": "68a44a7",
+    "message": "ci: diag publica log no branch",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/68a44a7f0512af23d70f183ea7ad392ef0cbeffd"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 11,
+    "sha": "af7b6db8895980c0eb1fe22c3e6820e04acd3e9e",
+    "sha_short": "af7b6db",
+    "message": "ci-diag: cargo check log",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/af7b6db8895980c0eb1fe22c3e6820e04acd3e9e"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 11,
+    "sha": "00ce6711176820fd837b2834e8240da9c3f4125d",
+    "sha_short": "00ce671",
+    "message": "fix: corrige erros de compilacao apontados pelo CI (borrow, Vec3, Option, tipos)",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/00ce6711176820fd837b2834e8240da9c3f4125d"
+  },
+  {
+    "repo": "Postal2WASM",
+    "pr_number": 10,
+    "sha": "61840c13839c97a844d804a51079209660ea88b2",
+    "sha_short": "61840c1",
+    "message": "Phase 07: audio (Web Audio + worklet), input base (EInputKey -> PlayerInput) e loop de passo fixo",
+    "url": "https://github.com/havaianasdestruido/Postal2WASM/commit/61840c13839c97a844d804a51079209660ea88b2"
   },
   {
     "repo": "Postal2WASM",

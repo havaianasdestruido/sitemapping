@@ -89,10 +89,10 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,7724249,95.7
-top100,Python,173866,2.2
-top100,JavaScript,162741,2.0
-top100,CSS,6452,0.1
+top100,HTML,19392074,98.2
+top100,Python,178872,0.9
+top100,JavaScript,164019,0.8
+top100,CSS,6452,0.0
 abnt-skill,Python,14862,100.0
 apkdecomp-skill,CSS,17732,53.5
 apkdecomp-skill,HTML,12353,37.3
@@ -120,8 +120,8 @@ KaukaMed,TypeScript,22175,41.1
 KaukaMed,PLpgSQL,21380,39.6
 KaukaMed,JavaScript,6363,11.8
 KaukaMed,CSS,4067,7.5
-Kuack-1.8,Java,20350432,95.2
-Kuack-1.8,Python,560118,2.6
+Kuack-1.8,Java,20408205,95.1
+Kuack-1.8,Python,584929,2.7
 Kuack-1.8,GLSL,281104,1.3
 Kuack-1.8,JavaScript,70860,0.3
 Kuack-1.8,C,62920,0.3
@@ -245,6 +245,15 @@ EZInfiniteYTLive,TypeScript,5471,14.9
 EZInfiniteYTLive,CSS,5241,14.3
 EZInfiniteYTLive,HTML,1249,3.4
 face-tagger,C#,10218,100.0
+fireware,Go,4797021,72.1
+fireware,JavaScript,1007990,15.1
+fireware,HTML,311948,4.7
+fireware,CSS,166629,2.5
+fireware,PowerShell,129750,1.9
+fireware,Shell,115442,1.7
+fireware,Inno Setup,110412,1.7
+fireware,C,10001,0.2
+fireware,Objective-C,5601,0.1
 FNF-Cubes-Live-Wallpaper,Java,155602,90.9
 FNF-Cubes-Live-Wallpaper,Python,15650,9.1
 FNF-PeoteView,C,4407895,70.7
@@ -253,6 +262,7 @@ FNF-PeoteView,C++,866270,13.9
 FNF-PeoteView,Shell,3497,0.1
 FNF-PeoteView,Lua,1306,0.0
 FNF-PeoteView,Batchfile,758,0.0
+fortran-on-deathbed,Fortran,2504,100.0
 freellmapi,TypeScript,6105160,98.9
 freellmapi,JavaScript,38135,0.6
 freellmapi,HTML,13564,0.2
@@ -331,7 +341,7 @@ isle-portable,HLSL,3025,0.1
 isle-portable,Dockerfile,2004,0.0
 isle-portable,Assembly,436,0.0
 js-bot-detector,JavaScript,217286,100.0
-Kuack-Multi,Python,72799,100.0
+Kuack-Multi,Python,244476,100.0
 lalal-dw-free,Python,7855,100.0
 LetterPad,C++,341153,90.5
 LetterPad,CMake,20491,5.4
@@ -381,6 +391,18 @@ microsoft,CSS,395,0.0
 microsoft,PowerShell,144,0.0
 microsoft,Shell,47,0.0
 midi-skill,Python,20365,100.0
+mm-wasm,C++,44336861,94.2
+mm-wasm,C,2109345,4.5
+mm-wasm,ReScript,537354,1.1
+mm-wasm,Makefile,30269,0.1
+mm-wasm,HTML,12425,0.0
+mm-wasm,Batchfile,7759,0.0
+mm-wasm,Perl,2915,0.0
+mm-wasm,PowerShell,2867,0.0
+mm-wasm,Python,2785,0.0
+mm-wasm,Shell,1956,0.0
+mm-wasm,JavaScript,1292,0.0
+mm-wasm,Assembly,238,0.0
 mmr-cli,C#,91679,100.0
 mmr-gui,C#,80550,100.0
 mmr-python,Python,67380,100.0
@@ -391,45 +413,46 @@ mshearts,C,3058,2.2
 mshearts,Python,2076,1.5
 mshearts,CMake,2029,1.4
 MYStimBoard,Kotlin,62236,100.0
-neo-nt5,C++,1001405877,46.0
+neo-nt5,C++,1001423481,46.0
 neo-nt5,C,908206202,41.8
 neo-nt5,Scheme,110598376,5.1
-neo-nt5,Assembly,36975414,1.7
-neo-nt5,HTML,25921303,1.2
-neo-nt5,CWeb,18594449,0.9
+neo-nt5,Assembly,36624153,1.7
+neo-nt5,HTML,25988541,1.2
+neo-nt5,CWeb,18585921,0.9
 neo-nt5,Makefile,10926920,0.5
 neo-nt5,Rich Text Format,10041756,0.5
 neo-nt5,Batchfile,9571729,0.4
-neo-nt5,Perl,8345931,0.4
+neo-nt5,Perl,8346589,0.4
 neo-nt5,Visual Basic 6.0,5453618,0.3
 neo-nt5,JavaScript,3781053,0.2
 neo-nt5,VBScript,3757687,0.2
 neo-nt5,RPC,2946159,0.1
 neo-nt5,Classic ASP,2242508,0.1
-neo-nt5,BitBake,2117064,0.1
-neo-nt5,C#,2079730,0.1
+neo-nt5,BitBake,2117171,0.1
+neo-nt5,C#,2068354,0.1
 neo-nt5,PostScript,1039575,0.0
 neo-nt5,Yacc,1020505,0.0
 neo-nt5,Smarty,978679,0.0
 neo-nt5,PLSQL,689014,0.0
 neo-nt5,Objective-C,622252,0.0
-neo-nt5,PHP,455834,0.0
 neo-nt5,XSLT,452261,0.0
-neo-nt5,Raku,392816,0.0
+neo-nt5,PHP,447766,0.0
+neo-nt5,Raku,392158,0.0
 neo-nt5,ASL,387737,0.0
-neo-nt5,Pascal,379271,0.0
+neo-nt5,Pascal,378229,0.0
 neo-nt5,M4,358671,0.0
 neo-nt5,TSQL,329741,0.0
 neo-nt5,Clarion,316484,0.0
 neo-nt5,Java,296451,0.0
+neo-nt5,HLASM,276668,0.0
 neo-nt5,LLVM,252930,0.0
+neo-nt5,OpenEdge ABL,223984,0.0
 neo-nt5,Lex,221153,0.0
 neo-nt5,CSS,220752,0.0
 neo-nt5,IL Assembly,220114,0.0
-neo-nt5,OpenEdge ABL,215456,0.0
 neo-nt5,sed,207314,0.0
 neo-nt5,DTrace,203583,0.0
-neo-nt5,Pawn,175211,0.0
+neo-nt5,Pawn,174101,0.0
 neo-nt5,VBA,165066,0.0
 neo-nt5,Visual Basic .NET,160156,0.0
 neo-nt5,GLSL,145497,0.0
@@ -484,6 +507,7 @@ neo-nt5,Sway,742,0.0
 neo-nt5,Dylan,724,0.0
 neo-nt5,Jasmin,715,0.0
 neo-nt5,REXX,316,0.0
+neo-nt5,DAX,147,0.0
 neo-nt5,Linker Script,8,0.0
 Neo-Order-project,HTML,234986,69.2
 Neo-Order-project,JavaScript,97296,28.6
@@ -522,7 +546,8 @@ PhonkHub,Python,785,0.2
 photoviewer,C#,54276,100.0
 pipeline-graph,C#,46926,100.0
 plainhtml-me,HTML,24884,100.0
-PlayPhoenix,Java,45946461,100.0
+PlayPhoenix,Java,46009641,99.7
+PlayPhoenix,Python,141533,0.3
 PlayPhoenix,HTML,3016,0.0
 playsrc,TypeScript,14272286,59.5
 playsrc,Rust,9614478,40.1
@@ -744,13 +769,13 @@ Whisk3D-Editor,CMake,34972,0.3
 Whisk3D-Editor,Batchfile,3210,0.0
 Whisk3D-Editor,GLSL,2510,0.0
 Whisk3D-Editor,PowerShell,2355,0.0
-Whisk3D-Examples,Java,210941,59.5
-Whisk3D-Examples,C++,103077,29.1
-Whisk3D-Examples,Lua,27741,7.8
+Whisk3D-Examples,Java,210941,58.4
+Whisk3D-Examples,C++,109129,30.2
+Whisk3D-Examples,Lua,27741,7.7
 Whisk3D-Examples,Makefile,5054,1.4
-Whisk3D-Examples,Shell,3462,1.0
+Whisk3D-Examples,Shell,3807,1.1
 Whisk3D-Examples,CMake,3207,0.9
-Whisk3D-Examples,HTML,889,0.3
+Whisk3D-Examples,HTML,889,0.2
 Whisk3D-Examples,C,232,0.1
 Win-AmIOnline,PowerShell,2074,100.0
 Win7Defender-Decomp,C,8430854,98.5

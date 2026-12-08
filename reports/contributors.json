@@ -224,13 +224,13 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 268,
+    "contributions": 271,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
     "repo": "top100",
     "login": "havaianasdestruido",
-    "contributions": 30,
+    "contributions": 36,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -296,8 +296,14 @@
   {
     "repo": "KaukaMed",
     "login": "havaianasdestruido",
-    "contributions": 15,
+    "contributions": 23,
     "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "KaukaMed",
+    "login": "dependabot[bot]",
+    "contributions": 8,
+    "profile_url": "https://github.com/apps/dependabot"
   },
   {
     "repo": "KaukaMed",
@@ -314,7 +320,7 @@
   {
     "repo": "Kuack-1.8",
     "login": "havaianasdestruido",
-    "contributions": 179,
+    "contributions": 187,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -374,7 +380,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 155,
+    "contributions": 156,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -1064,7 +1070,7 @@
   {
     "repo": "brnews-db",
     "login": "github-actions[bot]",
-    "contributions": 10,
+    "contributions": 11,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1440,6 +1446,12 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "fireware",
+    "login": "dependabot[bot]",
+    "contributions": 2,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
     "repo": "FL11Data",
     "login": "havaianasdestruido",
     "contributions": 1,
@@ -1509,6 +1521,12 @@
     "repo": "FNF-Phoenix-Engine-fork",
     "login": "havaianasdestruido",
     "contributions": 6,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "fortran-on-deathbed",
+    "login": "havaianasdestruido",
+    "contributions": 4,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1694,7 +1712,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 41,
+    "contributions": 42,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1772,7 +1790,7 @@
   {
     "repo": "global-sitemap",
     "login": "github-actions[bot]",
-    "contributions": 11,
+    "contributions": 12,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -2042,7 +2060,7 @@
   {
     "repo": "howtoscreenshot-steamdeck",
     "login": "havaianasdestruido",
-    "contributions": 5,
+    "contributions": 6,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2050,6 +2068,12 @@
     "login": "0xf0xx0",
     "contributions": 3,
     "profile_url": "https://github.com/0xf0xx0"
+  },
+  {
+    "repo": "howtoscreenshot-steamdeck",
+    "login": "ImgBotApp",
+    "contributions": 1,
+    "profile_url": "https://github.com/ImgBotApp"
   },
   {
     "repo": "HPPD",
@@ -2653,8 +2677,14 @@
   },
   {
     "repo": "Kuack-Multi",
+    "login": "arena-agent",
+    "contributions": 18,
+    "profile_url": "https://github.com/arena-agent"
+  },
+  {
+    "repo": "Kuack-Multi",
     "login": "havaianasdestruido",
-    "contributions": 1,
+    "contributions": 11,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2736,6 +2766,186 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "mm-wasm",
+    "login": "Gocnak",
+    "contributions": 2093,
+    "profile_url": "https://github.com/Gocnak"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "tuxxi",
+    "contributions": 264,
+    "profile_url": "https://github.com/tuxxi"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "XutaxKamay",
+    "contributions": 256,
+    "profile_url": "https://github.com/XutaxKamay"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "AbrilRBS",
+    "contributions": 244,
+    "profile_url": "https://github.com/AbrilRBS"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "xen-000",
+    "contributions": 212,
+    "profile_url": "https://github.com/xen-000"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "Hat-Kid",
+    "contributions": 192,
+    "profile_url": "https://github.com/Hat-Kid"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "SlidyBat",
+    "contributions": 171,
+    "profile_url": "https://github.com/SlidyBat"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "Nolan-O",
+    "contributions": 73,
+    "profile_url": "https://github.com/Nolan-O"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "bonjorno7",
+    "contributions": 53,
+    "profile_url": "https://github.com/bonjorno7"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "SCell555",
+    "contributions": 52,
+    "profile_url": "https://github.com/SCell555"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "BraxtonDeHate",
+    "contributions": 40,
+    "profile_url": "https://github.com/BraxtonDeHate"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "chrb22",
+    "contributions": 38,
+    "profile_url": "https://github.com/chrb22"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "JoeLudwig",
+    "contributions": 32,
+    "profile_url": "https://github.com/JoeLudwig"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "benjl",
+    "contributions": 22,
+    "profile_url": "https://github.com/benjl"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "VortexParadox",
+    "contributions": 21,
+    "profile_url": "https://github.com/VortexParadox"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "jorgenpt",
+    "contributions": 18,
+    "profile_url": "https://github.com/jorgenpt"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "lvaness",
+    "contributions": 16,
+    "profile_url": "https://github.com/lvaness"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "ijre",
+    "contributions": 15,
+    "profile_url": "https://github.com/ijre"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "OrfeasZ",
+    "contributions": 15,
+    "profile_url": "https://github.com/OrfeasZ"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "MantasAD",
+    "contributions": 13,
+    "profile_url": "https://github.com/MantasAD"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "notbad69",
+    "contributions": 13,
+    "profile_url": "https://github.com/notbad69"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "jason-e",
+    "contributions": 13,
+    "profile_url": "https://github.com/jason-e"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "Margen67",
+    "contributions": 12,
+    "profile_url": "https://github.com/Margen67"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "connorjan",
+    "contributions": 9,
+    "profile_url": "https://github.com/connorjan"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "TotallyMehis",
+    "contributions": 8,
+    "profile_url": "https://github.com/TotallyMehis"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "crashfort",
+    "contributions": 8,
+    "profile_url": "https://github.com/crashfort"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "narendraumate",
+    "contributions": 8,
+    "profile_url": "https://github.com/narendraumate"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "gnoailles",
+    "contributions": 7,
+    "profile_url": "https://github.com/gnoailles"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "sortie",
+    "contributions": 7,
+    "profile_url": "https://github.com/sortie"
+  },
+  {
+    "repo": "mm-wasm",
+    "login": "Beetle179",
+    "contributions": 6,
+    "profile_url": "https://github.com/Beetle179"
+  },
+  {
     "repo": "mmr-cli",
     "login": "havaianasdestruido",
     "contributions": 3,
@@ -2780,7 +2990,7 @@
   {
     "repo": "neo-nt5",
     "login": "havaianasdestruido",
-    "contributions": 63,
+    "contributions": 65,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2978,7 +3188,7 @@
   {
     "repo": "PlayPhoenix",
     "login": "havaianasdestruido",
-    "contributions": 5,
+    "contributions": 42,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -4342,6 +4552,12 @@
     "login": "Dante-Leoncini",
     "contributions": 13,
     "profile_url": "https://github.com/Dante-Leoncini"
+  },
+  {
+    "repo": "Whisk3D-Examples",
+    "login": "havaianasdestruido",
+    "contributions": 2,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "Win-AmIOnline",

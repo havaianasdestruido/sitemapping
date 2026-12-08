@@ -12,6 +12,20 @@ FNF-Phoenix-Engine,v0.0.1-alpha,2026-10-15T21:07:31Z,True,False,https://github.c
 FNF-Phoenix-Engine,"Fixed CI now (mobile, windows) + fixes",2026-09-26T01:20:57Z,False,False,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/fix-ci
 FNF-Phoenix-Engine,First release hell yeah,2026-09-15T14:37:12Z,False,False,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/pre-pre-pre-alpha
 CNLeaks,v1,2026-10-16T22:28:48Z,False,False,https://github.com/havaianasdestruido/CNLeaks/releases/tag/v1
+Kuack-1.8,build-f5456d59d1feb87aaaafb07827ec0816d78deecc,2026-12-08T00:24:44Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-f5456d59d1feb87aaaafb07827ec0816d78deecc
+Kuack-1.8,build-e1e5486051c13546ed3cf2555930428ebb6b69dc,2026-12-08T00:30:14Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-e1e5486051c13546ed3cf2555930428ebb6b69dc
+Kuack-1.8,build-d817ee17c854c182ed99d4d559e07a5273c48f29,2026-12-08T01:02:39Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-d817ee17c854c182ed99d4d559e07a5273c48f29
+Kuack-1.8,build-b42f3156155f7492ddd583662c96e35fd92718f3,2026-12-08T00:36:14Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-b42f3156155f7492ddd583662c96e35fd92718f3
+Kuack-1.8,build-5a5f75dc8fd0bac4b47daaf92e315dca979c3aba,2026-12-08T00:32:08Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-5a5f75dc8fd0bac4b47daaf92e315dca979c3aba
+Kuack-1.8,build-430ca204799bd888805a1717bdd557c488dfe519,2026-12-08T00:03:17Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-430ca204799bd888805a1717bdd557c488dfe519
+Kuack-1.8,build-3ebfa32b5f8da00a194bc29986e8f632fbbd0c46,2026-12-08T00:22:33Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-3ebfa32b5f8da00a194bc29986e8f632fbbd0c46
+Kuack-1.8,build-1856c745ed0819096f58b6476047c6bfd8c66dc1,2026-12-08T00:22:31Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-1856c745ed0819096f58b6476047c6bfd8c66dc1
+Kuack-1.8,build-8cf44f7d2912d69a28c56a93d9ab5748486a4606,2026-12-07T23:54:03Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-8cf44f7d2912d69a28c56a93d9ab5748486a4606
+Kuack-1.8,build-84784f8dedc6925344730554e6b02310d904a6dc,2026-12-07T23:52:22Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-84784f8dedc6925344730554e6b02310d904a6dc
+Kuack-1.8,build-474fc13cbf9881c8aeee69eba7f6dd224fe9dd19,2026-12-07T23:53:20Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-474fc13cbf9881c8aeee69eba7f6dd224fe9dd19
+Kuack-1.8,build-38f70030a64656e142c5b18f6ba3762d352d5656,2026-12-07T23:57:32Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-38f70030a64656e142c5b18f6ba3762d352d5656
+Kuack-1.8,build-26507a72f8a42e24356b6cce34659c80029620a8,2026-12-07T23:44:55Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-26507a72f8a42e24356b6cce34659c80029620a8
+Kuack-1.8,build-04d9e5bd7878f0c9d54fb932df1d33e3242136d8,2026-12-08T00:00:52Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-04d9e5bd7878f0c9d54fb932df1d33e3242136d8
 Kuack-1.8,build-5979d219f5718e32b64a728af0b9b241c39b2461,2026-12-06T18:23:45Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-5979d219f5718e32b64a728af0b9b241c39b2461
 Kuack-1.8,build-846ff32980faefe03bcd2d02b66982f3cdf095b6,2026-12-05T00:13:31Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-846ff32980faefe03bcd2d02b66982f3cdf095b6
 Kuack-1.8,build-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290,2026-12-05T01:01:05Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-49beb4a7fa7bcdf9d17b7f33f6128bed38c99290
@@ -28,20 +42,6 @@ Kuack-1.8,build-9110e725b4c46ec5b2efaa57c2ece38e593d224b,2026-12-04T16:54:06Z,Tr
 Kuack-1.8,build-7c2ccea7745af456be7e2b39aba7a9776f101eb9,2026-12-04T16:45:31Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-7c2ccea7745af456be7e2b39aba7a9776f101eb9
 Kuack-1.8,build-7c1b6036e3336f76778ca6b4782fbc414b5d262f,2026-12-04T16:59:33Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-7c1b6036e3336f76778ca6b4782fbc414b5d262f
 Kuack-1.8,build-7535f2e344d2fdceebbae5c40f7978018c063e47,2026-12-04T16:57:37Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-7535f2e344d2fdceebbae5c40f7978018c063e47
-Kuack-1.8,build-657baf7c8a93078f6c8ef0664a79cba4ab85987b,2026-12-04T16:44:00Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-657baf7c8a93078f6c8ef0664a79cba4ab85987b
-Kuack-1.8,build-63946bb3588b2a6db3551883239d9abf241cba73,2026-12-04T17:02:17Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-63946bb3588b2a6db3551883239d9abf241cba73
-Kuack-1.8,build-4f12bf112c6a4d7807cadbe5a05b3dc99c064881,2026-12-04T16:47:10Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-4f12bf112c6a4d7807cadbe5a05b3dc99c064881
-Kuack-1.8,build-4b1eaf23536649b874a5acea706c14dd382bf96d,2026-12-04T16:56:04Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-4b1eaf23536649b874a5acea706c14dd382bf96d
-Kuack-1.8,build-41253a455b02a4a6e6464889b19dfae7d1bf00b2,2026-12-04T16:58:09Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-41253a455b02a4a6e6464889b19dfae7d1bf00b2
-Kuack-1.8,build-4038c29b02341583669aea918ac7b639675fa041,2026-12-04T21:17:41Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-4038c29b02341583669aea918ac7b639675fa041
-Kuack-1.8,build-3fc97903d567eed5db87bb48895cef62251a880c,2026-12-04T12:14:19Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-3fc97903d567eed5db87bb48895cef62251a880c
-Kuack-1.8,build-336bc2d206d140417181175c5f880caa0680c087,2026-12-04T16:57:52Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-336bc2d206d140417181175c5f880caa0680c087
-Kuack-1.8,build-24c9aa770693b3b65265a603c6f23bc5ccd719a4,2026-12-04T17:20:40Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-24c9aa770693b3b65265a603c6f23bc5ccd719a4
-Kuack-1.8,build-23d3b4d48cd6e03ac8c897212221ff3f86fae346,2026-12-04T17:03:49Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-23d3b4d48cd6e03ac8c897212221ff3f86fae346
-Kuack-1.8,build-0d883f2d4572ee1c15455453590bcaad0219fbd2,2026-12-04T16:55:59Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-0d883f2d4572ee1c15455453590bcaad0219fbd2
-Kuack-1.8,build-0aca442407f6ceb35a0b503ca8595aeb2284e7e0,2026-12-04T22:50:00Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-0aca442407f6ceb35a0b503ca8595aeb2284e7e0
-Kuack-1.8,build-fda8f85c1602440cc7376fd4da363caeb94cb13b,2026-12-03T15:27:05Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-fda8f85c1602440cc7376fd4da363caeb94cb13b
-Kuack-1.8,build-e6cc30d389b424c34e2ded3f0322326d849b15b1,2026-12-03T17:29:10Z,True,False,https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-e6cc30d389b424c34e2ded3f0322326d849b15b1
 sitemapping,v1.1,2026-09-20T14:53:52Z,False,False,https://github.com/havaianasdestruido/sitemapping/releases/tag/1.1
 sitemapping,First release,2026-09-15T14:34:39Z,False,False,https://github.com/havaianasdestruido/sitemapping/releases/tag/1.0
 AmIOnline,v0.0.1-beta,2026-11-23T20:46:08Z,True,False,https://github.com/havaianasdestruido/AmIOnline/releases/tag/v0.0.1-beta
