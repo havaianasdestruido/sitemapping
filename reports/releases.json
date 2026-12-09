@@ -129,6 +129,14 @@
   },
   {
     "repo": "Kuack-1.8",
+    "name": "build-b7c0fbf170d19fddc6cb733d9e6d9c5f9f65a165",
+    "published_at": "2026-12-08T18:36:35Z",
+    "prerelease": true,
+    "draft": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-b7c0fbf170d19fddc6cb733d9e6d9c5f9f65a165"
+  },
+  {
+    "repo": "Kuack-1.8",
     "name": "build-b42f3156155f7492ddd583662c96e35fd92718f3",
     "published_at": "2026-12-08T00:36:14Z",
     "prerelease": true,
@@ -137,11 +145,43 @@
   },
   {
     "repo": "Kuack-1.8",
+    "name": "build-ac0e88b497171fe83e6e8ced849355931a9551e0",
+    "published_at": "2026-12-08T18:08:14Z",
+    "prerelease": true,
+    "draft": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-ac0e88b497171fe83e6e8ced849355931a9551e0"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "name": "build-a42e9486c9daecdc3e44dda6f0127ff67d3073e2",
+    "published_at": "2026-12-08T18:32:59Z",
+    "prerelease": true,
+    "draft": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-a42e9486c9daecdc3e44dda6f0127ff67d3073e2"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "name": "build-8820c32e0809b111d255e2d391cd2d352fa3e8e3",
+    "published_at": "2026-12-08T18:35:06Z",
+    "prerelease": true,
+    "draft": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-8820c32e0809b111d255e2d391cd2d352fa3e8e3"
+  },
+  {
+    "repo": "Kuack-1.8",
     "name": "build-5a5f75dc8fd0bac4b47daaf92e315dca979c3aba",
     "published_at": "2026-12-08T00:32:08Z",
     "prerelease": true,
     "draft": false,
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-5a5f75dc8fd0bac4b47daaf92e315dca979c3aba"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "name": "build-4f2279e8465d9ac35cb0d0b5101432976898aa8c",
+    "published_at": "2026-12-08T18:33:29Z",
+    "prerelease": true,
+    "draft": false,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-4f2279e8465d9ac35cb0d0b5101432976898aa8c"
   },
   {
     "repo": "Kuack-1.8",
@@ -302,46 +342,6 @@
     "prerelease": true,
     "draft": false,
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-a04eae3c44a8c8af5eb96b03f5ed697b75e97c7e"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "build-94f9d56cd42d6df1c2ff8d01ef720e526a364cd7",
-    "published_at": "2026-12-04T16:32:08Z",
-    "prerelease": true,
-    "draft": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-94f9d56cd42d6df1c2ff8d01ef720e526a364cd7"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "build-9110e725b4c46ec5b2efaa57c2ece38e593d224b",
-    "published_at": "2026-12-04T16:54:06Z",
-    "prerelease": true,
-    "draft": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-9110e725b4c46ec5b2efaa57c2ece38e593d224b"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "build-7c2ccea7745af456be7e2b39aba7a9776f101eb9",
-    "published_at": "2026-12-04T16:45:31Z",
-    "prerelease": true,
-    "draft": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-7c2ccea7745af456be7e2b39aba7a9776f101eb9"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "build-7c1b6036e3336f76778ca6b4782fbc414b5d262f",
-    "published_at": "2026-12-04T16:59:33Z",
-    "prerelease": true,
-    "draft": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-7c1b6036e3336f76778ca6b4782fbc414b5d262f"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "name": "build-7535f2e344d2fdceebbae5c40f7978018c063e47",
-    "published_at": "2026-12-04T16:57:37Z",
-    "prerelease": true,
-    "draft": false,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/tag/build-7535f2e344d2fdceebbae5c40f7978018c063e47"
   },
   {
     "repo": "sitemapping",

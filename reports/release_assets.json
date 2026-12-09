@@ -3,7 +3,7 @@
     "repo": "FNF-Phoenix-Engine",
     "release_name": "v0.0.2-beta",
     "asset_name": "FNF-Phoenix-Engine-android.apk",
-    "downloads": 6,
+    "downloads": 7,
     "size_mb": 278.04,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk"
   },
@@ -51,7 +51,7 @@
     "repo": "FNF-Phoenix-Engine",
     "release_name": "0.0.1-hotfix.1",
     "asset_name": "FNF-Phoenix-Engine-android.apk",
-    "downloads": 23,
+    "downloads": 24,
     "size_mb": 234.94,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-android.apk"
   },
@@ -67,7 +67,7 @@
     "repo": "Kuack-1.8",
     "release_name": "build-f5456d59d1feb87aaaafb07827ec0816d78deecc",
     "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
-    "downloads": 1,
+    "downloads": 3,
     "size_mb": 28.01,
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-f5456d59d1feb87aaaafb07827ec0816d78deecc/EaglercraftX_1.8_Offline_en_US.html"
   },
@@ -113,6 +113,22 @@
   },
   {
     "repo": "Kuack-1.8",
+    "release_name": "build-b7c0fbf170d19fddc6cb733d9e6d9c5f9f65a165",
+    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
+    "downloads": 1,
+    "size_mb": 28.15,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-b7c0fbf170d19fddc6cb733d9e6d9c5f9f65a165/EaglercraftX_1.8_Offline_en_US.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-b7c0fbf170d19fddc6cb733d9e6d9c5f9f65a165",
+    "asset_name": "EaglercraftX_1.8_Offline_International.html",
+    "downloads": 1,
+    "size_mb": 31.02,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-b7c0fbf170d19fddc6cb733d9e6d9c5f9f65a165/EaglercraftX_1.8_Offline_International.html"
+  },
+  {
+    "repo": "Kuack-1.8",
     "release_name": "build-b42f3156155f7492ddd583662c96e35fd92718f3",
     "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
     "downloads": 1,
@@ -129,6 +145,54 @@
   },
   {
     "repo": "Kuack-1.8",
+    "release_name": "build-ac0e88b497171fe83e6e8ced849355931a9551e0",
+    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
+    "downloads": 1,
+    "size_mb": 28.15,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-ac0e88b497171fe83e6e8ced849355931a9551e0/EaglercraftX_1.8_Offline_en_US.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-ac0e88b497171fe83e6e8ced849355931a9551e0",
+    "asset_name": "EaglercraftX_1.8_Offline_International.html",
+    "downloads": 1,
+    "size_mb": 30.98,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-ac0e88b497171fe83e6e8ced849355931a9551e0/EaglercraftX_1.8_Offline_International.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-a42e9486c9daecdc3e44dda6f0127ff67d3073e2",
+    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
+    "downloads": 1,
+    "size_mb": 28.15,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-a42e9486c9daecdc3e44dda6f0127ff67d3073e2/EaglercraftX_1.8_Offline_en_US.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-a42e9486c9daecdc3e44dda6f0127ff67d3073e2",
+    "asset_name": "EaglercraftX_1.8_Offline_International.html",
+    "downloads": 1,
+    "size_mb": 31.02,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-a42e9486c9daecdc3e44dda6f0127ff67d3073e2/EaglercraftX_1.8_Offline_International.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-8820c32e0809b111d255e2d391cd2d352fa3e8e3",
+    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
+    "downloads": 1,
+    "size_mb": 28.14,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-8820c32e0809b111d255e2d391cd2d352fa3e8e3/EaglercraftX_1.8_Offline_en_US.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-8820c32e0809b111d255e2d391cd2d352fa3e8e3",
+    "asset_name": "EaglercraftX_1.8_Offline_International.html",
+    "downloads": 1,
+    "size_mb": 30.98,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-8820c32e0809b111d255e2d391cd2d352fa3e8e3/EaglercraftX_1.8_Offline_International.html"
+  },
+  {
+    "repo": "Kuack-1.8",
     "release_name": "build-5a5f75dc8fd0bac4b47daaf92e315dca979c3aba",
     "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
     "downloads": 1,
@@ -142,6 +206,22 @@
     "downloads": 1,
     "size_mb": 30.85,
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-5a5f75dc8fd0bac4b47daaf92e315dca979c3aba/EaglercraftX_1.8_Offline_International.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-4f2279e8465d9ac35cb0d0b5101432976898aa8c",
+    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
+    "downloads": 1,
+    "size_mb": 28.15,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-4f2279e8465d9ac35cb0d0b5101432976898aa8c/EaglercraftX_1.8_Offline_en_US.html"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "release_name": "build-4f2279e8465d9ac35cb0d0b5101432976898aa8c",
+    "asset_name": "EaglercraftX_1.8_Offline_International.html",
+    "downloads": 1,
+    "size_mb": 30.98,
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-4f2279e8465d9ac35cb0d0b5101432976898aa8c/EaglercraftX_1.8_Offline_International.html"
   },
   {
     "repo": "Kuack-1.8",
@@ -462,86 +542,6 @@
     "downloads": 1,
     "size_mb": 37.37,
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-a04eae3c44a8c8af5eb96b03f5ed697b75e97c7e/EaglercraftX_1.8_Offline_International.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-94f9d56cd42d6df1c2ff8d01ef720e526a364cd7",
-    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
-    "downloads": 1,
-    "size_mb": 34.88,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-94f9d56cd42d6df1c2ff8d01ef720e526a364cd7/EaglercraftX_1.8_Offline_en_US.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-94f9d56cd42d6df1c2ff8d01ef720e526a364cd7",
-    "asset_name": "EaglercraftX_1.8_Offline_International.html",
-    "downloads": 1,
-    "size_mb": 37.37,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-94f9d56cd42d6df1c2ff8d01ef720e526a364cd7/EaglercraftX_1.8_Offline_International.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-9110e725b4c46ec5b2efaa57c2ece38e593d224b",
-    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
-    "downloads": 1,
-    "size_mb": 34.88,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-9110e725b4c46ec5b2efaa57c2ece38e593d224b/EaglercraftX_1.8_Offline_en_US.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-9110e725b4c46ec5b2efaa57c2ece38e593d224b",
-    "asset_name": "EaglercraftX_1.8_Offline_International.html",
-    "downloads": 1,
-    "size_mb": 37.36,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-9110e725b4c46ec5b2efaa57c2ece38e593d224b/EaglercraftX_1.8_Offline_International.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-7c2ccea7745af456be7e2b39aba7a9776f101eb9",
-    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
-    "downloads": 1,
-    "size_mb": 34.88,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-7c2ccea7745af456be7e2b39aba7a9776f101eb9/EaglercraftX_1.8_Offline_en_US.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-7c2ccea7745af456be7e2b39aba7a9776f101eb9",
-    "asset_name": "EaglercraftX_1.8_Offline_International.html",
-    "downloads": 1,
-    "size_mb": 37.37,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-7c2ccea7745af456be7e2b39aba7a9776f101eb9/EaglercraftX_1.8_Offline_International.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-7c1b6036e3336f76778ca6b4782fbc414b5d262f",
-    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
-    "downloads": 1,
-    "size_mb": 26.91,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-7c1b6036e3336f76778ca6b4782fbc414b5d262f/EaglercraftX_1.8_Offline_en_US.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-7c1b6036e3336f76778ca6b4782fbc414b5d262f",
-    "asset_name": "EaglercraftX_1.8_Offline_International.html",
-    "downloads": 1,
-    "size_mb": 29.39,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-7c1b6036e3336f76778ca6b4782fbc414b5d262f/EaglercraftX_1.8_Offline_International.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-7535f2e344d2fdceebbae5c40f7978018c063e47",
-    "asset_name": "EaglercraftX_1.8_Offline_en_US.html",
-    "downloads": 1,
-    "size_mb": 34.9,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-7535f2e344d2fdceebbae5c40f7978018c063e47/EaglercraftX_1.8_Offline_en_US.html"
-  },
-  {
-    "repo": "Kuack-1.8",
-    "release_name": "build-7535f2e344d2fdceebbae5c40f7978018c063e47",
-    "asset_name": "EaglercraftX_1.8_Offline_International.html",
-    "downloads": 1,
-    "size_mb": 37.52,
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/releases/download/build-7535f2e344d2fdceebbae5c40f7978018c063e47/EaglercraftX_1.8_Offline_International.html"
   },
   {
     "repo": "AmIOnline",
