@@ -10052,6 +10052,16 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "6beeb9882d365d9f13663798ed3b8fb3d7dca053",
+    "sha_short": "6beeb98",
+    "author": "github-actions[bot]",
+    "date": "2026-12-10T11:50:13Z",
+    "message": "data: update top repos data (2026-12-10 11:50 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/6beeb9882d365d9f13663798ed3b8fb3d7dca053"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "4dcc459e448afeda36e70bec744712501bf70408",
     "sha_short": "4dcc459",
     "author": "github-actions[bot]",
@@ -10142,12 +10152,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "3bf5a8015af31f514c5ce8cc2fa648d11d619564",
-    "sha_short": "3bf5a80",
+    "sha": "aa126f8fe56fc494743b60ccf316c6ec00c88759",
+    "sha_short": "aa126f8",
     "author": "github-actions[bot]",
-    "date": "2026-12-07T07:44:04Z",
-    "message": "data: update top repos data (2026-12-07 07:44 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/3bf5a8015af31f514c5ce8cc2fa648d11d619564"
+    "date": "2026-11-26T04:55:47Z",
+    "message": "data: update top repos data (2026-11-26 04:55 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/aa126f8fe56fc494743b60ccf316c6ec00c88759"
   },
   {
     "repo": "top100",
@@ -10242,12 +10252,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "eee9740962e2f9c0618aa9936d9e740fdc62fb67",
-    "sha_short": "eee9740",
+    "sha": "87a15e4a1cfdc9ae6c42e21a0744b8dc3dc43169",
+    "sha_short": "87a15e4",
     "author": "github-actions[bot]",
-    "date": "2026-11-22T11:13:06Z",
-    "message": "data: update top repos data (2026-11-22 11:13 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/eee9740962e2f9c0618aa9936d9e740fdc62fb67"
+    "date": "2026-11-16T20:17:36Z",
+    "message": "data: update top repos data (2026-11-16 20:17 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/87a15e4a1cfdc9ae6c42e21a0744b8dc3dc43169"
   },
   {
     "repo": "top100",
@@ -10342,12 +10352,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "d2e6633814999b110a20f93d98046c729e18cf12",
-    "sha_short": "d2e6633",
+    "sha": "fdc6afdaab9f16762a94a2839eabde179582c027",
+    "sha_short": "fdc6afd",
     "author": "github-actions[bot]",
-    "date": "2026-11-14T03:02:49Z",
-    "message": "data: update top repos data (2026-11-14 03:02 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/d2e6633814999b110a20f93d98046c729e18cf12"
+    "date": "2026-11-07T14:44:16Z",
+    "message": "data: update top repos data (2026-11-07 14:44 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/fdc6afdaab9f16762a94a2839eabde179582c027"
   },
   {
     "repo": "top100",
@@ -10438,16 +10448,6 @@
     "date": "2026-10-21T10:45:07Z",
     "message": "data: update top repos data (2026-10-21 10:45 UTC)",
     "url": "https://github.com/havaianasdestruido/top100/commit/35f8711819060a9a2388d3be130017a881a8c9d4"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "d1afc31762a3b7ef622bbab87e34dfcc0be994bb",
-    "sha_short": "d1afc31",
-    "author": "github-actions[bot]",
-    "date": "2026-10-21T05:29:36Z",
-    "message": "data: update top repos data (2026-10-21 05:29 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/d1afc31762a3b7ef622bbab87e34dfcc0be994bb"
   },
   {
     "repo": "abnt-skill",
@@ -20332,6 +20332,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "79f3c7f55c6302e0ad9f9ddf7671937960232096",
+    "sha_short": "79f3c7f",
+    "author": "GitHub Action Bot",
+    "date": "2026-12-09T08:42:10Z",
+    "message": "📊 [2026-12-09 08:42:10 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/79f3c7f55c6302e0ad9f9ddf7671937960232096"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "2bc540d314c3534ebaacbc8409dc492d8a662742",
     "sha_short": "2bc540d",
     "author": "GitHub Action Bot",
@@ -20422,12 +20432,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "b28be93cf7587d9f01ac9c1273a211ddc572e811",
-    "sha_short": "b28be93",
+    "sha": "459ad4731f3c6b0e0dfbb919d269f99f52b375fe",
+    "sha_short": "459ad47",
     "author": "GitHub Action Bot",
-    "date": "2026-11-29T04:43:44Z",
-    "message": "📊 [2026-11-29 04:43:44 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/b28be93cf7587d9f01ac9c1273a211ddc572e811"
+    "date": "2026-10-18T08:33:25Z",
+    "message": "📊 [2026-10-18 08:33:24 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/459ad4731f3c6b0e0dfbb919d269f99f52b375fe"
   },
   {
     "repo": "sitemapping",
@@ -20522,12 +20532,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "125fc8f6ab6d1666b2c9da7f0ab490bb9a66f167",
-    "sha_short": "125fc8f",
+    "sha": "60a1f902b65000512b8d3537353e2dab5276e9da",
+    "sha_short": "60a1f90",
     "author": "GitHub Action Bot",
-    "date": "2026-10-16T08:44:45Z",
-    "message": "📊 [2026-10-16 08:44:45 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/125fc8f6ab6d1666b2c9da7f0ab490bb9a66f167"
+    "date": "2026-10-09T23:50:04Z",
+    "message": "📊 [2026-10-09 23:50:04 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/60a1f902b65000512b8d3537353e2dab5276e9da"
   },
   {
     "repo": "sitemapping",
@@ -20622,12 +20632,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "2740b91f7ffeea3730ff8fccab4cbd356a2b6421",
-    "sha_short": "2740b91",
+    "sha": "b500c6d104ff01ca9275e465b0a90fff25bec2a1",
+    "sha_short": "b500c6d",
     "author": "GitHub Action Bot",
-    "date": "2026-10-07T10:48:15Z",
-    "message": "📊 [2026-10-07 10:48:15 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/2740b91f7ffeea3730ff8fccab4cbd356a2b6421"
+    "date": "2026-09-30T17:21:01Z",
+    "message": "📊 [2026-09-30 17:21:01 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/b500c6d104ff01ca9275e465b0a90fff25bec2a1"
   },
   {
     "repo": "sitemapping",
@@ -20718,16 +20728,6 @@
     "date": "2026-09-28T02:39:07Z",
     "message": "📊 [2026-09-28 02:39:07 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/29923c344685eb2d61146b7feed8db215dd8ee14"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "65e5416144a4a97ce3703053cb6114d8a010c997",
-    "sha_short": "65e5416",
-    "author": "GitHub Action Bot",
-    "date": "2026-09-27T22:46:52Z",
-    "message": "📊 [2026-09-27 22:46:52 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/65e5416144a4a97ce3703053cb6114d8a010c997"
   },
   {
     "repo": "WAL-skill",
@@ -20832,6 +20832,26 @@
   {
     "repo": ".github",
     "branch": "main",
+    "sha": "cf8a5bda6151145cbc566333b30ee07b6e839e86",
+    "sha_short": "cf8a5bd",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-09T23:13:31Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/.github/commit/cf8a5bda6151145cbc566333b30ee07b6e839e86"
+  },
+  {
+    "repo": ".github",
+    "branch": "main",
+    "sha": "05f5bcc17ae5bb62820ba8ee5588dd68b9b9e207",
+    "sha_short": "05f5bcc",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-09T22:53:10Z",
+    "message": "emails!",
+    "url": "https://github.com/havaianasdestruido/.github/commit/05f5bcc17ae5bb62820ba8ee5588dd68b9b9e207"
+  },
+  {
+    "repo": ".github",
+    "branch": "main",
     "sha": "ddcde29c2b0e5b4f8cb3b7d3b0386ca79c57deda",
     "sha_short": "ddcde29",
     "author": "PatoFlamejanteTV",
@@ -20908,26 +20928,6 @@
     "date": "2026-11-07T16:14:19Z",
     "message": "Revert \"fix: broken img\"",
     "url": "https://github.com/havaianasdestruido/.github/commit/f8d0c6db8a21de677860b28c7655783ae15b84ce"
-  },
-  {
-    "repo": ".github",
-    "branch": "main",
-    "sha": "760fa9ec01070dc9c3bf16a9991d257fe7768dc2",
-    "sha_short": "760fa9e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-07T16:10:44Z",
-    "message": "Merge pull request #1 from havaianasdestruido/test",
-    "url": "https://github.com/havaianasdestruido/.github/commit/760fa9ec01070dc9c3bf16a9991d257fe7768dc2"
-  },
-  {
-    "repo": ".github",
-    "branch": "main",
-    "sha": "43c84d6fbfbea07ec707b13d191f859bef6dd680",
-    "sha_short": "43c84d6",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-07T16:10:15Z",
-    "message": "fix: broken img",
-    "url": "https://github.com/havaianasdestruido/.github/commit/43c84d6fbfbea07ec707b13d191f859bef6dd680"
   },
   {
     "repo": ".github",
@@ -38722,6 +38722,16 @@
   {
     "repo": "ftping",
     "branch": "main",
+    "sha": "1dbf8c3baec57bca86e956275243ec448b94281d",
+    "sha_short": "1dbf8c3",
+    "author": "github-actions[bot]",
+    "date": "2026-12-09T09:47:46Z",
+    "message": "Add daily FTP reachability report",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/1dbf8c3baec57bca86e956275243ec448b94281d"
+  },
+  {
+    "repo": "ftping",
+    "branch": "main",
     "sha": "fc0e6e182d861694294909f0366d1f4d1b0df0af",
     "sha_short": "fc0e6e1",
     "author": "github-actions[bot]",
@@ -38812,12 +38822,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "ac70c815cccb91f3003d16ca28b20d894c260046",
-    "sha_short": "ac70c81",
+    "sha": "35fd81b8b585546375359d08cf6d895d6821e5ed",
+    "sha_short": "35fd81b",
     "author": "github-actions[bot]",
-    "date": "2026-11-29T05:45:42Z",
+    "date": "2026-10-22T03:30:37Z",
     "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/ac70c815cccb91f3003d16ca28b20d894c260046"
+    "url": "https://github.com/havaianasdestruido/ftping/commit/35fd81b8b585546375359d08cf6d895d6821e5ed"
   },
   {
     "repo": "ftping",
@@ -38908,16 +38918,6 @@
     "date": "2026-10-14T19:50:10Z",
     "message": "Add ftping_analysis.ipynb for exploring reports with embedded charts",
     "url": "https://github.com/havaianasdestruido/ftping/commit/7b35c04a10a9d1e23cb5523cb64ad350bc6cc820"
-  },
-  {
-    "repo": "ftping",
-    "branch": "main",
-    "sha": "17eb2d8d618e77726fa75898a61b42f79f1c9949",
-    "sha_short": "17eb2d8",
-    "author": "github-actions[bot]",
-    "date": "2026-10-14T19:49:00Z",
-    "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/17eb2d8d618e77726fa75898a61b42f79f1c9949"
   },
   {
     "repo": "g1",
@@ -52218,6 +52218,26 @@
     "date": "2026-10-31T16:15:49Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/lalal-dw-free/commit/9fdc42016b671f0d2495471bcfc0f65c733f1822"
+  },
+  {
+    "repo": "larp",
+    "branch": "main",
+    "sha": "fdbbef3aea2ec08ca0fafe959c0a6ab77f189ca6",
+    "sha_short": "fdbbef3",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:10:45Z",
+    "message": "Create static.yml",
+    "url": "https://github.com/havaianasdestruido/larp/commit/fdbbef3aea2ec08ca0fafe959c0a6ab77f189ca6"
+  },
+  {
+    "repo": "larp",
+    "branch": "main",
+    "sha": "93a1787bf2e144018c2089270a791e960f8c9e39",
+    "sha_short": "93a1787",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:10:30Z",
+    "message": "Create index.html",
+    "url": "https://github.com/havaianasdestruido/larp/commit/93a1787bf2e144018c2089270a791e960f8c9e39"
   },
   {
     "repo": "LetterPad",
@@ -77880,6 +77900,96 @@
     "url": "https://github.com/havaianasdestruido/slideshow-studio/commit/9ce3f99277380148f4f3ea164b57a1394e760037"
   },
   {
+    "repo": "socials",
+    "branch": "arena/d67809b7-socials",
+    "sha": "e93f5583a90e902219f2cc6f6dd3884f38f1eefe",
+    "sha_short": "e93f558",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T01:22:54Z",
+    "message": "Add youtube, lastfm, newgrounds and github redirect subfolders",
+    "url": "https://github.com/havaianasdestruido/socials/commit/e93f5583a90e902219f2cc6f6dd3884f38f1eefe"
+  },
+  {
+    "repo": "socials",
+    "branch": "arena/d67809b7-socials",
+    "sha": "0aa34eb9a895f6937a70a950fbe7ecd7aa0329d0",
+    "sha_short": "0aa34eb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:20:32Z",
+    "message": "Create static.yml",
+    "url": "https://github.com/havaianasdestruido/socials/commit/0aa34eb9a895f6937a70a950fbe7ecd7aa0329d0"
+  },
+  {
+    "repo": "socials",
+    "branch": "arena/d67809b7-socials",
+    "sha": "73db04965408ef6f9e3565857a9be931a05268f3",
+    "sha_short": "73db049",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:20:18Z",
+    "message": "Create index.html",
+    "url": "https://github.com/havaianasdestruido/socials/commit/73db04965408ef6f9e3565857a9be931a05268f3"
+  },
+  {
+    "repo": "socials",
+    "branch": "arena/d67809b7-socials",
+    "sha": "588017259a5478a3a507047da44755cc19580131",
+    "sha_short": "5880172",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:18:56Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/socials/commit/588017259a5478a3a507047da44755cc19580131"
+  },
+  {
+    "repo": "socials",
+    "branch": "main",
+    "sha": "e8bb361556acf4aa91ce274f98142c2a64b7c64e",
+    "sha_short": "e8bb361",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:23:06Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/d67809b7-socials",
+    "url": "https://github.com/havaianasdestruido/socials/commit/e8bb361556acf4aa91ce274f98142c2a64b7c64e"
+  },
+  {
+    "repo": "socials",
+    "branch": "main",
+    "sha": "e93f5583a90e902219f2cc6f6dd3884f38f1eefe",
+    "sha_short": "e93f558",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T01:22:54Z",
+    "message": "Add youtube, lastfm, newgrounds and github redirect subfolders",
+    "url": "https://github.com/havaianasdestruido/socials/commit/e93f5583a90e902219f2cc6f6dd3884f38f1eefe"
+  },
+  {
+    "repo": "socials",
+    "branch": "main",
+    "sha": "0aa34eb9a895f6937a70a950fbe7ecd7aa0329d0",
+    "sha_short": "0aa34eb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:20:32Z",
+    "message": "Create static.yml",
+    "url": "https://github.com/havaianasdestruido/socials/commit/0aa34eb9a895f6937a70a950fbe7ecd7aa0329d0"
+  },
+  {
+    "repo": "socials",
+    "branch": "main",
+    "sha": "73db04965408ef6f9e3565857a9be931a05268f3",
+    "sha_short": "73db049",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:20:18Z",
+    "message": "Create index.html",
+    "url": "https://github.com/havaianasdestruido/socials/commit/73db04965408ef6f9e3565857a9be931a05268f3"
+  },
+  {
+    "repo": "socials",
+    "branch": "main",
+    "sha": "588017259a5478a3a507047da44755cc19580131",
+    "sha_short": "5880172",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:18:56Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/socials/commit/588017259a5478a3a507047da44755cc19580131"
+  },
+  {
     "repo": "Sonic4",
     "branch": "main",
     "sha": "7c2ca666a206610d2a0cdfe153136d30e3d8575f",
@@ -80341,6 +80451,106 @@
   },
   {
     "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "f67a159990ec4dbba5fb5ae7dea21a7915383749",
+    "sha_short": "f67a159",
+    "author": "havaianasdestruido",
+    "date": "2026-12-09T23:36:40Z",
+    "message": "Implement PHASE 03 payload fingerprinting",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f67a159990ec4dbba5fb5ae7dea21a7915383749"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "dfc31727dc41a039c910ffe1915c304f28af0fdd",
+    "sha_short": "dfc3172",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-09T23:17:40Z",
+    "message": "why",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/dfc31727dc41a039c910ffe1915c304f28af0fdd"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "f5b06f526bfbe0930ebe3fa5033cd7b520f9f10a",
+    "sha_short": "f5b06f5",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-09T23:04:21Z",
+    "message": "Merge pull request #16 from havaianasdestruido/arena/0e1f2605-thdpl-1-3-0",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f5b06f526bfbe0930ebe3fa5033cd7b520f9f10a"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "f45c90c025ee6cdd22099b93b76108095bc91642",
+    "sha_short": "f45c90c",
+    "author": "havaianasdestruido",
+    "date": "2026-12-08T22:26:34Z",
+    "message": "PHASE 02: mark the phase complete in README and PLAN",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f45c90c025ee6cdd22099b93b76108095bc91642"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "587f0b4b059d48140ffeefce24d269247979e679",
+    "sha_short": "587f0b4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-08T22:26:22Z",
+    "message": "PHASE 02: committed report products",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/587f0b4b059d48140ffeefce24d269247979e679"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "fee4b4dd7829a6c68dde2ca8f5b9accf3238bfa5",
+    "sha_short": "fee4b4d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-08T22:26:22Z",
+    "message": "PHASE 02: make targets",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/fee4b4dd7829a6c68dde2ca8f5b9accf3238bfa5"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "92c5a2fc347c1fb1f0dc0284e3c1306a584c5efb",
+    "sha_short": "92c5a2f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-08T22:26:22Z",
+    "message": "PHASE 02: test suite (53 tests, three layers)",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/92c5a2fc347c1fb1f0dc0284e3c1306a584c5efb"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "b25238d05cb22250432cea80ee361b69d1adc506",
+    "sha_short": "b25238d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-08T22:26:10Z",
+    "message": "PHASE 02: identify_platform CLI",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/b25238d05cb22250432cea80ee361b69d1adc506"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "6535436808953c7d832c55a05faf3135bdf1bca0",
+    "sha_short": "6535436",
+    "author": "havaianasdestruido",
+    "date": "2026-12-08T22:26:10Z",
+    "message": "PHASE 02: platform/ISA identification analysis module",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6535436808953c7d832c55a05faf3135bdf1bca0"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/a78affee-thdpl-1-3-0",
+    "sha": "7ef23f041ed35981e027053aee7153b37534133d",
+    "sha_short": "7ef23f0",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-08T20:52:09Z",
+    "message": "Update PLAN.md",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7ef23f041ed35981e027053aee7153b37534133d"
+  },
+  {
+    "repo": "THDPl-1.3.0",
     "branch": "arena/a96923c7-thdpl-1-3-0",
     "sha": "f82e862cfb35cd5bdcf335d88bdb0cbbc6c5f07f",
     "sha_short": "f82e862",
@@ -80418,6 +80628,206 @@
     "date": "2026-12-08T18:36:36Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/454b76d6e14203c9c206a897293142e23f733222"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "49e7e188bc5e43dbd735bfac0e237415da4deef7",
+    "sha_short": "49e7e18",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T01:26:13Z",
+    "message": "Implement PHASE 04 transform assessment",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/49e7e188bc5e43dbd735bfac0e237415da4deef7"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "6824f4135bc9c18867c3bf64db60d2911759b48b",
+    "sha_short": "6824f41",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:02:48Z",
+    "message": "Merge pull request #24 from havaianasdestruido/arena/743e34b6-thdpl-1-3-0",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6824f4135bc9c18867c3bf64db60d2911759b48b"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "2d56616e40df135a229447a81b0ff02c7d86ff01",
+    "sha_short": "2d56616",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:57Z",
+    "message": "phase03: wire up make targets, README status and CI",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2d56616e40df135a229447a81b0ff02c7d86ff01"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "c619a32ddde628a47c928a3f28a7697971fc1629",
+    "sha_short": "c619a32",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:57Z",
+    "message": "phase03: add the carving test suite",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/c619a32ddde628a47c928a3f28a7697971fc1629"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "588983aa31aea4b199f8815279888b7c9e3937fe",
+    "sha_short": "588983a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:57Z",
+    "message": "phase03: record the signature scan, carving manifest and reports",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/588983aa31aea4b199f8815279888b7c9e3937fe"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "654f33ae735b03a2772e32de8bc269570675c1d2",
+    "sha_short": "654f33a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:53Z",
+    "message": "phase03: add tools/carve_segments CLI",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/654f33ae735b03a2772e32de8bc269570675c1d2"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "9280f3ccd586ec5042457e57b5274068b803dd4a",
+    "sha_short": "9280f3c",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:53Z",
+    "message": "phase03: parse descriptor sub-entry tables and fingerprint payloads",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/9280f3ccd586ec5042457e57b5274068b803dd4a"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "dfc31727dc41a039c910ffe1915c304f28af0fdd",
+    "sha_short": "dfc3172",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-09T23:17:40Z",
+    "message": "why",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/dfc31727dc41a039c910ffe1915c304f28af0fdd"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "f5b06f526bfbe0930ebe3fa5033cd7b520f9f10a",
+    "sha_short": "f5b06f5",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-09T23:04:21Z",
+    "message": "Merge pull request #16 from havaianasdestruido/arena/0e1f2605-thdpl-1-3-0",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f5b06f526bfbe0930ebe3fa5033cd7b520f9f10a"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/ae95a4b8-thdpl-1-3-0",
+    "sha": "f45c90c025ee6cdd22099b93b76108095bc91642",
+    "sha_short": "f45c90c",
+    "author": "havaianasdestruido",
+    "date": "2026-12-08T22:26:34Z",
+    "message": "PHASE 02: mark the phase complete in README and PLAN",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f45c90c025ee6cdd22099b93b76108095bc91642"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "2e95508b48cc1da20f7fb18cda3a054b1d6e181b",
+    "sha_short": "2e95508",
+    "author": "Arena Agent",
+    "date": "2026-12-10T03:15:30Z",
+    "message": "docs: mark PHASE 04 complete in PLAN.md and README",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2e95508b48cc1da20f7fb18cda3a054b1d6e181b"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "dc662ee14c91686f3674b3bd079c8e13af6c6067",
+    "sha_short": "dc662ee",
+    "author": "Arena Agent",
+    "date": "2026-12-10T03:15:30Z",
+    "message": "phase04: make targets and CI workflow",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/dc662ee14c91686f3674b3bd079c8e13af6c6067"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "50e446e2da482852fb8400e295c593b9fac75b55",
+    "sha_short": "50e446e",
+    "author": "Arena Agent",
+    "date": "2026-12-10T03:15:30Z",
+    "message": "phase04: test suite (64 tests)",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/50e446e2da482852fb8400e295c593b9fac75b55"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "241e01b4f5504ab22a6dba6438cd34e75a0a5579",
+    "sha_short": "241e01b",
+    "author": "Arena Agent",
+    "date": "2026-12-10T03:15:30Z",
+    "message": "phase04: transform-pipeline report and validated decoded structures",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/241e01b4f5504ab22a6dba6438cd34e75a0a5579"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "99e38f7b1505943ff90649fb6bd2f8b54d430b7e",
+    "sha_short": "99e38f7",
+    "author": "Arena Agent",
+    "date": "2026-12-10T03:15:26Z",
+    "message": "phase04: tools/decode_payloads CLI",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/99e38f7b1505943ff90649fb6bd2f8b54d430b7e"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "8af839a93d023f97713464ab221066538ab76367",
+    "sha_short": "8af839a",
+    "author": "Arena Agent",
+    "date": "2026-12-10T03:15:26Z",
+    "message": "phase04: transform-recovery engine, block primitives and structure parsers",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/8af839a93d023f97713464ab221066538ab76367"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "6824f4135bc9c18867c3bf64db60d2911759b48b",
+    "sha_short": "6824f41",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-10T01:02:48Z",
+    "message": "Merge pull request #24 from havaianasdestruido/arena/743e34b6-thdpl-1-3-0",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6824f4135bc9c18867c3bf64db60d2911759b48b"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "2d56616e40df135a229447a81b0ff02c7d86ff01",
+    "sha_short": "2d56616",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:57Z",
+    "message": "phase03: wire up make targets, README status and CI",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2d56616e40df135a229447a81b0ff02c7d86ff01"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "c619a32ddde628a47c928a3f28a7697971fc1629",
+    "sha_short": "c619a32",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:57Z",
+    "message": "phase03: add the carving test suite",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/c619a32ddde628a47c928a3f28a7697971fc1629"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "branch": "arena/b9808fba-thdpl-1-3-0",
+    "sha": "588983aa31aea4b199f8815279888b7c9e3937fe",
+    "sha_short": "588983a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-10T00:56:57Z",
+    "message": "phase03: record the signature scan, carving manifest and reports",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/588983aa31aea4b199f8815279888b7c9e3937fe"
   },
   {
     "repo": "THDPl-1.3.0",
@@ -80668,246 +81078,6 @@
     "date": "2026-12-08T18:36:36Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/454b76d6e14203c9c206a897293142e23f733222"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/dc87e8e1-thdpl-1-3-0",
-    "sha": "30687dbbb93c7f97f216eb418eddc127e31d0529",
-    "sha_short": "30687db",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T18:56:37Z",
-    "message": "Complete Phase 00 evidence baseline",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/30687dbbb93c7f97f216eb418eddc127e31d0529"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/dc87e8e1-thdpl-1-3-0",
-    "sha": "605e024e3f38e0995cdcfea2c5c993c88420f141",
-    "sha_short": "605e024",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:39:03Z",
-    "message": "Add files via upload",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/605e024e3f38e0995cdcfea2c5c993c88420f141"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/dc87e8e1-thdpl-1-3-0",
-    "sha": "0bff9e29b97c6b4eb1e06a267f961d437804b159",
-    "sha_short": "0bff9e2",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:38:40Z",
-    "message": "Update PLAN.md",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0bff9e29b97c6b4eb1e06a267f961d437804b159"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/dc87e8e1-thdpl-1-3-0",
-    "sha": "3a8cefef7d3a73994d108a45b9c9459233fdb421",
-    "sha_short": "3a8cefe",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:38:12Z",
-    "message": "Create readme.txt",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3a8cefef7d3a73994d108a45b9c9459233fdb421"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/dc87e8e1-thdpl-1-3-0",
-    "sha": "41d025e06e771f3308c8429ac545e21bd12b7210",
-    "sha_short": "41d025e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:36:54Z",
-    "message": "Create PLAN.md",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/41d025e06e771f3308c8429ac545e21bd12b7210"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/dc87e8e1-thdpl-1-3-0",
-    "sha": "454b76d6e14203c9c206a897293142e23f733222",
-    "sha_short": "454b76d",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:36:36Z",
-    "message": "Initial commit",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/454b76d6e14203c9c206a897293142e23f733222"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "8a6452418bbfb95c54fa606214471f1a2acf1335",
-    "sha_short": "8a64524",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T19:35:03Z",
-    "message": "PHASE 01: parse container and map every byte",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/8a6452418bbfb95c54fa606214471f1a2acf1335"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "ae45e05d7a75c365c027334264a4fef18b096d56",
-    "sha_short": "ae45e05",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T19:16:03Z",
-    "message": "Merge pull request #3 from havaianasdestruido/arena/9d71b176-thdpl-1-3-0",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/ae45e05d7a75c365c027334264a4fef18b096d56"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "b8a588189cec844480c6dc1fd7c4c262da095c43",
-    "sha_short": "b8a5881",
-    "author": "Arena Agent",
-    "date": "2026-12-08T18:55:37Z",
-    "message": "PHASE 00: preserve evidence and establish the firmware baseline",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/b8a588189cec844480c6dc1fd7c4c262da095c43"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "605e024e3f38e0995cdcfea2c5c993c88420f141",
-    "sha_short": "605e024",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:39:03Z",
-    "message": "Add files via upload",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/605e024e3f38e0995cdcfea2c5c993c88420f141"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "0bff9e29b97c6b4eb1e06a267f961d437804b159",
-    "sha_short": "0bff9e2",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:38:40Z",
-    "message": "Update PLAN.md",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0bff9e29b97c6b4eb1e06a267f961d437804b159"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "3a8cefef7d3a73994d108a45b9c9459233fdb421",
-    "sha_short": "3a8cefe",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:38:12Z",
-    "message": "Create readme.txt",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3a8cefef7d3a73994d108a45b9c9459233fdb421"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "41d025e06e771f3308c8429ac545e21bd12b7210",
-    "sha_short": "41d025e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:36:54Z",
-    "message": "Create PLAN.md",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/41d025e06e771f3308c8429ac545e21bd12b7210"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e0e603ed-thdpl-1-3-0",
-    "sha": "454b76d6e14203c9c206a897293142e23f733222",
-    "sha_short": "454b76d",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T18:36:36Z",
-    "message": "Initial commit",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/454b76d6e14203c9c206a897293142e23f733222"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "02a72ac6dff76903ba402ad708c9df1624bb1af6",
-    "sha_short": "02a72ac",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T21:27:56Z",
-    "message": "PHASE 02: add test suite for platform/architecture identification",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/02a72ac6dff76903ba402ad708c9df1624bb1af6"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "0131bc13c6fbefa44d44e382254c88700adb9aa8",
-    "sha_short": "0131bc1",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T21:27:49Z",
-    "message": "PHASE 02: add platform-identification report and its provenance",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0131bc13c6fbefa44d44e382254c88700adb9aa8"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "23c76c4e3c0f6edb1c27ed6bce84aa1c628f56d1",
-    "sha_short": "23c76c4",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T21:27:41Z",
-    "message": "PHASE 02: add identify_platform CLI and Makefile phase02 targets",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/23c76c4e3c0f6edb1c27ed6bce84aa1c628f56d1"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "96e04fb85946a79b01a029e49e952dafab369a6c",
-    "sha_short": "96e04fb",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T21:25:42Z",
-    "message": "PHASE 02: add platform/architecture identification module",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/96e04fb85946a79b01a029e49e952dafab369a6c"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "7ef23f041ed35981e027053aee7153b37534133d",
-    "sha_short": "7ef23f0",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T20:52:09Z",
-    "message": "Update PLAN.md",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7ef23f041ed35981e027053aee7153b37534133d"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "4d8a15eca20f79514d105cb56d9c6519655b452b",
-    "sha_short": "4d8a15e",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T20:49:26Z",
-    "message": "Merge pull request #11 from havaianasdestruido/arena/95d81bce-thdpl-1-3-0",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/4d8a15eca20f79514d105cb56d9c6519655b452b"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "7b86471082e345512a823bea382be62d04e24a32",
-    "sha_short": "7b86471",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T20:46:15Z",
-    "message": "CI: scan with --no-log so the evidence ledger is not dirtied by the stale check",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7b86471082e345512a823bea382be62d04e24a32"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "83dfe08f3372cf396d3b9a4a25a87ba60b97c2bf",
-    "sha_short": "83dfe08",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T20:46:02Z",
-    "message": "Make PHASE 01 report deterministic and fix CI",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/83dfe08f3372cf396d3b9a4a25a87ba60b97c2bf"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "38f5e3ca6ec9fdc427afad97e196bcaef207f897",
-    "sha_short": "38f5e3c",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-08T20:44:41Z",
-    "message": "Merge pull request #10 from havaianasdestruido/arena/a2d687b8-thdpl-1-3-0",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/38f5e3ca6ec9fdc427afad97e196bcaef207f897"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "branch": "arena/e2a0fc7f-thdpl-1-3-0",
-    "sha": "6f0b7a718ff9da5bb8458f6255008c5247bc2da8",
-    "sha_short": "6f0b7a7",
-    "author": "havaianasdestruido",
-    "date": "2026-12-08T20:15:33Z",
-    "message": "PHASE 01: parse the container and map every byte",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6f0b7a718ff9da5bb8458f6255008c5247bc2da8"
   },
   {
     "repo": "The-Simpsons-Hit-and-Run-web",

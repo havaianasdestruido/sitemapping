@@ -88,7 +88,7 @@
 {"repo": "R2K16", "language": "SCSS", "bytes": 259, "percent": 0.0}
 {"repo": "R2K16", "language": "GDB", "bytes": 227, "percent": 0.0}
 {"repo": "R2K16", "language": "Sass", "bytes": 167, "percent": 0.0}
-{"repo": "top100", "language": "HTML", "bytes": 19392508, "percent": 98.2}
+{"repo": "top100", "language": "HTML", "bytes": 19396864, "percent": 98.2}
 {"repo": "top100", "language": "Python", "bytes": 178872, "percent": 0.9}
 {"repo": "top100", "language": "JavaScript", "bytes": 164019, "percent": 0.8}
 {"repo": "top100", "language": "CSS", "bytes": 6452, "percent": 0.0}
@@ -342,6 +342,7 @@
 {"repo": "js-bot-detector", "language": "JavaScript", "bytes": 217286, "percent": 100.0}
 {"repo": "Kuack-Multi", "language": "Python", "bytes": 244476, "percent": 100.0}
 {"repo": "lalal-dw-free", "language": "Python", "bytes": 7855, "percent": 100.0}
+{"repo": "larp", "language": "HTML", "bytes": 18167, "percent": 100.0}
 {"repo": "LetterPad", "language": "C++", "bytes": 341153, "percent": 90.5}
 {"repo": "LetterPad", "language": "CMake", "bytes": 20491, "percent": 5.4}
 {"repo": "LetterPad", "language": "C", "bytes": 15459, "percent": 4.1}
@@ -624,6 +625,7 @@
 {"repo": "Servidor-Perfeito", "language": "HTML", "bytes": 3844, "percent": 100.0}
 {"repo": "sigma-click", "language": "HTML", "bytes": 13478, "percent": 100.0}
 {"repo": "slideshow-studio", "language": "C#", "bytes": 59465, "percent": 100.0}
+{"repo": "socials", "language": "HTML", "bytes": 2648, "percent": 100.0}
 {"repo": "Sonic4", "language": "C++", "bytes": 16949525, "percent": 79.4}
 {"repo": "Sonic4", "language": "C", "bytes": 3908820, "percent": 18.3}
 {"repo": "Sonic4", "language": "Pawn", "bytes": 221311, "percent": 1.0}
@@ -652,8 +654,8 @@
 {"repo": "terminal-win7", "language": "CMake", "bytes": 4161, "percent": 0.0}
 {"repo": "terminal-win7", "language": "JavaScript", "bytes": 894, "percent": 0.0}
 {"repo": "terminal-win7", "language": "HTML", "bytes": 552, "percent": 0.0}
-{"repo": "THDPl-1.3.0", "language": "Python", "bytes": 192466, "percent": 98.8}
-{"repo": "THDPl-1.3.0", "language": "Makefile", "bytes": 2263, "percent": 1.2}
+{"repo": "THDPl-1.3.0", "language": "Python", "bytes": 465047, "percent": 99.0}
+{"repo": "THDPl-1.3.0", "language": "Makefile", "bytes": 4806, "percent": 1.0}
 {"repo": "The-Simpsons-Hit-and-Run-web", "language": "C++", "bytes": 13087699, "percent": 72.2}
 {"repo": "The-Simpsons-Hit-and-Run-web", "language": "Makefile", "bytes": 2449213, "percent": 13.5}
 {"repo": "The-Simpsons-Hit-and-Run-web", "language": "HTML", "bytes": 2035439, "percent": 11.2}
