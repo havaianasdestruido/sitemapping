@@ -88,7 +88,7 @@
 {"repo": "R2K16", "language": "SCSS", "bytes": 259, "percent": 0.0}
 {"repo": "R2K16", "language": "GDB", "bytes": 227, "percent": 0.0}
 {"repo": "R2K16", "language": "Sass", "bytes": 167, "percent": 0.0}
-{"repo": "top100", "language": "HTML", "bytes": 19396864, "percent": 98.2}
+{"repo": "top100", "language": "HTML", "bytes": 19399203, "percent": 98.2}
 {"repo": "top100", "language": "Python", "bytes": 178872, "percent": 0.9}
 {"repo": "top100", "language": "JavaScript", "bytes": 164019, "percent": 0.8}
 {"repo": "top100", "language": "CSS", "bytes": 6452, "percent": 0.0}
