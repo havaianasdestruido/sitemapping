@@ -1,6 +1,14 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 422,
+    "sha": "8a9dd00922505ee11c8bc33fad8dd2a449c9b8b7",
+    "sha_short": "8a9dd00",
+    "message": "chore(ci): remove wiki docs mirror workflow",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8a9dd00922505ee11c8bc33fad8dd2a449c9b8b7"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 421,
     "sha": "101b33327d86804ed8c99905773b76217c46937d",
     "sha_short": "101b333",
@@ -230,14 +238,6 @@
     "sha_short": "5c3ad8c",
     "message": "softmodding: expose debug.system.SystemInfo queries across Lua, Python, and HScript",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5c3ad8cfe245d2346cddd9ee3e2b99f8807242cf"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 401,
-    "sha": "62ab8029a8677cdc950d83b900e14ada9255a150",
-    "sha_short": "62ab802",
-    "message": "feat(debug): add stdfire self-test page to the Super Secret Debug Menu",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/62ab8029a8677cdc950d83b900e14ada9255a150"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -6809,6 +6809,230 @@
   },
   {
     "repo": "THDPl-1.3.0",
+    "pr_number": 44,
+    "sha": "c26a96b7193bb529ba3c69334c233e1c2406d1e5",
+    "sha_short": "c26a96b",
+    "message": "PHASE 06: boot-flow model, module map and structural reference engine",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/c26a96b7193bb529ba3c69334c233e1c2406d1e5"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 44,
+    "sha": "2745ebccf5525c5c411d4d86a04185c0f42e89f7",
+    "sha_short": "2745ebc",
+    "message": "PHASE 06: committed boot-flow report, module map and analysis exports",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2745ebccf5525c5c411d4d86a04185c0f42e89f7"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 44,
+    "sha": "059a696809d86b3ebee5cf29bd318dffb90b0b53",
+    "sha_short": "059a696",
+    "message": "PHASE 06: make targets, CI workflow and documentation",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/059a696809d86b3ebee5cf29bd318dffb90b0b53"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 43,
+    "sha": "2466baad93d97013771b393f3d9f3c5bc81c0735",
+    "sha_short": "2466baa",
+    "message": "PHASE 06: boot flow, OS/runtime boundaries and module relationships",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2466baad93d97013771b393f3d9f3c5bc81c0735"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 42,
+    "sha": "3410a8e5a9cb8f07110d349852f615e1c5ed08c3",
+    "sha_short": "3410a8e",
+    "message": "PHASE 06: add boot-flow/module analysis engine and CLI",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3410a8e5a9cb8f07110d349852f615e1c5ed08c3"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 42,
+    "sha": "ec26295c47354965363f51512f800637d906bc7b",
+    "sha_short": "ec26295",
+    "message": "PHASE 06: add 57 unit, artifact and product tests",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/ec26295c47354965363f51512f800637d906bc7b"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 42,
+    "sha": "6cae389f784cc8cbc5a83c2354548e1ae61551b0",
+    "sha_short": "6cae389",
+    "message": "PHASE 06: commit generated reports, graphs, xrefs and runtime-boundary map",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6cae389f784cc8cbc5a83c2354548e1ae61551b0"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 42,
+    "sha": "3ca2cd975f2587397555a29491ba17d62746d7cc",
+    "sha_short": "3ca2cd9",
+    "message": "PHASE 06: wire make targets, CI staleness check and documentation",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3ca2cd975f2587397555a29491ba17d62746d7cc"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 41,
+    "sha": "6e934062aa137d9f10a34c46420392a6a384cd2b",
+    "sha_short": "6e93406",
+    "message": "Add PHASE 06 boot flow and module maps",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6e934062aa137d9f10a34c46420392a6a384cd2b"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 40,
+    "sha": "8830679087348c0fe447d0c25f9631dfb2bd14f2",
+    "sha_short": "8830679",
+    "message": "PHASE 05: disassembly engine with calibrated five-engine code gate",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/8830679087348c0fe447d0c25f9631dfb2bd14f2"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 40,
+    "sha": "17ce1b29379bf6cd573c8e5cdd313b34a3b04fda",
+    "sha_short": "17ce1b2",
+    "message": "PHASE 05: executable-map analysis, inventory_code CLI, Ghidra loader",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/17ce1b29379bf6cd573c8e5cdd313b34a3b04fda"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 40,
+    "sha": "764c27ea3bf416c6e11fb45af2585897437c0b7c",
+    "sha_short": "764c27e",
+    "message": "PHASE 05: generated products — executable map, project, disassembly/",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/764c27ea3bf416c6e11fb45af2585897437c0b7c"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 40,
+    "sha": "0e5e28c7e03557bfe9292b0b8e13af5d3962b361",
+    "sha_short": "0e5e28c",
+    "message": "PHASE 05: tests — gate, encoder round-trip, map tiling, product regeneration",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0e5e28c7e03557bfe9292b0b8e13af5d3962b361"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 40,
+    "sha": "7b84e3e39a6854bc5256b716190d3316758c8c7c",
+    "sha_short": "7b84e3e",
+    "message": "PHASE 05: Makefile targets, CI workflow, docs",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7b84e3e39a6854bc5256b716190d3316758c8c7c"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 39,
+    "sha": "bbe81b3af1e7a6e9ce10c836d25d2c6ee2b2336a",
+    "sha_short": "bbe81b3",
+    "message": "PHASE 05: executable-code inventory engine and ISA decoders",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/bbe81b3af1e7a6e9ce10c836d25d2c6ee2b2336a"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 39,
+    "sha": "98318bf2400dca0854248b53f11f7cbcfbb5728c",
+    "sha_short": "98318bf",
+    "message": "PHASE 05: executable map, disassembly project and disassembly/ listings",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/98318bf2400dca0854248b53f11f7cbcfbb5728c"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 39,
+    "sha": "106ecfd77d5580fca251f3f0cefa80479c5daaf1",
+    "sha_short": "106ecfd",
+    "message": "PHASE 05: tests — decoders, anchors, classification, products, CLI",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/106ecfd77d5580fca251f3f0cefa80479c5daaf1"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 39,
+    "sha": "7058238a1b97b9c8a5ef5395d7c6c29e00c6f3fd",
+    "sha_short": "7058238",
+    "message": "PHASE 05: wiring — make targets, CI, PLAN/README status",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7058238a1b97b9c8a5ef5395d7c6c29e00c6f3fd"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 39,
+    "sha": "fae4170a53ba5b653701a551caaf18bf8ea5432a",
+    "sha_short": "fae4170",
+    "message": "CI: fix YAML in the PHASE 05 workflow step name",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/fae4170a53ba5b653701a551caaf18bf8ea5432a"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 38,
+    "sha": "cc3892f87be8442a143fb29b0ac7eb9e23eb5125",
+    "sha_short": "cc3892f",
+    "message": "PHASE 05: inventory executable code and build the disassembly project",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/cc3892f87be8442a143fb29b0ac7eb9e23eb5125"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 37,
+    "sha": "33699f6fa226f321d7810a491785d646d3e4ee4c",
+    "sha_short": "33699f6",
+    "message": "PHASE 05: minimal MIPS32r2 decoder with a self-test and controls",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/33699f6fa226f321d7810a491785d646d3e4ee4c"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 37,
+    "sha": "60507f4fbf5c35c1b7d5774d36f34fd1c49446ad",
+    "sha_short": "60507f4",
+    "message": "PHASE 05: executable inventory, verifier and disassembly-project builder",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/60507f4fbf5c35c1b7d5774d36f34fd1c49446ad"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 37,
+    "sha": "847383549001bc14a14c8fa206c52493ca66440e",
+    "sha_short": "8473835",
+    "message": "PHASE 05: committed evidence — map, project and disassembly listings",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/847383549001bc14a14c8fa206c52493ca66440e"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 37,
+    "sha": "f5d9d6a12504d1a8f1a78955cd7e4526ff497534",
+    "sha_short": "f5d9d6a",
+    "message": "PHASE 05: tests, make targets, CI and docs",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f5d9d6a12504d1a8f1a78955cd7e4526ff497534"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 37,
+    "sha": "054764b453af40607c06201d8178a7fef62a61ce",
+    "sha_short": "054764b",
+    "message": "PHASE 05: record the executable-inventory run in the evidence ledger",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/054764b453af40607c06201d8178a7fef62a61ce"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 36,
+    "sha": "ae30ea2d85205aa2aeb5d8ac27e99ecb5d40d1c0",
+    "sha_short": "ae30ea2",
+    "message": "feat: add PHASE 05 executable inventory tooling",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/ae30ea2d85205aa2aeb5d8ac27e99ecb5d40d1c0"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 36,
+    "sha": "20e969c3adcb959ea96b399782178cdd82022135",
+    "sha_short": "20e969c",
+    "message": "docs: document PHASE 05 disassembly blocker",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/20e969c3adcb959ea96b399782178cdd82022135"
+  },
+  {
+    "repo": "THDPl-1.3.0",
+    "pr_number": 35,
+    "sha": "853eba55258895fef0b33ff2e1c3619e22109d13",
+    "sha_short": "853eba5",
+    "message": "Develop phase 05 executable inventory",
+    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/853eba55258895fef0b33ff2e1c3619e22109d13"
+  },
+  {
+    "repo": "THDPl-1.3.0",
     "pr_number": 34,
     "sha": "fbfb489225f428bac5e0b0b6f69197bb18c2a436",
     "sha_short": "fbfb489",
@@ -7174,262 +7398,6 @@
     "sha_short": "4b69596",
     "message": "Document PHASE 03 workflow and findings",
     "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/4b69596f126ccbf3f2cc02e4dad771dc24475d71"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 20,
-    "sha": "f67a159990ec4dbba5fb5ae7dea21a7915383749",
-    "sha_short": "f67a159",
-    "message": "Implement PHASE 03 payload fingerprinting",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f67a159990ec4dbba5fb5ae7dea21a7915383749"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 19,
-    "sha": "070e1e4c0a7502609b54fbefa0c5e35d84f37d49",
-    "sha_short": "070e1e4",
-    "message": "Add reproducible PHASE 03 payload scanner and carver",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/070e1e4c0a7502609b54fbefa0c5e35d84f37d49"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 19,
-    "sha": "e1067bc345619343576602c6628e401fb4fb1007",
-    "sha_short": "e1067bc",
-    "message": "Record PHASE 03 signature findings and carve manifest",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/e1067bc345619343576602c6628e401fb4fb1007"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 18,
-    "sha": "0938d2f6c4b68270c34bed3a2e2046916bdcbfc2",
-    "sha_short": "0938d2f",
-    "message": "Implement PHASE 03 payload scanning and carving",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0938d2f6c4b68270c34bed3a2e2046916bdcbfc2"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 17,
-    "sha": "9232d41046467767a9c9300cb3277d59aecd0eff",
-    "sha_short": "9232d41",
-    "message": "PHASE 02: platform probe module and CLI",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/9232d41046467767a9c9300cb3277d59aecd0eff"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 17,
-    "sha": "89a7738aa363c8f35dbc8ae35e15145fff82f633",
-    "sha_short": "89a7738",
-    "message": "PHASE 02: probe test suite (42 tests)",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/89a7738aa363c8f35dbc8ae35e15145fff82f633"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 17,
-    "sha": "a5ee95b8c645722b7d953580ccf52327389c7c01",
-    "sha_short": "a5ee95b",
-    "message": "PHASE 02: generated identification report and candidate tables",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/a5ee95b8c645722b7d953580ccf52327389c7c01"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 17,
-    "sha": "e324fc4588aef77becb526f8a679659c210878d8",
-    "sha_short": "e324fc4",
-    "message": "PHASE 02: wire the probe into Makefile, README and PLAN",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/e324fc4588aef77becb526f8a679659c210878d8"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 16,
-    "sha": "6535436808953c7d832c55a05faf3135bdf1bca0",
-    "sha_short": "6535436",
-    "message": "PHASE 02: platform/ISA identification analysis module",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6535436808953c7d832c55a05faf3135bdf1bca0"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 16,
-    "sha": "b25238d05cb22250432cea80ee361b69d1adc506",
-    "sha_short": "b25238d",
-    "message": "PHASE 02: identify_platform CLI",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/b25238d05cb22250432cea80ee361b69d1adc506"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 16,
-    "sha": "92c5a2fc347c1fb1f0dc0284e3c1306a584c5efb",
-    "sha_short": "92c5a2f",
-    "message": "PHASE 02: test suite (53 tests, three layers)",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/92c5a2fc347c1fb1f0dc0284e3c1306a584c5efb"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 16,
-    "sha": "fee4b4dd7829a6c68dde2ca8f5b9accf3238bfa5",
-    "sha_short": "fee4b4d",
-    "message": "PHASE 02: make targets",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/fee4b4dd7829a6c68dde2ca8f5b9accf3238bfa5"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 16,
-    "sha": "587f0b4b059d48140ffeefce24d269247979e679",
-    "sha_short": "587f0b4",
-    "message": "PHASE 02: committed report products",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/587f0b4b059d48140ffeefce24d269247979e679"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 15,
-    "sha": "841d122f5518665666f2aae62206f67501de240f",
-    "sha_short": "841d122",
-    "message": "Add evidence-bounded PHASE 02 platform analysis",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/841d122f5518665666f2aae62206f67501de240f"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 14,
-    "sha": "58d3961877ac5bf042756f49f30225c6e668c571",
-    "sha_short": "58d3961",
-    "message": "feat(phase02): add platform evidence analyzer",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/58d3961877ac5bf042756f49f30225c6e668c571"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 14,
-    "sha": "57984110ed8acdf11e0ef7309b86b7194eae5578",
-    "sha_short": "5798411",
-    "message": "docs(phase02): record provisional SPHE15xx findings",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/57984110ed8acdf11e0ef7309b86b7194eae5578"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 13,
-    "sha": "96e04fb85946a79b01a029e49e952dafab369a6c",
-    "sha_short": "96e04fb",
-    "message": "PHASE 02: add platform/architecture identification module",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/96e04fb85946a79b01a029e49e952dafab369a6c"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 13,
-    "sha": "23c76c4e3c0f6edb1c27ed6bce84aa1c628f56d1",
-    "sha_short": "23c76c4",
-    "message": "PHASE 02: add identify_platform CLI and Makefile phase02 targets",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/23c76c4e3c0f6edb1c27ed6bce84aa1c628f56d1"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 13,
-    "sha": "0131bc13c6fbefa44d44e382254c88700adb9aa8",
-    "sha_short": "0131bc1",
-    "message": "PHASE 02: add platform-identification report and its provenance",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0131bc13c6fbefa44d44e382254c88700adb9aa8"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 13,
-    "sha": "02a72ac6dff76903ba402ad708c9df1624bb1af6",
-    "sha_short": "02a72ac",
-    "message": "PHASE 02: add test suite for platform/architecture identification",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/02a72ac6dff76903ba402ad708c9df1624bb1af6"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 12,
-    "sha": "752826772d4a7c884d72047691efdb36fabdf62f",
-    "sha_short": "7528267",
-    "message": "PHASE 02: add platform-identification tooling (ISA heuristics, header parse, memory map)",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/752826772d4a7c884d72047691efdb36fabdf62f"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 12,
-    "sha": "2b15d271a334aaf98168fda36647ea7c9432b247",
-    "sha_short": "2b15d27",
-    "message": "PHASE 02: add platform-identification report and evidence (SPHE15 family, MIPS LE probable, load addr unresolved)",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2b15d271a334aaf98168fda36647ea7c9432b247"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 12,
-    "sha": "e6b8e5a09e804e646bb849d1d9a097f36875dd51",
-    "sha_short": "e6b8e5a",
-    "message": "PHASE 02: wire Makefile phase02 targets, README status, tests (121 tests) and CI",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/e6b8e5a09e804e646bb849d1d9a097f36875dd51"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 11,
-    "sha": "83dfe08f3372cf396d3b9a4a25a87ba60b97c2bf",
-    "sha_short": "83dfe08",
-    "message": "Make PHASE 01 report deterministic and fix CI",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/83dfe08f3372cf396d3b9a4a25a87ba60b97c2bf"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 11,
-    "sha": "7b86471082e345512a823bea382be62d04e24a32",
-    "sha_short": "7b86471",
-    "message": "CI: scan with --no-log so the evidence ledger is not dirtied by the stale check",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7b86471082e345512a823bea382be62d04e24a32"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 10,
-    "sha": "6f0b7a718ff9da5bb8458f6255008c5247bc2da8",
-    "sha_short": "6f0b7a7",
-    "message": "PHASE 01: parse the container and map every byte",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6f0b7a718ff9da5bb8458f6255008c5247bc2da8"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 9,
-    "sha": "1f3c2a3a1280d12db178627d3b805b452ba74713",
-    "sha_short": "1f3c2a3",
-    "message": "Implement PHASE 01 firmware region scanner",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/1f3c2a3a1280d12db178627d3b805b452ba74713"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 8,
-    "sha": "8a6452418bbfb95c54fa606214471f1a2acf1335",
-    "sha_short": "8a64524",
-    "message": "PHASE 01: parse container and map every byte",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/8a6452418bbfb95c54fa606214471f1a2acf1335"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 7,
-    "sha": "f82e862cfb35cd5bdcf335d88bdb0cbbc6c5f07f",
-    "sha_short": "f82e862",
-    "message": "PHASE 01: container parse / byte-accurate region map",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f82e862cfb35cd5bdcf335d88bdb0cbbc6c5f07f"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 6,
-    "sha": "2fa4c6a87f3cd13542fbac062ffcb112ddb6fced",
-    "sha_short": "2fa4c6a",
-    "message": "Implement PHASE 01 firmware container scan",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2fa4c6a87f3cd13542fbac062ffcb112ddb6fced"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 6,
-    "sha": "a4eebac4a41021a3dab1f2c5bcdbccdc23b07c85",
-    "sha_short": "a4eebac",
-    "message": "Refresh baseline provenance after PHASE 01 scan",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/a4eebac4a41021a3dab1f2c5bcdbccdc23b07c85"
-  },
-  {
-    "repo": "THDPl-1.3.0",
-    "pr_number": 5,
-    "sha": "ee9f74ba642caf0c4bb5244e906edd1398f7e086",
-    "sha_short": "ee9f74b",
-    "message": "PHASE 00: preserve evidence and establish baseline",
-    "url": "https://github.com/havaianasdestruido/THDPl-1.3.0/commit/ee9f74ba642caf0c4bb5244e906edd1398f7e086"
   },
   {
     "repo": "The-Simpsons-Hit-and-Run-web",

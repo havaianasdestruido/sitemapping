@@ -542,7 +542,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 19399203,
+    "bytes": 19400964,
     "percent": 98.2
   },
   {
@@ -3938,13 +3938,13 @@
   {
     "repo": "THDPl-1.3.0",
     "language": "Python",
-    "bytes": 465047,
+    "bytes": 823554,
     "percent": 99.0
   },
   {
     "repo": "THDPl-1.3.0",
     "language": "Makefile",
-    "bytes": 4806,
+    "bytes": 8303,
     "percent": 1.0
   },
   {

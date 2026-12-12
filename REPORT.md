@@ -4,7 +4,7 @@
 
 > fka\. PatoFlamejantetv\/UltimateQuack
 
-**Generated:** 2026-12-11 12:50:52 UTC
+**Generated:** 2026-12-12 12:59:21 UTC
 **Public Repositories:** 177
 
 ---
@@ -352,6 +352,9 @@
     - ### 🔀 Pull Requests
       - **Open PRs** (0)
       - **Closed PRs** (20)
+        - ✅ Merged [\#422 chore\(ci\)\: remove wiki docs mirror workflow](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/422>) — havaianasdestruido (2026\-12\-11) `arena/405b4c42-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [8a9dd00](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/8a9dd00922505ee11c8bc33fad8dd2a449c9b8b7>) chore\(ci\)\: remove wiki docs mirror workflow
         - ✅ Merged [\#421 docs\(todo\)\: add Python Scripting API native stdlib &amp; ModSecu](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/421>) — havaianasdestruido (2026\-12\-06) `arena/99421d36-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [101b333](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/101b33327d86804ed8c99905773b76217c46937d>) docs\(todo\)\: add Python Scripting API native stdlib &amp; securit
@@ -419,9 +422,6 @@
         - ✅ Merged [\#402 softmodding\: expose phoenix\_system queries across Lua, Pytho](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/402>) — havaianasdestruido (2026\-11\-25) `arena/a9e7694b-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [5c3ad8c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5c3ad8cfe245d2346cddd9ee3e2b99f8807242cf>) softmodding\: expose debug\.system\.SystemInfo queries across L
-        - ✅ Merged [\#401 feat\(debug\)\: stdfire self\-test page in the Super Secret Debu](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/401>) — havaianasdestruido (2026\-11\-25) `arena/4fa568fa-fnf-phoenix-engine` → `main`
-          - 📝 1 commit(s) in this PR
-            - [62ab802](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/62ab8029a8677cdc950d83b900e14ada9255a150>) feat\(debug\)\: add stdfire self\-test page to the Super Secret
 
     - ### 🍴 Forks (0)
 
@@ -432,7 +432,7 @@
 
     - ### 👥 Contributors (30)
       - [@JordanSantiagoYT](<https://github.com/JordanSantiagoYT>) — 1227 commit(s)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 1113 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 1115 commit(s)
       - [@moxie\-coder](<https://github.com/moxie-coder>) — 487 commit(s)
       - [@ShadowMario](<https://github.com/ShadowMario>) — 363 commit(s)
       - [@TheStinkern](<https://github.com/TheStinkern>) — 122 commit(s)
@@ -464,8 +464,8 @@
 
     - ### 🏷️ Releases (12)
       - [v0\.0\.2\-beta](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-beta>) — 2026\-12\-03 _(pre-release)_
-        - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk>) — 278.04 MB, 8 downloads
-        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip>) — 294.24 MB, 5 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk>) — 278.04 MB, 10 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip>) — 294.24 MB, 6 downloads
       - [v0\.0\.2\-prebeta](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-prebeta>) — 2026\-11\-25 _(pre-release)_
       - [v0\.0\.2\-alpha](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-alpha>) — 2026\-11\-21 _(pre-release)_
         - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-alpha/FNF-Phoenix-Engine-android.apk>) — 275.93 MB, 5 downloads
@@ -474,7 +474,7 @@
         - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-prealpha/FNF-Phoenix-Engine-android.apk>) — 275.92 MB, 3 downloads
         - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-prealpha/FNF-Phoenix-Engine-windows.zip>) — 289.95 MB, 1 downloads
       - [0\.0\.1\-hotfix\.1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/0.0.1-hotfix.1>) — 2026\-11\-07
-        - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-android.apk>) — 234.94 MB, 25 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-android.apk>) — 234.94 MB, 33 downloads
         - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/0.0.1-hotfix.1/FNF-Phoenix-Engine-windows.zip>) — 194.15 MB, 15 downloads
       - [\[HOTFIX PENDING\] finally, v0\.0\.1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.1-for-real>) — 2026\-11\-04
       - [v0\.0\.1\-release\-before\-i\-fix\-the\-changelog\-thing](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.1>) — 2026\-11\-03 _(pre-release)_
@@ -1714,9 +1714,10 @@
           - [ac4062c](<https://github.com/havaianasdestruido/top100/commit/ac4062c58a8d1d1c24a388af0a498fafafe7ad32>) data\: update top repos data \(2026\-10\-20 14\:00 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [4865078](<https://github.com/havaianasdestruido/top100/commit/48650789e6a0107421e3277b9bc95f9798605c17>) data\: update top repos data \(2026\-10\-20 08\:59 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [2f99c1f](<https://github.com/havaianasdestruido/top100/commit/2f99c1f99f46fa18c33b5dd7020271e5c56e2b9e>) data\: update top repos data \(2026\-10\-20 03\:26 UTC\) — github\-actions\[bot\] (2026\-10\-20)
-      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `e24cae7`
+      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `e5e2639`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/top100/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/top100/commits/main>)
+          - [e5e2639](<https://github.com/havaianasdestruido/top100/commit/e5e2639ec5904976338b47aef5eeadc321c788b2>) data\: update top repos data \(2026\-12\-12 12\:43 UTC\) — github\-actions\[bot\] (2026\-12\-12)
           - [e24cae7](<https://github.com/havaianasdestruido/top100/commit/e24cae7216e49552b5b38749538304cf40acc1e7>) data\: update top repos data \(2026\-12\-11 12\:34 UTC\) — github\-actions\[bot\] (2026\-12\-11)
           - [6beeb98](<https://github.com/havaianasdestruido/top100/commit/6beeb9882d365d9f13663798ed3b8fb3d7dca053>) data\: update top repos data \(2026\-12\-10 11\:50 UTC\) — github\-actions\[bot\] (2026\-12\-10)
           - [4dcc459](<https://github.com/havaianasdestruido/top100/commit/4dcc459e448afeda36e70bec744712501bf70408>) data\: update top repos data \(2026\-12\-09 08\:15 UTC\) — github\-actions\[bot\] (2026\-12\-09)
@@ -1726,8 +1727,8 @@
           - [9334393](<https://github.com/havaianasdestruido/top100/commit/9334393b3bb5120f33b9c80d49fc3654c6b48720>) fix\(ci\)\: stop the data workflow crashing on PL\/I and empty languages — havaianasdestruido (2026\-12\-07)
           - [2251d6f](<https://github.com/havaianasdestruido/top100/commit/2251d6f05cb40f5a55a97000e53a1c520dc7964d>) Merge pull request \#5 from havaianasdestruido\/arena\/516cf40e\-top100 — PatoFlamejanteTV (2026\-12\-07)
           - [3e45928](<https://github.com/havaianasdestruido/top100/commit/3e4592840a951b6c3ea3b5f8cbb07392550eeea0>) Support publishing newly fetched languages — havaianasdestruido (2026\-12\-07)
-          - [db47bea](<https://github.com/havaianasdestruido/top100/commit/db47bea2de1032544c8952264352f8d9d20641d0>) now it searches up for more programming languages — PatoFlamejanteTV (2026\-12\-07)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=cad5720f54676044aabca1a024efb125d33d3519+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=8db9e0496efe2425d15a0100fe40c1336ef59b38+34>)
+          - [cad5720](<https://github.com/havaianasdestruido/top100/commit/cad5720f54676044aabca1a024efb125d33d3519>) data\: update top repos data \(2026\-11\-26 23\:44 UTC\) — github\-actions\[bot\] (2026\-11\-26)
           - [6731d01](<https://github.com/havaianasdestruido/top100/commit/6731d0165203ae30d05854f5408ac92c1b18ffbd>) data\: update top repos data \(2026\-11\-26 15\:00 UTC\) — github\-actions\[bot\] (2026\-11\-26)
           - [aa126f8](<https://github.com/havaianasdestruido/top100/commit/aa126f8fe56fc494743b60ccf316c6ec00c88759>) data\: update top repos data \(2026\-11\-26 04\:55 UTC\) — github\-actions\[bot\] (2026\-11\-26)
           - [59c608d](<https://github.com/havaianasdestruido/top100/commit/59c608d3624d3074ca41b96966d3e0d2b6775dbf>) data\: update top repos data \(2026\-11\-25 22\:24 UTC\) — github\-actions\[bot\] (2026\-11\-25)
@@ -1737,8 +1738,8 @@
           - [73d6d20](<https://github.com/havaianasdestruido/top100/commit/73d6d207b48a60ada43b5d01825eae426b0fc391>) data\: update top repos data \(2026\-11\-24 05\:56 UTC\) — github\-actions\[bot\] (2026\-11\-24)
           - [bcd72f6](<https://github.com/havaianasdestruido/top100/commit/bcd72f683fec30cf0175346d3d12125fbd38671b>) data\: update top repos data \(2026\-11\-23 21\:12 UTC\) — github\-actions\[bot\] (2026\-11\-23)
           - [ca72c17](<https://github.com/havaianasdestruido/top100/commit/ca72c17fd635ec634d773d096d6c68e8b64f4fd0>) data\: update top repos data \(2026\-11\-23 08\:55 UTC\) — github\-actions\[bot\] (2026\-11\-23)
-          - [e1dd771](<https://github.com/havaianasdestruido/top100/commit/e1dd771333f7edb2b56d55239120762edf073d13>) data\: update top repos data \(2026\-11\-23 00\:48 UTC\) — github\-actions\[bot\] (2026\-11\-23)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=5f514adcc87b4eef1f6c33e4e52625e3b732cb30+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=fcf8ae6a066b1bac378d52c77da67482d11c1f13+34>)
+          - [5f514ad](<https://github.com/havaianasdestruido/top100/commit/5f514adcc87b4eef1f6c33e4e52625e3b732cb30>) data\: update top repos data \(2026\-11\-17 13\:03 UTC\) — github\-actions\[bot\] (2026\-11\-17)
           - [66e38e3](<https://github.com/havaianasdestruido/top100/commit/66e38e36e422ad15940c6b0537b7f9755b5e4424>) data\: update top repos data \(2026\-11\-17 03\:41 UTC\) — github\-actions\[bot\] (2026\-11\-17)
           - [87a15e4](<https://github.com/havaianasdestruido/top100/commit/87a15e4a1cfdc9ae6c42e21a0744b8dc3dc43169>) data\: update top repos data \(2026\-11\-16 20\:17 UTC\) — github\-actions\[bot\] (2026\-11\-16)
           - [1fa2699](<https://github.com/havaianasdestruido/top100/commit/1fa26991d5c9fd82de863edfa2a0ebe626d92a3d>) data\: update top repos data \(2026\-11\-16 09\:26 UTC\) — github\-actions\[bot\] (2026\-11\-16)
@@ -1748,8 +1749,8 @@
           - [e7de231](<https://github.com/havaianasdestruido/top100/commit/e7de231652647283607a8090cb35c9b42a6df516>) data\: update top repos data \(2026\-11\-15 09\:09 UTC\) — github\-actions\[bot\] (2026\-11\-15)
           - [92ad150](<https://github.com/havaianasdestruido/top100/commit/92ad15044a03d740f89159acd12073715c21b26a>) data\: update top repos data \(2026\-11\-15 01\:45 UTC\) — github\-actions\[bot\] (2026\-11\-15)
           - [45f19b0](<https://github.com/havaianasdestruido/top100/commit/45f19b0a9099b3a8c83ec6c57cfbd2ac9fc2eb65>) data\: update top repos data \(2026\-11\-14 21\:22 UTC\) — github\-actions\[bot\] (2026\-11\-14)
-          - [29e0d5c](<https://github.com/havaianasdestruido/top100/commit/29e0d5c5ab6b0c8360c6e77ba36e66807a9ec917>) data\: update top repos data \(2026\-11\-14 16\:59 UTC\) — github\-actions\[bot\] (2026\-11\-14)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=89aa04d85e51697517234d7f4f79e70705b9e564+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=22543550956a7c758e693f5c23cc209ee5a8d7fa+34>)
+          - [89aa04d](<https://github.com/havaianasdestruido/top100/commit/89aa04d85e51697517234d7f4f79e70705b9e564>) data\: update top repos data \(2026\-11\-07 16\:50 UTC\) — github\-actions\[bot\] (2026\-11\-07)
           - [5333e9f](<https://github.com/havaianasdestruido/top100/commit/5333e9f44250514f47ebd990e65f497dee293d07>) fix\? — PatoFlamejanteTV (2026\-11\-07)
           - [fdc6afd](<https://github.com/havaianasdestruido/top100/commit/fdc6afdaab9f16762a94a2839eabde179582c027>) data\: update top repos data \(2026\-11\-07 14\:44 UTC\) — github\-actions\[bot\] (2026\-11\-07)
           - [345b81b](<https://github.com/havaianasdestruido/top100/commit/345b81b7a8ae03a76f8300a04df924bb22df7d6e>) Update run\.yml — PatoFlamejanteTV (2026\-11\-07)
@@ -1759,7 +1760,6 @@
           - [f54c490](<https://github.com/havaianasdestruido/top100/commit/f54c490e41a8f15153c1d2a2dd2663542e207a70>) data\: update top repos data \(2026\-10\-22 01\:04 UTC\) — github\-actions\[bot\] (2026\-10\-22)
           - [a6523a6](<https://github.com/havaianasdestruido/top100/commit/a6523a6dc3f7794d6c24393309885358c72f5e61>) data\: update top repos data \(2026\-10\-21 22\:53 UTC\) — github\-actions\[bot\] (2026\-10\-21)
           - [ec0a69e](<https://github.com/havaianasdestruido/top100/commit/ec0a69e62a02e8c72b8e1195f26a5a3c0fe58adf>) data\: update top repos data \(2026\-10\-21 19\:46 UTC\) — github\-actions\[bot\] (2026\-10\-21)
-          - [f51b9a9](<https://github.com/havaianasdestruido/top100/commit/f51b9a959c8f7f443d7d4b4e1bff63496efcf89e>) data\: update top repos data \(2026\-10\-21 15\:44 UTC\) — github\-actions\[bot\] (2026\-10\-21)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -1797,13 +1797,13 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 274 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 275 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 36 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `HTML` — 98.2% (19,399,203 bytes)
+      - `HTML` — 98.2% (19,400,964 bytes)
       - `Python` — 0.9% (178,872 bytes)
       - `JavaScript` — 0.8% (164,019 bytes)
       - `CSS` — 0.0% (6,452 bytes)
@@ -3911,9 +3911,10 @@
           - [783b78a](<https://github.com/havaianasdestruido/sitemapping/commit/783b78ae71506c097fc8ad65e981819917b7abda>) 📊 \[2026\-09\-25 09\:19\:05 UTC\] — GitHub Action Bot (2026\-09\-25)
           - [cc16745](<https://github.com/havaianasdestruido/sitemapping/commit/cc16745125e692db6671d90fd9388171dcffa0aa>) 📊 \[2026\-09\-25 02\:35\:41 UTC\] — GitHub Action Bot (2026\-09\-25)
           - [4b5856c](<https://github.com/havaianasdestruido/sitemapping/commit/4b5856ca80911a4343ef9f62e444dcc7dbdd49c6>) 📊 \[2026\-09\-24 22\:54\:09 UTC\] — GitHub Action Bot (2026\-09\-24)
-      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `d4354d8`
+      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `704fe22`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
+          - [704fe22](<https://github.com/havaianasdestruido/sitemapping/commit/704fe2249a25601d335700f71f68ed4476a38a92>) 📊 \[2026\-12\-11 12\:55\:21 UTC\] — GitHub Action Bot (2026\-12\-11)
           - [d4354d8](<https://github.com/havaianasdestruido/sitemapping/commit/d4354d81622f916567e229b4093368d27c08a1ce>) 📊 \[2026\-12\-10 12\:10\:53 UTC\] — GitHub Action Bot (2026\-12\-10)
           - [79f3c7f](<https://github.com/havaianasdestruido/sitemapping/commit/79f3c7f55c6302e0ad9f9ddf7671937960232096>) 📊 \[2026\-12\-09 08\:42\:10 UTC\] — GitHub Action Bot (2026\-12\-09)
           - [2bc540d](<https://github.com/havaianasdestruido/sitemapping/commit/2bc540d314c3534ebaacbc8409dc492d8a662742>) 📊 \[2026\-12\-08 09\:07\:35 UTC\] — GitHub Action Bot (2026\-12\-08)
@@ -3923,8 +3924,8 @@
           - [9673b7e](<https://github.com/havaianasdestruido/sitemapping/commit/9673b7e7200294d1bd4a835f70798b2634a41f1f>) 📊 \[2026\-12\-04 12\:09\:21 UTC\] — GitHub Action Bot (2026\-12\-04)
           - [6db0c02](<https://github.com/havaianasdestruido/sitemapping/commit/6db0c02546b84e9a0ab26c19fda5ab601fffa383>) 📊 \[2026\-12\-03 22\:57\:34 UTC\] — GitHub Action Bot (2026\-12\-03)
           - [37383bf](<https://github.com/havaianasdestruido/sitemapping/commit/37383bfab321c3d2d653682c884f1764949b26eb>) 📊 \[2026\-12\-02 19\:18\:58 UTC\] — GitHub Action Bot (2026\-12\-02)
-          - [3e6afb7](<https://github.com/havaianasdestruido/sitemapping/commit/3e6afb73ef5bbf110638d9aa9478603925c7e0d3>) 📊 \[2026\-12\-01 13\:11\:06 UTC\] — GitHub Action Bot (2026\-12\-01)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=3ff9652fb065bfd646aaff7a92e5a482f8183db3+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=df3a3357194d8eb5e8a4399166d29f6b83056ed4+34>)
+          - [3ff9652](<https://github.com/havaianasdestruido/sitemapping/commit/3ff9652fb065bfd646aaff7a92e5a482f8183db3>) 📊 \[2026\-10\-18 18\:46\:39 UTC\] — GitHub Action Bot (2026\-10\-18)
           - [c5001ca](<https://github.com/havaianasdestruido/sitemapping/commit/c5001cadd41cfc3eaf5160cd6dd895fc488c10a4>) 📊 \[2026\-10\-18 15\:19\:58 UTC\] — GitHub Action Bot (2026\-10\-18)
           - [459ad47](<https://github.com/havaianasdestruido/sitemapping/commit/459ad4731f3c6b0e0dfbb919d269f99f52b375fe>) 📊 \[2026\-10\-18 08\:33\:24 UTC\] — GitHub Action Bot (2026\-10\-18)
           - [7b11fef](<https://github.com/havaianasdestruido/sitemapping/commit/7b11fef76656e3b0e48e403745ff97bfe4a15b1e>) 📊 \[2026\-10\-18 02\:15\:55 UTC\] — GitHub Action Bot (2026\-10\-18)
@@ -3934,8 +3935,8 @@
           - [45199d7](<https://github.com/havaianasdestruido/sitemapping/commit/45199d75eddb6dd047692b72ca5fbaad8bec162c>) 📊 \[2026\-10\-17 08\:22\:02 UTC\] — GitHub Action Bot (2026\-10\-17)
           - [e78ba01](<https://github.com/havaianasdestruido/sitemapping/commit/e78ba01d83c1f0e5601cae75f5c649a12f370e39>) 📊 \[2026\-10\-17 02\:19\:16 UTC\] — GitHub Action Bot (2026\-10\-17)
           - [821006e](<https://github.com/havaianasdestruido/sitemapping/commit/821006e52cef6ff361addf2ad286ed2dda2ceb02>) 📊 \[2026\-10\-16 22\:30\:56 UTC\] — GitHub Action Bot (2026\-10\-16)
-          - [693a41e](<https://github.com/havaianasdestruido/sitemapping/commit/693a41e09c60220482c3cfda96109b15c1439153>) 📊 \[2026\-10\-16 19\:19\:13 UTC\] — GitHub Action Bot (2026\-10\-16)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=5f82fb1cadf9f18b456db10fa73231d0346d72f0+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=2301beb3fbe72c2e1edaf00df17e7652761b0c94+34>)
+          - [5f82fb1](<https://github.com/havaianasdestruido/sitemapping/commit/5f82fb1cadf9f18b456db10fa73231d0346d72f0>) 📊 \[2026\-10\-10 10\:22\:38 UTC\] — GitHub Action Bot (2026\-10\-10)
           - [5ef3ce4](<https://github.com/havaianasdestruido/sitemapping/commit/5ef3ce43484f644b822119cc842575350f9dd4b0>) 📊 \[2026\-10\-10 03\:32\:08 UTC\] — GitHub Action Bot (2026\-10\-10)
           - [60a1f90](<https://github.com/havaianasdestruido/sitemapping/commit/60a1f902b65000512b8d3537353e2dab5276e9da>) 📊 \[2026\-10\-09 23\:50\:04 UTC\] — GitHub Action Bot (2026\-10\-09)
           - [5926ab8](<https://github.com/havaianasdestruido/sitemapping/commit/5926ab8c5dcb4b0a186782255c2ef9e4f78a3090>) 📊 \[2026\-10\-09 17\:55\:00 UTC\] — GitHub Action Bot (2026\-10\-09)
@@ -3945,8 +3946,8 @@
           - [2adbc6e](<https://github.com/havaianasdestruido/sitemapping/commit/2adbc6ee7117a82c375da2d71ca7d510d64ef47a>) Merge pull request \#1 from havaianasdestruido\/arena\/6a1ac155\-sitemapping — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-08)
           - [a63fb24](<https://github.com/havaianasdestruido/sitemapping/commit/a63fb24f0350fb2099eaa99501410f1c43c9e5b2>) Implement secure WebMCP report explorer — havaianasdestruido (2026\-10\-08)
           - [57b03e8](<https://github.com/havaianasdestruido/sitemapping/commit/57b03e84f1b6c83b073d82732643d530a05e14ff>) 📊 \[2026\-10\-08 18\:19\:13 UTC\] — GitHub Action Bot (2026\-10\-08)
-          - [0a791f6](<https://github.com/havaianasdestruido/sitemapping/commit/0a791f6e30cc6f4017dc588230ce1172439cfb79>) 📊 \[2026\-10\-08 03\:58\:56 UTC\] — GitHub Action Bot (2026\-10\-08)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=262cd526f9ec81c70e67dc924dc20f6cd98c1ff0+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=2e4df37ec2445a61595a4df939b7e0add5056f59+34>)
+          - [262cd52](<https://github.com/havaianasdestruido/sitemapping/commit/262cd526f9ec81c70e67dc924dc20f6cd98c1ff0>) 📊 \[2026\-10\-01 03\:14\:11 UTC\] — GitHub Action Bot (2026\-10\-01)
           - [8419335](<https://github.com/havaianasdestruido/sitemapping/commit/84193355c6cfd1f9083dbc988f3abf077ecfc7d5>) 📊 \[2026\-09\-30 23\:26\:40 UTC\] — GitHub Action Bot (2026\-09\-30)
           - [b500c6d](<https://github.com/havaianasdestruido/sitemapping/commit/b500c6d104ff01ca9275e465b0a90fff25bec2a1>) 📊 \[2026\-09\-30 17\:21\:01 UTC\] — GitHub Action Bot (2026\-09\-30)
           - [1e44d47](<https://github.com/havaianasdestruido/sitemapping/commit/1e44d471cddb8fe37676cf595053ac187c64f48a>) 📊 \[2026\-09\-30 10\:11\:23 UTC\] — GitHub Action Bot (2026\-09\-30)
@@ -3956,7 +3957,6 @@
           - [026ac8c](<https://github.com/havaianasdestruido/sitemapping/commit/026ac8cc975a2e24a2885633842142d1ee516c05>) 📊 \[2026\-09\-29 10\:20\:25 UTC\] — GitHub Action Bot (2026\-09\-29)
           - [5503f13](<https://github.com/havaianasdestruido/sitemapping/commit/5503f13b1bbe70157abbde3b764ccad913d09f99>) 📊 \[2026\-09\-29 00\:10\:46 UTC\] — GitHub Action Bot (2026\-09\-29)
           - [1cafda7](<https://github.com/havaianasdestruido/sitemapping/commit/1cafda728e4c10d10556283d3878e091f8421420>) 📊 \[2026\-09\-28 19\:04\:43 UTC\] — GitHub Action Bot (2026\-09\-28)
-          - [b148e3d](<https://github.com/havaianasdestruido/sitemapping/commit/b148e3dc14c26c724320306ef442854f5806542b>) 📊 \[2026\-09\-28 10\:23\:32 UTC\] — GitHub Action Bot (2026\-09\-28)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -3980,7 +3980,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@actions\-user](<https://github.com/actions-user>) — 159 commit(s)
+      - [@actions\-user](<https://github.com/actions-user>) — 160 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 28 commit(s)
 
     - ### 🏷️ Releases (2)
@@ -8068,9 +8068,10 @@
           - [142c8b0](<https://github.com/havaianasdestruido/ftping/commit/142c8b05c030beb189df97ff43e858374df0fcfa>) Merge pull request \#1 from havaianasdestruido\/arena\/1b8691df\-ftping — PatoFlamejanteTV (2026\-10\-13)
           - [52a3b2e](<https://github.com/havaianasdestruido/ftping/commit/52a3b2ed292a9c8c3d57a64b8610fe3e9153c5b1>) Add daily FTP reachability reports — havaianasdestruido (2026\-10\-13)
           - [2db46a8](<https://github.com/havaianasdestruido/ftping/commit/2db46a8d9c1651feaa71d4d2eabcba9a27d374fb>) Initial commit — PatoFlamejanteTV (2026\-10\-13)
-      - [main](<https://github.com/havaianasdestruido/ftping/tree/main>) _(default)_ — HEAD: `2dd2f0c`
+      - [main](<https://github.com/havaianasdestruido/ftping/tree/main>) _(default)_ — HEAD: `6959dc3`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/ftping/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/ftping/commits/main>)
+          - [6959dc3](<https://github.com/havaianasdestruido/ftping/commit/6959dc34a6d1ef908777a3741669fc2dbd5a6c1f>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-11)
           - [2dd2f0c](<https://github.com/havaianasdestruido/ftping/commit/2dd2f0c1e9d8764f63d8e7a475eba73382b1d9e1>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-10)
           - [1dbf8c3](<https://github.com/havaianasdestruido/ftping/commit/1dbf8c3baec57bca86e956275243ec448b94281d>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-09)
           - [fc0e6e1](<https://github.com/havaianasdestruido/ftping/commit/fc0e6e182d861694294909f0366d1f4d1b0df0af>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-08)
@@ -8080,8 +8081,8 @@
           - [cc35b54](<https://github.com/havaianasdestruido/ftping/commit/cc35b5448b3e9ef84a3be0d3987d88f841345316>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-04)
           - [7d3602e](<https://github.com/havaianasdestruido/ftping/commit/7d3602ecfae36add5035ed211fc9d3687594329d>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-03)
           - [535c2b4](<https://github.com/havaianasdestruido/ftping/commit/535c2b4d7e2778552db3c6366ff3e8f7471f1504>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-02)
-          - [7ab1c60](<https://github.com/havaianasdestruido/ftping/commit/7ab1c6091e336ef128638178bc6241f1eaf61f63>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-01)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/ftping/commits/main/?after=63cf6ec7b1f9937507922e7c10adf6f2fbe309d7+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/ftping/commits/main/?after=ec540c0ad71cbaf96f64098ac6cb828cd753dade+34>)
+          - [63cf6ec](<https://github.com/havaianasdestruido/ftping/commit/63cf6ec7b1f9937507922e7c10adf6f2fbe309d7>) Update daily\-ftp\-ping\.yml — PatoFlamejanteTV (2026\-11\-07)
           - [e10c305](<https://github.com/havaianasdestruido/ftping/commit/e10c30587afcba62b8422cfded525eb1df99d611>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-31)
           - [35fd81b](<https://github.com/havaianasdestruido/ftping/commit/35fd81b8b585546375359d08cf6d895d6821e5ed>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-22)
           - [041f296](<https://github.com/havaianasdestruido/ftping/commit/041f296f5b4674b6acd5756190a36c67b09a970f>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-21)
@@ -8091,7 +8092,6 @@
           - [0de0ded](<https://github.com/havaianasdestruido/ftping/commit/0de0dedf0e8bc7b647f4bafd597bfec8245b5203>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-17)
           - [c7e3d01](<https://github.com/havaianasdestruido/ftping/commit/c7e3d0155fe0fb04076eabef64f859635480b44f>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-16)
           - [284c698](<https://github.com/havaianasdestruido/ftping/commit/284c698941df27f2adc385d165b1e70988cd5004>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-15)
-          - [a045a84](<https://github.com/havaianasdestruido/ftping/commit/a045a8433af55f49c30d0afd40407615a035a9e6>) Merge pull request \#6 from havaianasdestruido\/arena\/3e89e2c3\-ftping — PatoFlamejanteTV (2026\-10\-14)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -8126,7 +8126,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 45 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 46 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 15 commit(s)
 
     - ### 🏷️ Releases (0)
@@ -17480,9 +17480,9 @@
 
 - ## [THDPl\-1\.3\.0](<https://github.com/havaianasdestruido/THDPl-1.3.0>)
   > Troy HD Platinum v1\.3\.0
-  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 10 open issues | 💻 Python | 📅 Created: 2026-12-08 | 🔄 Updated: 2026-12-08
+  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 4 open issues | 💻 Python | 📅 Created: 2026-12-08 | 🔄 Updated: 2026-12-08
 
-    - ### 🌿 Branches (35)
+    - ### 🌿 Branches (45)
       - [arena\/a2d687b8\-thdpl\-1\-3\-0](<https://github.com/havaianasdestruido/THDPl-1.3.0/tree/arena/a2d687b8-thdpl-1-3-0>) — HEAD: `6f0b7a7`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/THDPl-1.3.0/commits/arena/a2d687b8-thdpl-1-3-0>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/THDPl-1.3.0/commits/arena/a2d687b8-thdpl-1-3-0>)
@@ -17578,70 +17578,118 @@
           - [3a8cefe](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3a8cefef7d3a73994d108a45b9c9459233fdb421>) Create readme\.txt — PatoFlamejanteTV (2026\-12\-08)
           - [41d025e](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/41d025e06e771f3308c8429ac545e21bd12b7210>) Create PLAN\.md — PatoFlamejanteTV (2026\-12\-08)
           - [454b76d](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/454b76d6e14203c9c206a897293142e23f733222>) Initial commit — PatoFlamejanteTV (2026\-12\-08)
-      - …and 27 more — [View all branches](<https://github.com/havaianasdestruido/THDPl-1.3.0/branches>)
+      - …and 37 more — [View all branches](<https://github.com/havaianasdestruido/THDPl-1.3.0/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
       - **Closed Issues** (0)
 
     - ### 🔀 Pull Requests
-      - **Open PRs** (10)
-        - 🟢 Open [\#34 PHASE 04\: recover any compression, encryption or obfuscation](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/34>) — havaianasdestruido (2026\-12\-10) `arena/dc57aa16-thdpl-1-3-0` → `main`
+      - **Open PRs** (4)
+        - 🟢 Open [\#44 PHASE 06\: boot flow, OS\/runtime boundaries and module relati](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/44>) — havaianasdestruido (2026\-12\-11) `arena/c48460f7-thdpl-1-3-0` → `main`
+          - 📝 3 commit(s) in this PR
+            - [c26a96b](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/c26a96b7193bb529ba3c69334c233e1c2406d1e5>) PHASE 06\: boot\-flow model, module map and structural referen
+            - [2745ebc](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2745ebccf5525c5c411d4d86a04185c0f42e89f7>) PHASE 06\: committed boot\-flow report, module map and analysi
+            - [059a696](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/059a696809d86b3ebee5cf29bd318dffb90b0b53>) PHASE 06\: make targets, CI workflow and documentation
+        - 🟢 Open [\#43 PHASE 06\: boot flow, OS\/runtime boundaries and module relati](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/43>) — havaianasdestruido (2026\-12\-11) `arena/353e6b35-thdpl-1-3-0` → `main`
+          - 📝 1 commit(s) in this PR
+            - [2466baa](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2466baad93d97013771b393f3d9f3c5bc81c0735>) PHASE 06\: boot flow, OS\/runtime boundaries and module relati
+        - 🟢 Open [\#42 PHASE 06 — boot flow, runtime boundaries and module map](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/42>) — havaianasdestruido (2026\-12\-11) `arena/7c1dbd94-thdpl-1-3-0` → `main`
+          - 📝 4 commit(s) in this PR
+            - [3410a8e](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3410a8e5a9cb8f07110d349852f615e1c5ed08c3>) PHASE 06\: add boot\-flow\/module analysis engine and CLI
+            - [ec26295](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/ec26295c47354965363f51512f800637d906bc7b>) PHASE 06\: add 57 unit, artifact and product tests
+            - [6cae389](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6cae389f784cc8cbc5a83c2354548e1ae61551b0>) PHASE 06\: commit generated reports, graphs, xrefs and runtim
+            - [3ca2cd9](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3ca2cd975f2587397555a29491ba17d62746d7cc>) PHASE 06\: wire make targets, CI staleness check and document
+        - 🟢 Open [\#41 Add PHASE 06 boot\-flow and module\-map reconstruction](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/41>) — havaianasdestruido (2026\-12\-11) `arena/51e967ec-thdpl-1-3-0` → `main`
+          - 📝 1 commit(s) in this PR
+            - [6e93406](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6e934062aa137d9f10a34c46420392a6a384cd2b>) Add PHASE 06 boot flow and module maps
+      - **Closed PRs** (20)
+        - 🔴 Closed [\#40 PHASE 05\: inventory executable code and establish a disassem](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/40>) — havaianasdestruido (2026\-12\-11) `arena/1efefe83-thdpl-1-3-0` → `main`
+          - 📝 5 commit(s) in this PR
+            - [8830679](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/8830679087348c0fe447d0c25f9631dfb2bd14f2>) PHASE 05\: disassembly engine with calibrated five\-engine cod
+            - [17ce1b2](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/17ce1b29379bf6cd573c8e5cdd313b34a3b04fda>) PHASE 05\: executable\-map analysis, inventory\_code CLI, Ghidr
+            - [764c27e](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/764c27ea3bf416c6e11fb45af2585897437c0b7c>) PHASE 05\: generated products — executable map, project, disa
+            - [0e5e28c](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0e5e28c7e03557bfe9292b0b8e13af5d3962b361>) PHASE 05\: tests — gate, encoder round\-trip, map tiling, prod
+            - [7b84e3e](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7b84e3e39a6854bc5256b716190d3316758c8c7c>) PHASE 05\: Makefile targets, CI workflow, docs
+        - ✅ Merged [\#39 PHASE 05\: inventory executable code and establish a correct](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/39>) — havaianasdestruido (2026\-12\-11) `arena/43ef3495-thdpl-1-3-0` → `main`
+          - 📝 7 commit(s) in this PR
+            - [bbe81b3](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/bbe81b3af1e7a6e9ce10c836d25d2c6ee2b2336a>) PHASE 05\: executable\-code inventory engine and ISA decoders
+            - [98318bf](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/98318bf2400dca0854248b53f11f7cbcfbb5728c>) PHASE 05\: executable map, disassembly project and disassembl
+            - [106ecfd](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/106ecfd77d5580fca251f3f0cefa80479c5daaf1>) PHASE 05\: tests — decoders, anchors, classification, product
+            - [7058238](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7058238a1b97b9c8a5ef5395d7c6c29e00c6f3fd>) PHASE 05\: wiring — make targets, CI, PLAN\/README status
+            - [fae4170](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/fae4170a53ba5b653701a551caaf18bf8ea5432a>) CI\: fix YAML in the PHASE 05 workflow step name
+        - 🔴 Closed [\#38 PHASE 05\: inventory executable code and build the disassembl](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/38>) — havaianasdestruido (2026\-12\-11) `arena/5c4c5025-thdpl-1-3-0` → `main`
+          - 📝 1 commit(s) in this PR
+            - [cc3892f](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/cc3892f87be8442a143fb29b0ac7eb9e23eb5125>) PHASE 05\: inventory executable code and build the disassembl
+        - 🔴 Closed [\#37 PHASE 05\: Inventory executable code and establish a disassem](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/37>) — havaianasdestruido (2026\-12\-11) `arena/cb39f5ff-thdpl-1-3-0` → `main`
+          - 📝 5 commit(s) in this PR
+            - [33699f6](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/33699f6fa226f321d7810a491785d646d3e4ee4c>) PHASE 05\: minimal MIPS32r2 decoder with a self\-test and cont
+            - [60507f4](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/60507f4fbf5c35c1b7d5774d36f34fd1c49446ad>) PHASE 05\: executable inventory, verifier and disassembly\-pro
+            - [8473835](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/847383549001bc14a14c8fa206c52493ca66440e>) PHASE 05\: committed evidence — map, project and disassembly
+            - [f5d9d6a](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f5d9d6a12504d1a8f1a78955cd7e4526ff497534>) PHASE 05\: tests, make targets, CI and docs
+            - [054764b](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/054764b453af40607c06201d8178a7fef62a61ce>) PHASE 05\: record the executable\-inventory run in the evidenc
+        - 🔴 Closed [\#36 PHASE 05\: executable inventory and project scaffolding](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/36>) — havaianasdestruido (2026\-12\-11) `arena/c507ae17-thdpl-1-3-0` → `main`
+          - 📝 2 commit(s) in this PR
+            - [ae30ea2](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/ae30ea2d85205aa2aeb5d8ac27e99ecb5d40d1c0>) feat\: add PHASE 05 executable inventory tooling
+            - [20e969c](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/20e969c3adcb959ea96b399782178cdd82022135>) docs\: document PHASE 05 disassembly blocker
+        - 🔴 Closed [\#35 Develop PHASE 05 executable inventory](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/35>) — havaianasdestruido (2026\-12\-11) `arena/de3f8c6f-thdpl-1-3-0` → `main`
+          - 📝 1 commit(s) in this PR
+            - [853eba5](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/853eba55258895fef0b33ff2e1c3619e22109d13>) Develop phase 05 executable inventory
+        - ✅ Merged [\#34 PHASE 04\: recover any compression, encryption or obfuscation](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/34>) — havaianasdestruido (2026\-12\-10) `arena/dc57aa16-thdpl-1-3-0` → `main`
           - 📝 5 commit(s) in this PR
             - [fbfb489](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/fbfb489225f428bac5e0b0b6f69197bb18c2a436>) PHASE 04\: cipher primitives and decode analysis library
             - [a8c68b2](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/a8c68b2bf11ec22f0a73520ffb71c73307604638>) PHASE 04\: decode\_payloads CLI \(scan, verify, summary, region
             - [f5e51af](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f5e51af5c3003c5b548993e370fa74a8d613ca6c>) PHASE 04\: transform\-pipeline report, decoded manifest and pr
             - [cc5d355](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/cc5d355155e2b7b60ab7bb2455ba13d4eac7b5c9>) PHASE 04\: tests, Makefile targets and CI workflow
             - [d6b6300](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/d6b63005e509a46b7187cf216383c8273b52ba7a>) PHASE 04\: README status and PLAN completion note
-        - 🟢 Open [\#33 PHASE 04\: recover compression, encryption, or obfuscation la](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/33>) — havaianasdestruido (2026\-12\-10) `arena/d7554506-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#33 PHASE 04\: recover compression, encryption, or obfuscation la](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/33>) — havaianasdestruido (2026\-12\-10) `arena/d7554506-thdpl-1-3-0` → `main`
           - 📝 4 commit(s) in this PR
             - [b27fc8e](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/b27fc8e82f301608d9e87457156bb2d89737348d>) PHASE 04\: transform\-pipeline analysis engine and CLI
             - [c717659](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/c717659b8e1a645b90a0fdd52950d6eeb3050271>) PHASE 04\: generated transform\-pipeline products and ledger e
             - [effdea4](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/effdea4be0a6a9253e603961db36b3f071612260>) PHASE 04\: test suite \(79 tests\) covering the batteries and p
             - [681b472](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/681b472e5f069cb14a922fe0874b2f70e737ea65>) PHASE 04\: Makefile targets, CI workflow and README status
-        - 🟢 Open [\#32 PHASE 04 — Recover compression \/ encryption \/ obfuscation la](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/32>) — havaianasdestruido (2026\-12\-10) `arena/b9808fba-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#32 PHASE 04 — Recover compression \/ encryption \/ obfuscation la](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/32>) — havaianasdestruido (2026\-12\-10) `arena/b9808fba-thdpl-1-3-0` → `main`
           - 📝 6 commit(s) in this PR
             - [8af839a](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/8af839a93d023f97713464ab221066538ab76367>) phase04\: transform\-recovery engine, block primitives and str
             - [99e38f7](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/99e38f7b1505943ff90649fb6bd2f8b54d430b7e>) phase04\: tools\/decode\_payloads CLI
             - [241e01b](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/241e01b4f5504ab22a6dba6438cd34e75a0a5579>) phase04\: transform\-pipeline report and validated decoded str
             - [50e446e](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/50e446e2da482852fb8400e295c593b9fac75b55>) phase04\: test suite \(64 tests\)
             - [dc662ee](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/dc662ee14c91686f3674b3bd079c8e13af6c6067>) phase04\: make targets and CI workflow
-        - 🟢 Open [\#31 PHASE 04\: recover \(or precisely bound\) the compression\/encry](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/31>) — havaianasdestruido (2026\-12\-10) `arena/85df629d-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#31 PHASE 04\: recover \(or precisely bound\) the compression\/encry](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/31>) — havaianasdestruido (2026\-12\-10) `arena/85df629d-thdpl-1-3-0` → `main`
           - 📝 6 commit(s) in this PR
             - [5261c1a](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/5261c1a472a630d1fe6459adf5d6170e092f5a92>) PHASE 04\: transform analysis module and AES primitive
             - [70fa7b6](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/70fa7b61a6aa728827c9651fbe865459b8583287>) PHASE 04\: decode\_payloads CLI and test suite
             - [3ca4653](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/3ca4653525168e8715abf5fcb25cac39a28db59d>) PHASE 04\: transform pipeline report and decoded products
             - [50afb2c](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/50afb2c8cdb04e0ce1888dd1724c55b0a490f944>) PHASE 04\: Makefile targets and CI workflow
             - [9ed49e3](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/9ed49e34e5a8b196ec6682854385933fe695aba9>) PHASE 04\: document the negative result in README and PLAN
-        - 🟢 Open [\#30 PHASE 04\: verify container CRC\-32\/MPEG\-2 layer, add decode\_p](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/30>) — havaianasdestruido (2026\-12\-10) `arena/5b012ce3-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#30 PHASE 04\: verify container CRC\-32\/MPEG\-2 layer, add decode\_p](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/30>) — havaianasdestruido (2026\-12\-10) `arena/5b012ce3-thdpl-1-3-0` → `main`
           - 📝 4 commit(s) in this PR
             - [299b619](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/299b6199579fe60f52eaa1ce36effcd436510ad2>) fix\(phase01\)\: read metadata prefixes at start\-6 and add per\-
             - [1e0f434](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/1e0f4342ded78e99f648bf3a31d17dc09b7447eb>) feat\(phase04\)\: add stdlib transform engine and decode\_payloa
             - [a2b1460](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/a2b14601b7ba1ded63be9a0d074cfd446747291f>) docs\(phase04\)\: commit transform report, decode manifest and
             - [f0d6307](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f0d630724a81c9f8d24892bcf7b70f5511dc91fa>) test\(phase04\)\: add phase04 tests, Make targets, CI gate and
-        - 🟢 Open [\#29 PHASE 04\: verify SPHE15\/LOADER MPEG\-2 integrity layers and r](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/29>) — havaianasdestruido (2026\-12\-10) `arena/7fe10651-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#29 PHASE 04\: verify SPHE15\/LOADER MPEG\-2 integrity layers and r](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/29>) — havaianasdestruido (2026\-12\-10) `arena/7fe10651-thdpl-1-3-0` → `main`
           - 📝 4 commit(s) in this PR
             - [18c1114](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/18c11144788d6d5499c22e53b0f313447cf61430>) feat\(phase04\)\: add stdlib transform and integrity\-layer anal
             - [b33e8f8](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/b33e8f80079c553f6bd3077feccb0b4b7386640c>) feat\(phase04\)\: add decode\_payloads CLI
             - [5d7d92c](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/5d7d92c5c78bbcb018ce5d9bac00d4dc886cb96e>) docs\(phase04\)\: add transform pipeline report, decoded manife
             - [5124f1c](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/5124f1c7ff130b4ca0127ed0ef2215454f834c5b>) test\(phase04\)\: add phase04 tests, Make targets, CI workflow
-        - 🟢 Open [\#28 PHASE 04 — recover the compression \/ encryption \/ obfuscatio](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/28>) — havaianasdestruido (2026\-12\-10) `arena/784ee42b-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#28 PHASE 04 — recover the compression \/ encryption \/ obfuscatio](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/28>) — havaianasdestruido (2026\-12\-10) `arena/784ee42b-thdpl-1-3-0` → `main`
           - 📝 4 commit(s) in this PR
             - [6cdc799](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6cdc7997bab727881c1f6e83223deec9e517bf24>) Add PHASE 04 transform\-recovery tooling \(decode\_payloads\)
             - [b0788c7](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/b0788c7f8dac1e19e2ec087730c0f9223de54dac>) Add PHASE 04 test suite \(unit \+ artifact \+ integration\)
             - [20f2e54](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/20f2e54e0eb12cc3b61ea38b16ec4fbddf1e08e8>) Add PHASE 04 transform\-pipeline report and decoded ledger
             - [02d04eb](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/02d04eb048c768ea78649c963e252146c6686a24>) Wire PHASE 04 into the build, docs and ignore rules
-        - 🟢 Open [\#27 Implement PHASE 04 transform assessment](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/27>) — havaianasdestruido (2026\-12\-10) `arena/ae95a4b8-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#27 Implement PHASE 04 transform assessment](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/27>) — havaianasdestruido (2026\-12\-10) `arena/ae95a4b8-thdpl-1-3-0` → `main`
           - 📝 1 commit(s) in this PR
             - [49e7e18](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/49e7e188bc5e43dbd735bfac0e237415da4deef7>) Implement PHASE 04 transform assessment
-        - 🟢 Open [\#26 Develop PHASE 04 transform investigation](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/26>) — havaianasdestruido (2026\-12\-10) `arena/7183530d-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#26 Develop PHASE 04 transform investigation](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/26>) — havaianasdestruido (2026\-12\-10) `arena/7183530d-thdpl-1-3-0` → `main`
           - 📝 2 commit(s) in this PR
             - [995f81b](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/995f81b5abce9e29e52ee4ed99cb1d630709b258>) Add PHASE 04 transform investigation tooling
             - [669c347](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/669c3473644968898bf529d3646807021139bdad>) Document PHASE 04 status and commands
-        - 🟢 Open [\#25 Develop PHASE 04 transform assessment](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/25>) — havaianasdestruido (2026\-12\-10) `arena/5269c7fa-thdpl-1-3-0` → `main`
+        - 🔴 Closed [\#25 Develop PHASE 04 transform assessment](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/25>) — havaianasdestruido (2026\-12\-10) `arena/5269c7fa-thdpl-1-3-0` → `main`
           - 📝 1 commit(s) in this PR
             - [59dc339](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/59dc339cc93ffbe79047e9ebf56f3a93efb48a08>) Add PHASE 04 transform assessment tooling
-      - **Closed PRs** (20)
         - ✅ Merged [\#24 PHASE 03\: carve and fingerprint every candidate payload](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/24>) — havaianasdestruido (2026\-12\-10) `arena/743e34b6-thdpl-1-3-0` → `main`
           - 📝 5 commit(s) in this PR
             - [9280f3c](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/9280f3ccd586ec5042457e57b5274068b803dd4a>) phase03\: parse descriptor sub\-entry tables and fingerprint p
@@ -17661,70 +17709,6 @@
           - 📝 2 commit(s) in this PR
             - [c49989b](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/c49989b8ef29b394364aa377b6683b93f2c8d738>) Implement PHASE 03 signature survey and raw carving
             - [4b69596](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/4b69596f126ccbf3f2cc02e4dad771dc24475d71>) Document PHASE 03 workflow and findings
-        - 🔴 Closed [\#20 Implement PHASE 03 payload fingerprinting](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/20>) — havaianasdestruido (2026\-12\-09) `arena/a78affee-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [f67a159](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f67a159990ec4dbba5fb5ae7dea21a7915383749>) Implement PHASE 03 payload fingerprinting
-        - 🔴 Closed [\#19 Develop PHASE 03 payload carving and fingerprinting](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/19>) — havaianasdestruido (2026\-12\-09) `arena/250ee732-thdpl-1-3-0` → `main`
-          - 📝 2 commit(s) in this PR
-            - [070e1e4](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/070e1e4c0a7502609b54fbefa0c5e35d84f37d49>) Add reproducible PHASE 03 payload scanner and carver
-            - [e1067bc](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/e1067bc345619343576602c6628e401fb4fb1007>) Record PHASE 03 signature findings and carve manifest
-        - 🔴 Closed [\#18 Implement PHASE 03 payload scanning and carving](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/18>) — havaianasdestruido (2026\-12\-09) `arena/2451ca3c-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [0938d2f](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0938d2f6c4b68270c34bed3a2e2046916bdcbfc2>) Implement PHASE 03 payload scanning and carving
-        - 🔴 Closed [\#17 PHASE 02\: Platform identification — Sunplus SPHE15 family, M](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/17>) — havaianasdestruido (2026\-12\-08) `arena/8b6ffa1f-thdpl-1-3-0` → `main`
-          - 📝 4 commit(s) in this PR
-            - [9232d41](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/9232d41046467767a9c9300cb3277d59aecd0eff>) PHASE 02\: platform probe module and CLI
-            - [89a7738](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/89a7738aa363c8f35dbc8ae35e15145fff82f633>) PHASE 02\: probe test suite \(42 tests\)
-            - [a5ee95b](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/a5ee95b8c645722b7d953580ccf52327389c7c01>) PHASE 02\: generated identification report and candidate tabl
-            - [e324fc4](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/e324fc4588aef77becb526f8a679659c210878d8>) PHASE 02\: wire the probe into Makefile, README and PLAN
-        - ✅ Merged [\#16 PHASE 02 — Hardware platform and executable\-architecture ide](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/16>) — havaianasdestruido (2026\-12\-08) `arena/0e1f2605-thdpl-1-3-0` → `main`
-          - 📝 6 commit(s) in this PR
-            - [6535436](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6535436808953c7d832c55a05faf3135bdf1bca0>) PHASE 02\: platform\/ISA identification analysis module
-            - [b25238d](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/b25238d05cb22250432cea80ee361b69d1adc506>) PHASE 02\: identify\_platform CLI
-            - [92c5a2f](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/92c5a2fc347c1fb1f0dc0284e3c1306a584c5efb>) PHASE 02\: test suite \(53 tests, three layers\)
-            - [fee4b4d](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/fee4b4dd7829a6c68dde2ca8f5b9accf3238bfa5>) PHASE 02\: make targets
-            - [587f0b4](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/587f0b4b059d48140ffeefce24d269247979e679>) PHASE 02\: committed report products
-        - 🔴 Closed [\#15 Add evidence\-bounded PHASE 02 platform analysis](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/15>) — havaianasdestruido (2026\-12\-08) `arena/3941e278-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [841d122](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/841d122f5518665666f2aae62206f67501de240f>) Add evidence\-bounded PHASE 02 platform analysis
-        - 🔴 Closed [\#14 PHASE 02\: add platform and ISA evidence tooling](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/14>) — havaianasdestruido (2026\-12\-08) `arena/b65457c4-thdpl-1-3-0` → `main`
-          - 📝 2 commit(s) in this PR
-            - [58d3961](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/58d3961877ac5bf042756f49f30225c6e668c571>) feat\(phase02\)\: add platform evidence analyzer
-            - [5798411](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/57984110ed8acdf11e0ef7309b86b7194eae5578>) docs\(phase02\)\: record provisional SPHE15xx findings
-        - 🔴 Closed [\#13 PHASE 02 — Hardware and executable\-architecture identificati](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/13>) — havaianasdestruido (2026\-12\-08) `arena/e2a0fc7f-thdpl-1-3-0` → `main`
-          - 📝 4 commit(s) in this PR
-            - [96e04fb](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/96e04fb85946a79b01a029e49e952dafab369a6c>) PHASE 02\: add platform\/architecture identification module
-            - [23c76c4](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/23c76c4e3c0f6edb1c27ed6bce84aa1c628f56d1>) PHASE 02\: add identify\_platform CLI and Makefile phase02 tar
-            - [0131bc1](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/0131bc13c6fbefa44d44e382254c88700adb9aa8>) PHASE 02\: add platform\-identification report and its provena
-            - [02a72ac](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/02a72ac6dff76903ba402ad708c9df1624bb1af6>) PHASE 02\: add test suite for platform\/architecture identific
-        - 🔴 Closed [\#12 PHASE 02\: Platform identification — Sunplus SPHE family, MIP](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/12>) — havaianasdestruido (2026\-12\-08) `arena/4ea54c35-thdpl-1-3-0` → `main`
-          - 📝 3 commit(s) in this PR
-            - [7528267](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/752826772d4a7c884d72047691efdb36fabdf62f>) PHASE 02\: add platform\-identification tooling \(ISA heuristic
-            - [2b15d27](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2b15d271a334aaf98168fda36647ea7c9432b247>) PHASE 02\: add platform\-identification report and evidence \(S
-            - [e6b8e5a](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/e6b8e5a09e804e646bb849d1d9a097f36875dd51>) PHASE 02\: wire Makefile phase02 targets, README status, test
-        - ✅ Merged [\#11 PHASE 01 follow\-up\: make the container report deterministic](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/11>) — havaianasdestruido (2026\-12\-08) `arena/95d81bce-thdpl-1-3-0` → `main`
-          - 📝 2 commit(s) in this PR
-            - [83dfe08](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/83dfe08f3372cf396d3b9a4a25a87ba60b97c2bf>) Make PHASE 01 report deterministic and fix CI
-            - [7b86471](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/7b86471082e345512a823bea382be62d04e24a32>) CI\: scan with \-\-no\-log so the evidence ledger is not dirtied
-        - ✅ Merged [\#10 PHASE 01\: container parse and byte\-accurate region map](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/10>) — havaianasdestruido (2026\-12\-08) `arena/a2d687b8-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [6f0b7a7](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/6f0b7a718ff9da5bb8458f6255008c5247bc2da8>) PHASE 01\: parse the container and map every byte
-        - 🔴 Closed [\#9 Implement PHASE 01 firmware region scanner](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/9>) — havaianasdestruido (2026\-12\-08) `arena/525953d2-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [1f3c2a3](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/1f3c2a3a1280d12db178627d3b805b452ba74713>) Implement PHASE 01 firmware region scanner
-        - 🔴 Closed [\#8 PHASE 01\: parse container and map every byte](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/8>) — havaianasdestruido (2026\-12\-08) `arena/e0e603ed-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [8a64524](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/8a6452418bbfb95c54fa606214471f1a2acf1335>) PHASE 01\: parse container and map every byte
-        - 🔴 Closed [\#7 PHASE 01\: container parse \/ byte\-accurate region map](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/7>) — havaianasdestruido (2026\-12\-08) `arena/a96923c7-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [f82e862](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/f82e862cfb35cd5bdcf335d88bdb0cbbc6c5f07f>) PHASE 01\: container parse \/ byte\-accurate region map
-        - 🔴 Closed [\#6 Implement PHASE 01 firmware container scan](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/6>) — havaianasdestruido (2026\-12\-08) `arena/bdbc4ffb-thdpl-1-3-0` → `main`
-          - 📝 2 commit(s) in this PR
-            - [2fa4c6a](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/2fa4c6a87f3cd13542fbac062ffcb112ddb6fced>) Implement PHASE 01 firmware container scan
-            - [a4eebac](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/a4eebac4a41021a3dab1f2c5bcdbccdc23b07c85>) Refresh baseline provenance after PHASE 01 scan
-        - 🔴 Closed [\#5 PHASE 00\: Preserve evidence and establish baseline](<https://github.com/havaianasdestruido/THDPl-1.3.0/pull/5>) — havaianasdestruido (2026\-12\-08) `arena/3e72f7b6-thdpl-1-3-0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [ee9f74b](<https://github.com/havaianasdestruido/THDPl-1.3.0/commit/ee9f74ba642caf0c4bb5244e906edd1398f7e086>) PHASE 00\: preserve evidence and establish baseline
 
     - ### 🍴 Forks (0)
 
@@ -17733,13 +17717,13 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (1)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 26 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 28 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `Python` — 99.0% (465,047 bytes)
-      - `Makefile` — 1.0% (4,806 bytes)
+      - `Python` — 99.0% (823,554 bytes)
+      - `Makefile` — 1.0% (8,303 bytes)
 
 ---
 
@@ -20536,4 +20520,4 @@
 - [opa334\/darksword\-kexploit](<https://github.com/opa334/darksword-kexploit>) — iOS &lt;\=26\.0\.1 DarkSword Kernel Exploit reimplemented in Objec
 
 ---
-Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-12\-11 12\:50\:52 UTC
+Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-12\-12 12\:59\:21 UTC
