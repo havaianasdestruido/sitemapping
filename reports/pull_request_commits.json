@@ -1,6 +1,14 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 423,
+    "sha": "815165e963d33f29785a0792122d4c3562dcaf9a",
+    "sha_short": "815165e",
+    "message": "fix(docs): publish canonicals on the domain the site is served from",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/815165e963d33f29785a0792122d4c3562dcaf9a"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 422,
     "sha": "8a9dd00922505ee11c8bc33fad8dd2a449c9b8b7",
     "sha_short": "8a9dd00",
@@ -230,14 +238,6 @@
     "sha_short": "7cde295",
     "message": "fix: allow Erect-only difficulties in story and freeplay menus",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cde295e6ae793cea9bca434fddc9a637bf1e691"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 402,
-    "sha": "5c3ad8cfe245d2346cddd9ee3e2b99f8807242cf",
-    "sha_short": "5c3ad8c",
-    "message": "softmodding: expose debug.system.SystemInfo queries across Lua, Python, and HScript",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5c3ad8cfe245d2346cddd9ee3e2b99f8807242cf"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -2352,6 +2352,78 @@
     "url": "https://github.com/havaianasdestruido/AmIOnline/commit/22229c772c1444a2ffb27bb8942972dfe615832c"
   },
   {
+    "repo": "api-docs-pt-br",
+    "pr_number": 9,
+    "sha": "283b4b85088c25f3f44d85091b558c074c19df81",
+    "sha_short": "283b4b8",
+    "message": "add: traduzir para pt-BR o Lote 2 (auth, album, library, geo)",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/283b4b85088c25f3f44d85091b558c074c19df81"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 8,
+    "sha": "e2a23f9740b26f9378c181723abc56d3c970f231",
+    "sha_short": "e2a23f9",
+    "message": "add: traduz documentação do lote 2",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/e2a23f9740b26f9378c181723abc56d3c970f231"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 7,
+    "sha": "9e470dcc8c0ef31de73a4d7b0c4a6b8d50ed125c",
+    "sha_short": "9e470dc",
+    "message": "add: traduz o Lote 2 (auth, album, library e geo) para pt-BR",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/9e470dcc8c0ef31de73a4d7b0c4a6b8d50ed125c"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 6,
+    "sha": "7e7213a3ac9b071f8bc2dda5fe67de44bc01a592",
+    "sha_short": "7e7213a",
+    "message": "add: traduz lote 2 da documentação",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/7e7213a3ac9b071f8bc2dda5fe67de44bc01a592"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 5,
+    "sha": "155310de6d78a4d8a922385522eb760a73214203",
+    "sha_short": "155310d",
+    "message": "add: traduz documentação do lote 2 para pt-BR",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/155310de6d78a4d8a922385522eb760a73214203"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 4,
+    "sha": "04b9d07451b93e278ee007330182814be2ae093c",
+    "sha_short": "04b9d07",
+    "message": "add: traduzir README, visão geral, bugs, códigos de erro e configuração (Lote 1)",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/04b9d07451b93e278ee007330182814be2ae093c"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 3,
+    "sha": "d264c2a8f0009211f1845f36d3005452308115d6",
+    "sha_short": "d264c2a",
+    "message": "add: tradução para pt-BR — Fase 1 (README, mkdocs.yml, index, bugs, codes)",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/d264c2a8f0009211f1845f36d3005452308115d6"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 2,
+    "sha": "04f6fdf3bafac982878f495b01188b8fb8752939",
+    "sha_short": "04f6fdf",
+    "message": "add: iniciar tradução pt-BR da documentação",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/04f6fdf3bafac982878f495b01188b8fb8752939"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "pr_number": 1,
+    "sha": "a171ccaeff0dbb991a827ad68809903f232830e4",
+    "sha_short": "a171cca",
+    "message": "add: iniciar tradução pt-BR da documentação",
+    "url": "https://github.com/havaianasdestruido/api-docs-pt-br/commit/a171ccaeff0dbb991a827ad68809903f232830e4"
+  },
+  {
     "repo": "AudioTaste",
     "pr_number": 2,
     "sha": "7b4d7924d4f0e1e443a63372e856ef62d31db27b",
@@ -3697,6 +3769,54 @@
   },
   {
     "repo": "havaianasdestruido.github.io",
+    "pr_number": 9,
+    "sha": "61eeb8ab392d57adca100f26d95e0f0efa6b5536",
+    "sha_short": "61eeb8a",
+    "message": "Fix CSS and Details popovers broken by the generated-repos change",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/61eeb8ab392d57adca100f26d95e0f0efa6b5536"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
+    "pr_number": 9,
+    "sha": "b3935d319af3a78870e269553df42564bed003f5",
+    "sha_short": "b3935d3",
+    "message": "Build on every branch, deploy only from main",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/b3935d319af3a78870e269553df42564bed003f5"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
+    "pr_number": 8,
+    "sha": "1ef068bc5732e376512a677f74e34cfe5e925a0d",
+    "sha_short": "1ef068b",
+    "message": "List only the 5 most-starred repos, refreshed from sitemapping on every build",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/1ef068bc5732e376512a677f74e34cfe5e925a0d"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
+    "pr_number": 7,
+    "sha": "d8c752ccefa6eb6c3257ca42c296763b1d426921",
+    "sha_short": "d8c752c",
+    "message": "Show most-starred repositories from sitemapping",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/d8c752ccefa6eb6c3257ca42c296763b1d426921"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
+    "pr_number": 7,
+    "sha": "b82ab9ab265d1b73fd7032b4f7d2666370a887d0",
+    "sha_short": "b82ab9a",
+    "message": "Run PR builds without Pages deployment",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/b82ab9ab265d1b73fd7032b4f7d2666370a887d0"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
+    "pr_number": 6,
+    "sha": "437f6cd37a0cd3dd01f0d04984bdfc9604cbda9e",
+    "sha_short": "437f6cd",
+    "message": "List most-starred repos, generated every build from sitemapping",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/437f6cd37a0cd3dd01f0d04984bdfc9604cbda9e"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
     "pr_number": 5,
     "sha": "91e0245b7c15b09b0f8d14e87fd2e95e9596ee59",
     "sha_short": "91e0245",
@@ -4102,6 +4222,46 @@
     "sha_short": "c79cfd2",
     "message": "fix: eliminate false positives across every signal",
     "url": "https://github.com/havaianasdestruido/js-bot-detector/commit/c79cfd2c3b42f7d1ca174ae4e70f4c642fa15291"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 19,
+    "sha": "ce59c09dada46b447c97bbe3d7473f39ef5f54f7",
+    "sha_short": "ce59c09",
+    "message": "1.8.9: caminho frame completo — decompilação oficial + referência, ports de versão, tema input override",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/ce59c09dada46b447c97bbe3d7473f39ef5f54f7"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 19,
+    "sha": "aef70c9713145556796a0d6f14ce8470436f36b9",
+    "sha_short": "aef70c9",
+    "message": "CI: anota falha de build com reason+log (legível via API de annotations)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/aef70c9713145556796a0d6f14ce8470436f36b9"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 19,
+    "sha": "000d0d5e20c218f4643bb3aff8cb0dca44b5f197",
+    "sha_short": "000d0d5",
+    "message": "fetch: client.jar basta para o caminho frame + fallback mcp_stable por linha (22-1.8)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/000d0d5e20c218f4643bb3aff8cb0dca44b5f197"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 19,
+    "sha": "a5274936d730287c49a7f37916d14fadabcea8e4",
+    "sha_short": "a527493",
+    "message": "CI: anotação de falha com marcadores do pipeline e diagnóstico da árvore",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/a5274936d730287c49a7f37916d14fadabcea8e4"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "pr_number": 19,
+    "sha": "98e0e308dc5f6a2a2bc30bfd92c496ebd31b8699",
+    "sha_short": "98e0e30",
+    "message": "CI: diagnóstico inclui config do CompileLatest e marcadores do ramo in-repo",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/98e0e308dc5f6a2a2bc30bfd92c496ebd31b8699"
   },
   {
     "repo": "Kuack-Multi",
@@ -4609,11 +4769,11 @@
   },
   {
     "repo": "neo-nt5",
-    "pr_number": 65,
-    "sha": "522036076d00349736533bfa530d655f6ffee52e",
-    "sha_short": "5220360",
-    "message": "fix(acpi): keep ACPI _OS string at Microsoft Windows NT",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/522036076d00349736533bfa530d655f6ffee52e"
+    "pr_number": 64,
+    "sha": "c62de87b11ec532a6f57d3ae7e29105ad48e7cc0",
+    "sha_short": "c62de87",
+    "message": "Add recursive directory README maps",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/c62de87b11ec532a6f57d3ae7e29105ad48e7cc0"
   },
   {
     "repo": "neo-nt5",
@@ -4622,14 +4782,6 @@
     "sha_short": "0eeb2bf",
     "message": "fix(acpi): keep _OS at \"Microsoft Windows NT\" in every build mode",
     "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0eeb2bfd36b2b37a26fb2ea99cc8d85614666763"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 62,
-    "sha": "61b1be43fcdd013718dafb759faf54ed7e6e1296",
-    "sha_short": "61b1be4",
-    "message": "tools/genbldno.pl: parse VER_PRODUCTBUILD by value, not by comment text (VER-006 / F-01)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/61b1be43fcdd013718dafb759faf54ed7e6e1296"
   },
   {
     "repo": "neo-nt5",
@@ -4686,14 +4838,6 @@
     "sha_short": "af1dc07",
     "message": "Raise Win32 subsystem version ceiling",
     "url": "https://github.com/havaianasdestruido/neo-nt5/commit/af1dc07dfa56f44e2ba168a6b035afa189eaabf2"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 64,
-    "sha": "c62de87b11ec532a6f57d3ae7e29105ad48e7cc0",
-    "sha_short": "c62de87",
-    "message": "Add recursive directory README maps",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/c62de87b11ec532a6f57d3ae7e29105ad48e7cc0"
   },
   {
     "repo": "neo-nt5",
@@ -4806,86 +4950,6 @@
     "sha_short": "6038e04",
     "message": "🛡️ Sentinel: [HIGH] Fix termdd channel rebinding use-after-free (CVE-2019-0708)",
     "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6038e04a2184404d2255477eecfa47c2e9b9fd7d"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 45,
-    "sha": "e0a64fdf50c9b49da5dde5d54bcaf38f63978bc6",
-    "sha_short": "e0a64fd",
-    "message": "Fix buffer overflow and memory leaks in srv mailslot",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/e0a64fdf50c9b49da5dde5d54bcaf38f63978bc6"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 44,
-    "sha": "e8a950ce71a264f37bf0b72604fbd3c69197feb4",
-    "sha_short": "e8a950c",
-    "message": "🛡️ Sentinel: Fix buffer overflow in IIS UL snd test client",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/e8a950ce71a264f37bf0b72604fbd3c69197feb4"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 43,
-    "sha": "231440c7ca722c2ab1e32ea6b71619d0681ede2e",
-    "sha_short": "231440c",
-    "message": "Fix physical memory writable mapping race in VDM initialization",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/231440c7ca722c2ab1e32ea6b71619d0681ede2e"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 42,
-    "sha": "4f7be2b10dd658f2336b8e6f550ac78981b4844b",
-    "sha_short": "4f7be2b",
-    "message": "Fix crash in documentation generator test-evidence lookup",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4f7be2b10dd658f2336b8e6f550ac78981b4844b"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 40,
-    "sha": "82014576c8c7949cbe8cf2d97d265bbbd666013d",
-    "sha_short": "8201457",
-    "message": "Add generated Docusaurus documentation site",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/82014576c8c7949cbe8cf2d97d265bbbd666013d"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 39,
-    "sha": "0b8337a007e4af6e2f2ed3d47d8900db101812b6",
-    "sha_short": "0b8337a",
-    "message": "Fix assignment in conditionals in NetMeeting audio codec initialization",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0b8337a007e4af6e2f2ed3d47d8900db101812b6"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 38,
-    "sha": "b184f89114dc3bc0b21e01890446e7d4fabcd632",
-    "sha_short": "b184f89",
-    "message": "🛡️ Sentinel: [HIGH] Fix uninitialized stack buffer in path canonicalization",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b184f89114dc3bc0b21e01890446e7d4fabcd632"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 37,
-    "sha": "d9b0bcd84d0995517d760355720db8ed091acb15",
-    "sha_short": "d9b0bcd",
-    "message": "🛡️ Sentinel: Fix BackUpPath buffer underwrite (NT-AUDIT-002)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/d9b0bcd84d0995517d760355720db8ed091acb15"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 36,
-    "sha": "40174082f7b35defc8831b4a37a1ab20045516e8",
-    "sha_short": "4017408",
-    "message": "🛡️ Sentinel: [CRITICAL] Fix NetSetup log stack overflow (NT-AUDIT-001)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/40174082f7b35defc8831b4a37a1ab20045516e8"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 35,
-    "sha": "8ba6a5c45ee9a70f258ba6c78f68f613870b10f0",
-    "sha_short": "8ba6a5c",
-    "message": "🛡️ Sentinel: Fix SrvSmbWriteRaw bounds check underflow (NT-AUDIT-006)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/8ba6a5c45ee9a70f258ba6c78f68f613870b10f0"
   },
   {
     "repo": "Neo-Order-project",

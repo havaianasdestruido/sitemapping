@@ -8,7 +8,7 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "login": "havaianasdestruido",
-    "contributions": 1115,
+    "contributions": 1117,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -224,7 +224,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 276,
+    "contributions": 277,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -386,7 +386,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 161,
+    "contributions": 162,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -466,6 +466,48 @@
     "login": "google-labs-jules[bot]",
     "contributions": 15,
     "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "login": "LiamsNotABot",
+    "contributions": 56,
+    "profile_url": "https://github.com/LiamsNotABot"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "login": "Aidan0000",
+    "contributions": 42,
+    "profile_url": "https://github.com/Aidan0000"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "login": "th0mk",
+    "contributions": 25,
+    "profile_url": "https://github.com/th0mk"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "login": "SapphoSys",
+    "contributions": 17,
+    "profile_url": "https://github.com/SapphoSys"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "login": "gnd-loop",
+    "contributions": 5,
+    "profile_url": "https://github.com/gnd-loop"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "login": "havaianasdestruido",
+    "contributions": 4,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "api-docs-pt-br",
+    "login": "yayuyokitano",
+    "contributions": 1,
+    "profile_url": "https://github.com/yayuyokitano"
   },
   {
     "repo": "arduino-examples-basicgol",
@@ -1712,7 +1754,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 47,
+    "contributions": 48,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1742,7 +1784,7 @@
   {
     "repo": "gh-pages",
     "login": "github-actions[bot]",
-    "contributions": 13,
+    "contributions": 14,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1802,7 +1844,7 @@
   {
     "repo": "havaianasdestruido.github.io",
     "login": "havaianasdestruido",
-    "contributions": 56,
+    "contributions": 61,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -2996,7 +3038,7 @@
   {
     "repo": "neo-nt5",
     "login": "havaianasdestruido",
-    "contributions": 65,
+    "contributions": 69,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -3034,6 +3076,84 @@
     "login": "cavaleiro-olimpioo",
     "contributions": 1,
     "profile_url": "https://github.com/cavaleiro-olimpioo"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "th0mk",
+    "contributions": 1106,
+    "profile_url": "https://github.com/th0mk"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "ereborDeveloper",
+    "contributions": 22,
+    "profile_url": "https://github.com/ereborDeveloper"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "chrystianfarias",
+    "contributions": 12,
+    "profile_url": "https://github.com/chrystianfarias"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "007hacky007",
+    "contributions": 3,
+    "profile_url": "https://github.com/007hacky007"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "roman01la",
+    "contributions": 2,
+    "profile_url": "https://github.com/roman01la"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "RSametSamyeli",
+    "contributions": 2,
+    "profile_url": "https://github.com/RSametSamyeli"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "slavnycoder",
+    "contributions": 2,
+    "profile_url": "https://github.com/slavnycoder"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "AgentRev",
+    "contributions": 1,
+    "profile_url": "https://github.com/AgentRev"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "BirdSentinel",
+    "contributions": 1,
+    "profile_url": "https://github.com/BirdSentinel"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "Sn0wye",
+    "contributions": 1,
+    "profile_url": "https://github.com/Sn0wye"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "tacyarg",
+    "contributions": 1,
+    "profile_url": "https://github.com/tacyarg"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "karolis-bot",
+    "contributions": 1,
+    "profile_url": "https://github.com/karolis-bot"
+  },
+  {
+    "repo": "nfsu2-web-revival",
+    "login": "tmz81",
+    "contributions": 1,
+    "profile_url": "https://github.com/tmz81"
   },
   {
     "repo": "noisy",

@@ -1,5 +1,10 @@
 [
   {
+    "full_name": "lastfm-docs/api-docs",
+    "url": "https://github.com/lastfm-docs/api-docs",
+    "description": "Unofficial documentation for the classic last.fm API"
+  },
+  {
     "full_name": "Dante-Leoncini/Whisk3D-Editor",
     "url": "https://github.com/Dante-Leoncini/Whisk3D-Editor",
     "description": "Whisk 3D (ex Blendersito) es un Clon 100% libre de blender"
