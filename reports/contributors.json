@@ -224,7 +224,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 277,
+    "contributions": 278,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -386,7 +386,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 162,
+    "contributions": 163,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -1116,9 +1116,15 @@
     "profile_url": "https://github.com/ysfchn"
   },
   {
+    "repo": "BR-AI-Dataset-NonCode",
+    "login": "havaianasdestruido",
+    "contributions": 181,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "brnews-db",
     "login": "github-actions[bot]",
-    "contributions": 11,
+    "contributions": 12,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1754,7 +1760,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 48,
+    "contributions": 49,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1784,7 +1790,7 @@
   {
     "repo": "gh-pages",
     "login": "github-actions[bot]",
-    "contributions": 14,
+    "contributions": 15,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1838,7 +1844,7 @@
   {
     "repo": "global-sitemap",
     "login": "github-actions[bot]",
-    "contributions": 12,
+    "contributions": 13,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -4292,7 +4298,7 @@
   {
     "repo": "THDPl-1.3.0",
     "login": "havaianasdestruido",
-    "contributions": 28,
+    "contributions": 34,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -4630,6 +4636,60 @@
     "login": "TheBuilderXD",
     "contributions": 1,
     "profile_url": "https://github.com/TheBuilderXD"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "torch2424",
+    "contributions": 669,
+    "profile_url": "https://github.com/torch2424"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "dependabot[bot]",
+    "contributions": 20,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "dcodeIO",
+    "contributions": 5,
+    "profile_url": "https://github.com/dcodeIO"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "MaxGraey",
+    "contributions": 3,
+    "profile_url": "https://github.com/MaxGraey"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "Malax",
+    "contributions": 2,
+    "profile_url": "https://github.com/Malax"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "cheriejw",
+    "contributions": 1,
+    "profile_url": "https://github.com/cheriejw"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "ISSOtm",
+    "contributions": 1,
+    "profile_url": "https://github.com/ISSOtm"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "syrusakbary",
+    "contributions": 1,
+    "profile_url": "https://github.com/syrusakbary"
+  },
+  {
+    "repo": "wasmboy",
+    "login": "tkers",
+    "contributions": 1,
+    "profile_url": "https://github.com/tkers"
   },
   {
     "repo": "WASMNux",

@@ -10052,6 +10052,16 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "0b62cd49775204c2407e7387e9b79d5ba8ecd2fa",
+    "sha_short": "0b62cd4",
+    "author": "github-actions[bot]",
+    "date": "2026-12-15T17:19:38Z",
+    "message": "data: update top repos data (2026-12-15 17:19 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/0b62cd49775204c2407e7387e9b79d5ba8ecd2fa"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "68f1aa70aa9ca7f46e07597e2013cdfc44527e80",
     "sha_short": "68f1aa7",
     "author": "github-actions[bot]",
@@ -10142,12 +10152,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "9334393b3bb5120f33b9c80d49fc3654c6b48720",
-    "sha_short": "9334393",
-    "author": "havaianasdestruido",
-    "date": "2026-12-07T20:47:07Z",
-    "message": "fix(ci): stop the data workflow crashing on PL/I and empty languages",
-    "url": "https://github.com/havaianasdestruido/top100/commit/9334393b3bb5120f33b9c80d49fc3654c6b48720"
+    "sha": "c7ab2ed1e6f6b8e50286fef6d74aaec71903e361",
+    "sha_short": "c7ab2ed",
+    "author": "github-actions[bot]",
+    "date": "2026-11-28T01:55:03Z",
+    "message": "data: update top repos data (2026-11-28 01:55 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/c7ab2ed1e6f6b8e50286fef6d74aaec71903e361"
   },
   {
     "repo": "top100",
@@ -10242,12 +10252,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "73d6d207b48a60ada43b5d01825eae426b0fc391",
-    "sha_short": "73d6d20",
-    "author": "github-actions[bot]",
-    "date": "2026-11-24T05:56:05Z",
-    "message": "data: update top repos data (2026-11-24 05:56 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/73d6d207b48a60ada43b5d01825eae426b0fc391"
+    "sha": "529ab1ba1d0fe1e2e803b3dd2f8941edfdae6647",
+    "sha_short": "529ab1b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-17T17:51:30Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/135d0a81-top100",
+    "url": "https://github.com/havaianasdestruido/top100/commit/529ab1ba1d0fe1e2e803b3dd2f8941edfdae6647"
   },
   {
     "repo": "top100",
@@ -10342,12 +10352,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "e7de231652647283607a8090cb35c9b42a6df516",
-    "sha_short": "e7de231",
+    "sha": "b15975ed17edbe0fe980b91365bfd7f2156d4468",
+    "sha_short": "b15975e",
     "author": "github-actions[bot]",
-    "date": "2026-11-15T09:09:13Z",
-    "message": "data: update top repos data (2026-11-15 09:09 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/e7de231652647283607a8090cb35c9b42a6df516"
+    "date": "2026-11-08T07:10:09Z",
+    "message": "data: update top repos data (2026-11-08 07:10 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/b15975ed17edbe0fe980b91365bfd7f2156d4468"
   },
   {
     "repo": "top100",
@@ -10438,16 +10448,6 @@
     "date": "2026-10-22T06:46:27Z",
     "message": "data: update top repos data (2026-10-22 06:46 UTC)",
     "url": "https://github.com/havaianasdestruido/top100/commit/547d4cfd1f28d677a3dc6b6503fc367ce72ed0cd"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "f54c490e41a8f15153c1d2a2dd2663542e207a70",
-    "sha_short": "f54c490",
-    "author": "github-actions[bot]",
-    "date": "2026-10-22T01:04:50Z",
-    "message": "data: update top repos data (2026-10-22 01:04 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/f54c490e41a8f15153c1d2a2dd2663542e207a70"
   },
   {
     "repo": "abnt-skill",
@@ -20332,6 +20332,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "cdc586d6d083d0a1fc53ca3c95968402160c09ef",
+    "sha_short": "cdc586d",
+    "author": "GitHub Action Bot",
+    "date": "2026-12-14T11:41:25Z",
+    "message": "📊 [2026-12-14 11:41:25 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/cdc586d6d083d0a1fc53ca3c95968402160c09ef"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "0f2ffabc16239b85276d2fa13d5ec5d4a9f6fab3",
     "sha_short": "0f2ffab",
     "author": "GitHub Action Bot",
@@ -20422,12 +20432,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "9673b7e7200294d1bd4a835f70798b2634a41f1f",
-    "sha_short": "9673b7e",
+    "sha": "8cb04447ae157480379ba8f6d28710cb898dc170",
+    "sha_short": "8cb0444",
     "author": "GitHub Action Bot",
-    "date": "2026-12-04T12:09:21Z",
-    "message": "📊 [2026-12-04 12:09:21 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/9673b7e7200294d1bd4a835f70798b2634a41f1f"
+    "date": "2026-10-19T09:40:26Z",
+    "message": "📊 [2026-10-19 09:40:26 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/8cb04447ae157480379ba8f6d28710cb898dc170"
   },
   {
     "repo": "sitemapping",
@@ -20522,12 +20532,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "45199d75eddb6dd047692b72ca5fbaad8bec162c",
-    "sha_short": "45199d7",
+    "sha": "5fe383f2257c66b53deae7a39c079c1b6d266d03",
+    "sha_short": "5fe383f",
     "author": "GitHub Action Bot",
-    "date": "2026-10-17T08:22:02Z",
-    "message": "📊 [2026-10-17 08:22:02 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/45199d75eddb6dd047692b72ca5fbaad8bec162c"
+    "date": "2026-10-11T03:04:35Z",
+    "message": "📊 [2026-10-11 03:04:35 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/5fe383f2257c66b53deae7a39c079c1b6d266d03"
   },
   {
     "repo": "sitemapping",
@@ -20622,12 +20632,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "2adbc6ee7117a82c375da2d71ca7d510d64ef47a",
-    "sha_short": "2adbc6e",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-08T19:14:17Z",
-    "message": "Merge pull request #1 from havaianasdestruido/arena/6a1ac155-sitemapping",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/2adbc6ee7117a82c375da2d71ca7d510d64ef47a"
+    "sha": "a7b95471b7cdf2d5070a27bb3fb7d802f67c071d",
+    "sha_short": "a7b9547",
+    "author": "GitHub Action Bot",
+    "date": "2026-10-01T23:39:16Z",
+    "message": "📊 [2026-10-01 23:39:16 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/a7b95471b7cdf2d5070a27bb3fb7d802f67c071d"
   },
   {
     "repo": "sitemapping",
@@ -20718,16 +20728,6 @@
     "date": "2026-09-29T17:21:44Z",
     "message": "📊 [2026-09-29 17:21:44 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/ed85bf197e83f53b1c3247c1b67b63151c85a491"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "026ac8cc975a2e24a2885633842142d1ee516c05",
-    "sha_short": "026ac8c",
-    "author": "GitHub Action Bot",
-    "date": "2026-09-29T10:20:25Z",
-    "message": "📊 [2026-09-29 10:20:25 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/026ac8cc975a2e24a2885633842142d1ee516c05"
   },
   {
     "repo": "WAL-skill",
@@ -32340,6 +32340,2036 @@
     "url": "https://github.com/havaianasdestruido/bootloader-unlock-wall-of-shame/commit/4bb8f0603ea1a872ab81f114ce0d2d828bd7e0cc"
   },
   {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "f1a55a1c98329e922ae36a9e1218c3fd658164aa",
+    "sha_short": "f1a55a1",
+    "author": "Arena Agent",
+    "date": "2026-12-14T21:32:27Z",
+    "message": "merge: sync with main and rename dataset to 42.json to avoid conflict",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f1a55a1c98329e922ae36a9e1218c3fd658164aa"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "50f3fc5095897529a3d69fcfe62df5fb5430be74",
+    "sha_short": "50f3fc5",
+    "author": "Arena Agent",
+    "date": "2026-12-14T21:30:26Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/50f3fc5095897529a3d69fcfe62df5fb5430be74"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "5c4681b1352f3f9213cd0240525d77e406f549d8",
+    "sha_short": "5c4681b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:28:13Z",
+    "message": "Merge pull request #50 from havaianasdestruido/arena/952804a1-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5c4681b1352f3f9213cd0240525d77e406f549d8"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "e3dfeedeb7837a6becc562ae3451b3a1f5568fea",
+    "sha_short": "e3dfeed",
+    "author": "Arena Agent",
+    "date": "2026-12-14T21:26:38Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/952804a1-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/e3dfeedeb7837a6becc562ae3451b3a1f5568fea"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "491dc8ae1975ca1698931a96e4db0a6b53f68d07",
+    "sha_short": "491dc8a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:24:51Z",
+    "message": "Merge pull request #49 from havaianasdestruido/arena/b92eccd6-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/491dc8ae1975ca1698931a96e4db0a6b53f68d07"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "3b43d10d56fba6cfc9a4eaa193be60d5eece0dd9",
+    "sha_short": "3b43d10",
+    "author": "Arena Agent",
+    "date": "2026-12-14T21:24:28Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/3b43d10d56fba6cfc9a4eaa193be60d5eece0dd9"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "d44fd96b92ce665f894c899012862d2cfae4ed74",
+    "sha_short": "d44fd96",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:21:57Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d44fd96b92ce665f894c899012862d2cfae4ed74"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "9b686a9ccb73ded921ac021c4a99aed913d8b4e7",
+    "sha_short": "9b686a9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:18:22Z",
+    "message": "Merge pull request #48 from havaianasdestruido/arena/e2608278-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/9b686a9ccb73ded921ac021c4a99aed913d8b4e7"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "c5af7cd0a64a109bb5ebab1637218bfe1a92ae44",
+    "sha_short": "c5af7cd",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:18:02Z",
+    "message": "Merge latest main and preserve collision-safe dataset placement",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/c5af7cd0a64a109bb5ebab1637218bfe1a92ae44"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "899a8d9633cb77e6a5fa664628cd7c968f939a1c",
+    "sha_short": "899a8d9",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:17:15Z",
+    "message": "Add 1,000 pt-BR educational conversations",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/899a8d9633cb77e6a5fa664628cd7c968f939a1c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "573971fdfaf710a687dd0073a0464e6a5a5c5061",
+    "sha_short": "573971f",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:38:55Z",
+    "message": "Merge pull request #38 from havaianasdestruido/arena/04baa184-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/573971fdfaf710a687dd0073a0464e6a5a5c5061"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "ff79dc6a23766f69688a27f2f29c8a1670e2b88f",
+    "sha_short": "ff79dc6",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:38:45Z",
+    "message": "merge: preserve concurrent dataset additions",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/ff79dc6a23766f69688a27f2f29c8a1670e2b88f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "290d1ab5d51737fe8e4efbd36ce9af1bb3797af9",
+    "sha_short": "290d1ab",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:38:31Z",
+    "message": "Merge pull request #37 from havaianasdestruido/arena/749bda18-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/290d1ab5d51737fe8e4efbd36ce9af1bb3797af9"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "86a9d1fd6c5a5e545c02839c5f0d100f626bd1a2",
+    "sha_short": "86a9d1f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:38:23Z",
+    "message": "merge: preserve concurrent dataset additions",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/86a9d1fd6c5a5e545c02839c5f0d100f626bd1a2"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "bda9020eab44cb47e68ef7884cf154d7bf5be89d",
+    "sha_short": "bda9020",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:38:19Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/749bda18-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/bda9020eab44cb47e68ef7884cf154d7bf5be89d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "5b0836997ac868aeab3109a1c99a96956ee65589",
+    "sha_short": "5b08369",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:38:19Z",
+    "message": "fix: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5b0836997ac868aeab3109a1c99a96956ee65589"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "a9b75e54524cbcb4af62d25af70d5e6a1d2e5435",
+    "sha_short": "a9b75e5",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:38:06Z",
+    "message": "Merge pull request #25 from havaianasdestruido/arena/5930985b-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a9b75e54524cbcb4af62d25af70d5e6a1d2e5435"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "9e6b530225337b70a0237ce34b3ac17f5bfd80f2",
+    "sha_short": "9e6b530",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:38:02Z",
+    "message": "merge: preserve concurrent numbered datasets",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/9e6b530225337b70a0237ce34b3ac17f5bfd80f2"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "6228c494fa45f020884808b9ebf33e754019218d",
+    "sha_short": "6228c49",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:52Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/749bda18-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6228c494fa45f020884808b9ebf33e754019218d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "0626f4763b718b3a27f90a54dc114d8f4556b861",
+    "sha_short": "0626f47",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:52Z",
+    "message": "fix: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/0626f4763b718b3a27f90a54dc114d8f4556b861"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "a7d866481229acf965b8e77e8c65af5307a3e66f",
+    "sha_short": "a7d8664",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:44Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/1966a4c1-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a7d866481229acf965b8e77e8c65af5307a3e66f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "4537e5cbfc3b2c375b69503b991d6da91ace06e4",
+    "sha_short": "4537e5c",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:44Z",
+    "message": "fix: use next free dataset number",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/4537e5cbfc3b2c375b69503b991d6da91ace06e4"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "49d1759613f50ad94ba2d536315b2dd90383ab40",
+    "sha_short": "49d1759",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:32Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/559226fc-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/49d1759613f50ad94ba2d536315b2dd90383ab40"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "2efdb7459fdda336785b8afc5b719ba196459017",
+    "sha_short": "2efdb74",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:30Z",
+    "message": "chore: reserve next dataset number after concurrent additions",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/2efdb7459fdda336785b8afc5b719ba196459017"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "6fe494f58eccd1d7d92ab52df260a599a72809cd",
+    "sha_short": "6fe494f",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:34:27Z",
+    "message": "Merge pull request #35 from havaianasdestruido/arena/568b2411-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6fe494f58eccd1d7d92ab52df260a599a72809cd"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "2bed20b4df7e4ef8c1da9dad4ad267e40ac7138b",
+    "sha_short": "2bed20b",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:21Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/1966a4c1-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/2bed20b4df7e4ef8c1da9dad4ad267e40ac7138b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "bd8b3f8b3c933929d7e9927fda1d02f7a94627e0",
+    "sha_short": "bd8b3f8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:16Z",
+    "message": "fix: use next free dataset number",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/bd8b3f8b3c933929d7e9927fda1d02f7a94627e0"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "044ae734002ebb0aba01efd81d45c76bf57589e3",
+    "sha_short": "044ae73",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:13Z",
+    "message": "improve: diversify conversation paths in dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/044ae734002ebb0aba01efd81d45c76bf57589e3"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "efa5b8aeed0a589c6a569ac21d7a9fc6bdcbadf1",
+    "sha_short": "efa5b8a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:34:07Z",
+    "message": "Merge pull request #14 from havaianasdestruido/arena/578caa2e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/efa5b8aeed0a589c6a569ac21d7a9fc6bdcbadf1"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "83b64852121219e17e3b810dba22c210816c2259",
+    "sha_short": "83b6485",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:34:04Z",
+    "message": "Merge pull request #30 from havaianasdestruido/arena/ccfadf4e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/83b64852121219e17e3b810dba22c210816c2259"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "9e9185339cb04d380d785f95e4ffdbf69725adad",
+    "sha_short": "9e91853",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:32:08Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/0adea8b3-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/9e9185339cb04d380d785f95e4ffdbf69725adad"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "325e63ae1c66eea1839870b1d667e5fc35927249",
+    "sha_short": "325e63a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:32:07Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/325e63ae1c66eea1839870b1d667e5fc35927249"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "60fcb96c95aa65be432715b48738ee5167702806",
+    "sha_short": "60fcb96",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:32:06Z",
+    "message": "move: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/60fcb96c95aa65be432715b48738ee5167702806"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "9f1f0fcdb3dab98e665f9e2212e250e204d0cdfb",
+    "sha_short": "9f1f0fc",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:32:04Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/9f1f0fcdb3dab98e665f9e2212e250e204d0cdfb"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "6558dd1abc34ae13e24b28f2035cf8cfd68c1d78",
+    "sha_short": "6558dd1",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:55Z",
+    "message": "Merge origin/main, preserve existing dataset numbering",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6558dd1abc34ae13e24b28f2035cf8cfd68c1d78"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "86f7c378e89dc0311d8cbdf144693db27aeccfde",
+    "sha_short": "86f7c37",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:55Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/7e77d129-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/86f7c378e89dc0311d8cbdf144693db27aeccfde"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "50972ce5fb549ebe30eeb23b1d8cc7800e5e294f",
+    "sha_short": "50972ce",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:46Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/50972ce5fb549ebe30eeb23b1d8cc7800e5e294f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "2cae9d40a7387840c9a68eeac384a344360c73f6",
+    "sha_short": "2cae9d4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:44Z",
+    "message": "merge: preserve concurrent dataset and renumber contribution",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/2cae9d40a7387840c9a68eeac384a344360c73f6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "8531832fa392d60e1851ba3f6fa4b41a76b954c7",
+    "sha_short": "8531832",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:34Z",
+    "message": "merge: preserve concurrent dataset and renumber new dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/8531832fa392d60e1851ba3f6fa4b41a76b954c7"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ad9b84b0-br-ai-dataset-noncode",
+    "sha": "3add479727c20fbaf14952d82d2b40593e3ad78b",
+    "sha_short": "3add479",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:31:32Z",
+    "message": "Merge pull request #24 from havaianasdestruido/arena/60529cfd-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/3add479727c20fbaf14952d82d2b40593e3ad78b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "36b49588f9d235c2045bf0dc6160c418f9b5faf4",
+    "sha_short": "36b4958",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:24:13Z",
+    "message": "resolve dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/36b49588f9d235c2045bf0dc6160c418f9b5faf4"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "156d6ca2f8a62c53f8599400ca001ce82ff2fe6e",
+    "sha_short": "156d6ca",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:23:53Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/156d6ca2f8a62c53f8599400ca001ce82ff2fe6e"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "c95b18bab68061bdd2ba5cb8d9ca1f3beff4a6fb",
+    "sha_short": "c95b18b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:13:37Z",
+    "message": "Merge pull request #13 from havaianasdestruido/arena/e9cab3fe-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/c95b18bab68061bdd2ba5cb8d9ca1f3beff4a6fb"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "21d7f97db4602d2c6beda946c057be15625c95f9",
+    "sha_short": "21d7f97",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:12:32Z",
+    "message": "merge: sync with main and renumber dataset to avoid collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/21d7f97db4602d2c6beda946c057be15625c95f9"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "635260bb384877c266ecc60054640c20b10262e2",
+    "sha_short": "635260b",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:10:37Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/635260bb384877c266ecc60054640c20b10262e2"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "a926d9224259464c69f6a5201a6b89c2b7aa2b78",
+    "sha_short": "a926d92",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T19:57:39Z",
+    "message": "Merge pull request #12 from havaianasdestruido/arena/8d9a7837-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a926d9224259464c69f6a5201a6b89c2b7aa2b78"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "53dcba52ef627f87a4b0e9fc2dc18a4e5c926443",
+    "sha_short": "53dcba5",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:57:23Z",
+    "message": "fix: rewrite openers overlapping with dataset/10.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/53dcba52ef627f87a4b0e9fc2dc18a4e5c926443"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "a78be7ddab3c69ec20da8958fcaf6c0401f856a8",
+    "sha_short": "a78be7d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:57:04Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/8d9a7837-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a78be7ddab3c69ec20da8958fcaf6c0401f856a8"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "542f85e687bece9b73b596cad3290a488f75a9f2",
+    "sha_short": "542f85e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:57:04Z",
+    "message": "chore: move dataset to next available number (11) to avoid collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/542f85e687bece9b73b596cad3290a488f75a9f2"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "516dd8e09221585df0ab098eed7ee18660288636",
+    "sha_short": "516dd8e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:56:44Z",
+    "message": "add: pt-BR synthetic multi-turn chat dataset (dataset/5.json)",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/516dd8e09221585df0ab098eed7ee18660288636"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "795247124702617c5da4867bbcb375fc49258003",
+    "sha_short": "7952471",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:36:25Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/5b059581-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/795247124702617c5da4867bbcb375fc49258003"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "874919525cdde728c5975f0906db0d275174fb14",
+    "sha_short": "8749195",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:36:15Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/874919525cdde728c5975f0906db0d275174fb14"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b63f4e8f-br-ai-dataset-noncode",
+    "sha": "0d7301be87e902624e4cce63d93976e12728f950",
+    "sha_short": "0d7301b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:28:28Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/0d7301be87e902624e4cce63d93976e12728f950"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "d44fd96b92ce665f894c899012862d2cfae4ed74",
+    "sha_short": "d44fd96",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:21:57Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d44fd96b92ce665f894c899012862d2cfae4ed74"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "9b686a9ccb73ded921ac021c4a99aed913d8b4e7",
+    "sha_short": "9b686a9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:18:22Z",
+    "message": "Merge pull request #48 from havaianasdestruido/arena/e2608278-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/9b686a9ccb73ded921ac021c4a99aed913d8b4e7"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "c5af7cd0a64a109bb5ebab1637218bfe1a92ae44",
+    "sha_short": "c5af7cd",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:18:02Z",
+    "message": "Merge latest main and preserve collision-safe dataset placement",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/c5af7cd0a64a109bb5ebab1637218bfe1a92ae44"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "899a8d9633cb77e6a5fa664628cd7c968f939a1c",
+    "sha_short": "899a8d9",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:17:15Z",
+    "message": "Add 1,000 pt-BR educational conversations",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/899a8d9633cb77e6a5fa664628cd7c968f939a1c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "366abb33134ce4efd6188da0395796be911776bc",
+    "sha_short": "366abb3",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:13:42Z",
+    "message": "Merge pull request #47 from havaianasdestruido/arena/c6e0a163-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/366abb33134ce4efd6188da0395796be911776bc"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "1e8fa1a58556c334176d5e6fde59bf5e039fbdb5",
+    "sha_short": "1e8fa1a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:12:13Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1e8fa1a58556c334176d5e6fde59bf5e039fbdb5"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "f833c48aba6f053afb4ffdc3253d5aa757b863a2",
+    "sha_short": "f833c48",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:08:27Z",
+    "message": "Merge pull request #9 from havaianasdestruido/arena/88759b57-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f833c48aba6f053afb4ffdc3253d5aa757b863a2"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "cfbe6494a53204c79c5546bc2c7b75f2f05fe589",
+    "sha_short": "cfbe649",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:08:15Z",
+    "message": "Rename 9.json to 67.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/cfbe6494a53204c79c5546bc2c7b75f2f05fe589"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "53f7dae186223867fe8001b6041db2bbb49aba2a",
+    "sha_short": "53f7dae",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:02:21Z",
+    "message": "Merge pull request #46 from havaianasdestruido/arena/55d33301-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/53f7dae186223867fe8001b6041db2bbb49aba2a"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "e9cd8ad05e225075b55972148a888c60c6476fde",
+    "sha_short": "e9cd8ad",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:01:43Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/55d33301-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/e9cd8ad05e225075b55972148a888c60c6476fde"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "a9b75e54524cbcb4af62d25af70d5e6a1d2e5435",
+    "sha_short": "a9b75e5",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:38:06Z",
+    "message": "Merge pull request #25 from havaianasdestruido/arena/5930985b-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a9b75e54524cbcb4af62d25af70d5e6a1d2e5435"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "9e6b530225337b70a0237ce34b3ac17f5bfd80f2",
+    "sha_short": "9e6b530",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:38:02Z",
+    "message": "merge: preserve concurrent numbered datasets",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/9e6b530225337b70a0237ce34b3ac17f5bfd80f2"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "6228c494fa45f020884808b9ebf33e754019218d",
+    "sha_short": "6228c49",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:52Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/749bda18-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6228c494fa45f020884808b9ebf33e754019218d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "0626f4763b718b3a27f90a54dc114d8f4556b861",
+    "sha_short": "0626f47",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:52Z",
+    "message": "fix: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/0626f4763b718b3a27f90a54dc114d8f4556b861"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "8335f69b49283f6e28993da5f3113734c562f328",
+    "sha_short": "8335f69",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:46Z",
+    "message": "Add dataset/29.json: 1000 synthetic pt-BR educational conversations",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/8335f69b49283f6e28993da5f3113734c562f328"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "4b587a87f82497623063a9c0867622b61e00580c",
+    "sha_short": "4b587a8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:32Z",
+    "message": "merge: preserve concurrent dataset additions",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/4b587a87f82497623063a9c0867622b61e00580c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "05cd5b2899835986b468f535e7d0113f12685657",
+    "sha_short": "05cd5b2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:28Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/749bda18-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/05cd5b2899835986b468f535e7d0113f12685657"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "aef7646ca6ff3b03c1dc782e395c17f3d78d9a30",
+    "sha_short": "aef7646",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:28Z",
+    "message": "fix: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/aef7646ca6ff3b03c1dc782e395c17f3d78d9a30"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "e1d3f7816aea3afae0e950c7a3f23e303208e094",
+    "sha_short": "e1d3f78",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:37:27Z",
+    "message": "Merge pull request #29 from havaianasdestruido/arena/7e77d129-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/e1d3f7816aea3afae0e950c7a3f23e303208e094"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "32070814a6988857753b2a97d4c2a8017b55cd35",
+    "sha_short": "3207081",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:12Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/32070814a6988857753b2a97d4c2a8017b55cd35"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "bd8b3f8b3c933929d7e9927fda1d02f7a94627e0",
+    "sha_short": "bd8b3f8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:16Z",
+    "message": "fix: use next free dataset number",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/bd8b3f8b3c933929d7e9927fda1d02f7a94627e0"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "044ae734002ebb0aba01efd81d45c76bf57589e3",
+    "sha_short": "044ae73",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:13Z",
+    "message": "improve: diversify conversation paths in dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/044ae734002ebb0aba01efd81d45c76bf57589e3"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "efa5b8aeed0a589c6a569ac21d7a9fc6bdcbadf1",
+    "sha_short": "efa5b8a",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:34:07Z",
+    "message": "Merge pull request #14 from havaianasdestruido/arena/578caa2e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/efa5b8aeed0a589c6a569ac21d7a9fc6bdcbadf1"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "83b64852121219e17e3b810dba22c210816c2259",
+    "sha_short": "83b6485",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:34:04Z",
+    "message": "Merge pull request #30 from havaianasdestruido/arena/ccfadf4e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/83b64852121219e17e3b810dba22c210816c2259"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "baa452542191a0f2a13961a674724068196f6809",
+    "sha_short": "baa4525",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:34:03Z",
+    "message": "merge: keep concurrent dataset files; renumber pt-BR contribution to dataset/24.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/baa452542191a0f2a13961a674724068196f6809"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "6102f3af1aa408f6ea0ced6d7ac5b2f32eb3caca",
+    "sha_short": "6102f3a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:55Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/578caa2e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6102f3af1aa408f6ea0ced6d7ac5b2f32eb3caca"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "d5239c8871f32967f4b885bf8eb925acbf3363b9",
+    "sha_short": "d5239c8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:53Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d5239c8871f32967f4b885bf8eb925acbf3363b9"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "1391102c8e837954a433c4fc05679b4a00358478",
+    "sha_short": "1391102",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:51Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/ccfadf4e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1391102c8e837954a433c4fc05679b4a00358478"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "79726f4803a36d518a8570d1171a7253f54477ee",
+    "sha_short": "79726f4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:51Z",
+    "message": "rename: preserve concurrent dataset numbering",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/79726f4803a36d518a8570d1171a7253f54477ee"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "a41137706062c9c34a65fe09711a55ea184f1e03",
+    "sha_short": "a411377",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:49Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a41137706062c9c34a65fe09711a55ea184f1e03"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "50972ce5fb549ebe30eeb23b1d8cc7800e5e294f",
+    "sha_short": "50972ce",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:46Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/50972ce5fb549ebe30eeb23b1d8cc7800e5e294f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "2cae9d40a7387840c9a68eeac384a344360c73f6",
+    "sha_short": "2cae9d4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:44Z",
+    "message": "merge: preserve concurrent dataset and renumber contribution",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/2cae9d40a7387840c9a68eeac384a344360c73f6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "8531832fa392d60e1851ba3f6fa4b41a76b954c7",
+    "sha_short": "8531832",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:34Z",
+    "message": "merge: preserve concurrent dataset and renumber new dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/8531832fa392d60e1851ba3f6fa4b41a76b954c7"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "3add479727c20fbaf14952d82d2b40593e3ad78b",
+    "sha_short": "3add479",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:31:32Z",
+    "message": "Merge pull request #24 from havaianasdestruido/arena/60529cfd-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/3add479727c20fbaf14952d82d2b40593e3ad78b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "5af16313421527ebdefd96e47024a5bf056e7e18",
+    "sha_short": "5af1631",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:27Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/578caa2e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5af16313421527ebdefd96e47024a5bf056e7e18"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "24fded2a3cef82294320f96273a961ebc6e0fc65",
+    "sha_short": "24fded2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:17Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/24fded2a3cef82294320f96273a961ebc6e0fc65"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "b22d7f0b7df7a894564361e0738e9efbe5909703",
+    "sha_short": "b22d7f0",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:03Z",
+    "message": "merge: preserve concurrent datasets and renumber new dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/b22d7f0b7df7a894564361e0738e9efbe5909703"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "f7988809ce9002f7fab39514d8bf524c20e17660",
+    "sha_short": "f798880",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:03Z",
+    "message": "merge: resolve filename collision, move dataset to 19.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f7988809ce9002f7fab39514d8bf524c20e17660"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "237dbb83162e4ebf7bad231001d3019dda825b1b",
+    "sha_short": "237dbb8",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:30:56Z",
+    "message": "Merge pull request #22 from havaianasdestruido/arena/e8512571-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/237dbb83162e4ebf7bad231001d3019dda825b1b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b92eccd6-br-ai-dataset-noncode",
+    "sha": "a49a7228026e8875677741bfa9232880900676cb",
+    "sha_short": "a49a722",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:39Z",
+    "message": "merge: resolve filename collision, move dataset to 18.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a49a7228026e8875677741bfa9232880900676cb"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "519d0a106d5c01a77409c3ba1e71c5f4dee0fe8f",
+    "sha_short": "519d0a1",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:44:59Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset (1,000 conversations)",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/519d0a106d5c01a77409c3ba1e71c5f4dee0fe8f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "72b6fb4b7aa3817a3392dcdd83f18148e49d78f4",
+    "sha_short": "72b6fb4",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T01:29:03Z",
+    "message": "Merge pull request #4 from havaianasdestruido/arena/f9a7dc0f-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/72b6fb4b7aa3817a3392dcdd83f18148e49d78f4"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "5594e8d22b638d323ec51d42eb8393cd99428e25",
+    "sha_short": "5594e8d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T01:28:42Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5594e8d22b638d323ec51d42eb8393cd99428e25"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "f8999948b2999e43d2b36d6dd2f4cbc82bb4dd60",
+    "sha_short": "f899994",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:53:17Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/97da54d4-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f8999948b2999e43d2b36d6dd2f4cbc82bb4dd60"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "5f147f8763d7cfd935ccdad98f6ae8c064cfef3d",
+    "sha_short": "5f147f8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:53:03Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5f147f8763d7cfd935ccdad98f6ae8c064cfef3d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "d50adf96263c5c475f73931473ef29ffbcb8cb53",
+    "sha_short": "d50adf9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:49:59Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/9c2881dd-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d50adf96263c5c475f73931473ef29ffbcb8cb53"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "b1a51467a38260ebf21415e87dd235bf92f1644c",
+    "sha_short": "b1a5146",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:49:37Z",
+    "message": "rename: dataset file to 2.json to avoid collision with existing 1.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/b1a51467a38260ebf21415e87dd235bf92f1644c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "cdc1a30b86f1514ed672b30d390c9f4a52f7b7a3",
+    "sha_short": "cdc1a30",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:48:48Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/cdc1a30b86f1514ed672b30d390c9f4a52f7b7a3"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "795247124702617c5da4867bbcb375fc49258003",
+    "sha_short": "7952471",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:36:25Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/5b059581-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/795247124702617c5da4867bbcb375fc49258003"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/b023914c-br-ai-dataset-noncode",
+    "sha": "874919525cdde728c5975f0906db0d275174fb14",
+    "sha_short": "8749195",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:36:15Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/874919525cdde728c5975f0906db0d275174fb14"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "1e8fa1a58556c334176d5e6fde59bf5e039fbdb5",
+    "sha_short": "1e8fa1a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:12:13Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1e8fa1a58556c334176d5e6fde59bf5e039fbdb5"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "f833c48aba6f053afb4ffdc3253d5aa757b863a2",
+    "sha_short": "f833c48",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:08:27Z",
+    "message": "Merge pull request #9 from havaianasdestruido/arena/88759b57-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f833c48aba6f053afb4ffdc3253d5aa757b863a2"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "cfbe6494a53204c79c5546bc2c7b75f2f05fe589",
+    "sha_short": "cfbe649",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:08:15Z",
+    "message": "Rename 9.json to 67.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/cfbe6494a53204c79c5546bc2c7b75f2f05fe589"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "53f7dae186223867fe8001b6041db2bbb49aba2a",
+    "sha_short": "53f7dae",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:02:21Z",
+    "message": "Merge pull request #46 from havaianasdestruido/arena/55d33301-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/53f7dae186223867fe8001b6041db2bbb49aba2a"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "e9cd8ad05e225075b55972148a888c60c6476fde",
+    "sha_short": "e9cd8ad",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:01:43Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/55d33301-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/e9cd8ad05e225075b55972148a888c60c6476fde"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "159c6a325a8fed4e3febd756ad7d0a1adb04a930",
+    "sha_short": "159c6a3",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T21:00:46Z",
+    "message": "Merge pull request #45 from havaianasdestruido/arena/10b6a201-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/159c6a325a8fed4e3febd756ad7d0a1adb04a930"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "5c59c38d9fd72a2352b590768a5ccc529547f63f",
+    "sha_short": "5c59c38",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T21:00:31Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset (dataset/37.json)",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5c59c38d9fd72a2352b590768a5ccc529547f63f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "28747f5c0a303a1222d0ef350e7698d5b896e63c",
+    "sha_short": "28747f5",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:59:58Z",
+    "message": "add: add 1,000 pt-BR synthetic multi-turn non-code conversations",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/28747f5c0a303a1222d0ef350e7698d5b896e63c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "5902ba0b7078c803e98d06d6265f07bd171051b3",
+    "sha_short": "5902ba0",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:52:40Z",
+    "message": "Merge: Add Brazilian Portuguese synthetic multi-turn chat dataset (dataset/13.json)",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5902ba0b7078c803e98d06d6265f07bd171051b3"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "33911fd8b521470e61ff8cfc73ddf27036695b19",
+    "sha_short": "33911fd",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:52:34Z",
+    "message": "Merge main into branch; resolve dataset/13.json conflict keeping validated 1000-conversation version",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/33911fd8b521470e61ff8cfc73ddf27036695b19"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "4b587a87f82497623063a9c0867622b61e00580c",
+    "sha_short": "4b587a8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:32Z",
+    "message": "merge: preserve concurrent dataset additions",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/4b587a87f82497623063a9c0867622b61e00580c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "05cd5b2899835986b468f535e7d0113f12685657",
+    "sha_short": "05cd5b2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:28Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/749bda18-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/05cd5b2899835986b468f535e7d0113f12685657"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "aef7646ca6ff3b03c1dc782e395c17f3d78d9a30",
+    "sha_short": "aef7646",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:28Z",
+    "message": "fix: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/aef7646ca6ff3b03c1dc782e395c17f3d78d9a30"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "e1d3f7816aea3afae0e950c7a3f23e303208e094",
+    "sha_short": "e1d3f78",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:37:27Z",
+    "message": "Merge pull request #29 from havaianasdestruido/arena/7e77d129-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/e1d3f7816aea3afae0e950c7a3f23e303208e094"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "32070814a6988857753b2a97d4c2a8017b55cd35",
+    "sha_short": "3207081",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:37:12Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/32070814a6988857753b2a97d4c2a8017b55cd35"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "cc6aefca83dea749f2b1808aa3c3bf323be3dbb1",
+    "sha_short": "cc6aefc",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:36:54Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/749bda18-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/cc6aefca83dea749f2b1808aa3c3bf323be3dbb1"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "ddb02a3d358da5673d29a04d490850c21940c5de",
+    "sha_short": "ddb02a3",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:36:34Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/ddb02a3d358da5673d29a04d490850c21940c5de"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "acec30a4248b934cc33de955691756d07e44201c",
+    "sha_short": "acec30a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:36:34Z",
+    "message": "merge: keep concurrent dataset files; renumber pt-BR contribution to dataset/28.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/acec30a4248b934cc33de955691756d07e44201c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "8cd5d237958f813a3f510a26db45ef92e1a7874f",
+    "sha_short": "8cd5d23",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:36:30Z",
+    "message": "fix: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/8cd5d237958f813a3f510a26db45ef92e1a7874f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "6e62fa18da5df1135ce20f32c9e56e70c44257af",
+    "sha_short": "6e62fa1",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:36:13Z",
+    "message": "Merge pull request #34 from havaianasdestruido/arena/559226fc-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6e62fa18da5df1135ce20f32c9e56e70c44257af"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "6102f3af1aa408f6ea0ced6d7ac5b2f32eb3caca",
+    "sha_short": "6102f3a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:55Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/578caa2e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6102f3af1aa408f6ea0ced6d7ac5b2f32eb3caca"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "d5239c8871f32967f4b885bf8eb925acbf3363b9",
+    "sha_short": "d5239c8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:53Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d5239c8871f32967f4b885bf8eb925acbf3363b9"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "1391102c8e837954a433c4fc05679b4a00358478",
+    "sha_short": "1391102",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:51Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/ccfadf4e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1391102c8e837954a433c4fc05679b4a00358478"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "79726f4803a36d518a8570d1171a7253f54477ee",
+    "sha_short": "79726f4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:51Z",
+    "message": "rename: preserve concurrent dataset numbering",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/79726f4803a36d518a8570d1171a7253f54477ee"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "a41137706062c9c34a65fe09711a55ea184f1e03",
+    "sha_short": "a411377",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:49Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a41137706062c9c34a65fe09711a55ea184f1e03"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "1c884d3c87e9f4fd71b815fd1ccad64573bfd308",
+    "sha_short": "1c884d3",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:33:26Z",
+    "message": "Merge pull request #31 from havaianasdestruido/arena/2b375316-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1c884d3c87e9f4fd71b815fd1ccad64573bfd308"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "a04d9f86190617faa6d5aaed9db8c2df7bd9d8b6",
+    "sha_short": "a04d9f8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:20Z",
+    "message": "rename: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a04d9f86190617faa6d5aaed9db8c2df7bd9d8b6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "7b9392e8ca00a1c031117868145412c2245cfde8",
+    "sha_short": "7b9392e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:18Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/2b375316-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/7b9392e8ca00a1c031117868145412c2245cfde8"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "ed373599ffb04c93e04c43a333bb9dd92a198ec0",
+    "sha_short": "ed37359",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:18Z",
+    "message": "Avoid concurrent addition of dataset 22",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/ed373599ffb04c93e04c43a333bb9dd92a198ec0"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "8adba73ac9b421c296847d645f5ea3a6976e92c5",
+    "sha_short": "8adba73",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:33:11Z",
+    "message": "Merge pull request #28 from havaianasdestruido/arena/0adea8b3-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/8adba73ac9b421c296847d645f5ea3a6976e92c5"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "24fded2a3cef82294320f96273a961ebc6e0fc65",
+    "sha_short": "24fded2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:17Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/24fded2a3cef82294320f96273a961ebc6e0fc65"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "b22d7f0b7df7a894564361e0738e9efbe5909703",
+    "sha_short": "b22d7f0",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:03Z",
+    "message": "merge: preserve concurrent datasets and renumber new dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/b22d7f0b7df7a894564361e0738e9efbe5909703"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "f7988809ce9002f7fab39514d8bf524c20e17660",
+    "sha_short": "f798880",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:03Z",
+    "message": "merge: resolve filename collision, move dataset to 19.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f7988809ce9002f7fab39514d8bf524c20e17660"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "237dbb83162e4ebf7bad231001d3019dda825b1b",
+    "sha_short": "237dbb8",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:30:56Z",
+    "message": "Merge pull request #22 from havaianasdestruido/arena/e8512571-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/237dbb83162e4ebf7bad231001d3019dda825b1b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "a49a7228026e8875677741bfa9232880900676cb",
+    "sha_short": "a49a722",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:39Z",
+    "message": "merge: resolve filename collision, move dataset to 18.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a49a7228026e8875677741bfa9232880900676cb"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "c285aaabaec8df6dad6679d018b2639c6abd2d53",
+    "sha_short": "c285aaa",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:38Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/e8512571-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/c285aaabaec8df6dad6679d018b2639c6abd2d53"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "edd5ad127375e1dcdab94c549cab82b1fadb6bd0",
+    "sha_short": "edd5ad1",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:35Z",
+    "message": "fix: avoid dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/edd5ad127375e1dcdab94c549cab82b1fadb6bd0"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "025b41f6837f1c9b4fe180f9b4a01474a030d9e6",
+    "sha_short": "025b41f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:19Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/025b41f6837f1c9b4fe180f9b4a01474a030d9e6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "cbcbf393b90ead88ae252f01fcdd11e78c642f48",
+    "sha_short": "cbcbf39",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:16Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/cbcbf393b90ead88ae252f01fcdd11e78c642f48"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c6e0a163-br-ai-dataset-noncode",
+    "sha": "d2e54db79c0cb97a2fc40da41060039685485370",
+    "sha_short": "d2e54db",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:29:52Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d2e54db79c0cb97a2fc40da41060039685485370"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "ac031093e91167729cead66e11a4f9ca9587d24c",
+    "sha_short": "ac03109",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:20:24Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/c2524de4-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/ac031093e91167729cead66e11a4f9ca9587d24c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "389188b3209c39ed0df1b410c7d8b71117d9b108",
+    "sha_short": "389188b",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:20:22Z",
+    "message": "fix: move dataset to next available number",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/389188b3209c39ed0df1b410c7d8b71117d9b108"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "16a284077c328d23ce0a06a161c0139bf40e614d",
+    "sha_short": "16a2840",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T19:19:49Z",
+    "message": "Merge pull request #5 from havaianasdestruido/arena/206cdba3-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/16a284077c328d23ce0a06a161c0139bf40e614d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "0b45db2fcdfd93da73960496579440618c6eb698",
+    "sha_short": "0b45db2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:19:38Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/0b45db2fcdfd93da73960496579440618c6eb698"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "bff3913551d57afb9457f677412baeadeaf71241",
+    "sha_short": "bff3913",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:19:37Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/bff3913551d57afb9457f677412baeadeaf71241"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "72b6fb4b7aa3817a3392dcdd83f18148e49d78f4",
+    "sha_short": "72b6fb4",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T01:29:03Z",
+    "message": "Merge pull request #4 from havaianasdestruido/arena/f9a7dc0f-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/72b6fb4b7aa3817a3392dcdd83f18148e49d78f4"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "5594e8d22b638d323ec51d42eb8393cd99428e25",
+    "sha_short": "5594e8d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T01:28:42Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5594e8d22b638d323ec51d42eb8393cd99428e25"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "f8999948b2999e43d2b36d6dd2f4cbc82bb4dd60",
+    "sha_short": "f899994",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:53:17Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/97da54d4-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f8999948b2999e43d2b36d6dd2f4cbc82bb4dd60"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "5f147f8763d7cfd935ccdad98f6ae8c064cfef3d",
+    "sha_short": "5f147f8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:53:03Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5f147f8763d7cfd935ccdad98f6ae8c064cfef3d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/c2524de4-br-ai-dataset-noncode",
+    "sha": "d50adf96263c5c475f73931473ef29ffbcb8cb53",
+    "sha_short": "d50adf9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:49:59Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/9c2881dd-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d50adf96263c5c475f73931473ef29ffbcb8cb53"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "1391102c8e837954a433c4fc05679b4a00358478",
+    "sha_short": "1391102",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:51Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/ccfadf4e-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1391102c8e837954a433c4fc05679b4a00358478"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "79726f4803a36d518a8570d1171a7253f54477ee",
+    "sha_short": "79726f4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:51Z",
+    "message": "rename: preserve concurrent dataset numbering",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/79726f4803a36d518a8570d1171a7253f54477ee"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "1c884d3c87e9f4fd71b815fd1ccad64573bfd308",
+    "sha_short": "1c884d3",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:33:26Z",
+    "message": "Merge pull request #31 from havaianasdestruido/arena/2b375316-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1c884d3c87e9f4fd71b815fd1ccad64573bfd308"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "a04d9f86190617faa6d5aaed9db8c2df7bd9d8b6",
+    "sha_short": "a04d9f8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:20Z",
+    "message": "rename: avoid concurrent dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a04d9f86190617faa6d5aaed9db8c2df7bd9d8b6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "7b9392e8ca00a1c031117868145412c2245cfde8",
+    "sha_short": "7b9392e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:18Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/2b375316-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/7b9392e8ca00a1c031117868145412c2245cfde8"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "ed373599ffb04c93e04c43a333bb9dd92a198ec0",
+    "sha_short": "ed37359",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:18Z",
+    "message": "Avoid concurrent addition of dataset 22",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/ed373599ffb04c93e04c43a333bb9dd92a198ec0"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "8adba73ac9b421c296847d645f5ea3a6976e92c5",
+    "sha_short": "8adba73",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:33:11Z",
+    "message": "Merge pull request #28 from havaianasdestruido/arena/0adea8b3-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/8adba73ac9b421c296847d645f5ea3a6976e92c5"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "1ec000e4fd23d627bf7687e70734db22fe686f24",
+    "sha_short": "1ec000e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:01Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/2b375316-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/1ec000e4fd23d627bf7687e70734db22fe686f24"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "7e3a0922546c2b1b744b643257d6b76093bd5e54",
+    "sha_short": "7e3a092",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:33:01Z",
+    "message": "Preserve concurrent dataset 21 and use next available number",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/7e3a0922546c2b1b744b643257d6b76093bd5e54"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "5bdf456ed4ce689e3a4bf03e42f1e6b4ab08022f",
+    "sha_short": "5bdf456",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:32:57Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/0adea8b3-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5bdf456ed4ce689e3a4bf03e42f1e6b4ab08022f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "cbcbf393b90ead88ae252f01fcdd11e78c642f48",
+    "sha_short": "cbcbf39",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:16Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/cbcbf393b90ead88ae252f01fcdd11e78c642f48"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "d2e54db79c0cb97a2fc40da41060039685485370",
+    "sha_short": "d2e54db",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:29:52Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d2e54db79c0cb97a2fc40da41060039685485370"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "3fe829d4f871e56833bce6dfe55a6a3e01ec605b",
+    "sha_short": "3fe829d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:29:08Z",
+    "message": "Merge pull request #21 from havaianasdestruido/arena/35330d85-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/3fe829d4f871e56833bce6dfe55a6a3e01ec605b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "e8ad98afab2cf8b33072bb0674725a72124aa45e",
+    "sha_short": "e8ad98a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:28:52Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/e8ad98afab2cf8b33072bb0674725a72124aa45e"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "6e89e4b16893cd3ae4e2c7e883785d78664764cd",
+    "sha_short": "6e89e4b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:28:36Z",
+    "message": "Merge pull request #19: Add Brazilian Portuguese synthetic multi-turn chat dataset (dataset/16.json)",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6e89e4b16893cd3ae4e2c7e883785d78664764cd"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "4f4b6378bbe42acd9621cee43805b1dfef6adbaf",
+    "sha_short": "4f4b637",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:28:30Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/8ac620e5-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/4f4b6378bbe42acd9621cee43805b1dfef6adbaf"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "e4561fe36be6f46172eb5de2623258f59b5d7eb9",
+    "sha_short": "e4561fe",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:28:01Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset (1000 conversations, JSONL, dataset/13.json)",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/e4561fe36be6f46172eb5de2623258f59b5d7eb9"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "60c916577a9b331302876e2ebca637825081411a",
+    "sha_short": "60c9165",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:25:13Z",
+    "message": "Merge pull request #18 from havaianasdestruido/arena/4d0c176a-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/60c916577a9b331302876e2ebca637825081411a"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "81ab03d45b7fb90f16cf7d287648939d68e132c6",
+    "sha_short": "81ab03d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:25:00Z",
+    "message": "fix: avoid collision with existing dataset filename",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/81ab03d45b7fb90f16cf7d287648939d68e132c6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "d12929587de6a186c029ff03eae86d82d058250e",
+    "sha_short": "d129295",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:24:42Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d12929587de6a186c029ff03eae86d82d058250e"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "389188b3209c39ed0df1b410c7d8b71117d9b108",
+    "sha_short": "389188b",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:20:22Z",
+    "message": "fix: move dataset to next available number",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/389188b3209c39ed0df1b410c7d8b71117d9b108"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "16a284077c328d23ce0a06a161c0139bf40e614d",
+    "sha_short": "16a2840",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T19:19:49Z",
+    "message": "Merge pull request #5 from havaianasdestruido/arena/206cdba3-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/16a284077c328d23ce0a06a161c0139bf40e614d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "0b45db2fcdfd93da73960496579440618c6eb698",
+    "sha_short": "0b45db2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:19:38Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/0b45db2fcdfd93da73960496579440618c6eb698"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "bff3913551d57afb9457f677412baeadeaf71241",
+    "sha_short": "bff3913",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:19:37Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/bff3913551d57afb9457f677412baeadeaf71241"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "72b6fb4b7aa3817a3392dcdd83f18148e49d78f4",
+    "sha_short": "72b6fb4",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T01:29:03Z",
+    "message": "Merge pull request #4 from havaianasdestruido/arena/f9a7dc0f-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/72b6fb4b7aa3817a3392dcdd83f18148e49d78f4"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "5594e8d22b638d323ec51d42eb8393cd99428e25",
+    "sha_short": "5594e8d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T01:28:42Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5594e8d22b638d323ec51d42eb8393cd99428e25"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "f8999948b2999e43d2b36d6dd2f4cbc82bb4dd60",
+    "sha_short": "f899994",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:53:17Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/97da54d4-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f8999948b2999e43d2b36d6dd2f4cbc82bb4dd60"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "5f147f8763d7cfd935ccdad98f6ae8c064cfef3d",
+    "sha_short": "5f147f8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:53:03Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/5f147f8763d7cfd935ccdad98f6ae8c064cfef3d"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "d50adf96263c5c475f73931473ef29ffbcb8cb53",
+    "sha_short": "d50adf9",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-13T23:49:59Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/9c2881dd-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/d50adf96263c5c475f73931473ef29ffbcb8cb53"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/ccfadf4e-br-ai-dataset-noncode",
+    "sha": "b1a51467a38260ebf21415e87dd235bf92f1644c",
+    "sha_short": "b1a5146",
+    "author": "havaianasdestruido",
+    "date": "2026-12-13T23:49:37Z",
+    "message": "rename: dataset file to 2.json to avoid collision with existing 1.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/b1a51467a38260ebf21415e87dd235bf92f1644c"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "2cae9d40a7387840c9a68eeac384a344360c73f6",
+    "sha_short": "2cae9d4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:44Z",
+    "message": "merge: preserve concurrent dataset and renumber contribution",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/2cae9d40a7387840c9a68eeac384a344360c73f6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "8531832fa392d60e1851ba3f6fa4b41a76b954c7",
+    "sha_short": "8531832",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:34Z",
+    "message": "merge: preserve concurrent dataset and renumber new dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/8531832fa392d60e1851ba3f6fa4b41a76b954c7"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "3add479727c20fbaf14952d82d2b40593e3ad78b",
+    "sha_short": "3add479",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:31:32Z",
+    "message": "Merge pull request #24 from havaianasdestruido/arena/60529cfd-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/3add479727c20fbaf14952d82d2b40593e3ad78b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "b22d7f0b7df7a894564361e0738e9efbe5909703",
+    "sha_short": "b22d7f0",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:03Z",
+    "message": "merge: preserve concurrent datasets and renumber new dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/b22d7f0b7df7a894564361e0738e9efbe5909703"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "f7988809ce9002f7fab39514d8bf524c20e17660",
+    "sha_short": "f798880",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:31:03Z",
+    "message": "merge: resolve filename collision, move dataset to 19.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f7988809ce9002f7fab39514d8bf524c20e17660"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "237dbb83162e4ebf7bad231001d3019dda825b1b",
+    "sha_short": "237dbb8",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T20:30:56Z",
+    "message": "Merge pull request #22 from havaianasdestruido/arena/e8512571-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/237dbb83162e4ebf7bad231001d3019dda825b1b"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "a49a7228026e8875677741bfa9232880900676cb",
+    "sha_short": "a49a722",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:39Z",
+    "message": "merge: resolve filename collision, move dataset to 18.json",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a49a7228026e8875677741bfa9232880900676cb"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "c285aaabaec8df6dad6679d018b2639c6abd2d53",
+    "sha_short": "c285aaa",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:38Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/e8512571-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/c285aaabaec8df6dad6679d018b2639c6abd2d53"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "edd5ad127375e1dcdab94c549cab82b1fadb6bd0",
+    "sha_short": "edd5ad1",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:35Z",
+    "message": "fix: avoid dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/edd5ad127375e1dcdab94c549cab82b1fadb6bd0"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "025b41f6837f1c9b4fe180f9b4a01474a030d9e6",
+    "sha_short": "025b41f",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T20:30:19Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/025b41f6837f1c9b4fe180f9b4a01474a030d9e6"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "ef5afc81a9e1d45a691e54ff58fe6a4ff7d3afb3",
+    "sha_short": "ef5afc8",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:36:21Z",
+    "message": "chore: move dataset to next available number (9) to avoid collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/ef5afc81a9e1d45a691e54ff58fe6a4ff7d3afb3"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "a0e61f1c9658fb20422b500174600d3fff020313",
+    "sha_short": "a0e61f1",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:35:56Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/a0e61f1c9658fb20422b500174600d3fff020313"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "6f8c7bee6811a2b68ccf0c265e2ab86811f6a69f",
+    "sha_short": "6f8c7be",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T19:34:36Z",
+    "message": "Merge pull request #8 from havaianasdestruido/arena/4f27acf8-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6f8c7bee6811a2b68ccf0c265e2ab86811f6a69f"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "4b81e691d2d7174782c181f9ee9fad8fd06cc9c8",
+    "sha_short": "4b81e69",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:34:17Z",
+    "message": "chore: avoid dataset filename collision",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/4b81e691d2d7174782c181f9ee9fad8fd06cc9c8"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "fbc78f05c710b16f36ead935c5c8b4fffb7c36e5",
+    "sha_short": "fbc78f0",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:33:43Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/fbc78f05c710b16f36ead935c5c8b4fffb7c36e5"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "6769a80d1b3e24426a1988bc0d6dc982dbe31537",
+    "sha_short": "6769a80",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T19:29:43Z",
+    "message": "Merge pull request #7 from havaianasdestruido/arena/9640dd75-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/6769a80d1b3e24426a1988bc0d6dc982dbe31537"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "477e89c084e7557ba69981a8da7c595f202133e5",
+    "sha_short": "477e89c",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:29:22Z",
+    "message": "fix: move dataset to next available number",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/477e89c084e7557ba69981a8da7c595f202133e5"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "cb99987ad9b7421ae3a7e27f56218e907698ecb7",
+    "sha_short": "cb99987",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:28:37Z",
+    "message": "add: add pt-BR synthetic multi-turn chat dataset",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/cb99987ad9b7421ae3a7e27f56218e907698ecb7"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "f021a9b67acdac83ce489e70963f59dac15603c3",
+    "sha_short": "f021a9b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-14T19:21:23Z",
+    "message": "Merge pull request #6 from havaianasdestruido/arena/c2524de4-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/f021a9b67acdac83ce489e70963f59dac15603c3"
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "branch": "arena/d53927f4-br-ai-dataset-noncode",
+    "sha": "ac031093e91167729cead66e11a4f9ca9587d24c",
+    "sha_short": "ac03109",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:20:24Z",
+    "message": "Merge remote-tracking branch 'origin/main' into arena/c2524de4-br-ai-dataset-noncode",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/commit/ac031093e91167729cead66e11a4f9ca9587d24c"
+  },
+  {
     "repo": "brnews-db",
     "branch": "arena/01a1022f-brnews-db",
     "sha": "51485cf2eff188b7518c3d37419d7ce15ea8daa2",
@@ -32542,6 +34572,16 @@
   {
     "repo": "brnews-db",
     "branch": "main",
+    "sha": "0ea9dd966eebd25922a121b42aa1210c220b425b",
+    "sha_short": "0ea9dd9",
+    "author": "github-actions[bot]",
+    "date": "2026-12-14T13:22:03Z",
+    "message": "data: coleta semanal 2026-12-14 (2438 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/0ea9dd966eebd25922a121b42aa1210c220b425b"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "main",
     "sha": "b503b3e4b1271aa000f19d858c8bcdaebc2dda10",
     "sha_short": "b503b3e",
     "author": "github-actions[bot]",
@@ -32628,16 +34668,6 @@
     "date": "2026-10-19T02:38:06Z",
     "message": "data: coleta semanal 2026-10-19 (2382 notícias, 80 feeds ok, 8 com erro)",
     "url": "https://github.com/havaianasdestruido/brnews-db/commit/780453e8557a8e43831353261e5bca59f38afe58"
-  },
-  {
-    "repo": "brnews-db",
-    "branch": "main",
-    "sha": "1f713e10d5e4c6a7315c97d837d12753b2cd995f",
-    "sha_short": "1f713e1",
-    "author": "github-actions[bot]",
-    "date": "2026-10-12T03:33:49Z",
-    "message": "data: coleta semanal 2026-10-12 (2383 notícias, 80 feeds ok, 8 com erro)",
-    "url": "https://github.com/havaianasdestruido/brnews-db/commit/1f713e10d5e4c6a7315c97d837d12753b2cd995f"
   },
   {
     "repo": "BulkStarHistoryAdd",
@@ -41922,6 +43952,16 @@
   {
     "repo": "ftping",
     "branch": "main",
+    "sha": "f1067fa010c9a1fc25c062e1ca29d06d2a348d9e",
+    "sha_short": "f1067fa",
+    "author": "github-actions[bot]",
+    "date": "2026-12-14T12:36:04Z",
+    "message": "Add daily FTP reachability report",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/f1067fa010c9a1fc25c062e1ca29d06d2a348d9e"
+  },
+  {
+    "repo": "ftping",
+    "branch": "main",
     "sha": "6d8b313193eb2bd1ffedcb8cd30d6b58cdf70f9f",
     "sha_short": "6d8b313",
     "author": "github-actions[bot]",
@@ -42012,12 +44052,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "cc35b5448b3e9ef84a3be0d3987d88f841345316",
-    "sha_short": "cc35b54",
+    "sha": "0f0eb4aa4bc7841f65e6a16b1f0271ee78910fc5",
+    "sha_short": "0f0eb4a",
     "author": "github-actions[bot]",
-    "date": "2026-12-04T13:04:05Z",
+    "date": "2026-11-09T04:47:32Z",
     "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/cc35b5448b3e9ef84a3be0d3987d88f841345316"
+    "url": "https://github.com/havaianasdestruido/ftping/commit/0f0eb4aa4bc7841f65e6a16b1f0271ee78910fc5"
   },
   {
     "repo": "ftping",
@@ -42108,16 +44148,6 @@
     "date": "2026-10-18T03:15:12Z",
     "message": "Add daily FTP reachability report",
     "url": "https://github.com/havaianasdestruido/ftping/commit/4a3c04866988b1d2998cf7b48bceaa41fff8ba65"
-  },
-  {
-    "repo": "ftping",
-    "branch": "main",
-    "sha": "0de0dedf0e8bc7b647f4bafd597bfec8245b5203",
-    "sha_short": "0de0ded",
-    "author": "github-actions[bot]",
-    "date": "2026-10-17T03:12:05Z",
-    "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/0de0dedf0e8bc7b647f4bafd597bfec8245b5203"
   },
   {
     "repo": "g1",
@@ -42322,6 +44352,16 @@
   {
     "repo": "gh-pages",
     "branch": "main",
+    "sha": "bd08158f6541e7e26484742a8b0faa0b5658686b",
+    "sha_short": "bd08158",
+    "author": "github-actions[bot]",
+    "date": "2026-12-14T11:38:48Z",
+    "message": "chore: update URL.MD (repo website index)",
+    "url": "https://github.com/havaianasdestruido/gh-pages/commit/bd08158f6541e7e26484742a8b0faa0b5658686b"
+  },
+  {
+    "repo": "gh-pages",
+    "branch": "main",
     "sha": "10d97b36f20aa5e8386e19834229406be2c5245f",
     "sha_short": "10d97b3",
     "author": "github-actions[bot]",
@@ -42408,16 +44448,6 @@
     "date": "2026-10-05T14:05:04Z",
     "message": "chore: update URL.MD (repo website index)",
     "url": "https://github.com/havaianasdestruido/gh-pages/commit/1186c6f6cc6c8735b1fdb2e65fe6b68d0f07907f"
-  },
-  {
-    "repo": "gh-pages",
-    "branch": "main",
-    "sha": "ba9446265e7d7aa6580a723aa83d53e021950d2a",
-    "sha_short": "ba94462",
-    "author": "github-actions[bot]",
-    "date": "2026-10-03T18:41:07Z",
-    "message": "chore: update URL.MD (repo website index)",
-    "url": "https://github.com/havaianasdestruido/gh-pages/commit/ba9446265e7d7aa6580a723aa83d53e021950d2a"
   },
   {
     "repo": "GH7zMAGNET",
@@ -55822,6 +57852,26 @@
   {
     "repo": "Kuack-Multi",
     "branch": "arena/f7806f25-kuack-multi",
+    "sha": "928798dabbebeafbf8ab4bfc9654e6b1838d39df",
+    "sha_short": "928798d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:40:31Z",
+    "message": "fix: assets.patch difframa contra o baseline do frame (eagler), não o import MC",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/928798dabbebeafbf8ab4bfc9654e6b1838d39df"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "branch": "arena/f7806f25-kuack-multi",
+    "sha": "5a506a4a4b6efb7a66cddbcfc8c542be70020528",
+    "sha_short": "5a506a4",
+    "author": "havaianasdestruido",
+    "date": "2026-12-14T19:13:28Z",
+    "message": "fix: extrai minecraft_res.jar para sources/resources e aplica assets.patch (EPKCompiler morria em splashes.txt)",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/5a506a4a4b6efb7a66cddbcfc8c542be70020528"
+  },
+  {
+    "repo": "Kuack-Multi",
+    "branch": "arena/f7806f25-kuack-multi",
     "sha": "2eed6fb078654f79445f36eca330a6701c642754",
     "sha_short": "2eed6fb",
     "author": "havaianasdestruido",
@@ -55902,22 +57952,22 @@
   {
     "repo": "Kuack-Multi",
     "branch": "arena/f7806f25-kuack-multi",
-    "sha": "7fe8261ab3ba5beaf7412a762f56f3047b093caf",
-    "sha_short": "7fe8261",
-    "author": "havaianasdestruido",
-    "date": "2026-12-14T00:34:43Z",
-    "message": "debug: contexto cru ao redor da decompilação build-tmp + config",
-    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/7fe8261ab3ba5beaf7412a762f56f3047b093caf"
+    "sha": "4c241da6b95ab8efe18ab06ef65e39405b6fc742",
+    "sha_short": "4c241da",
+    "author": "arena-agent",
+    "date": "2026-12-07T23:28:06Z",
+    "message": "test(lint): sem PyYAML o linter \"passava\" verde — agora falha alto",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/4c241da6b95ab8efe18ab06ef65e39405b6fc742"
   },
   {
     "repo": "Kuack-Multi",
     "branch": "arena/f7806f25-kuack-multi",
-    "sha": "b7fa98b4dd57736b7d61c9ac302faacf4144461d",
-    "sha_short": "b7fa98b",
-    "author": "havaianasdestruido",
-    "date": "2026-12-14T00:21:10Z",
-    "message": "debug: lista net/minecraft pré-compile + contexto cru do log na anotação",
-    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/b7fa98b4dd57736b7d61c9ac302faacf4144461d"
+    "sha": "c90420d7ebc1c645af76b9102dd0ec87b9bbb3da",
+    "sha_short": "c90420d",
+    "author": "arena-agent",
+    "date": "2026-12-07T21:39:20Z",
+    "message": "docs: evidência de CI (runs reais) e os 3 bugs que só apareceram executando",
+    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/c90420d7ebc1c645af76b9102dd0ec87b9bbb3da"
   },
   {
     "repo": "Kuack-Multi",
@@ -55998,26 +58048,6 @@
     "date": "2026-12-07T20:53:50Z",
     "message": "ci: catálogos e status da build 5979d21 [skip ci]",
     "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/a6d1604d9059b2dce098d86bf4e97aa9cdf17d08"
-  },
-  {
-    "repo": "Kuack-Multi",
-    "branch": "arena/f7806f25-kuack-multi",
-    "sha": "6d5f8cc0bac27bd252472ec4d10ceda6e2c2fae3",
-    "sha_short": "6d5f8cc",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T20:44:55Z",
-    "message": "Merge pull request #11 from havaianasdestruido/arena/98627028-kuack-multi",
-    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/6d5f8cc0bac27bd252472ec4d10ceda6e2c2fae3"
-  },
-  {
-    "repo": "Kuack-Multi",
-    "branch": "arena/f7806f25-kuack-multi",
-    "sha": "bccb59d8d938ea39c178a5dad00f7eec2574f09c",
-    "sha_short": "bccb59d",
-    "author": "havaianasdestruido",
-    "date": "2026-12-07T20:43:44Z",
-    "message": "test: cover phase one build paths and status contracts",
-    "url": "https://github.com/havaianasdestruido/Kuack-Multi/commit/bccb59d8d938ea39c178a5dad00f7eec2574f09c"
   },
   {
     "repo": "Kuack-Multi",
@@ -88278,6 +90308,1606 @@
     "date": "2021-10-25T02:41:38Z",
     "message": "suck my dick and balls",
     "url": "https://github.com/havaianasdestruido/VsDave/commit/cc1f8b6908730eecd04717fa73bf680383765c82"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "02ec24dfd48fa32859c43b28b20d9c05c637f5a7",
+    "sha_short": "02ec24d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-15T17:24:07Z",
+    "message": "Scope Pages workflow concurrency to each ref",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/02ec24dfd48fa32859c43b28b20d9c05c637f5a7"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "cf31b1c07dd283c28bdd80d9a0b82c7c75677443",
+    "sha_short": "cf31b1c",
+    "author": "havaianasdestruido",
+    "date": "2026-12-15T17:16:15Z",
+    "message": "Add static GitHub Pages build and deployment",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/cf31b1c07dd283c28bdd80d9a0b82c7c75677443"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "a66638d30e6c881d66524ff950f1e018dbe88d3a",
+    "sha_short": "a66638d",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:03:39Z",
+    "message": "Bump moment from 2.29.2 to 2.29.4 (#363)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a66638d30e6c881d66524ff950f1e018dbe88d3a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "0c4b46f7cd1f1d5d995518d7963726b5a724d287",
+    "sha_short": "0c4b46f",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:00:04Z",
+    "message": "Bump terser from 4.8.0 to 4.8.1 (#361)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0c4b46f7cd1f1d5d995518d7963726b5a724d287"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "0d983119de2cb355cb795398af0e06dcc11fb11d",
+    "sha_short": "0d98311",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T22:58:40Z",
+    "message": "Bump svelte from 3.29.0 to 3.49.0 (#360)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0d983119de2cb355cb795398af0e06dcc11fb11d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "7587a8fbf293478560f4f48c360e99dde78a8a35",
+    "sha_short": "7587a8f",
+    "author": "dependabot[bot]",
+    "date": "2022-04-12T18:49:55Z",
+    "message": "Bump moment from 2.29.1 to 2.29.2 (#355)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7587a8fbf293478560f4f48c360e99dde78a8a35"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "8e96bcb70969d943b1ffc4028b169c835098ce04",
+    "sha_short": "8e96bcb",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:59:10Z",
+    "message": "0.7.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/8e96bcb70969d943b1ffc4028b169c835098ce04"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "34c11d76e28bc05157e226402ffc0abc3aca4c88",
+    "sha_short": "34c11d7",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:52:46Z",
+    "message": "Updated package-lock version",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/34c11d76e28bc05157e226402ffc0abc3aca4c88"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "37c37328998d9868f92ce0c87efcfcd428e80383",
+    "sha_short": "37c3732",
+    "author": "Tijn Kersjes",
+    "date": "2022-03-25T22:22:48Z",
+    "message": "Updated LCDC initial value to 0x91 (#354)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/37c37328998d9868f92ce0c87efcfcd428e80383"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "333aa8f0d186137d3065e74df9272efac38954d0",
+    "sha_short": "333aa8f",
+    "author": "dependabot[bot]",
+    "date": "2022-02-28T18:10:14Z",
+    "message": "Bump url-parse from 1.5.7 to 1.5.10 (#352)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/333aa8f0d186137d3065e74df9272efac38954d0"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "c9993212b66a0199259f5f6ed3cd4d93e13ad070",
+    "sha_short": "c999321",
+    "author": "Aaron Turner",
+    "date": "2020-03-14T08:40:44Z",
+    "message": "Added a shoutout for the iframe (#321)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/c9993212b66a0199259f5f6ed3cd4d93e13ad070"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "0dbd00fea3237ddddc01ef27f96b4653d66c8aaf",
+    "sha_short": "0dbd00f",
+    "author": "Aaron Turner",
+    "date": "2020-03-13T10:12:41Z",
+    "message": "Created an Embeddable Iframe Version of WasmBoy (#320)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0dbd00fea3237ddddc01ef27f96b4653d66c8aaf"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac",
+    "sha_short": "9c5cfc0",
+    "author": "Syrus Akbary",
+    "date": "2020-01-22T01:43:08Z",
+    "message": "Added wapm badge (#318)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "e3aaeb6dc369a7d51def8e990775743a6685c005",
+    "sha_short": "e3aaeb6",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T23:29:38Z",
+    "message": "Published wasmerboy 0.1.1` (#317)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e3aaeb6dc369a7d51def8e990775743a6685c005"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "423cc3a5345a409f0b8b8a43d9f1c1bc382d963f",
+    "sha_short": "423cc3a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:45:47Z",
+    "message": "Added support for IO Device checking (#316)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/423cc3a5345a409f0b8b8a43d9f1c1bc382d963f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "63ec46ac78b8c3f766dd6739a9874ad48b5bdca8",
+    "sha_short": "63ec46a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:14:43Z",
+    "message": "WasmerBoy (#315)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/63ec46ac78b8c3f766dd6739a9874ad48b5bdca8"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a",
+    "sha_short": "f80f1b5",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:15:25Z",
+    "message": "0.5.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "49633f8e4c1e56938dd1c06b0bc7360d91ea171e",
+    "sha_short": "49633f8",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:08:50Z",
+    "message": "Fixed Node Save States, and added a test (#313)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/49633f8e4c1e56938dd1c06b0bc7360d91ea171e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6",
+    "sha_short": "203140d",
+    "author": "Aaron Turner",
+    "date": "2019-12-03T01:10:12Z",
+    "message": "Fixed up Deps, and Added some example releases for the Core (#309)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "4416390bcaabdcfd15cd3ed7c2c4e979b5968f48",
+    "sha_short": "4416390",
+    "author": "Aaron Turner",
+    "date": "2019-07-06T06:06:16Z",
+    "message": "Implemented \"Zombie Mode\" for All Channel Envelopes (#300)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/4416390bcaabdcfd15cd3ed7c2c4e979b5968f48"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "a0c7f49594d37b4aef5b983929f30810097dc7dd",
+    "sha_short": "a0c7f49",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T11:16:24Z",
+    "message": "Moved the colors into a constants, getting sleepy",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a0c7f49594d37b4aef5b983929f30810097dc7dd"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "629f86b390f8a217e294ed8a39b22642de331909",
+    "sha_short": "629f86b",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T11:14:12Z",
+    "message": "Started recording the colors",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/629f86b390f8a217e294ed8a39b22642de331909"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "083b368f26be118090f9658cecc609317a44cca9",
+    "sha_short": "083b368",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:34:39Z",
+    "message": "0.3.5",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/083b368f26be118090f9658cecc609317a44cca9"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "09a5c8ca6c618405af742ba8fef48cc264650979",
+    "sha_short": "09a5c8c",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:14:22Z",
+    "message": "Moved out Shared GB Code into it's own Repo (#260)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/09a5c8ca6c618405af742ba8fef48cc264650979"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050",
+    "sha_short": "a5ed90f",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T07:49:25Z",
+    "message": "Finished CRUD operations for save states and saved cartridge roms (#259)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "a6fa3aef99212ee991f4743055cd0ff9ac62348e",
+    "sha_short": "a6fa3ae",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T09:19:28Z",
+    "message": "Finished Memory Viewer / Added Breakpoints / Re-added Loading Spinner to Player (#257)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6fa3aef99212ee991f4743055cd0ff9ac62348e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "7da4531c053ebbef2d9331bcef6ada91973e8d78",
+    "sha_short": "7da4531",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T00:53:41Z",
+    "message": "Fixed Memory Leak on Page Refresh (#256)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7da4531c053ebbef2d9331bcef6ada91973e8d78"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "e8ee2296b74c8817ab2cc92f567d20753209b5c6",
+    "sha_short": "e8ee229",
+    "author": "Aaron Turner",
+    "date": "2019-02-16T08:06:04Z",
+    "message": "Started a memory viewer, need to add breakpoints (#255)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e8ee2296b74c8817ab2cc92f567d20753209b5c6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "be387e515b63a4913e722a68295ff50badce8265",
+    "sha_short": "be387e5",
+    "author": "Aaron Turner",
+    "date": "2019-02-14T08:22:33Z",
+    "message": "Fixed the benchmark because of the fetch object change (#253)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/be387e515b63a4913e722a68295ff50badce8265"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "5b3235ea3a2298529d90679d6db258c4cfa4b59b",
+    "sha_short": "5b3235e",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T09:05:48Z",
+    "message": "Added Color to all Tile viewers (#252)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/5b3235ea3a2298529d90679d6db258c4cfa4b59b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "ba168f8ad060261a5b6a05eac419cba4595053a7",
+    "sha_short": "ba168f8",
+    "author": "Aaron Turner",
+    "date": "2018-12-15T10:24:55Z",
+    "message": "Fix the Service worker for the demo, by self destroying it (#212)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/ba168f8ad060261a5b6a05eac419cba4595053a7"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "22ead7098d891364a8116d4e7ca2bf173b98994f",
+    "sha_short": "22ead70",
+    "author": "Aaron Turner",
+    "date": "2018-12-12T21:22:46Z",
+    "message": "Fixing Travis npm install event stream errors (#210)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/22ead7098d891364a8116d4e7ca2bf173b98994f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "a6ab2d2307f42875a301616753f6d6de8ddf8eb4",
+    "sha_short": "a6ab2d2",
+    "author": "Aaron Turner",
+    "date": "2018-12-10T05:36:42Z",
+    "message": "Added the benchmark results from the Benchmarking App (#208)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6ab2d2307f42875a301616753f6d6de8ddf8eb4"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "f18f093777805f569534160a54475b3f45c0291d",
+    "sha_short": "f18f093",
+    "author": "Aaron Turner",
+    "date": "2018-12-04T09:59:26Z",
+    "message": "Fixed styling for mobile (#206)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f18f093777805f569534160a54475b3f45c0291d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "0dd7f6c9baaa20d5e97b2489064f594527404aad",
+    "sha_short": "0dd7f6c",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:07:16Z",
+    "message": "Added the getcoreclosure to demo build for benchmark",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0dd7f6c9baaa20d5e97b2489064f594527404aad"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "c0f4a7789e062dd5742c7c70485e65db848a4acb",
+    "sha_short": "c0f4a77",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:03:12Z",
+    "message": "Finished up the benchmarking app (#205)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/c0f4a7789e062dd5742c7c70485e65db848a4acb"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "42d89600ac29552921c28dd11b2314bd886b0304",
+    "sha_short": "42d8960",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T08:36:33Z",
+    "message": "Added support for esnext TS Core output",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/42d89600ac29552921c28dd11b2314bd886b0304"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "2a5506fc170acafd7c1bccc597821649c7fece8f",
+    "sha_short": "2a5506f",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T03:24:57Z",
+    "message": "Open Sourced WasmBoy Amp-script Demo / Experiment (#202)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/2a5506fc170acafd7c1bccc597821649c7fece8f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "3a83f9ac8d198c213ccdd815060e1baf203511fa",
+    "sha_short": "3a83f9a",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:50:07Z",
+    "message": "0.3.2",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/3a83f9ac8d198c213ccdd815060e1baf203511fa"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/c844bf94-wasmboy",
+    "sha": "996e8ade3dc871473c046a1fc0b4c474749a8b2b",
+    "sha_short": "996e8ad",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:41:48Z",
+    "message": "1.0 phase 2 (#201)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/996e8ade3dc871473c046a1fc0b4c474749a8b2b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "8b20e43258c2a1ad08985ba08c5239b7e2e45e22",
+    "sha_short": "8b20e43",
+    "author": "havaianasdestruido",
+    "date": "2026-12-15T17:38:48Z",
+    "message": "Add static GitHub Pages build and deployment",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/8b20e43258c2a1ad08985ba08c5239b7e2e45e22"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "a66638d30e6c881d66524ff950f1e018dbe88d3a",
+    "sha_short": "a66638d",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:03:39Z",
+    "message": "Bump moment from 2.29.2 to 2.29.4 (#363)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a66638d30e6c881d66524ff950f1e018dbe88d3a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "0c4b46f7cd1f1d5d995518d7963726b5a724d287",
+    "sha_short": "0c4b46f",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:00:04Z",
+    "message": "Bump terser from 4.8.0 to 4.8.1 (#361)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0c4b46f7cd1f1d5d995518d7963726b5a724d287"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "0d983119de2cb355cb795398af0e06dcc11fb11d",
+    "sha_short": "0d98311",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T22:58:40Z",
+    "message": "Bump svelte from 3.29.0 to 3.49.0 (#360)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0d983119de2cb355cb795398af0e06dcc11fb11d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "7587a8fbf293478560f4f48c360e99dde78a8a35",
+    "sha_short": "7587a8f",
+    "author": "dependabot[bot]",
+    "date": "2022-04-12T18:49:55Z",
+    "message": "Bump moment from 2.29.1 to 2.29.2 (#355)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7587a8fbf293478560f4f48c360e99dde78a8a35"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "8e96bcb70969d943b1ffc4028b169c835098ce04",
+    "sha_short": "8e96bcb",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:59:10Z",
+    "message": "0.7.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/8e96bcb70969d943b1ffc4028b169c835098ce04"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "34c11d76e28bc05157e226402ffc0abc3aca4c88",
+    "sha_short": "34c11d7",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:52:46Z",
+    "message": "Updated package-lock version",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/34c11d76e28bc05157e226402ffc0abc3aca4c88"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "37c37328998d9868f92ce0c87efcfcd428e80383",
+    "sha_short": "37c3732",
+    "author": "Tijn Kersjes",
+    "date": "2022-03-25T22:22:48Z",
+    "message": "Updated LCDC initial value to 0x91 (#354)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/37c37328998d9868f92ce0c87efcfcd428e80383"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "333aa8f0d186137d3065e74df9272efac38954d0",
+    "sha_short": "333aa8f",
+    "author": "dependabot[bot]",
+    "date": "2022-02-28T18:10:14Z",
+    "message": "Bump url-parse from 1.5.7 to 1.5.10 (#352)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/333aa8f0d186137d3065e74df9272efac38954d0"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "629e396614e59fcc0e42c9e1476172c812457632",
+    "sha_short": "629e396",
+    "author": "dependabot[bot]",
+    "date": "2022-02-18T01:52:21Z",
+    "message": "Bump url-parse from 1.5.3 to 1.5.7 (#351)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/629e396614e59fcc0e42c9e1476172c812457632"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "0dbd00fea3237ddddc01ef27f96b4653d66c8aaf",
+    "sha_short": "0dbd00f",
+    "author": "Aaron Turner",
+    "date": "2020-03-13T10:12:41Z",
+    "message": "Created an Embeddable Iframe Version of WasmBoy (#320)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0dbd00fea3237ddddc01ef27f96b4653d66c8aaf"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac",
+    "sha_short": "9c5cfc0",
+    "author": "Syrus Akbary",
+    "date": "2020-01-22T01:43:08Z",
+    "message": "Added wapm badge (#318)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "e3aaeb6dc369a7d51def8e990775743a6685c005",
+    "sha_short": "e3aaeb6",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T23:29:38Z",
+    "message": "Published wasmerboy 0.1.1` (#317)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e3aaeb6dc369a7d51def8e990775743a6685c005"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "423cc3a5345a409f0b8b8a43d9f1c1bc382d963f",
+    "sha_short": "423cc3a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:45:47Z",
+    "message": "Added support for IO Device checking (#316)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/423cc3a5345a409f0b8b8a43d9f1c1bc382d963f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "63ec46ac78b8c3f766dd6739a9874ad48b5bdca8",
+    "sha_short": "63ec46a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:14:43Z",
+    "message": "WasmerBoy (#315)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/63ec46ac78b8c3f766dd6739a9874ad48b5bdca8"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a",
+    "sha_short": "f80f1b5",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:15:25Z",
+    "message": "0.5.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "49633f8e4c1e56938dd1c06b0bc7360d91ea171e",
+    "sha_short": "49633f8",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:08:50Z",
+    "message": "Fixed Node Save States, and added a test (#313)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/49633f8e4c1e56938dd1c06b0bc7360d91ea171e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6",
+    "sha_short": "203140d",
+    "author": "Aaron Turner",
+    "date": "2019-12-03T01:10:12Z",
+    "message": "Fixed up Deps, and Added some example releases for the Core (#309)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "4416390bcaabdcfd15cd3ed7c2c4e979b5968f48",
+    "sha_short": "4416390",
+    "author": "Aaron Turner",
+    "date": "2019-07-06T06:06:16Z",
+    "message": "Implemented \"Zombie Mode\" for All Channel Envelopes (#300)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/4416390bcaabdcfd15cd3ed7c2c4e979b5968f48"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "e071c31c00240ad5e541878f5599948bb33e82f8",
+    "sha_short": "e071c31",
+    "author": "Aaron Turner",
+    "date": "2019-07-04T22:28:05Z",
+    "message": "0.5.0",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e071c31c00240ad5e541878f5599948bb33e82f8"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "629f86b390f8a217e294ed8a39b22642de331909",
+    "sha_short": "629f86b",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T11:14:12Z",
+    "message": "Started recording the colors",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/629f86b390f8a217e294ed8a39b22642de331909"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "083b368f26be118090f9658cecc609317a44cca9",
+    "sha_short": "083b368",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:34:39Z",
+    "message": "0.3.5",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/083b368f26be118090f9658cecc609317a44cca9"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "09a5c8ca6c618405af742ba8fef48cc264650979",
+    "sha_short": "09a5c8c",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:14:22Z",
+    "message": "Moved out Shared GB Code into it's own Repo (#260)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/09a5c8ca6c618405af742ba8fef48cc264650979"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050",
+    "sha_short": "a5ed90f",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T07:49:25Z",
+    "message": "Finished CRUD operations for save states and saved cartridge roms (#259)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "a6fa3aef99212ee991f4743055cd0ff9ac62348e",
+    "sha_short": "a6fa3ae",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T09:19:28Z",
+    "message": "Finished Memory Viewer / Added Breakpoints / Re-added Loading Spinner to Player (#257)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6fa3aef99212ee991f4743055cd0ff9ac62348e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "7da4531c053ebbef2d9331bcef6ada91973e8d78",
+    "sha_short": "7da4531",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T00:53:41Z",
+    "message": "Fixed Memory Leak on Page Refresh (#256)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7da4531c053ebbef2d9331bcef6ada91973e8d78"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "e8ee2296b74c8817ab2cc92f567d20753209b5c6",
+    "sha_short": "e8ee229",
+    "author": "Aaron Turner",
+    "date": "2019-02-16T08:06:04Z",
+    "message": "Started a memory viewer, need to add breakpoints (#255)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e8ee2296b74c8817ab2cc92f567d20753209b5c6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "be387e515b63a4913e722a68295ff50badce8265",
+    "sha_short": "be387e5",
+    "author": "Aaron Turner",
+    "date": "2019-02-14T08:22:33Z",
+    "message": "Fixed the benchmark because of the fetch object change (#253)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/be387e515b63a4913e722a68295ff50badce8265"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "5b3235ea3a2298529d90679d6db258c4cfa4b59b",
+    "sha_short": "5b3235e",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T09:05:48Z",
+    "message": "Added Color to all Tile viewers (#252)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/5b3235ea3a2298529d90679d6db258c4cfa4b59b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "d89e99fbcc3ed2244b44429c20438946ed166b9f",
+    "sha_short": "d89e99f",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T05:29:09Z",
+    "message": "Created a Debugger Color Palette Viewer for GB / GBC (#251)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/d89e99fbcc3ed2244b44429c20438946ed166b9f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "22ead7098d891364a8116d4e7ca2bf173b98994f",
+    "sha_short": "22ead70",
+    "author": "Aaron Turner",
+    "date": "2018-12-12T21:22:46Z",
+    "message": "Fixing Travis npm install event stream errors (#210)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/22ead7098d891364a8116d4e7ca2bf173b98994f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "a6ab2d2307f42875a301616753f6d6de8ddf8eb4",
+    "sha_short": "a6ab2d2",
+    "author": "Aaron Turner",
+    "date": "2018-12-10T05:36:42Z",
+    "message": "Added the benchmark results from the Benchmarking App (#208)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6ab2d2307f42875a301616753f6d6de8ddf8eb4"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "f18f093777805f569534160a54475b3f45c0291d",
+    "sha_short": "f18f093",
+    "author": "Aaron Turner",
+    "date": "2018-12-04T09:59:26Z",
+    "message": "Fixed styling for mobile (#206)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f18f093777805f569534160a54475b3f45c0291d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "0dd7f6c9baaa20d5e97b2489064f594527404aad",
+    "sha_short": "0dd7f6c",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:07:16Z",
+    "message": "Added the getcoreclosure to demo build for benchmark",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0dd7f6c9baaa20d5e97b2489064f594527404aad"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "c0f4a7789e062dd5742c7c70485e65db848a4acb",
+    "sha_short": "c0f4a77",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:03:12Z",
+    "message": "Finished up the benchmarking app (#205)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/c0f4a7789e062dd5742c7c70485e65db848a4acb"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "42d89600ac29552921c28dd11b2314bd886b0304",
+    "sha_short": "42d8960",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T08:36:33Z",
+    "message": "Added support for esnext TS Core output",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/42d89600ac29552921c28dd11b2314bd886b0304"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "2a5506fc170acafd7c1bccc597821649c7fece8f",
+    "sha_short": "2a5506f",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T03:24:57Z",
+    "message": "Open Sourced WasmBoy Amp-script Demo / Experiment (#202)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/2a5506fc170acafd7c1bccc597821649c7fece8f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "3a83f9ac8d198c213ccdd815060e1baf203511fa",
+    "sha_short": "3a83f9a",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:50:07Z",
+    "message": "0.3.2",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/3a83f9ac8d198c213ccdd815060e1baf203511fa"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "996e8ade3dc871473c046a1fc0b4c474749a8b2b",
+    "sha_short": "996e8ad",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:41:48Z",
+    "message": "1.0 phase 2 (#201)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/996e8ade3dc871473c046a1fc0b4c474749a8b2b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/ef49325c-wasmboy",
+    "sha": "051a324e5bdc539cdb3f0bb520472bb0e36ec293",
+    "sha_short": "051a324",
+    "author": "Aaron Turner",
+    "date": "2018-11-15T09:06:36Z",
+    "message": "1.0 phase 1 (#200)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/051a324e5bdc539cdb3f0bb520472bb0e36ec293"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "59b2627e0610ae404474be60ed0613ef2993098d",
+    "sha_short": "59b2627",
+    "author": "havaianasdestruido",
+    "date": "2026-12-15T17:17:26Z",
+    "message": "Add static GitHub Pages build and deployment",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/59b2627e0610ae404474be60ed0613ef2993098d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "a66638d30e6c881d66524ff950f1e018dbe88d3a",
+    "sha_short": "a66638d",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:03:39Z",
+    "message": "Bump moment from 2.29.2 to 2.29.4 (#363)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a66638d30e6c881d66524ff950f1e018dbe88d3a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "0c4b46f7cd1f1d5d995518d7963726b5a724d287",
+    "sha_short": "0c4b46f",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:00:04Z",
+    "message": "Bump terser from 4.8.0 to 4.8.1 (#361)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0c4b46f7cd1f1d5d995518d7963726b5a724d287"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "0d983119de2cb355cb795398af0e06dcc11fb11d",
+    "sha_short": "0d98311",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T22:58:40Z",
+    "message": "Bump svelte from 3.29.0 to 3.49.0 (#360)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0d983119de2cb355cb795398af0e06dcc11fb11d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "7587a8fbf293478560f4f48c360e99dde78a8a35",
+    "sha_short": "7587a8f",
+    "author": "dependabot[bot]",
+    "date": "2022-04-12T18:49:55Z",
+    "message": "Bump moment from 2.29.1 to 2.29.2 (#355)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7587a8fbf293478560f4f48c360e99dde78a8a35"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "8e96bcb70969d943b1ffc4028b169c835098ce04",
+    "sha_short": "8e96bcb",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:59:10Z",
+    "message": "0.7.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/8e96bcb70969d943b1ffc4028b169c835098ce04"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "34c11d76e28bc05157e226402ffc0abc3aca4c88",
+    "sha_short": "34c11d7",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:52:46Z",
+    "message": "Updated package-lock version",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/34c11d76e28bc05157e226402ffc0abc3aca4c88"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "37c37328998d9868f92ce0c87efcfcd428e80383",
+    "sha_short": "37c3732",
+    "author": "Tijn Kersjes",
+    "date": "2022-03-25T22:22:48Z",
+    "message": "Updated LCDC initial value to 0x91 (#354)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/37c37328998d9868f92ce0c87efcfcd428e80383"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "333aa8f0d186137d3065e74df9272efac38954d0",
+    "sha_short": "333aa8f",
+    "author": "dependabot[bot]",
+    "date": "2022-02-28T18:10:14Z",
+    "message": "Bump url-parse from 1.5.7 to 1.5.10 (#352)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/333aa8f0d186137d3065e74df9272efac38954d0"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "629e396614e59fcc0e42c9e1476172c812457632",
+    "sha_short": "629e396",
+    "author": "dependabot[bot]",
+    "date": "2022-02-18T01:52:21Z",
+    "message": "Bump url-parse from 1.5.3 to 1.5.7 (#351)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/629e396614e59fcc0e42c9e1476172c812457632"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "0dbd00fea3237ddddc01ef27f96b4653d66c8aaf",
+    "sha_short": "0dbd00f",
+    "author": "Aaron Turner",
+    "date": "2020-03-13T10:12:41Z",
+    "message": "Created an Embeddable Iframe Version of WasmBoy (#320)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0dbd00fea3237ddddc01ef27f96b4653d66c8aaf"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac",
+    "sha_short": "9c5cfc0",
+    "author": "Syrus Akbary",
+    "date": "2020-01-22T01:43:08Z",
+    "message": "Added wapm badge (#318)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "e3aaeb6dc369a7d51def8e990775743a6685c005",
+    "sha_short": "e3aaeb6",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T23:29:38Z",
+    "message": "Published wasmerboy 0.1.1` (#317)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e3aaeb6dc369a7d51def8e990775743a6685c005"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "423cc3a5345a409f0b8b8a43d9f1c1bc382d963f",
+    "sha_short": "423cc3a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:45:47Z",
+    "message": "Added support for IO Device checking (#316)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/423cc3a5345a409f0b8b8a43d9f1c1bc382d963f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "63ec46ac78b8c3f766dd6739a9874ad48b5bdca8",
+    "sha_short": "63ec46a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:14:43Z",
+    "message": "WasmerBoy (#315)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/63ec46ac78b8c3f766dd6739a9874ad48b5bdca8"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a",
+    "sha_short": "f80f1b5",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:15:25Z",
+    "message": "0.5.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "49633f8e4c1e56938dd1c06b0bc7360d91ea171e",
+    "sha_short": "49633f8",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:08:50Z",
+    "message": "Fixed Node Save States, and added a test (#313)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/49633f8e4c1e56938dd1c06b0bc7360d91ea171e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6",
+    "sha_short": "203140d",
+    "author": "Aaron Turner",
+    "date": "2019-12-03T01:10:12Z",
+    "message": "Fixed up Deps, and Added some example releases for the Core (#309)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "4416390bcaabdcfd15cd3ed7c2c4e979b5968f48",
+    "sha_short": "4416390",
+    "author": "Aaron Turner",
+    "date": "2019-07-06T06:06:16Z",
+    "message": "Implemented \"Zombie Mode\" for All Channel Envelopes (#300)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/4416390bcaabdcfd15cd3ed7c2c4e979b5968f48"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "e071c31c00240ad5e541878f5599948bb33e82f8",
+    "sha_short": "e071c31",
+    "author": "Aaron Turner",
+    "date": "2019-07-04T22:28:05Z",
+    "message": "0.5.0",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e071c31c00240ad5e541878f5599948bb33e82f8"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "629f86b390f8a217e294ed8a39b22642de331909",
+    "sha_short": "629f86b",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T11:14:12Z",
+    "message": "Started recording the colors",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/629f86b390f8a217e294ed8a39b22642de331909"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "083b368f26be118090f9658cecc609317a44cca9",
+    "sha_short": "083b368",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:34:39Z",
+    "message": "0.3.5",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/083b368f26be118090f9658cecc609317a44cca9"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "09a5c8ca6c618405af742ba8fef48cc264650979",
+    "sha_short": "09a5c8c",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:14:22Z",
+    "message": "Moved out Shared GB Code into it's own Repo (#260)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/09a5c8ca6c618405af742ba8fef48cc264650979"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050",
+    "sha_short": "a5ed90f",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T07:49:25Z",
+    "message": "Finished CRUD operations for save states and saved cartridge roms (#259)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "a6fa3aef99212ee991f4743055cd0ff9ac62348e",
+    "sha_short": "a6fa3ae",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T09:19:28Z",
+    "message": "Finished Memory Viewer / Added Breakpoints / Re-added Loading Spinner to Player (#257)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6fa3aef99212ee991f4743055cd0ff9ac62348e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "7da4531c053ebbef2d9331bcef6ada91973e8d78",
+    "sha_short": "7da4531",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T00:53:41Z",
+    "message": "Fixed Memory Leak on Page Refresh (#256)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7da4531c053ebbef2d9331bcef6ada91973e8d78"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "e8ee2296b74c8817ab2cc92f567d20753209b5c6",
+    "sha_short": "e8ee229",
+    "author": "Aaron Turner",
+    "date": "2019-02-16T08:06:04Z",
+    "message": "Started a memory viewer, need to add breakpoints (#255)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e8ee2296b74c8817ab2cc92f567d20753209b5c6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "be387e515b63a4913e722a68295ff50badce8265",
+    "sha_short": "be387e5",
+    "author": "Aaron Turner",
+    "date": "2019-02-14T08:22:33Z",
+    "message": "Fixed the benchmark because of the fetch object change (#253)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/be387e515b63a4913e722a68295ff50badce8265"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "5b3235ea3a2298529d90679d6db258c4cfa4b59b",
+    "sha_short": "5b3235e",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T09:05:48Z",
+    "message": "Added Color to all Tile viewers (#252)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/5b3235ea3a2298529d90679d6db258c4cfa4b59b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "d89e99fbcc3ed2244b44429c20438946ed166b9f",
+    "sha_short": "d89e99f",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T05:29:09Z",
+    "message": "Created a Debugger Color Palette Viewer for GB / GBC (#251)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/d89e99fbcc3ed2244b44429c20438946ed166b9f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "22ead7098d891364a8116d4e7ca2bf173b98994f",
+    "sha_short": "22ead70",
+    "author": "Aaron Turner",
+    "date": "2018-12-12T21:22:46Z",
+    "message": "Fixing Travis npm install event stream errors (#210)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/22ead7098d891364a8116d4e7ca2bf173b98994f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "a6ab2d2307f42875a301616753f6d6de8ddf8eb4",
+    "sha_short": "a6ab2d2",
+    "author": "Aaron Turner",
+    "date": "2018-12-10T05:36:42Z",
+    "message": "Added the benchmark results from the Benchmarking App (#208)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6ab2d2307f42875a301616753f6d6de8ddf8eb4"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "f18f093777805f569534160a54475b3f45c0291d",
+    "sha_short": "f18f093",
+    "author": "Aaron Turner",
+    "date": "2018-12-04T09:59:26Z",
+    "message": "Fixed styling for mobile (#206)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f18f093777805f569534160a54475b3f45c0291d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "0dd7f6c9baaa20d5e97b2489064f594527404aad",
+    "sha_short": "0dd7f6c",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:07:16Z",
+    "message": "Added the getcoreclosure to demo build for benchmark",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0dd7f6c9baaa20d5e97b2489064f594527404aad"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "c0f4a7789e062dd5742c7c70485e65db848a4acb",
+    "sha_short": "c0f4a77",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:03:12Z",
+    "message": "Finished up the benchmarking app (#205)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/c0f4a7789e062dd5742c7c70485e65db848a4acb"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "42d89600ac29552921c28dd11b2314bd886b0304",
+    "sha_short": "42d8960",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T08:36:33Z",
+    "message": "Added support for esnext TS Core output",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/42d89600ac29552921c28dd11b2314bd886b0304"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "2a5506fc170acafd7c1bccc597821649c7fece8f",
+    "sha_short": "2a5506f",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T03:24:57Z",
+    "message": "Open Sourced WasmBoy Amp-script Demo / Experiment (#202)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/2a5506fc170acafd7c1bccc597821649c7fece8f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "3a83f9ac8d198c213ccdd815060e1baf203511fa",
+    "sha_short": "3a83f9a",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:50:07Z",
+    "message": "0.3.2",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/3a83f9ac8d198c213ccdd815060e1baf203511fa"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "996e8ade3dc871473c046a1fc0b4c474749a8b2b",
+    "sha_short": "996e8ad",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:41:48Z",
+    "message": "1.0 phase 2 (#201)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/996e8ade3dc871473c046a1fc0b4c474749a8b2b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "arena/803db39a-wasmboy",
+    "sha": "051a324e5bdc539cdb3f0bb520472bb0e36ec293",
+    "sha_short": "051a324",
+    "author": "Aaron Turner",
+    "date": "2018-11-15T09:06:36Z",
+    "message": "1.0 phase 1 (#200)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/051a324e5bdc539cdb3f0bb520472bb0e36ec293"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "a66638d30e6c881d66524ff950f1e018dbe88d3a",
+    "sha_short": "a66638d",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:03:39Z",
+    "message": "Bump moment from 2.29.2 to 2.29.4 (#363)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a66638d30e6c881d66524ff950f1e018dbe88d3a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "0c4b46f7cd1f1d5d995518d7963726b5a724d287",
+    "sha_short": "0c4b46f",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T23:00:04Z",
+    "message": "Bump terser from 4.8.0 to 4.8.1 (#361)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0c4b46f7cd1f1d5d995518d7963726b5a724d287"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "0d983119de2cb355cb795398af0e06dcc11fb11d",
+    "sha_short": "0d98311",
+    "author": "dependabot[bot]",
+    "date": "2022-10-12T22:58:40Z",
+    "message": "Bump svelte from 3.29.0 to 3.49.0 (#360)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0d983119de2cb355cb795398af0e06dcc11fb11d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "7587a8fbf293478560f4f48c360e99dde78a8a35",
+    "sha_short": "7587a8f",
+    "author": "dependabot[bot]",
+    "date": "2022-04-12T18:49:55Z",
+    "message": "Bump moment from 2.29.1 to 2.29.2 (#355)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7587a8fbf293478560f4f48c360e99dde78a8a35"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "8e96bcb70969d943b1ffc4028b169c835098ce04",
+    "sha_short": "8e96bcb",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:59:10Z",
+    "message": "0.7.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/8e96bcb70969d943b1ffc4028b169c835098ce04"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "34c11d76e28bc05157e226402ffc0abc3aca4c88",
+    "sha_short": "34c11d7",
+    "author": "Aaron Turner",
+    "date": "2022-03-25T22:52:46Z",
+    "message": "Updated package-lock version",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/34c11d76e28bc05157e226402ffc0abc3aca4c88"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "37c37328998d9868f92ce0c87efcfcd428e80383",
+    "sha_short": "37c3732",
+    "author": "Tijn Kersjes",
+    "date": "2022-03-25T22:22:48Z",
+    "message": "Updated LCDC initial value to 0x91 (#354)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/37c37328998d9868f92ce0c87efcfcd428e80383"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "333aa8f0d186137d3065e74df9272efac38954d0",
+    "sha_short": "333aa8f",
+    "author": "dependabot[bot]",
+    "date": "2022-02-28T18:10:14Z",
+    "message": "Bump url-parse from 1.5.7 to 1.5.10 (#352)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/333aa8f0d186137d3065e74df9272efac38954d0"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "629e396614e59fcc0e42c9e1476172c812457632",
+    "sha_short": "629e396",
+    "author": "dependabot[bot]",
+    "date": "2022-02-18T01:52:21Z",
+    "message": "Bump url-parse from 1.5.3 to 1.5.7 (#351)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/629e396614e59fcc0e42c9e1476172c812457632"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "2a9536360c1923135f094d0d06e6c64a1973f51a",
+    "sha_short": "2a95363",
+    "author": "dependabot[bot]",
+    "date": "2022-02-13T03:02:35Z",
+    "message": "Bump follow-redirects from 1.14.7 to 1.14.8 (#350)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/2a9536360c1923135f094d0d06e6c64a1973f51a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac",
+    "sha_short": "9c5cfc0",
+    "author": "Syrus Akbary",
+    "date": "2020-01-22T01:43:08Z",
+    "message": "Added wapm badge (#318)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/9c5cfc0f12ffc863ef125dc2ff62bb4439b11aac"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "e3aaeb6dc369a7d51def8e990775743a6685c005",
+    "sha_short": "e3aaeb6",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T23:29:38Z",
+    "message": "Published wasmerboy 0.1.1` (#317)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e3aaeb6dc369a7d51def8e990775743a6685c005"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "423cc3a5345a409f0b8b8a43d9f1c1bc382d963f",
+    "sha_short": "423cc3a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:45:47Z",
+    "message": "Added support for IO Device checking (#316)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/423cc3a5345a409f0b8b8a43d9f1c1bc382d963f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "63ec46ac78b8c3f766dd6739a9874ad48b5bdca8",
+    "sha_short": "63ec46a",
+    "author": "Aaron Turner",
+    "date": "2020-01-16T22:14:43Z",
+    "message": "WasmerBoy (#315)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/63ec46ac78b8c3f766dd6739a9874ad48b5bdca8"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a",
+    "sha_short": "f80f1b5",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:15:25Z",
+    "message": "0.5.1",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f80f1b5f4ec6c19bbcb32d3ecf3b76470d7ef34a"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "49633f8e4c1e56938dd1c06b0bc7360d91ea171e",
+    "sha_short": "49633f8",
+    "author": "Aaron Turner",
+    "date": "2020-01-07T08:08:50Z",
+    "message": "Fixed Node Save States, and added a test (#313)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/49633f8e4c1e56938dd1c06b0bc7360d91ea171e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6",
+    "sha_short": "203140d",
+    "author": "Aaron Turner",
+    "date": "2019-12-03T01:10:12Z",
+    "message": "Fixed up Deps, and Added some example releases for the Core (#309)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/203140dc2841fb85ba4b0d6f2d39ee4b8082f6e6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "4416390bcaabdcfd15cd3ed7c2c4e979b5968f48",
+    "sha_short": "4416390",
+    "author": "Aaron Turner",
+    "date": "2019-07-06T06:06:16Z",
+    "message": "Implemented \"Zombie Mode\" for All Channel Envelopes (#300)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/4416390bcaabdcfd15cd3ed7c2c4e979b5968f48"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "e071c31c00240ad5e541878f5599948bb33e82f8",
+    "sha_short": "e071c31",
+    "author": "Aaron Turner",
+    "date": "2019-07-04T22:28:05Z",
+    "message": "0.5.0",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e071c31c00240ad5e541878f5599948bb33e82f8"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "48de1e9358c5b51145e2930ca82270037ff9117c",
+    "sha_short": "48de1e9",
+    "author": "Aaron Turner",
+    "date": "2019-06-30T01:38:26Z",
+    "message": "Updated deps, and confirmed working with new runtime :) (#299)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/48de1e9358c5b51145e2930ca82270037ff9117c"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "083b368f26be118090f9658cecc609317a44cca9",
+    "sha_short": "083b368",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:34:39Z",
+    "message": "0.3.5",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/083b368f26be118090f9658cecc609317a44cca9"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "09a5c8ca6c618405af742ba8fef48cc264650979",
+    "sha_short": "09a5c8c",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T10:14:22Z",
+    "message": "Moved out Shared GB Code into it's own Repo (#260)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/09a5c8ca6c618405af742ba8fef48cc264650979"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050",
+    "sha_short": "a5ed90f",
+    "author": "Aaron Turner",
+    "date": "2019-02-18T07:49:25Z",
+    "message": "Finished CRUD operations for save states and saved cartridge roms (#259)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a5ed90fe89dc81e2a4b8f289b7ffe13f53e80050"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "a6fa3aef99212ee991f4743055cd0ff9ac62348e",
+    "sha_short": "a6fa3ae",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T09:19:28Z",
+    "message": "Finished Memory Viewer / Added Breakpoints / Re-added Loading Spinner to Player (#257)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6fa3aef99212ee991f4743055cd0ff9ac62348e"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "7da4531c053ebbef2d9331bcef6ada91973e8d78",
+    "sha_short": "7da4531",
+    "author": "Aaron Turner",
+    "date": "2019-02-17T00:53:41Z",
+    "message": "Fixed Memory Leak on Page Refresh (#256)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/7da4531c053ebbef2d9331bcef6ada91973e8d78"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "e8ee2296b74c8817ab2cc92f567d20753209b5c6",
+    "sha_short": "e8ee229",
+    "author": "Aaron Turner",
+    "date": "2019-02-16T08:06:04Z",
+    "message": "Started a memory viewer, need to add breakpoints (#255)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/e8ee2296b74c8817ab2cc92f567d20753209b5c6"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "be387e515b63a4913e722a68295ff50badce8265",
+    "sha_short": "be387e5",
+    "author": "Aaron Turner",
+    "date": "2019-02-14T08:22:33Z",
+    "message": "Fixed the benchmark because of the fetch object change (#253)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/be387e515b63a4913e722a68295ff50badce8265"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "5b3235ea3a2298529d90679d6db258c4cfa4b59b",
+    "sha_short": "5b3235e",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T09:05:48Z",
+    "message": "Added Color to all Tile viewers (#252)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/5b3235ea3a2298529d90679d6db258c4cfa4b59b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "d89e99fbcc3ed2244b44429c20438946ed166b9f",
+    "sha_short": "d89e99f",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T05:29:09Z",
+    "message": "Created a Debugger Color Palette Viewer for GB / GBC (#251)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/d89e99fbcc3ed2244b44429c20438946ed166b9f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "9a0c4497a5852af31e9a7248d825e3cdd120df88",
+    "sha_short": "9a0c449",
+    "author": "Aaron Turner",
+    "date": "2019-02-11T00:22:00Z",
+    "message": "Finished the wave table visualizer (#250)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/9a0c4497a5852af31e9a7248d825e3cdd120df88"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "a6ab2d2307f42875a301616753f6d6de8ddf8eb4",
+    "sha_short": "a6ab2d2",
+    "author": "Aaron Turner",
+    "date": "2018-12-10T05:36:42Z",
+    "message": "Added the benchmark results from the Benchmarking App (#208)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/a6ab2d2307f42875a301616753f6d6de8ddf8eb4"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "f18f093777805f569534160a54475b3f45c0291d",
+    "sha_short": "f18f093",
+    "author": "Aaron Turner",
+    "date": "2018-12-04T09:59:26Z",
+    "message": "Fixed styling for mobile (#206)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/f18f093777805f569534160a54475b3f45c0291d"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "0dd7f6c9baaa20d5e97b2489064f594527404aad",
+    "sha_short": "0dd7f6c",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:07:16Z",
+    "message": "Added the getcoreclosure to demo build for benchmark",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/0dd7f6c9baaa20d5e97b2489064f594527404aad"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "c0f4a7789e062dd5742c7c70485e65db848a4acb",
+    "sha_short": "c0f4a77",
+    "author": "Aaron Turner",
+    "date": "2018-12-03T08:03:12Z",
+    "message": "Finished up the benchmarking app (#205)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/c0f4a7789e062dd5742c7c70485e65db848a4acb"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "42d89600ac29552921c28dd11b2314bd886b0304",
+    "sha_short": "42d8960",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T08:36:33Z",
+    "message": "Added support for esnext TS Core output",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/42d89600ac29552921c28dd11b2314bd886b0304"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "2a5506fc170acafd7c1bccc597821649c7fece8f",
+    "sha_short": "2a5506f",
+    "author": "Aaron Turner",
+    "date": "2018-12-02T03:24:57Z",
+    "message": "Open Sourced WasmBoy Amp-script Demo / Experiment (#202)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/2a5506fc170acafd7c1bccc597821649c7fece8f"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "3a83f9ac8d198c213ccdd815060e1baf203511fa",
+    "sha_short": "3a83f9a",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:50:07Z",
+    "message": "0.3.2",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/3a83f9ac8d198c213ccdd815060e1baf203511fa"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "996e8ade3dc871473c046a1fc0b4c474749a8b2b",
+    "sha_short": "996e8ad",
+    "author": "Aaron Turner",
+    "date": "2018-11-19T10:41:48Z",
+    "message": "1.0 phase 2 (#201)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/996e8ade3dc871473c046a1fc0b4c474749a8b2b"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "051a324e5bdc539cdb3f0bb520472bb0e36ec293",
+    "sha_short": "051a324",
+    "author": "Aaron Turner",
+    "date": "2018-11-15T09:06:36Z",
+    "message": "1.0 phase 1 (#200)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/051a324e5bdc539cdb3f0bb520472bb0e36ec293"
+  },
+  {
+    "repo": "wasmboy",
+    "branch": "master",
+    "sha": "2671c6fa7bc05742d345cdcf13c21962393e03ab",
+    "sha_short": "2671c6f",
+    "author": "Aaron Turner",
+    "date": "2018-11-14T05:42:21Z",
+    "message": "Removed the debugger deploy option (#199)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/2671c6fa7bc05742d345cdcf13c21962393e03ab"
   },
   {
     "repo": "WASMNux",

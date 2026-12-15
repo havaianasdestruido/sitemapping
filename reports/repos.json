@@ -648,6 +648,24 @@
     "forked_from": "zenfyrdev/bootloader-unlock-wall-of-shame"
   },
   {
+    "name": "BR-AI-Dataset-NonCode",
+    "owner": "havaianasdestruido",
+    "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode",
+    "description": "",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "language": "unknown",
+    "default_branch": "main",
+    "created_at": "2026-12-13T23:28:26Z",
+    "updated_at": "2026-12-14T20:27:54Z",
+    "is_fork": false,
+    "is_archived": false,
+    "is_template": false,
+    "forked_from": ""
+  },
+  {
     "name": "brnews-db",
     "owner": "havaianasdestruido",
     "url": "https://github.com/havaianasdestruido/brnews-db",
@@ -2653,7 +2671,7 @@
     "stars": 0,
     "forks": 0,
     "watchers": 0,
-    "open_issues": 5,
+    "open_issues": 0,
     "language": "Python",
     "default_branch": "main",
     "created_at": "2026-12-08T18:36:33Z",
@@ -2842,6 +2860,24 @@
     "is_archived": false,
     "is_template": false,
     "forked_from": "FuseIsHere813/VsDave"
+  },
+  {
+    "name": "wasmboy",
+    "owner": "havaianasdestruido",
+    "url": "https://github.com/havaianasdestruido/wasmboy",
+    "description": "Game Boy / Game Boy Color Emulator Library, 🎮written for WebAssembly using AssemblyScript. 🚀Demos built with Preact and Svelte. ⚛️",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 3,
+    "language": "unknown",
+    "default_branch": "master",
+    "created_at": "2026-12-15T17:07:43Z",
+    "updated_at": "2026-12-15T17:09:10Z",
+    "is_fork": true,
+    "is_archived": false,
+    "is_template": false,
+    "forked_from": "torch2424/wasmboy"
   },
   {
     "name": "WASMNux",

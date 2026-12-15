@@ -542,7 +542,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 19401102,
+    "bytes": 19401274,
     "percent": 98.2
   },
   {
@@ -4016,13 +4016,13 @@
   {
     "repo": "THDPl-1.3.0",
     "language": "Python",
-    "bytes": 823554,
+    "bytes": 1003993,
     "percent": 99.0
   },
   {
     "repo": "THDPl-1.3.0",
     "language": "Makefile",
-    "bytes": 8303,
+    "bytes": 10234,
     "percent": 1.0
   },
   {
@@ -4528,6 +4528,24 @@
     "language": "Batchfile",
     "bytes": 109,
     "percent": 0.0
+  },
+  {
+    "repo": "wasmboy",
+    "language": "WebAssembly",
+    "bytes": 918768,
+    "percent": 57.3
+  },
+  {
+    "repo": "wasmboy",
+    "language": "TypeScript",
+    "bytes": 439991,
+    "percent": 27.4
+  },
+  {
+    "repo": "wasmboy",
+    "language": "JavaScript",
+    "bytes": 244258,
+    "percent": 15.2
   },
   {
     "repo": "WASMNux",

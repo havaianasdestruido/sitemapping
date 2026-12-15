@@ -1,5 +1,15 @@
 [
   {
+    "full_name": "ross-shk/Ut",
+    "url": "https://github.com/ross-shk/Ut",
+    "description": ""
+  },
+  {
+    "full_name": "pymblesoftware/PLI-demos",
+    "url": "https://github.com/pymblesoftware/PLI-demos",
+    "description": ""
+  },
+  {
     "full_name": "lastfm-docs/api-docs",
     "url": "https://github.com/lastfm-docs/api-docs",
     "description": "Unofficial documentation for the classic last.fm API"
@@ -27,7 +37,7 @@
   {
     "full_name": "nvdriver/nvdriver",
     "url": "https://github.com/nvdriver/nvdriver",
-    "description": ""
+    "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility"
   },
   {
     "full_name": "qoomon/starlines",
@@ -1065,8 +1075,8 @@
     "description": "100 free open-source github repos worth knowing — with the honest catch on each one."
   },
   {
-    "full_name": "Egonex-AI/Understand-Anything",
-    "url": "https://github.com/Egonex-AI/Understand-Anything",
+    "full_name": "KnowifyLab/Understand-Anything",
+    "url": "https://github.com/KnowifyLab/Understand-Anything",
     "description": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
   },
   {
