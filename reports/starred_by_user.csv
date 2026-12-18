@@ -1,8 +1,9 @@
 full_name,url,description
+aardappel/goose,https://github.com/aardappel/goose,The Goose Programming Language
 ross-shk/Ut,https://github.com/ross-shk/Ut,
 pymblesoftware/PLI-demos,https://github.com/pymblesoftware/PLI-demos,
 lastfm-docs/api-docs,https://github.com/lastfm-docs/api-docs,Unofficial documentation for the classic last.fm API
-Dante-Leoncini/Whisk3D-Editor,https://github.com/Dante-Leoncini/Whisk3D-Editor,Whisk 3D (ex Blendersito) es un Clon 100% libre de blender
+Dante-Leoncini/Whisk3D-Editor,https://github.com/Dante-Leoncini/Whisk3D-Editor,"Lightweight, open-source 3D editor for modeling, animation, and Lua game development."
 malte0811/FerriteCore,https://github.com/malte0811/FerriteCore,
 luneflu/LagAssist,https://github.com/luneflu/LagAssist,"Tools to analyse, prevent and resolve lag"
 opencode-mobile/opencode-mobile,https://github.com/opencode-mobile/opencode-mobile,Unofficial iOS and Android client for opencode. Not affiliated with or endorsed by the opencode project.

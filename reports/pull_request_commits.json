@@ -1617,6 +1617,30 @@
   },
   {
     "repo": "Kuack-1.8",
+    "pr_number": 91,
+    "sha": "c97b7acc07bf5eceff9d9a9f3801f7ffc29c89a6",
+    "sha_short": "c97b7ac",
+    "message": "Add a toggle to remove global game lighting for performance",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/c97b7acc07bf5eceff9d9a9f3801f7ffc29c89a6"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 91,
+    "sha": "5073256724310a31e264c87634c04fcb6d04fb66",
+    "sha_short": "5073256",
+    "message": "Fix base compile errors in GameAnalytics",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/5073256724310a31e264c87634c04fcb6d04fb66"
+  },
+  {
+    "repo": "Kuack-1.8",
+    "pr_number": 91,
+    "sha": "d7402f4585c04f5077f148d1d3c51b3407923800",
+    "sha_short": "d7402f4",
+    "message": "Reconcile translation generator layouts and regenerate template lang files",
+    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/d7402f4585c04f5077f148d1d3c51b3407923800"
+  },
+  {
+    "repo": "Kuack-1.8",
     "pr_number": 86,
     "sha": "4f2279e8465d9ac35cb0d0b5101432976898aa8c",
     "sha_short": "4f2279e",
@@ -1792,28 +1816,204 @@
     "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/a7b0b621bac4f8a36b57a8a92d29a1311590cf85"
   },
   {
-    "repo": "Kuack-1.8",
+    "repo": "neo-nt5",
     "pr_number": 67,
-    "sha": "7564ca4a985b3f101aa81498d3c92d0c47257f58",
-    "sha_short": "7564ca4",
-    "message": "Port Distant Horizons into the native renderer with the mod's config menus",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/7564ca4a985b3f101aa81498d3c92d0c47257f58"
+    "sha": "84ad774f940aaf1cb8e598e96fc56e336bcefe7b",
+    "sha_short": "84ad774",
+    "message": "fix(win32): accept modern image subsystem versions at process creation",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/84ad774f940aaf1cb8e598e96fc56e336bcefe7b"
   },
   {
-    "repo": "Kuack-1.8",
-    "pr_number": 67,
-    "sha": "6768ab33781033ccb61683ac248ae4698a5cb415",
-    "sha_short": "6768ab3",
-    "message": "Add pt_BR translations for the Distant Horizons port strings",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/6768ab33781033ccb61683ac248ae4698a5cb415"
+    "repo": "neo-nt5",
+    "pr_number": 66,
+    "sha": "b4d3a99b74328b52d4d0ae6fca8da277140001e7",
+    "sha_short": "b4d3a99",
+    "message": "fix(smss): keep OS=Windows_NT independent of branding",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b4d3a99b74328b52d4d0ae6fca8da277140001e7"
   },
   {
-    "repo": "Kuack-1.8",
-    "pr_number": 67,
-    "sha": "8e606d6c010067bae17aa914f3444e74e37c3b12",
-    "sha_short": "8e606d6",
-    "message": "Remove duplicate showGenerationProgress tooltip key in en_US.lang",
-    "url": "https://github.com/havaianasdestruido/Kuack-1.8/commit/8e606d6c010067bae17aa914f3444e74e37c3b12"
+    "repo": "neo-nt5",
+    "pr_number": 64,
+    "sha": "c62de87b11ec532a6f57d3ae7e29105ad48e7cc0",
+    "sha_short": "c62de87",
+    "message": "Add recursive directory README maps",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/c62de87b11ec532a6f57d3ae7e29105ad48e7cc0"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 63,
+    "sha": "0eeb2bfd36b2b37a26fb2ea99cc8d85614666763",
+    "sha_short": "0eeb2bf",
+    "message": "fix(acpi): keep _OS at \"Microsoft Windows NT\" in every build mode",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0eeb2bfd36b2b37a26fb2ea99cc8d85614666763"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 61,
+    "sha": "486d0183a5e713b9a3a2fb781ad70aec33dbb935",
+    "sha_short": "486d018",
+    "message": "fix(build): parse ntverp.h build numbers by value in genbldno.pl",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/486d0183a5e713b9a3a2fb781ad70aec33dbb935"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 60,
+    "sha": "afcefdd9ffc7fbfe45542ebc043bc594dfc1cdf5",
+    "sha_short": "afcefdd",
+    "message": "Fix ACPI _OS firmware identity",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/afcefdd9ffc7fbfe45542ebc043bc594dfc1cdf5"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 59,
+    "sha": "5ca36c851dc566de5b81ab172b770c4e00e7bc47",
+    "sha_short": "5ca36c8",
+    "message": "fix(loader): accept subsystem versions through 10.0",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/5ca36c851dc566de5b81ab172b770c4e00e7bc47"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 58,
+    "sha": "0c219a378ce24d97bae42254a576b931563b90c9",
+    "sha_short": "0c219a3",
+    "message": "Fix OS environment branding compatibility",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0c219a378ce24d97bae42254a576b931563b90c9"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 57,
+    "sha": "3fece85e5b8136d4fb7f3fba99a002eb2a5ed89d",
+    "sha_short": "3fece85",
+    "message": "fix(tools): parse build numbers from branded headers",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3fece85e5b8136d4fb7f3fba99a002eb2a5ed89d"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 56,
+    "sha": "855dd6bce7377b0375aaa0271e7005f2ea026f69",
+    "sha_short": "855dd6b",
+    "message": "Decouple OS platform variable from branding",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/855dd6bce7377b0375aaa0271e7005f2ea026f69"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 55,
+    "sha": "af1dc07dfa56f44e2ba168a6b035afa189eaabf2",
+    "sha_short": "af1dc07",
+    "message": "Raise Win32 subsystem version ceiling",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/af1dc07dfa56f44e2ba168a6b035afa189eaabf2"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 54,
+    "sha": "6a984099a62d78f8a4529a8f2e31a025fba02409",
+    "sha_short": "6a98409",
+    "message": "docs: require Conventional Commits for all git commits",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6a984099a62d78f8a4529a8f2e31a025fba02409"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 53,
+    "sha": "4b0a18c88a942acf6f3166ccc6e65951e584c15c",
+    "sha_short": "4b0a18c",
+    "message": "perf(build): index DirDB and FileDB with hash tables O(n^2) -> O(n)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4b0a18c88a942acf6f3166ccc6e65951e584c15c"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 53,
+    "sha": "4c9f1faabaa087c25bf25ea223bb69d465ef051a",
+    "sha_short": "4c9f1fa",
+    "message": "perf(ntcon): maintain incremental backspace stack in WWSB_WriteChars O(n^2) -> O(n)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4c9f1faabaa087c25bf25ea223bb69d465ef051a"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 53,
+    "sha": "4568fa9779e8bf140b7b966d352b40983fb4f3e8",
+    "sha_short": "4568fa9",
+    "message": "perf(tcpip): check PortBitmap before full AddrObjTable scans O(n) -> O(1)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4568fa9779e8bf140b7b966d352b40983fb4f3e8"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 53,
+    "sha": "596e8c4e896b07aa55a59730fc3c1c3044e1bd68",
+    "sha_short": "596e8c4",
+    "message": "perf(http): grow multi-value HTTP header buffers geometrically O(k^2) -> O(k)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/596e8c4e896b07aa55a59730fc3c1c3044e1bd68"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 53,
+    "sha": "3f478613eb25a7c679c61a02d13bdd95cf21740a",
+    "sha_short": "3f47861",
+    "message": "perf(ntdll): replace O(n^2) import-table insertion sort with O(n log n) merge sort",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3f478613eb25a7c679c61a02d13bdd95cf21740a"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 52,
+    "sha": "dee7ce32af924a4c587581677040982c3f08adb4",
+    "sha_short": "dee7ce3",
+    "message": "Fix Docusaurus OOM: emit function index as static HTML",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/dee7ce32af924a4c587581677040982c3f08adb4"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 51,
+    "sha": "7c4a085c6f2d4a934cca29a5236f4b645ac50f3f",
+    "sha_short": "7c4a085",
+    "message": "docs: update README page count for the 30-page site",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/7c4a085c6f2d4a934cca29a5236f4b645ac50f3f"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 51,
+    "sha": "69b1a4ddecfe3d1d8f25ed8a66ea9ed4e1b1412e",
+    "sha_short": "69b1a4d",
+    "message": "docs: add review of PRs #48, #49 and #50",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/69b1a4ddecfe3d1d8f25ed8a66ea9ed4e1b1412e"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 50,
+    "sha": "1aae389c72dfd8f6bc54f589c7c6b4615efb76ba",
+    "sha_short": "1aae389",
+    "message": "Expand all wiki pages into the ultimate Windows source & API reference",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/1aae389c72dfd8f6bc54f589c7c6b4615efb76ba"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 49,
+    "sha": "e0a5a8689f6d749b0b3c89cd5037a40a60dc2750",
+    "sha_short": "e0a5a86",
+    "message": "docs: expand every guide page and add 19 API reference pages",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/e0a5a8689f6d749b0b3c89cd5037a40a60dc2750"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 48,
+    "sha": "86fbe293b2f1a11d7767da37cd433341ec64f78f",
+    "sha_short": "86fbe29",
+    "message": "docs: add Windows API pages and verified win32 examples",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/86fbe293b2f1a11d7767da37cd433341ec64f78f"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 47,
+    "sha": "720036fed270907e6cbd555ca3c73274d18baccd",
+    "sha_short": "720036f",
+    "message": "docs: expand the site to 11 guide pages and add a FAQ to every page",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/720036fed270907e6cbd555ca3c73274d18baccd"
+  },
+  {
+    "repo": "neo-nt5",
+    "pr_number": 46,
+    "sha": "6038e04a2184404d2255477eecfa47c2e9b9fd7d",
+    "sha_short": "6038e04",
+    "message": "🛡️ Sentinel: [HIGH] Fix termdd channel rebinding use-after-free (CVE-2019-0708)",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6038e04a2184404d2255477eecfa47c2e9b9fd7d"
   },
   {
     "repo": "PersonaDB",
@@ -2062,6 +2262,46 @@
     "sha_short": "43c84d6",
     "message": "fix: broken img",
     "url": "https://github.com/havaianasdestruido/.github/commit/43c84d6fbfbea07ec707b13d191f859bef6dd680"
+  },
+  {
+    "repo": "3dpinball-ps2",
+    "pr_number": 5,
+    "sha": "4a5291c828f4da41ab208e3b8e8dbf73005c4515",
+    "sha_short": "4a5291c",
+    "message": "Fix unaligned Full Tilt spliced bitmap reads",
+    "url": "https://github.com/havaianasdestruido/3dpinball-ps2/commit/4a5291c828f4da41ab208e3b8e8dbf73005c4515"
+  },
+  {
+    "repo": "3dpinball-ps2",
+    "pr_number": 4,
+    "sha": "d6f818e7baa14c68f24140c05a6387e1a65e04df",
+    "sha_short": "d6f818e",
+    "message": "Handle universal resolution in Full Tilt depth maps",
+    "url": "https://github.com/havaianasdestruido/3dpinball-ps2/commit/d6f818e7baa14c68f24140c05a6387e1a65e04df"
+  },
+  {
+    "repo": "3dpinball-ps2",
+    "pr_number": 3,
+    "sha": "391aa63a8a2926fc133c7896211f6eec0173bd54",
+    "sha_short": "391aa63",
+    "message": "Handle resolution-independent Full Tilt assets",
+    "url": "https://github.com/havaianasdestruido/3dpinball-ps2/commit/391aa63a8a2926fc133c7896211f6eec0173bd54"
+  },
+  {
+    "repo": "3dpinball-ps2",
+    "pr_number": 2,
+    "sha": "78b6a4695b0d003c6bf8bfab836fc9778fe3e039",
+    "sha_short": "78b6a46",
+    "message": "Reduce Full Tilt memory use on PS2",
+    "url": "https://github.com/havaianasdestruido/3dpinball-ps2/commit/78b6a4695b0d003c6bf8bfab836fc9778fe3e039"
+  },
+  {
+    "repo": "3dpinball-ps2",
+    "pr_number": 1,
+    "sha": "c350f34ce14911f963a8d26a5a265020120ef467",
+    "sha_short": "c350f34",
+    "message": "Reduce Full Tilt table memory usage on PS2",
+    "url": "https://github.com/havaianasdestruido/3dpinball-ps2/commit/c350f34ce14911f963a8d26a5a265020120ef467"
   },
   {
     "repo": "aero",
@@ -4033,6 +4273,14 @@
   },
   {
     "repo": "havaianasdestruido.github.io",
+    "pr_number": 10,
+    "sha": "f6aa1f0bdd8e94e64d394f75dbcb34b349069992",
+    "sha_short": "f6aa1f0",
+    "message": "Center page horizontally",
+    "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/f6aa1f0bdd8e94e64d394f75dbcb34b349069992"
+  },
+  {
+    "repo": "havaianasdestruido.github.io",
     "pr_number": 9,
     "sha": "61eeb8ab392d57adca100f26d95e0f0efa6b5536",
     "sha_short": "61eeb8a",
@@ -5014,206 +5262,6 @@
     "sha_short": "7407c0d",
     "message": "⚡ Bolt: Replace hand-rolled math/bit-twiddling with standard/intrinsic equivalents",
     "url": "https://github.com/havaianasdestruido/mshearts/commit/7407c0dc7c351deebf3932c35df3bb3136cee2e1"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 67,
-    "sha": "84ad774f940aaf1cb8e598e96fc56e336bcefe7b",
-    "sha_short": "84ad774",
-    "message": "fix(win32): accept modern image subsystem versions at process creation",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/84ad774f940aaf1cb8e598e96fc56e336bcefe7b"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 66,
-    "sha": "b4d3a99b74328b52d4d0ae6fca8da277140001e7",
-    "sha_short": "b4d3a99",
-    "message": "fix(smss): keep OS=Windows_NT independent of branding",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/b4d3a99b74328b52d4d0ae6fca8da277140001e7"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 64,
-    "sha": "c62de87b11ec532a6f57d3ae7e29105ad48e7cc0",
-    "sha_short": "c62de87",
-    "message": "Add recursive directory README maps",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/c62de87b11ec532a6f57d3ae7e29105ad48e7cc0"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 63,
-    "sha": "0eeb2bfd36b2b37a26fb2ea99cc8d85614666763",
-    "sha_short": "0eeb2bf",
-    "message": "fix(acpi): keep _OS at \"Microsoft Windows NT\" in every build mode",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0eeb2bfd36b2b37a26fb2ea99cc8d85614666763"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 61,
-    "sha": "486d0183a5e713b9a3a2fb781ad70aec33dbb935",
-    "sha_short": "486d018",
-    "message": "fix(build): parse ntverp.h build numbers by value in genbldno.pl",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/486d0183a5e713b9a3a2fb781ad70aec33dbb935"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 60,
-    "sha": "afcefdd9ffc7fbfe45542ebc043bc594dfc1cdf5",
-    "sha_short": "afcefdd",
-    "message": "Fix ACPI _OS firmware identity",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/afcefdd9ffc7fbfe45542ebc043bc594dfc1cdf5"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 59,
-    "sha": "5ca36c851dc566de5b81ab172b770c4e00e7bc47",
-    "sha_short": "5ca36c8",
-    "message": "fix(loader): accept subsystem versions through 10.0",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/5ca36c851dc566de5b81ab172b770c4e00e7bc47"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 58,
-    "sha": "0c219a378ce24d97bae42254a576b931563b90c9",
-    "sha_short": "0c219a3",
-    "message": "Fix OS environment branding compatibility",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/0c219a378ce24d97bae42254a576b931563b90c9"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 57,
-    "sha": "3fece85e5b8136d4fb7f3fba99a002eb2a5ed89d",
-    "sha_short": "3fece85",
-    "message": "fix(tools): parse build numbers from branded headers",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3fece85e5b8136d4fb7f3fba99a002eb2a5ed89d"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 56,
-    "sha": "855dd6bce7377b0375aaa0271e7005f2ea026f69",
-    "sha_short": "855dd6b",
-    "message": "Decouple OS platform variable from branding",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/855dd6bce7377b0375aaa0271e7005f2ea026f69"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 55,
-    "sha": "af1dc07dfa56f44e2ba168a6b035afa189eaabf2",
-    "sha_short": "af1dc07",
-    "message": "Raise Win32 subsystem version ceiling",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/af1dc07dfa56f44e2ba168a6b035afa189eaabf2"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 54,
-    "sha": "6a984099a62d78f8a4529a8f2e31a025fba02409",
-    "sha_short": "6a98409",
-    "message": "docs: require Conventional Commits for all git commits",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6a984099a62d78f8a4529a8f2e31a025fba02409"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 53,
-    "sha": "4b0a18c88a942acf6f3166ccc6e65951e584c15c",
-    "sha_short": "4b0a18c",
-    "message": "perf(build): index DirDB and FileDB with hash tables O(n^2) -> O(n)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4b0a18c88a942acf6f3166ccc6e65951e584c15c"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 53,
-    "sha": "4c9f1faabaa087c25bf25ea223bb69d465ef051a",
-    "sha_short": "4c9f1fa",
-    "message": "perf(ntcon): maintain incremental backspace stack in WWSB_WriteChars O(n^2) -> O(n)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4c9f1faabaa087c25bf25ea223bb69d465ef051a"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 53,
-    "sha": "4568fa9779e8bf140b7b966d352b40983fb4f3e8",
-    "sha_short": "4568fa9",
-    "message": "perf(tcpip): check PortBitmap before full AddrObjTable scans O(n) -> O(1)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/4568fa9779e8bf140b7b966d352b40983fb4f3e8"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 53,
-    "sha": "596e8c4e896b07aa55a59730fc3c1c3044e1bd68",
-    "sha_short": "596e8c4",
-    "message": "perf(http): grow multi-value HTTP header buffers geometrically O(k^2) -> O(k)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/596e8c4e896b07aa55a59730fc3c1c3044e1bd68"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 53,
-    "sha": "3f478613eb25a7c679c61a02d13bdd95cf21740a",
-    "sha_short": "3f47861",
-    "message": "perf(ntdll): replace O(n^2) import-table insertion sort with O(n log n) merge sort",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3f478613eb25a7c679c61a02d13bdd95cf21740a"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 52,
-    "sha": "dee7ce32af924a4c587581677040982c3f08adb4",
-    "sha_short": "dee7ce3",
-    "message": "Fix Docusaurus OOM: emit function index as static HTML",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/dee7ce32af924a4c587581677040982c3f08adb4"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 51,
-    "sha": "7c4a085c6f2d4a934cca29a5236f4b645ac50f3f",
-    "sha_short": "7c4a085",
-    "message": "docs: update README page count for the 30-page site",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/7c4a085c6f2d4a934cca29a5236f4b645ac50f3f"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 51,
-    "sha": "69b1a4ddecfe3d1d8f25ed8a66ea9ed4e1b1412e",
-    "sha_short": "69b1a4d",
-    "message": "docs: add review of PRs #48, #49 and #50",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/69b1a4ddecfe3d1d8f25ed8a66ea9ed4e1b1412e"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 50,
-    "sha": "1aae389c72dfd8f6bc54f589c7c6b4615efb76ba",
-    "sha_short": "1aae389",
-    "message": "Expand all wiki pages into the ultimate Windows source & API reference",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/1aae389c72dfd8f6bc54f589c7c6b4615efb76ba"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 49,
-    "sha": "e0a5a8689f6d749b0b3c89cd5037a40a60dc2750",
-    "sha_short": "e0a5a86",
-    "message": "docs: expand every guide page and add 19 API reference pages",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/e0a5a8689f6d749b0b3c89cd5037a40a60dc2750"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 48,
-    "sha": "86fbe293b2f1a11d7767da37cd433341ec64f78f",
-    "sha_short": "86fbe29",
-    "message": "docs: add Windows API pages and verified win32 examples",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/86fbe293b2f1a11d7767da37cd433341ec64f78f"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 47,
-    "sha": "720036fed270907e6cbd555ca3c73274d18baccd",
-    "sha_short": "720036f",
-    "message": "docs: expand the site to 11 guide pages and add a FAQ to every page",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/720036fed270907e6cbd555ca3c73274d18baccd"
-  },
-  {
-    "repo": "neo-nt5",
-    "pr_number": 46,
-    "sha": "6038e04a2184404d2255477eecfa47c2e9b9fd7d",
-    "sha_short": "6038e04",
-    "message": "🛡️ Sentinel: [HIGH] Fix termdd channel rebinding use-after-free (CVE-2019-0708)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6038e04a2184404d2255477eecfa47c2e9b9fd7d"
   },
   {
     "repo": "Neo-Order-project",

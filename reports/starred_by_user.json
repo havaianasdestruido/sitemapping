@@ -1,5 +1,10 @@
 [
   {
+    "full_name": "aardappel/goose",
+    "url": "https://github.com/aardappel/goose",
+    "description": "The Goose Programming Language"
+  },
+  {
     "full_name": "ross-shk/Ut",
     "url": "https://github.com/ross-shk/Ut",
     "description": ""
@@ -17,7 +22,7 @@
   {
     "full_name": "Dante-Leoncini/Whisk3D-Editor",
     "url": "https://github.com/Dante-Leoncini/Whisk3D-Editor",
-    "description": "Whisk 3D (ex Blendersito) es un Clon 100% libre de blender"
+    "description": "Lightweight, open-source 3D editor for modeling, animation, and Lua game development."
   },
   {
     "full_name": "malte0811/FerriteCore",

@@ -12,6 +12,10 @@
     "profile_url": "https://github.com/arduino"
   },
   {
+    "login": "OpenEmu",
+    "profile_url": "https://github.com/OpenEmu"
+  },
+  {
     "login": "google",
     "profile_url": "https://github.com/google"
   },
