@@ -84,6 +84,12 @@
     "percent": 0.0
   },
   {
+    "repo": "CNLeaks",
+    "language": "PostScript",
+    "bytes": 17586113,
+    "percent": 100.0
+  },
+  {
     "repo": "WindowsMovieMakerDecomp",
     "language": "C++",
     "bytes": 6413828,
@@ -148,12 +154,6 @@
     "language": "Ruby",
     "bytes": 102,
     "percent": 0.0
-  },
-  {
-    "repo": "CNLeaks",
-    "language": "PostScript",
-    "bytes": 17586113,
-    "percent": 100.0
   },
   {
     "repo": "R2K16",
@@ -542,7 +542,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 19407859,
+    "bytes": 19408139,
     "percent": 98.2
   },
   {
@@ -1744,6 +1744,12 @@
     "language": "Shell",
     "bytes": 1015,
     "percent": 0.9
+  },
+  {
+    "repo": "BR-AI-Dataset-NonCode",
+    "language": "Python",
+    "bytes": 51304,
+    "percent": 100.0
   },
   {
     "repo": "brnews-db",
