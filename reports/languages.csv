@@ -89,7 +89,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,19408154,98.2
+top100,HTML,19409716,98.2
 top100,Python,178872,0.9
 top100,JavaScript,164019,0.8
 top100,CSS,6452,0.0
@@ -604,6 +604,10 @@ Projeto-TCC,HTML,581731,20.8
 Projeto-TCC,Python,166910,6.0
 Projeto-TCC,PLpgSQL,87638,3.1
 Projeto-TCC,TypeScript,17111,0.6
+ps2test,C,250921,97.4
+ps2test,PowerShell,3809,1.5
+ps2test,Makefile,1701,0.7
+ps2test,Shell,1155,0.4
 pwn,HTML,415,100.0
 PWSV,C++,44589,32.0
 PWSV,Python,33242,23.9

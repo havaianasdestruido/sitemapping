@@ -542,7 +542,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 19408154,
+    "bytes": 19409716,
     "percent": 98.2
   },
   {
@@ -3628,6 +3628,30 @@
     "language": "TypeScript",
     "bytes": 17111,
     "percent": 0.6
+  },
+  {
+    "repo": "ps2test",
+    "language": "C",
+    "bytes": 250921,
+    "percent": 97.4
+  },
+  {
+    "repo": "ps2test",
+    "language": "PowerShell",
+    "bytes": 3809,
+    "percent": 1.5
+  },
+  {
+    "repo": "ps2test",
+    "language": "Makefile",
+    "bytes": 1701,
+    "percent": 0.7
+  },
+  {
+    "repo": "ps2test",
+    "language": "Shell",
+    "bytes": 1155,
+    "percent": 0.4
   },
   {
     "repo": "pwn",

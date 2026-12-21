@@ -23,7 +23,7 @@
     "url": "https://github.com/havaianasdestruido/CNLeaks",
     "description": "for those who dont want to use torrents...",
     "stars": 3,
-    "forks": 15,
+    "forks": 17,
     "watchers": 3,
     "open_issues": 0,
     "language": "PostScript",
@@ -2284,6 +2284,24 @@
     "is_archived": false,
     "is_template": false,
     "forked_from": "SANTCC/Projeto-TCC"
+  },
+  {
+    "name": "ps2test",
+    "owner": "havaianasdestruido",
+    "url": "https://github.com/havaianasdestruido/ps2test",
+    "description": "PlayStation 2 homebrew diagnostic suite. The primary target is real PS2 hardware; PCSX2 is a secondary compatibility target.",
+    "stars": 0,
+    "forks": 0,
+    "watchers": 0,
+    "open_issues": 0,
+    "language": "C",
+    "default_branch": "main",
+    "created_at": "2026-12-17T22:46:50Z",
+    "updated_at": "2026-12-20T16:14:00Z",
+    "is_fork": false,
+    "is_archived": false,
+    "is_template": true,
+    "forked_from": ""
   },
   {
     "name": "pwn",
