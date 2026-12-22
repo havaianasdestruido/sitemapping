@@ -2,13 +2,13 @@
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Haxe",
-    "bytes": 6405265,
+    "bytes": 6469692,
     "percent": 78.2
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "Shell",
-    "bytes": 328810,
+    "bytes": 334657,
     "percent": 4.0
   },
   {
@@ -21,7 +21,7 @@
     "repo": "FNF-Phoenix-Engine",
     "language": "Python",
     "bytes": 242764,
-    "percent": 3.0
+    "percent": 2.9
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -39,13 +39,13 @@
     "repo": "FNF-Phoenix-Engine",
     "language": "JavaScript",
     "bytes": 160010,
-    "percent": 2.0
+    "percent": 1.9
   },
   {
     "repo": "FNF-Phoenix-Engine",
     "language": "PowerShell",
-    "bytes": 133373,
-    "percent": 1.6
+    "bytes": 140053,
+    "percent": 1.7
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -92,19 +92,19 @@
   {
     "repo": "WindowsMovieMakerDecomp",
     "language": "C++",
-    "bytes": 6413828,
+    "bytes": 6426246,
     "percent": 89.9
   },
   {
     "repo": "WindowsMovieMakerDecomp",
     "language": "Python",
-    "bytes": 353880,
+    "bytes": 354561,
     "percent": 5.0
   },
   {
     "repo": "WindowsMovieMakerDecomp",
     "language": "C",
-    "bytes": 174028,
+    "bytes": 174187,
     "percent": 2.4
   },
   {
@@ -127,14 +127,14 @@
   },
   {
     "repo": "WindowsMovieMakerDecomp",
-    "language": "C#",
-    "bytes": 15287,
+    "language": "Batchfile",
+    "bytes": 13954,
     "percent": 0.2
   },
   {
     "repo": "WindowsMovieMakerDecomp",
-    "language": "Batchfile",
-    "bytes": 13954,
+    "language": "C#",
+    "bytes": 12507,
     "percent": 0.2
   },
   {
@@ -542,7 +542,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 19409716,
+    "bytes": 19411865,
     "percent": 98.2
   },
   {
@@ -3056,7 +3056,7 @@
   {
     "repo": "mmr-python",
     "language": "Python",
-    "bytes": 67380,
+    "bytes": 69279,
     "percent": 100.0
   },
   {
@@ -3398,13 +3398,13 @@
   {
     "repo": "PlayPhoenix",
     "language": "Java",
-    "bytes": 46009641,
+    "bytes": 46015821,
     "percent": 99.7
   },
   {
     "repo": "PlayPhoenix",
     "language": "Python",
-    "bytes": 141533,
+    "bytes": 147819,
     "percent": 0.3
   },
   {
@@ -3578,26 +3578,26 @@
   {
     "repo": "Postal2WASM",
     "language": "Rust",
-    "bytes": 973977,
-    "percent": 93.2
+    "bytes": 1400785,
+    "percent": 92.7
   },
   {
     "repo": "Postal2WASM",
     "language": "Python",
-    "bytes": 55764,
-    "percent": 5.3
+    "bytes": 66207,
+    "percent": 4.4
   },
   {
     "repo": "Postal2WASM",
     "language": "JavaScript",
-    "bytes": 15102,
-    "percent": 1.4
+    "bytes": 42802,
+    "percent": 2.8
   },
   {
     "repo": "Postal2WASM",
     "language": "HTML",
     "bytes": 672,
-    "percent": 0.1
+    "percent": 0.0
   },
   {
     "repo": "Projeto-TCC",
