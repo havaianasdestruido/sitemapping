@@ -17,6 +17,14 @@
   },
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 426,
+    "sha": "f77b44e209f44f0eb7a31042aa844881dd57fe70",
+    "sha_short": "f77b44e",
+    "message": "fix: keep every indexable page self-canonical and noindex the 404 shell",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f77b44e209f44f0eb7a31042aa844881dd57fe70"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 423,
     "sha": "815165e963d33f29785a0792122d4c3562dcaf9a",
     "sha_short": "815165e",
@@ -248,14 +256,6 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/161c539154847f0ae93221920d1d4dad35deec86"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 403,
-    "sha": "7cde295e6ae793cea9bca434fddc9a637bf1e691",
-    "sha_short": "7cde295",
-    "message": "fix: allow Erect-only difficulties in story and freeplay menus",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7cde295e6ae793cea9bca434fddc9a637bf1e691"
-  },
-  {
     "repo": "CNLeaks",
     "pr_number": 3,
     "sha": "84cca7554244bf01102228187388a234ab0f8dd1",
@@ -278,6 +278,14 @@
     "sha_short": "cf0e67a",
     "message": "Add TREE.md: project file tree with hyperlinks",
     "url": "https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 48,
+    "sha": "6150f6b89030a67c3ea5c0bc1ba87469c5c457fd",
+    "sha_short": "6150f6b",
+    "message": "fix(docs): point canonical URLs at pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6150f6b89030a67c3ea5c0bc1ba87469c5c457fd"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -480,12 +488,20 @@
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d"
   },
   {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 10,
-    "sha": "5051b61da4e789f2a41dc2825cd80df273d97281",
-    "sha_short": "5051b61",
-    "message": "⚡ Bolt: [performance improvement]",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5051b61da4e789f2a41dc2825cd80df273d97281"
+    "repo": "R2K16",
+    "pr_number": 30,
+    "sha": "747b11ce28770b92fcb26695d6671a7eb4f4c405",
+    "sha_short": "747b11c",
+    "message": "Only list HTML pages in Jekyll sitemap",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/747b11ce28770b92fcb26695d6671a7eb4f4c405"
+  },
+  {
+    "repo": "R2K16",
+    "pr_number": 29,
+    "sha": "492076e84738615598c9f1a25e5fed7f3ec74520",
+    "sha_short": "492076e",
+    "message": "Fix canonical URLs for pato.is-a.dev (keep /R2K16/ prefix)",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/492076e84738615598c9f1a25e5fed7f3ec74520"
   },
   {
     "repo": "R2K16",
@@ -728,46 +744,6 @@
     "url": "https://github.com/havaianasdestruido/R2K16/commit/45c3e33d9ebebdbc1d58df9c255680a0db00b03a"
   },
   {
-    "repo": "R2K16",
-    "pr_number": 8,
-    "sha": "a2595db51a3ccac7bd9534b06db017100861d3e3",
-    "sha_short": "a2595db",
-    "message": "Bump the npm_and_yarn group across 3 directories with 4 updates",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/a2595db51a3ccac7bd9534b06db017100861d3e3"
-  },
-  {
-    "repo": "R2K16",
-    "pr_number": 7,
-    "sha": "1c9f3f2b1eebfc8609c7a80fbb81647ae5be0fce",
-    "sha_short": "1c9f3f2",
-    "message": "⚡ Bolt: [performance improvement] Convert auto to const auto& in range-based for loops",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/1c9f3f2b1eebfc8609c7a80fbb81647ae5be0fce"
-  },
-  {
-    "repo": "R2K16",
-    "pr_number": 7,
-    "sha": "22d7550b1812eca1714666dbc61352a05ee5ddd6",
-    "sha_short": "22d7550",
-    "message": "Fix CI failures in MSVC Analysis and NuGet Restore",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/22d7550b1812eca1714666dbc61352a05ee5ddd6"
-  },
-  {
-    "repo": "R2K16",
-    "pr_number": 7,
-    "sha": "97c04301fc2d5acd4069ef86fe9b3febfb75a801",
-    "sha_short": "97c0430",
-    "message": "Fix CMake CONTRIB_PATH error and bump OSV-Scanner version",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/97c04301fc2d5acd4069ef86fe9b3febfb75a801"
-  },
-  {
-    "repo": "R2K16",
-    "pr_number": 7,
-    "sha": "22e2eb133569af00f4ff40a70298cd75b916d72e",
-    "sha_short": "22e2eb1",
-    "message": "Fix remaining CMake configuration errors on Windows runners",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/22e2eb133569af00f4ff40a70298cd75b916d72e"
-  },
-  {
     "repo": "top100",
     "pr_number": 6,
     "sha": "9334393b3bb5120f33b9c80d49fc3654c6b48720",
@@ -854,6 +830,22 @@
     "sha_short": "a4d0723",
     "message": "Aplica revisao: precisao ABNT, checklist duplex, limite Access, parser fail-closed",
     "url": "https://github.com/havaianasdestruido/abnt-skill/commit/a4d0723375c0d8d8c6b871f3a13f6ea507cf6752"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "pr_number": 2,
+    "sha": "89afe4ec3b013c02dc398d80295e73e4579b37c2",
+    "sha_short": "89afe4e",
+    "message": "Point site canonicals at pato.is-a.dev and noindex the 404 page",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/89afe4ec3b013c02dc398d80295e73e4579b37c2"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "pr_number": 2,
+    "sha": "af8ca95456e54cbf706b70a58eb1d4ba1460bf8e",
+    "sha_short": "af8ca95",
+    "message": "Let CI float on Ruby 3.3.x instead of pinning 3.3.7",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/af8ca95456e54cbf706b70a58eb1d4ba1460bf8e"
   },
   {
     "repo": "apkdecomp-skill",
@@ -966,6 +958,14 @@
     "sha_short": "ad2234f",
     "message": "Add GitHub Pages deployment workflow",
     "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/ad2234fa766c12d8997cd38dc08aa49bb571fab6"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 27,
+    "sha": "77c250c0534b429a0638a61c744db176f1621ca1",
+    "sha_short": "77c250c",
+    "message": "fix(docs): aponta canonical, sitemap e metadados para pato.is-a.dev/BASICGOL/",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/77c250c0534b429a0638a61c744db176f1621ca1"
   },
   {
     "repo": "BASICGOL",
@@ -1232,14 +1232,6 @@
     "url": "https://github.com/havaianasdestruido/BASICGOL/commit/c6c6afe7f3958c39083aa7917bd78943aea4746a"
   },
   {
-    "repo": "BASICGOL",
-    "pr_number": 6,
-    "sha": "7efdbb1fe9a8132750a7d2bfb423e09b9bddda47",
-    "sha_short": "7efdbb1",
-    "message": "Add modular BASICGOL standard library",
-    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/7efdbb1fe9a8132750a7d2bfb423e09b9bddda47"
-  },
-  {
     "repo": "hemorroidabot",
     "pr_number": 7,
     "sha": "c247cf3290e497e6c38d38ae1b1267687828aeac",
@@ -1369,6 +1361,86 @@
   },
   {
     "repo": "KaukaMed",
+    "pr_number": 27,
+    "sha": "7bf5aae0cc804538622d5638b588bc6314230f28",
+    "sha_short": "7bf5aae",
+    "message": "chore(deps): bump es-toolkit and @nestjs/config",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7bf5aae0cc804538622d5638b588bc6314230f28"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 26,
+    "sha": "348fdfe24d9404107dacffbe38e9aaaa60a05abd",
+    "sha_short": "348fdfe",
+    "message": "chore(deps): bump http-cache-semantics from 4.2.0 to 4.3.0",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/348fdfe24d9404107dacffbe38e9aaaa60a05abd"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 4,
+    "sha": "aaa20a96d1582ff11508d38f6f2ccc14670e01a7",
+    "sha_short": "aaa20a9",
+    "message": "feat(web): substitui esqueleto Next.js pelo front-end OdontoAura (Vite + React) ligado ao Supabase",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/aaa20a96d1582ff11508d38f6f2ccc14670e01a7"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 4,
+    "sha": "0d7603161b8e5104d1d6779f7a3145e10bb10b29",
+    "sha_short": "0d76031",
+    "message": "Fix CodeRabbit issues in PR #2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/0d7603161b8e5104d1d6779f7a3145e10bb10b29"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 4,
+    "sha": "abab0c799e0ac198887822cf6a9805bccef00bdc",
+    "sha_short": "abab0c7",
+    "message": "Merge branch 'arena/01a0d488-kaukamed' (PR #2): front-end OdontoAura (Vite + React)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/abab0c799e0ac198887822cf6a9805bccef00bdc"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 4,
+    "sha": "1e9bc1decafb8c71d3a008732906992ea590ac8d",
+    "sha_short": "1e9bc1d",
+    "message": "feat(db): migration 002 (agendamento V1), seed e testes SQL",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/1e9bc1decafb8c71d3a008732906992ea590ac8d"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 4,
+    "sha": "a393f3807c1116a369412444f7486499366335c1",
+    "sha_short": "a393f38",
+    "message": "feat(web): agendamento real, agenda da equipe e telas ligadas ao banco",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/a393f3807c1116a369412444f7486499366335c1"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 2,
+    "sha": "aaa20a96d1582ff11508d38f6f2ccc14670e01a7",
+    "sha_short": "aaa20a9",
+    "message": "feat(web): substitui esqueleto Next.js pelo front-end OdontoAura (Vite + React) ligado ao Supabase",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/aaa20a96d1582ff11508d38f6f2ccc14670e01a7"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 2,
+    "sha": "0d7603161b8e5104d1d6779f7a3145e10bb10b29",
+    "sha_short": "0d76031",
+    "message": "Fix CodeRabbit issues in PR #2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/0d7603161b8e5104d1d6779f7a3145e10bb10b29"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 25,
+    "sha": "ac37a0b469fadf0db56e05a2416eca7c2f3f1210",
+    "sha_short": "ac37a0b",
+    "message": "chore(deps-dev): bump semver from 6.3.1 to 6.3.2",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ac37a0b469fadf0db56e05a2416eca7c2f3f1210"
+  },
+  {
+    "repo": "KaukaMed",
     "pr_number": 24,
     "sha": "f6f880f2af2e70b25626657f17ac844223a80740",
     "sha_short": "f6f880f",
@@ -1430,62 +1502,6 @@
     "sha_short": "d89687b",
     "message": "chore(deps): bump terser from 5.51.2 to 5.51.4",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/d89687b63a573ddeca708cb8111cdd4f8b521ee4"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 4,
-    "sha": "aaa20a96d1582ff11508d38f6f2ccc14670e01a7",
-    "sha_short": "aaa20a9",
-    "message": "feat(web): substitui esqueleto Next.js pelo front-end OdontoAura (Vite + React) ligado ao Supabase",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/aaa20a96d1582ff11508d38f6f2ccc14670e01a7"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 4,
-    "sha": "0d7603161b8e5104d1d6779f7a3145e10bb10b29",
-    "sha_short": "0d76031",
-    "message": "Fix CodeRabbit issues in PR #2",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/0d7603161b8e5104d1d6779f7a3145e10bb10b29"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 4,
-    "sha": "abab0c799e0ac198887822cf6a9805bccef00bdc",
-    "sha_short": "abab0c7",
-    "message": "Merge branch 'arena/01a0d488-kaukamed' (PR #2): front-end OdontoAura (Vite + React)",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/abab0c799e0ac198887822cf6a9805bccef00bdc"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 4,
-    "sha": "1e9bc1decafb8c71d3a008732906992ea590ac8d",
-    "sha_short": "1e9bc1d",
-    "message": "feat(db): migration 002 (agendamento V1), seed e testes SQL",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/1e9bc1decafb8c71d3a008732906992ea590ac8d"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 4,
-    "sha": "a393f3807c1116a369412444f7486499366335c1",
-    "sha_short": "a393f38",
-    "message": "feat(web): agendamento real, agenda da equipe e telas ligadas ao banco",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/a393f3807c1116a369412444f7486499366335c1"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 2,
-    "sha": "aaa20a96d1582ff11508d38f6f2ccc14670e01a7",
-    "sha_short": "aaa20a9",
-    "message": "feat(web): substitui esqueleto Next.js pelo front-end OdontoAura (Vite + React) ligado ao Supabase",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/aaa20a96d1582ff11508d38f6f2ccc14670e01a7"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 2,
-    "sha": "0d7603161b8e5104d1d6779f7a3145e10bb10b29",
-    "sha_short": "0d76031",
-    "message": "Fix CodeRabbit issues in PR #2",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/0d7603161b8e5104d1d6779f7a3145e10bb10b29"
   },
   {
     "repo": "KaukaMed",
@@ -1574,62 +1590,6 @@
     "sha_short": "8f2c545",
     "message": "chore(deps): bump shell-quote and concurrently",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 5,
-    "sha": "f89552cf6560008cbd9dc30efb42b286f2c7a4db",
-    "sha_short": "f89552c",
-    "message": "docs: add Docusaurus documentation portal",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/f89552cf6560008cbd9dc30efb42b286f2c7a4db"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 3,
-    "sha": "c8320cd3161acd133800fd3602d532d2e20e859a",
-    "sha_short": "c8320cd",
-    "message": "Entrega 4: quebra da SPEC em tarefas de programação (docs/tasks/*.md)",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c8320cd3161acd133800fd3602d532d2e20e859a"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 1,
-    "sha": "02ed2186405a5f5e5d56f01e8fd06e1504bc17d2",
-    "sha_short": "02ed218",
-    "message": "chore(setup): inicializa monorepo com npm workspaces e apps api/web",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/02ed2186405a5f5e5d56f01e8fd06e1504bc17d2"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 1,
-    "sha": "5dc29f9c82e94057eba5ecebcf059a6a17ad592c",
-    "sha_short": "5dc29f9",
-    "message": "feat(shared): adiciona pacote de tipos compartilhados entre web e api",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/5dc29f9c82e94057eba5ecebcf059a6a17ad592c"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 1,
-    "sha": "10f76d7392206fabef104b2a471ed7bc5ee975fa",
-    "sha_short": "10f76d7",
-    "message": "chore(qualidade): configura ESLint, Prettier, Husky e lint-staged",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/10f76d7392206fabef104b2a471ed7bc5ee975fa"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 1,
-    "sha": "52d1c76139eab0a989925c774ed33817ccc67967",
-    "sha_short": "52d1c76",
-    "message": "chore(env): configura variáveis de ambiente por ambiente",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/52d1c76139eab0a989925c774ed33817ccc67967"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 1,
-    "sha": "7d306155d5da9b37dab4b57f476cd8deee096807",
-    "sha_short": "7d30615",
-    "message": "chore(docker): adiciona Docker Compose com PostgreSQL e Redis para dev local",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7d306155d5da9b37dab4b57f476cd8deee096807"
   },
   {
     "repo": "Kuack-1.8",
@@ -1833,6 +1793,14 @@
   },
   {
     "repo": "neo-nt5",
+    "pr_number": 68,
+    "sha": "3faa3673fb774e941c92c769b3482621af7ac2c1",
+    "sha_short": "3faa367",
+    "message": "fix(docs): correct canonical URLs and sitemap coverage",
+    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/3faa3673fb774e941c92c769b3482621af7ac2c1"
+  },
+  {
+    "repo": "neo-nt5",
     "pr_number": 67,
     "sha": "84ad774f940aaf1cb8e598e96fc56e336bcefe7b",
     "sha_short": "84ad774",
@@ -2024,12 +1992,12 @@
     "url": "https://github.com/havaianasdestruido/neo-nt5/commit/720036fed270907e6cbd555ca3c73274d18baccd"
   },
   {
-    "repo": "neo-nt5",
-    "pr_number": 46,
-    "sha": "6038e04a2184404d2255477eecfa47c2e9b9fd7d",
-    "sha_short": "6038e04",
-    "message": "🛡️ Sentinel: [HIGH] Fix termdd channel rebinding use-after-free (CVE-2019-0708)",
-    "url": "https://github.com/havaianasdestruido/neo-nt5/commit/6038e04a2184404d2255477eecfa47c2e9b9fd7d"
+    "repo": "PersonaDB",
+    "pr_number": 11,
+    "sha": "7b453ec7ca6972fc89791aad46704fd24ade7c4c",
+    "sha_short": "7b453ec",
+    "message": "fix(docs): point canonical URLs at pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/7b453ec7ca6972fc89791aad46704fd24ade7c4c"
   },
   {
     "repo": "PersonaDB",
@@ -3281,6 +3249,14 @@
   },
   {
     "repo": "brnews-db",
+    "pr_number": 4,
+    "sha": "525f6f20e49a9325f08fb0b94879b0b3ae5028e8",
+    "sha_short": "525f6f2",
+    "message": "fix(seo): canonical e sitemap no domínio pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/525f6f20e49a9325f08fb0b94879b0b3ae5028e8"
+  },
+  {
+    "repo": "brnews-db",
     "pr_number": 3,
     "sha": "f0679c269c1308750472defa44ff93a254796234",
     "sha_short": "f0679c2",
@@ -3841,6 +3817,22 @@
   },
   {
     "repo": "EZInfiniteYTLive",
+    "pr_number": 6,
+    "sha": "e51fd30837c51362dc666445536d71d1ac507ee6",
+    "sha_short": "e51fd30",
+    "message": "Keep repository path in Pages canonicals",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/e51fd30837c51362dc666445536d71d1ac507ee6"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "pr_number": 5,
+    "sha": "8eeed61eeb074dff63a314432f6614b6eeee9c1c",
+    "sha_short": "8eeed61",
+    "message": "Fix GitHub Pages canonical domain",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/8eeed61eeb074dff63a314432f6614b6eeee9c1c"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
     "pr_number": 4,
     "sha": "7f4ff32dff6fd310ae26c733979d0e89008f0fd8",
     "sha_short": "7f4ff32",
@@ -4142,6 +4134,22 @@
     "sha_short": "c34e7fa",
     "message": "Make torrent optional and upload backup artifact",
     "url": "https://github.com/havaianasdestruido/GH7zMAGNET/commit/c34e7fa839e5dddb5eef416f5cd3a5614a9317ac"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "pr_number": 6,
+    "sha": "4216605bef7f74a12773bfbdd4fe81ee4b47af6d",
+    "sha_short": "4216605",
+    "message": "Preserve project-prefix canonicals and sitemap coverage",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/4216605bef7f74a12773bfbdd4fe81ee4b47af6d"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "pr_number": 5,
+    "sha": "e1f89ed3889609aaa2fdae6b5e03c78670fe51f9",
+    "sha_short": "e1f89ed",
+    "message": "Fix Pages canonical URLs for custom domain",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/e1f89ed3889609aaa2fdae6b5e03c78670fe51f9"
   },
   {
     "repo": "Giggles-Shit",
@@ -5777,6 +5785,14 @@
   },
   {
     "repo": "PlayPhoenix",
+    "pr_number": 14,
+    "sha": "a64c672c9a79305b0e4d7ec43c8eb12f4b6f2129",
+    "sha_short": "a64c672",
+    "message": "build(deps): bump the gradle group across 1 directory with 2 updates",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/a64c672c9a79305b0e4d7ec43c8eb12f4b6f2129"
+  },
+  {
+    "repo": "PlayPhoenix",
     "pr_number": 12,
     "sha": "d9b1dd666baac3b8dc7e37d9b43a4bac637149c1",
     "sha_short": "d9b1dd6",
@@ -5814,6 +5830,14 @@
     "sha_short": "81a1eda",
     "message": "Phase 01: ECJ 2,235 → 2,207 — array2D, string-cast, initializer-return, Offer/Image type fixes",
     "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/81a1eda07a62215f26c67db1ebc64e23ce6cd549"
+  },
+  {
+    "repo": "PlayPhoenix",
+    "pr_number": 13,
+    "sha": "73aa9cb1ae9df0507837eb01e29fff794db43291",
+    "sha_short": "73aa9cb",
+    "message": "Fix Phase 00 audit: move PlayPhoenixSrv sources out of sources/",
+    "url": "https://github.com/havaianasdestruido/PlayPhoenix/commit/73aa9cb1ae9df0507837eb01e29fff794db43291"
   },
   {
     "repo": "PlayPhoenix",
@@ -6945,6 +6969,14 @@
   },
   {
     "repo": "steamlogger",
+    "pr_number": 24,
+    "sha": "65adaa6d532ba722f1a0b69831250ee0b53e4d92",
+    "sha_short": "65adaa6",
+    "message": "fix: canonical URLs and index all docs pages",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/65adaa6d532ba722f1a0b69831250ee0b53e4d92"
+  },
+  {
+    "repo": "steamlogger",
     "pr_number": 23,
     "sha": "6730a0ff7a9c80f054b756c4eb6892a1d93fd6b5",
     "sha_short": "6730a0f",
@@ -7126,14 +7158,6 @@
     "sha_short": "fd65516",
     "message": "Prevent unnecessary disk I/O and allocations",
     "url": "https://github.com/havaianasdestruido/steamlogger/commit/fd65516359620b51becb7dd9e2c4a28ce635c728"
-  },
-  {
-    "repo": "steamlogger",
-    "pr_number": 4,
-    "sha": "4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53",
-    "sha_short": "4c39f23",
-    "message": "⚡ Bolt: Stream JSON log to disk to avoid repeated allocations",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/4c39f23a0923a9ebc0a1a1af8dd9a33661b7ff53"
   },
   {
     "repo": "terminal-win7",
@@ -8177,6 +8201,94 @@
   },
   {
     "repo": "WasmNUX-v2",
+    "pr_number": 15,
+    "sha": "6f66714dd88718352bdd0a7982b7445c4defdbfc",
+    "sha_short": "6f66714",
+    "message": "spike b: async harness, WFI parking, JIT SMP, RVWMO fences, LR/SC fix",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/6f66714dd88718352bdd0a7982b7445c4defdbfc"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 15,
+    "sha": "ac11cd461c92b83cc6c86453aef282bcd92c3a66",
+    "sha_short": "ac11cd4",
+    "message": "spike b: SMP bench suite, LR/SC stress tool, results and report",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/ac11cd461c92b83cc6c86453aef282bcd92c3a66"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 15,
+    "sha": "503c7c21658c4120fde498105ab9263f6610f052",
+    "sha_short": "503c7c2",
+    "message": "spike c: OPFS sync-access-handle store, storage suite, results, report",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/503c7c21658c4120fde498105ab9263f6610f052"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 15,
+    "sha": "2926671fbd23c45f4d92e9233085525ce87cdea5",
+    "sha_short": "2926671",
+    "message": "spike d: WebGPU conformance and 1080p scanout-path measurements, report",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/2926671fbd23c45f4d92e9233085525ce87cdea5"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 15,
+    "sha": "3bcea6f0ca7be226b951c14a997283160716c9f7",
+    "sha_short": "3bcea6f",
+    "message": "spike e: wnx-relay WebSocket server, transport suite, results",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/3bcea6f0ca7be226b951c14a997283160716c9f7"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 14,
+    "sha": "1d1ca450ace389e2c5b15c56c4ccc1c84ff8af41",
+    "sha_short": "1d1ca45",
+    "message": "feat: add phase zero spike mechanisms and evidence",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/1d1ca450ace389e2c5b15c56c4ccc1c84ff8af41"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 13,
+    "sha": "601c8157f8c7f339b3080acba6d5e7ec507b7164",
+    "sha_short": "601c815",
+    "message": "fix(core/interp): restore mstatus.MIE on MRET",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/601c8157f8c7f339b3080acba6d5e7ec507b7164"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 13,
+    "sha": "97a07f6ee647ea3f44bfb3c13207c730efed720f",
+    "sha_short": "97a07f6",
+    "message": "feat(core/smp): WFI idle parking via Atomics.wait (Spike B)",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/97a07f6ee647ea3f44bfb3c13207c730efed720f"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 13,
+    "sha": "a75c9fdb270140e928a90767b12cefd8c0ea3e7c",
+    "sha_short": "a75c9fd",
+    "message": "test(core/smp): RVWMO litmus tests for the shared channel",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/a75c9fdb270140e928a90767b12cefd8c0ea3e7c"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 13,
+    "sha": "c5a18cad138854cab6a279d0033481e613029297",
+    "sha_short": "c5a18ca",
+    "message": "feat(bench): async Variant.run and the Spike B smp suite",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c5a18cad138854cab6a279d0033481e613029297"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "pr_number": 13,
+    "sha": "aa255a6cc606b66c8188d7e4711fba36ff6f59eb",
+    "sha_short": "aa255a6",
+    "message": "feat(host/storage): synchronous OPFS block device (Spike C)",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/aa255a6cc606b66c8188d7e4711fba36ff6f59eb"
+  },
+  {
+    "repo": "WasmNUX-v2",
     "pr_number": 12,
     "sha": "9afc28e4f175b452aa2e11dff3c2c222750f7fed",
     "sha_short": "9afc28e",
@@ -8294,6 +8406,14 @@
     "sha_short": "af97c58",
     "message": "fix(jit): correct retirement accounting for reordered blocks",
     "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/af97c589bc753b3bb97cd25240d02d64d71c66f4"
+  },
+  {
+    "repo": "WebRadioFM",
+    "pr_number": 3,
+    "sha": "10f0b22e8037265a18d0a2d3b17756d6c6867fa8",
+    "sha_short": "10f0b22",
+    "message": "fix(docs): point canonical URLs at pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/10f0b22e8037265a18d0a2d3b17756d6c6867fa8"
   },
   {
     "repo": "WebRadioFM",

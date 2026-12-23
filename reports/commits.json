@@ -7171,6 +7171,306 @@
   },
   {
     "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "747b11ce28770b92fcb26695d6671a7eb4f4c405",
+    "sha_short": "747b11c",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:44:20Z",
+    "message": "Only list HTML pages in Jekyll sitemap",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/747b11ce28770b92fcb26695d6671a7eb4f4c405"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "492076e84738615598c9f1a25e5fed7f3ec74520",
+    "sha_short": "492076e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:33:37Z",
+    "message": "Fix canonical URLs for pato.is-a.dev (keep /R2K16/ prefix)",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/492076e84738615598c9f1a25e5fed7f3ec74520"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "21658ca2fc7e566bf26892764672e1b930d66ff0",
+    "sha_short": "21658ca",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-11T20:31:10Z",
+    "message": "Merge pull request #28 from havaianasdestruido/arena/e4dee4c4-r2k16",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/21658ca2fc7e566bf26892764672e1b930d66ff0"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "64ca4e80f2015ed5f85e7bc7534782e4930dc12b",
+    "sha_short": "64ca4e8",
+    "author": "havaianasdestruido",
+    "date": "2026-11-11T20:17:41Z",
+    "message": "Add page-specific documentation FAQs",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/64ca4e80f2015ed5f85e7bc7534782e4930dc12b"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "6200badeeada006405f9b7366de7ead5f3f58e2b",
+    "sha_short": "6200bad",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-08T14:13:28Z",
+    "message": "Merge pull request #27 from havaianasdestruido/bolt-cxx-com-refcount-optimization-4870603581150277932",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/6200badeeada006405f9b7366de7ead5f3f58e2b"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "bc61118e1d5168f710750e27007299e801fbb21c",
+    "sha_short": "bc61118",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-11-08T13:13:50Z",
+    "message": "⚡ Bolt: Use const auto& to prevent expensive COM AddRef/Release on each iteration",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/bc61118e1d5168f710750e27007299e801fbb21c"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "26c968dbec5cc0809d2067a5770dc2061ef869db",
+    "sha_short": "26c968d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-07T16:57:21Z",
+    "message": "Merge pull request #25 from havaianasdestruido/arena/463c94a0-r2k16",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/26c968dbec5cc0809d2067a5770dc2061ef869db"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "5a319beab57c7cdb511aa4eaf5117e11b6528422",
+    "sha_short": "5a319be",
+    "author": "havaianasdestruido",
+    "date": "2026-11-07T16:52:11Z",
+    "message": "Fix setup-python pin in Pages deployment",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/5a319beab57c7cdb511aa4eaf5117e11b6528422"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "d78e051cca7de93f3cde9d4be126b1c0852245e9",
+    "sha_short": "d78e051",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-07T16:39:17Z",
+    "message": "Merge pull request #24 from havaianasdestruido/arena/1e1dc032-r2k16",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/d78e051cca7de93f3cde9d4be126b1c0852245e9"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "6466eb33bd027ff6e6fd0a1b7baf7b30a13a0222",
+    "sha_short": "6466eb3",
+    "author": "havaianasdestruido",
+    "date": "2026-11-07T16:17:09Z",
+    "message": "Add automated Python codebase doc generator, function/test reference, and GitHub Pages deployment workflow",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/6466eb33bd027ff6e6fd0a1b7baf7b30a13a0222"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "b72b9089ede41046210e1a9a03b088d764e3d6b3",
+    "sha_short": "b72b908",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-16T01:57:20Z",
+    "message": "Merge pull request #12 from havaianasdestruido/arena/49baf2ae-r2k16",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/b72b9089ede41046210e1a9a03b088d764e3d6b3"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "a381ef0085a361f909dcc18dbae9b8c67dfa6020",
+    "sha_short": "a381ef0",
+    "author": "havaianasdestruido",
+    "date": "2026-10-16T01:55:53Z",
+    "message": "docs: add repository audit report",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/a381ef0085a361f909dcc18dbae9b8c67dfa6020"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "60417a2b6a64fa9c5e4dbe3a2c80ac34708362bc",
+    "sha_short": "60417a2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-14T18:01:32Z",
+    "message": "Merge pull request #11 from havaianasdestruido/bolt-avoid-ref-count-overhead-9466606850690108166",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/60417a2b6a64fa9c5e4dbe3a2c80ac34708362bc"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "3c217c96083b6a706e4eb7619043764cbd5b8a12",
+    "sha_short": "3c217c9",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-14T17:29:21Z",
+    "message": "Remove broken legacy RCCService.Thumb.Test.sln file to fix CI NuGet restore",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/3c217c96083b6a706e4eb7619043764cbd5b8a12"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "376e072540b0251b70e813f95e0e61bfe6225092",
+    "sha_short": "376e072",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-14T17:21:05Z",
+    "message": "Respond to PR comments",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/376e072540b0251b70e813f95e0e61bfe6225092"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "a42705c35faa3f8d87f2ba6abe9d220a4507964c",
+    "sha_short": "a42705c",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-14T16:23:58Z",
+    "message": "Remove broken legacy .sln file to fix CI NuGet restore",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/a42705c35faa3f8d87f2ba6abe9d220a4507964c"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "ac7d0b58b139530b222498d4e2adc6ad11660578",
+    "sha_short": "ac7d0b5",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-14T16:14:25Z",
+    "message": "⚡ Bolt: [performance improvement] Avoid atomic ref-count overhead in loops",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/ac7d0b58b139530b222498d4e2adc6ad11660578"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "9d6b3cb8997b654e37da36991d91fa6f2b5d1b2f",
+    "sha_short": "9d6b3cb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T00:46:17Z",
+    "message": "Merge pull request #10 from havaianasdestruido/bolt-avoid-ref-count-overhead-6887518461037686063",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/9d6b3cb8997b654e37da36991d91fa6f2b5d1b2f"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "de6c0339bd10e0c8e0a961f6fb22b7418f0d4450",
+    "sha_short": "de6c033",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T00:46:06Z",
+    "message": "Merge branch 'main' into bolt-avoid-ref-count-overhead-6887518461037686063",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/de6c0339bd10e0c8e0a961f6fb22b7418f0d4450"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "248719cd737be1eef9f4108024ef321250ba3c0a",
+    "sha_short": "248719c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T00:44:55Z",
+    "message": "Merge pull request #9 from havaianasdestruido/bolt/optimize-auto-ref-15681142426176733422",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/248719cd737be1eef9f4108024ef321250ba3c0a"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "786adea40c8dbebdddef32a16dfebb042b99b140",
+    "sha_short": "786adea",
+    "author": "Pato (new acc)",
+    "date": "2026-09-20T15:43:41Z",
+    "message": "Create README.txt",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/786adea40c8dbebdddef32a16dfebb042b99b140"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "0a3caf7be83adad1b0b2ada14a594c669f6ce33f",
+    "sha_short": "0a3caf7",
+    "author": "Pato (new acc)",
+    "date": "2026-09-20T15:39:47Z",
+    "message": "-DCMAKE_POLICY_VERSION_MINIMUM=3.5",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/0a3caf7be83adad1b0b2ada14a594c669f6ce33f"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "317de816dd1ea8c185997450ec36940146845752",
+    "sha_short": "317de81",
+    "author": "Pato (new acc)",
+    "date": "2026-09-20T15:37:45Z",
+    "message": "Delete .github/workflows/trivy.yml",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/317de816dd1ea8c185997450ec36940146845752"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "9a1578b3b3ba94c98fad32b7750e12e6eeb73ad4",
+    "sha_short": "9a1578b",
+    "author": "Pato (new acc)",
+    "date": "2026-09-20T15:30:12Z",
+    "message": "Create sync.yml",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/9a1578b3b3ba94c98fad32b7750e12e6eeb73ad4"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "04843e46bf705ae80b34a7053efe06173eae66f0",
+    "sha_short": "04843e4",
+    "author": "Pato (new acc)",
+    "date": "2026-09-17T13:03:21Z",
+    "message": "Enhance README with search tips and PR instructions",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/04843e46bf705ae80b34a7053efe06173eae66f0"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "412ab4905bf3e5c8315eabaa03698485535d5973",
+    "sha_short": "412ab49",
+    "author": "Pato (new acc)",
+    "date": "2026-09-15T18:35:42Z",
+    "message": "Create scorecard.yml",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/412ab4905bf3e5c8315eabaa03698485535d5973"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "bd22abb13f05c8741c5b5a9168d7e5f9d58eb831",
+    "sha_short": "bd22abb",
+    "author": "Pato (new acc)",
+    "date": "2026-09-15T18:35:33Z",
+    "message": "Create trivy.yml",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/bd22abb13f05c8741c5b5a9168d7e5f9d58eb831"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "46bba0bbad6c4729a397e70a7ead76dfedd75326",
+    "sha_short": "46bba0b",
+    "author": "Pato (new acc)",
+    "date": "2026-09-15T18:35:23Z",
+    "message": "Create semgrep.yml",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/46bba0bbad6c4729a397e70a7ead76dfedd75326"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "864de3b3c6acbc318ca23c1b96ae73232a33a4fb",
+    "sha_short": "864de3b",
+    "author": "Pato (new acc)",
+    "date": "2026-09-15T18:35:09Z",
+    "message": "Create osv-scanner.yml",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/864de3b3c6acbc318ca23c1b96ae73232a33a4fb"
+  },
+  {
+    "repo": "R2K16",
+    "branch": "arena/e48a3c49-r2k16",
+    "sha": "eadb785b1eb98eedcdd7255de3d0f4d602a47289",
+    "sha_short": "eadb785",
+    "author": "Pato (new acc)",
+    "date": "2026-09-15T18:34:00Z",
+    "message": "Create msvc.yml",
+    "url": "https://github.com/havaianasdestruido/R2K16/commit/eadb785b1eb98eedcdd7255de3d0f4d602a47289"
+  },
+  {
+    "repo": "R2K16",
     "branch": "arena/f4f34ad0-r2k16",
     "sha": "f0ec1cce1d534ed5a9d5dcaf88e1dd445d88fcfe",
     "sha_short": "f0ec1cc",
@@ -7748,306 +8048,6 @@
     "date": "2024-12-19T15:35:00Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/R2K16/commit/2b621be4c91a2253b7123960bd517382da8e6ca1"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "6466eb33bd027ff6e6fd0a1b7baf7b30a13a0222",
-    "sha_short": "6466eb3",
-    "author": "havaianasdestruido",
-    "date": "2026-11-07T16:17:09Z",
-    "message": "Add automated Python codebase doc generator, function/test reference, and GitHub Pages deployment workflow",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/6466eb33bd027ff6e6fd0a1b7baf7b30a13a0222"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "a9f8a4972b1a590edc1056e9c39206dcc0479d1d",
-    "sha_short": "a9f8a49",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-03T14:05:11Z",
-    "message": "Merge pull request #20 from havaianasdestruido/bolt-cxx-cx-optimization-10687710707620950151",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/a9f8a4972b1a590edc1056e9c39206dcc0479d1d"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "06086ebc450d66087025644d8acb32d6afa87aea",
-    "sha_short": "06086eb",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-03T14:04:52Z",
-    "message": "Merge pull request #22 from havaianasdestruido/arena/4a37f510-r2k16",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/06086ebc450d66087025644d8acb32d6afa87aea"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "47ada02f0e46febd42abc8715cb94abaa981d922",
-    "sha_short": "47ada02",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-03T14:04:34Z",
-    "message": "Merge pull request #19 from havaianasdestruido/arena/53a9f895-r2k16",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/47ada02f0e46febd42abc8715cb94abaa981d922"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "29a1b793e51eccd70870e164cabd40cff82f3eff",
-    "sha_short": "29a1b79",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-03T14:04:13Z",
-    "message": "Merge pull request #18 from havaianasdestruido/arena/d5730ba0-r2k16",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/29a1b793e51eccd70870e164cabd40cff82f3eff"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "4ef69b2112fefcaeb9de1ae8b8bcd28c3d16d112",
-    "sha_short": "4ef69b2",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-03T14:03:22Z",
-    "message": "Merge pull request #21 from havaianasdestruido/arena/1326d6d0-r2k16",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/4ef69b2112fefcaeb9de1ae8b8bcd28c3d16d112"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "ea420ae55fa38eb7db5623ecac7cbf9bf418e4e2",
-    "sha_short": "ea420ae",
-    "author": "havaianasdestruido",
-    "date": "2026-11-03T13:59:40Z",
-    "message": "Implement Instance:GetPropertyChangedSignal",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/ea420ae55fa38eb7db5623ecac7cbf9bf418e4e2"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "eb40c5ddbebcfba4d6e3565b691ca6d34ba52947",
-    "sha_short": "eb40c5d",
-    "author": "havaianasdestruido",
-    "date": "2026-11-03T13:36:47Z",
-    "message": "security: harden first-party code and clear website CVEs",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/eb40c5ddbebcfba4d6e3565b691ca6d34ba52947"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "f6c6e41d984d3746dc80c125d0b074ce6b3582dd",
-    "sha_short": "f6c6e41",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-11-03T13:12:32Z",
-    "message": "⚡ Bolt: Avoid atomic ref-count overhead in range-based for loops",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/f6c6e41d984d3746dc80c125d0b074ce6b3582dd"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "6aeab279c086d8d9fd5b49c406608e491fe32064",
-    "sha_short": "6aeab27",
-    "author": "havaianasdestruido",
-    "date": "2026-11-02T20:05:04Z",
-    "message": "Backport Color3uint8 as a Lua-exposed data type",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/6aeab279c086d8d9fd5b49c406608e491fe32064"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "248719cd737be1eef9f4108024ef321250ba3c0a",
-    "sha_short": "248719c",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-13T00:44:55Z",
-    "message": "Merge pull request #9 from havaianasdestruido/bolt/optimize-auto-ref-15681142426176733422",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/248719cd737be1eef9f4108024ef321250ba3c0a"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "3c08effe4c6cf8e6a88cd5fc1c1105e78eb15b78",
-    "sha_short": "3c08eff",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T18:03:08Z",
-    "message": "⚡ Bolt: [performance improvement] Avoid atomic ref-count overhead in loops",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/3c08effe4c6cf8e6a88cd5fc1c1105e78eb15b78"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "ceca6f9fd334c813fb8e7a5a08c7402dd2afc32a",
-    "sha_short": "ceca6f9",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T17:19:08Z",
-    "message": "⚡ Bolt: [performance improvement] Avoid atomic ref-count overhead in loops",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/ceca6f9fd334c813fb8e7a5a08c7402dd2afc32a"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "918c49c7fb1c2c39a26f1b7fc893d227fee68257",
-    "sha_short": "918c49c",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T17:03:28Z",
-    "message": "⚡ Bolt: [performance improvement] Avoid atomic ref-count overhead in loops",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/918c49c7fb1c2c39a26f1b7fc893d227fee68257"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "4a9498a5bb9fcb1d75e676d5a9f5558168681479",
-    "sha_short": "4a9498a",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T16:47:12Z",
-    "message": "⚡ Bolt: [performance improvement] Avoid atomic ref-count overhead in loops",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/4a9498a5bb9fcb1d75e676d5a9f5558168681479"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "45c3e33d9ebebdbc1d58df9c255680a0db00b03a",
-    "sha_short": "45c3e33",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T15:03:54Z",
-    "message": "⚡ Bolt: Optimize range-based for loops to avoid expensive copies and atomic operations",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/45c3e33d9ebebdbc1d58df9c255680a0db00b03a"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "683a513ec09c637fd9462f6ef2ae36d2b8d75f07",
-    "sha_short": "683a513",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T14:54:34Z",
-    "message": "⚡ Bolt: Optimize range-based for loops to avoid expensive copies and atomic operations",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/683a513ec09c637fd9462f6ef2ae36d2b8d75f07"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "23efd8bca33c534510fcf9b49416d08686bd38b0",
-    "sha_short": "23efd8b",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-10-12T14:43:25Z",
-    "message": "⚡ Bolt: Optimize range-based for loops to avoid expensive copies and atomic operations",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/23efd8bca33c534510fcf9b49416d08686bd38b0"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "a2595db51a3ccac7bd9534b06db017100861d3e3",
-    "sha_short": "a2595db",
-    "author": "dependabot[bot]",
-    "date": "2026-10-12T02:47:44Z",
-    "message": "Bump the npm_and_yarn group across 3 directories with 4 updates",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/a2595db51a3ccac7bd9534b06db017100861d3e3"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "5b4ee6ce8012379c0fd745fb53bd8cd7535a0dbc",
-    "sha_short": "5b4ee6c",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-10-12T02:42:28Z",
-    "message": "Merge pull request #7 from havaianasdestruido/bolt-auto-to-const-auto-ref-4813003327288351532",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/5b4ee6ce8012379c0fd745fb53bd8cd7535a0dbc"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "eadb785b1eb98eedcdd7255de3d0f4d602a47289",
-    "sha_short": "eadb785",
-    "author": "Pato (new acc)",
-    "date": "2026-09-15T18:34:00Z",
-    "message": "Create msvc.yml",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/eadb785b1eb98eedcdd7255de3d0f4d602a47289"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "12485510185848deae9179973b0df3c9ef5f6cc3",
-    "sha_short": "1248551",
-    "author": "Pato (new acc)",
-    "date": "2026-09-15T18:24:51Z",
-    "message": "Delete .github/workflows/build.yml",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/12485510185848deae9179973b0df3c9ef5f6cc3"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "65d06ee027294a5aa256b813f5fe3377652e2f17",
-    "sha_short": "65d06ee",
-    "author": "Pato (new acc)",
-    "date": "2026-09-15T18:13:39Z",
-    "message": "added manual triggering",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/65d06ee027294a5aa256b813f5fe3377652e2f17"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "e74b472d869c60d9af74a66d3edccd89c0afdef7",
-    "sha_short": "e74b472",
-    "author": "Pato (new acc)",
-    "date": "2026-09-15T18:12:52Z",
-    "message": "Create build.yml",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/e74b472d869c60d9af74a66d3edccd89c0afdef7"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "e706a093ddf010145f8317123e0afc0447e71cba",
-    "sha_short": "e706a09",
-    "author": "Pato (new acc)",
-    "date": "2026-09-15T18:05:23Z",
-    "message": "Update README.md",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/e706a093ddf010145f8317123e0afc0447e71cba"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "237f066777dad2095b63ad51382b3596463edfb8",
-    "sha_short": "237f066",
-    "author": "Pato (new acc)",
-    "date": "2026-09-15T17:22:57Z",
-    "message": "new TODOs",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/237f066777dad2095b63ad51382b3596463edfb8"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "302556a7f7cd232674fcabb2f6c73475c5ad8bbd",
-    "sha_short": "302556a",
-    "author": "Pato (new acc)",
-    "date": "2026-09-13T20:41:34Z",
-    "message": "chore: add GitHub labeler configuration for automatic PR labeling",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/302556a7f7cd232674fcabb2f6c73475c5ad8bbd"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "27cbbb4e326b3451f6f207cc91ac16ac08d3dbcc",
-    "sha_short": "27cbbb4",
-    "author": "Pato (new acc)",
-    "date": "2026-09-13T20:41:17Z",
-    "message": "Create stale.yml",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/27cbbb4e326b3451f6f207cc91ac16ac08d3dbcc"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "ec99b167270b50855f4850f4652162f3b9be9865",
-    "sha_short": "ec99b16",
-    "author": "Pato (new acc)",
-    "date": "2026-09-13T20:41:12Z",
-    "message": "Create label.yml",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/ec99b167270b50855f4850f4652162f3b9be9865"
-  },
-  {
-    "repo": "R2K16",
-    "branch": "arena/1e1dc032-r2k16",
-    "sha": "5f5a3e17aed3a1886067ca025174e52fb49a61eb",
-    "sha_short": "5f5a3e1",
-    "author": "Pato (new acc)",
-    "date": "2026-09-06T18:57:00Z",
-    "message": "my changes and additions to this fork is under Apache 2.0",
-    "url": "https://github.com/havaianasdestruido/R2K16/commit/5f5a3e17aed3a1886067ca025174e52fb49a61eb"
   },
   {
     "repo": "top100",
@@ -10052,6 +10052,16 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "a261c39bdbfaa3410319ebfd0597098c2590f118",
+    "sha_short": "a261c39",
+    "author": "github-actions[bot]",
+    "date": "2026-12-23T03:53:17Z",
+    "message": "data: update top repos data (2026-12-23 03:53 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/a261c39bdbfaa3410319ebfd0597098c2590f118"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "ff110cdeaf6e77e173855710d422ccb101d47667",
     "sha_short": "ff110cd",
     "author": "github-actions[bot]",
@@ -10142,12 +10152,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "53c8c908d784ed0e3f2e4468176f7bbf2afb7843",
-    "sha_short": "53c8c90",
+    "sha": "d62434e4f0719b8168b4d71e05c5148e1cd70df1",
+    "sha_short": "d62434e",
     "author": "github-actions[bot]",
-    "date": "2026-12-13T10:32:33Z",
-    "message": "data: update top repos data (2026-12-13 10:32 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/53c8c908d784ed0e3f2e4468176f7bbf2afb7843"
+    "date": "2026-11-30T21:13:17Z",
+    "message": "data: update top repos data (2026-11-30 21:13 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/d62434e4f0719b8168b4d71e05c5148e1cd70df1"
   },
   {
     "repo": "top100",
@@ -10242,12 +10252,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "8db9e0496efe2425d15a0100fe40c1336ef59b38",
-    "sha_short": "8db9e04",
+    "sha": "e5f8797da2867b4f8129aa641d2725454618c427",
+    "sha_short": "e5f8797",
     "author": "github-actions[bot]",
-    "date": "2026-11-27T08:00:02Z",
-    "message": "data: update top repos data (2026-11-27 08:00 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/8db9e0496efe2425d15a0100fe40c1336ef59b38"
+    "date": "2026-11-19T21:22:59Z",
+    "message": "data: update top repos data (2026-11-19 21:22 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/e5f8797da2867b4f8129aa641d2725454618c427"
   },
   {
     "repo": "top100",
@@ -10342,12 +10352,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "fcf8ae6a066b1bac378d52c77da67482d11c1f13",
-    "sha_short": "fcf8ae6",
-    "author": "havaianasdestruido",
-    "date": "2026-11-17T17:31:57Z",
-    "message": "Add eight languages to Top100 tracker",
-    "url": "https://github.com/havaianasdestruido/top100/commit/fcf8ae6a066b1bac378d52c77da67482d11c1f13"
+    "sha": "da9f211aed6581909541795f35b63d6b38cdb80d",
+    "sha_short": "da9f211",
+    "author": "github-actions[bot]",
+    "date": "2026-11-10T17:00:17Z",
+    "message": "data: update top repos data (2026-11-10 17:00 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/da9f211aed6581909541795f35b63d6b38cdb80d"
   },
   {
     "repo": "top100",
@@ -10438,16 +10448,6 @@
     "date": "2026-11-08T00:23:53Z",
     "message": "data: update top repos data (2026-11-08 00:23 UTC)",
     "url": "https://github.com/havaianasdestruido/top100/commit/ff8dbbff90fd1548291bb16add784eb580a0a9b4"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "22543550956a7c758e693f5c23cc209ee5a8d7fa",
-    "sha_short": "2254355",
-    "author": "github-actions[bot]",
-    "date": "2026-11-07T20:48:42Z",
-    "message": "data: update top repos data (2026-11-07 20:48 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/22543550956a7c758e693f5c23cc209ee5a8d7fa"
   },
   {
     "repo": "abnt-skill",
@@ -10601,6 +10601,136 @@
   },
   {
     "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "af8ca95456e54cbf706b70a58eb1d4ba1460bf8e",
+    "sha_short": "af8ca95",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:06:04Z",
+    "message": "Let CI float on Ruby 3.3.x instead of pinning 3.3.7",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/af8ca95456e54cbf706b70a58eb1d4ba1460bf8e"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "89afe4ec3b013c02dc398d80295e73e4579b37c2",
+    "sha_short": "89afe4e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:02:46Z",
+    "message": "Point site canonicals at pato.is-a.dev and noindex the 404 page",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/89afe4ec3b013c02dc398d80295e73e4579b37c2"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "c84cacf51fd5c5b86e2f346e5032a7d0e4240625",
+    "sha_short": "c84cacf",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T17:10:51Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/01a10231-apkdecomp-skill",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/c84cacf51fd5c5b86e2f346e5032a7d0e4240625"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "6757f18b5d4c377ac52072b9a53b046fcde14c6f",
+    "sha_short": "6757f18",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T17:05:37Z",
+    "message": "fix: preserve combined site home links",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/6757f18b5d4c377ac52072b9a53b046fcde14c6f"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "e02deda11a27419e8cfac9d1bfadca93dd6eb182",
+    "sha_short": "e02deda",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T16:52:35Z",
+    "message": "fix: address documentation review feedback",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/e02deda11a27419e8cfac9d1bfadca93dd6eb182"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "958f45dabd6899cc3915c8a4bc235a97348b1b1a",
+    "sha_short": "958f45d",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T16:02:46Z",
+    "message": "docs: add Jekyll site and Docusaurus documentation",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/958f45dabd6899cc3915c8a4bc235a97348b1b1a"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "0a834f5913fcfa5a5eca3ca02979632f73db8397",
+    "sha_short": "0a834f5",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T01:10:20Z",
+    "message": "Set imgbot schedule to weekly",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/0a834f5913fcfa5a5eca3ca02979632f73db8397"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "ccee1438c47b4e79d4c806abe4cc42121ccfb4f7",
+    "sha_short": "ccee143",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T00:38:13Z",
+    "message": "Add .imgbotconfig for aggressive image compression",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/ccee1438c47b4e79d4c806abe4cc42121ccfb4f7"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "6b931ee1193571235f1c15219eabb4f20f42af3a",
+    "sha_short": "6b931ee",
+    "author": "Pato (new acc)",
+    "date": "2026-09-20T14:42:19Z",
+    "message": "Create LICENSE",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/6b931ee1193571235f1c15219eabb4f20f42af3a"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "arena/4156656a-apkdecomp-skill",
+    "sha": "fa5c615d7e7b1c7c69c8559b0c883c96a1b34eab",
+    "sha_short": "fa5c615",
+    "author": "havaianasdestruido",
+    "date": "2026-09-20T13:44:52Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/fa5c615d7e7b1c7c69c8559b0c883c96a1b34eab"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "main",
+    "sha": "276ec7d7b441a7a81354fa64382d962b1957b6c1",
+    "sha_short": "276ec7d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T16:09:09Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/4156656a-apkdecomp-skill",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/276ec7d7b441a7a81354fa64382d962b1957b6c1"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "main",
+    "sha": "af8ca95456e54cbf706b70a58eb1d4ba1460bf8e",
+    "sha_short": "af8ca95",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:06:04Z",
+    "message": "Let CI float on Ruby 3.3.x instead of pinning 3.3.7",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/af8ca95456e54cbf706b70a58eb1d4ba1460bf8e"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "branch": "main",
+    "sha": "89afe4ec3b013c02dc398d80295e73e4579b37c2",
+    "sha_short": "89afe4e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:02:46Z",
+    "message": "Point site canonicals at pato.is-a.dev and noindex the 404 page",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/89afe4ec3b013c02dc398d80295e73e4579b37c2"
+  },
+  {
+    "repo": "apkdecomp-skill",
     "branch": "main",
     "sha": "c84cacf51fd5c5b86e2f346e5032a7d0e4240625",
     "sha_short": "c84cacf",
@@ -10668,16 +10798,6 @@
     "date": "2026-09-20T14:42:19Z",
     "message": "Create LICENSE",
     "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/6b931ee1193571235f1c15219eabb4f20f42af3a"
-  },
-  {
-    "repo": "apkdecomp-skill",
-    "branch": "main",
-    "sha": "fa5c615d7e7b1c7c69c8559b0c883c96a1b34eab",
-    "sha_short": "fa5c615",
-    "author": "havaianasdestruido",
-    "date": "2026-09-20T13:44:52Z",
-    "message": "init",
-    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/fa5c615d7e7b1c7c69c8559b0c883c96a1b34eab"
   },
   {
     "repo": "arduino-roadmap",
@@ -14611,166 +14731,6 @@
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "2a30232ea279e41fb383d4b88623354518ebd2cf",
-    "sha_short": "2a30232",
-    "author": "dependabot[bot]",
-    "date": "2026-12-07T21:25:18Z",
-    "message": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/2a30232ea279e41fb383d4b88623354518ebd2cf"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "7962af298eb49de403197c5323b582390025e0b2",
-    "sha_short": "7962af2",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:49Z",
-    "message": "Merge pull request #6 from havaianasdestruido/dependabot/npm_and_yarn/multi-ccb330a867",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7962af298eb49de403197c5323b582390025e0b2"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "121b3879cfefb416a7cdbb4ca6ca7c16ee6bbf2f",
-    "sha_short": "121b387",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:42Z",
-    "message": "Merge pull request #8 from havaianasdestruido/dependabot/npm_and_yarn/fast-uri-3.1.9",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/121b3879cfefb416a7cdbb4ca6ca7c16ee6bbf2f"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "c129fb9110cfb2b51a815acbb303bbb150aa5d84",
-    "sha_short": "c129fb9",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:36Z",
-    "message": "Merge pull request #9 from havaianasdestruido/dependabot/npm_and_yarn/multi-ad9b34e941",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c129fb9110cfb2b51a815acbb303bbb150aa5d84"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "b82730f98e01e6c0baee807eaff0c8684a00f031",
-    "sha_short": "b82730f",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:31Z",
-    "message": "Merge pull request #11 from havaianasdestruido/dependabot/npm_and_yarn/zod-4.6.7",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/b82730f98e01e6c0baee807eaff0c8684a00f031"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "ff25d45ec45cb39fc11b802a9093ff5f3c520264",
-    "sha_short": "ff25d45",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:23Z",
-    "message": "Merge pull request #12 from havaianasdestruido/dependabot/npm_and_yarn/follow-redirects-1.16.2",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ff25d45ec45cb39fc11b802a9093ff5f3c520264"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "ed5073f4d7f1d17ecfef5383e34666135a5ddbba",
-    "sha_short": "ed5073f",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:17Z",
-    "message": "Merge pull request #13 from havaianasdestruido/dependabot/npm_and_yarn/joi-17.13.9",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ed5073f4d7f1d17ecfef5383e34666135a5ddbba"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "cfc5c085354495be34c65f34a1ab8d8e407a1553",
-    "sha_short": "cfc5c08",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:07Z",
-    "message": "Merge pull request #14 from havaianasdestruido/dependabot/npm_and_yarn/next-16.4.5",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/cfc5c085354495be34c65f34a1ab8d8e407a1553"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "091c984d6d3bec57a95d30881c0b4d8c2bc12744",
-    "sha_short": "091c984",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:00Z",
-    "message": "Merge pull request #15 from havaianasdestruido/dependabot/npm_and_yarn/http-proxy-middleware-2.0.12",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/091c984d6d3bec57a95d30881c0b4d8c2bc12744"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "d409ac0f1237dc8c827ee01b17a16e7dfa710ca2",
-    "sha_short": "d409ac0",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-12-03T00:52:19Z",
-    "message": "Merge pull request #16 from havaianasdestruido/arena/604ec671-kaukamed",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/d409ac0f1237dc8c827ee01b17a16e7dfa710ca2"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "02ed2186405a5f5e5d56f01e8fd06e1504bc17d2",
-    "sha_short": "02ed218",
-    "author": "morelloettore",
-    "date": "2026-09-24T17:13:42Z",
-    "message": "chore(setup): inicializa monorepo com npm workspaces e apps api/web",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/02ed2186405a5f5e5d56f01e8fd06e1504bc17d2"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "98e0ffccd655da69c2d62c1ecc1a9e8685d501c5",
-    "sha_short": "98e0ffc",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T17:04:41Z",
-    "message": "tarefas quebradas",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/98e0ffccd655da69c2d62c1ecc1a9e8685d501c5"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "6633d88ad98e0bc6f2019896883adad7d0d97892",
-    "sha_short": "6633d88",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T17:01:50Z",
-    "message": "Add files via upload",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/6633d88ad98e0bc6f2019896883adad7d0d97892"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "b089cd2bdc526123e496708bab972bcc13d51891",
-    "sha_short": "b089cd2",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T17:01:39Z",
-    "message": "Create readme.txt",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/b089cd2bdc526123e496708bab972bcc13d51891"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "3ce778addfc4928e230564c68e17df58597aa3c8",
-    "sha_short": "3ce778a",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T16:49:40Z",
-    "message": "Add technology stack documentation for OdontoAura",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/3ce778addfc4928e230564c68e17df58597aa3c8"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/cross-spawn-7.1.2",
-    "sha": "31865a117a6a1a16f412615b2e19e7aa5d09bb14",
-    "sha_short": "31865a1",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T16:39:53Z",
-    "message": "Initial commit",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/31865a117a6a1a16f412615b2e19e7aa5d09bb14"
-  },
-  {
-    "repo": "KaukaMed",
     "branch": "dependabot/npm_and_yarn/follow-redirects-1.16.2",
     "sha": "b14ce07716a44fc209bbab5009f1a0ed5e57a56e",
     "sha_short": "b14ce07",
@@ -14871,163 +14831,203 @@
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "18b243fba416ef590805ecb741dac3e344862f4f",
-    "sha_short": "18b243f",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "348fdfe24d9404107dacffbe38e9aaaa60a05abd",
+    "sha_short": "348fdfe",
     "author": "dependabot[bot]",
-    "date": "2026-12-07T21:26:02Z",
-    "message": "chore(deps): bump launch-editor from 2.14.1 to 2.14.2",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/18b243fba416ef590805ecb741dac3e344862f4f"
+    "date": "2026-12-22T14:55:30Z",
+    "message": "chore(deps): bump http-cache-semantics from 4.2.0 to 4.3.0",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/348fdfe24d9404107dacffbe38e9aaaa60a05abd"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "7962af298eb49de403197c5323b582390025e0b2",
-    "sha_short": "7962af2",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "35d3b246c895d38b0719abf8d4a7d1c760336f1e",
+    "sha_short": "35d3b24",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:49Z",
-    "message": "Merge pull request #6 from havaianasdestruido/dependabot/npm_and_yarn/multi-ccb330a867",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7962af298eb49de403197c5323b582390025e0b2"
+    "date": "2026-12-22T14:54:48Z",
+    "message": "chore(deps-dev): bump semver from 6.3.1 to 6.3.2 (#25)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/35d3b246c895d38b0719abf8d4a7d1c760336f1e"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "121b3879cfefb416a7cdbb4ca6ca7c16ee6bbf2f",
-    "sha_short": "121b387",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "dcd497d396493f03c0d1e885edb9ed30924d03a6",
+    "sha_short": "dcd497d",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:42Z",
-    "message": "Merge pull request #8 from havaianasdestruido/dependabot/npm_and_yarn/fast-uri-3.1.9",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/121b3879cfefb416a7cdbb4ca6ca7c16ee6bbf2f"
+    "date": "2026-12-22T14:54:42Z",
+    "message": "chore(deps): bump multer and @nestjs/platform-express (#24)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/dcd497d396493f03c0d1e885edb9ed30924d03a6"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "c129fb9110cfb2b51a815acbb303bbb150aa5d84",
-    "sha_short": "c129fb9",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "7729b99d6a4a50274b76d3f498b45fedb7dd5f5b",
+    "sha_short": "7729b99",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:36Z",
-    "message": "Merge pull request #9 from havaianasdestruido/dependabot/npm_and_yarn/multi-ad9b34e941",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c129fb9110cfb2b51a815acbb303bbb150aa5d84"
+    "date": "2026-12-22T14:54:36Z",
+    "message": "chore(deps): bump launch-editor from 2.14.1 to 2.14.2 (#23)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7729b99d6a4a50274b76d3f498b45fedb7dd5f5b"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "b82730f98e01e6c0baee807eaff0c8684a00f031",
-    "sha_short": "b82730f",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "ef2c82dee05ce3545d2a73568e18c8c5fc2a2ff3",
+    "sha_short": "ef2c82d",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:31Z",
-    "message": "Merge pull request #11 from havaianasdestruido/dependabot/npm_and_yarn/zod-4.6.7",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/b82730f98e01e6c0baee807eaff0c8684a00f031"
+    "date": "2026-12-22T14:54:31Z",
+    "message": "chore(deps): bump qs from 6.16.0 to 6.16.2 (#22)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ef2c82dee05ce3545d2a73568e18c8c5fc2a2ff3"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "ff25d45ec45cb39fc11b802a9093ff5f3c520264",
-    "sha_short": "ff25d45",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "ea4bd2d953bee6dd7e93da297795b2cb7d0ec24c",
+    "sha_short": "ea4bd2d",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:23Z",
-    "message": "Merge pull request #12 from havaianasdestruido/dependabot/npm_and_yarn/follow-redirects-1.16.2",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ff25d45ec45cb39fc11b802a9093ff5f3c520264"
+    "date": "2026-12-22T14:54:19Z",
+    "message": "chore(deps): bump ws from 8.22.0 to 8.23.1 (#21)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ea4bd2d953bee6dd7e93da297795b2cb7d0ec24c"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "ed5073f4d7f1d17ecfef5383e34666135a5ddbba",
-    "sha_short": "ed5073f",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "c1e65317c64b608b6a4df6dc1f00c4b208cbf177",
+    "sha_short": "c1e6531",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:17Z",
-    "message": "Merge pull request #13 from havaianasdestruido/dependabot/npm_and_yarn/joi-17.13.9",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ed5073f4d7f1d17ecfef5383e34666135a5ddbba"
+    "date": "2026-12-22T14:54:13Z",
+    "message": "chore(deps): bump postcss-selector-parser from 6.1.4 to 6.1.6 (#20)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c1e65317c64b608b6a4df6dc1f00c4b208cbf177"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "cfc5c085354495be34c65f34a1ab8d8e407a1553",
-    "sha_short": "cfc5c08",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "8365323e05200df7badfcbb47f20887a5393e7ef",
+    "sha_short": "8365323",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:07Z",
-    "message": "Merge pull request #14 from havaianasdestruido/dependabot/npm_and_yarn/next-16.4.5",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/cfc5c085354495be34c65f34a1ab8d8e407a1553"
+    "date": "2026-12-22T14:54:07Z",
+    "message": "chore(deps): bump source-map-js from 1.2.1 to 1.3.0 (#19)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8365323e05200df7badfcbb47f20887a5393e7ef"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "091c984d6d3bec57a95d30881c0b4d8c2bc12744",
-    "sha_short": "091c984",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "6d133a83282e5d5d551cf0b5c849cce8c72f1ff0",
+    "sha_short": "6d133a8",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-07T21:24:00Z",
-    "message": "Merge pull request #15 from havaianasdestruido/dependabot/npm_and_yarn/http-proxy-middleware-2.0.12",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/091c984d6d3bec57a95d30881c0b4d8c2bc12744"
+    "date": "2026-12-22T14:54:01Z",
+    "message": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 (#18)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/6d133a83282e5d5d551cf0b5c849cce8c72f1ff0"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "d409ac0f1237dc8c827ee01b17a16e7dfa710ca2",
-    "sha_short": "d409ac0",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "e1db8ff8135fe699b4a5a01add8a8dd27748d8f1",
+    "sha_short": "e1db8ff",
     "author": "PatoFlamejanteTV",
-    "date": "2026-12-03T00:52:19Z",
-    "message": "Merge pull request #16 from havaianasdestruido/arena/604ec671-kaukamed",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/d409ac0f1237dc8c827ee01b17a16e7dfa710ca2"
+    "date": "2026-12-22T14:53:55Z",
+    "message": "chore(deps): bump terser from 5.51.2 to 5.51.4 (#17)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/e1db8ff8135fe699b4a5a01add8a8dd27748d8f1"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "02ed2186405a5f5e5d56f01e8fd06e1504bc17d2",
-    "sha_short": "02ed218",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "47b6023dc53f5470f98dfeba28299005799d266d",
+    "sha_short": "47b6023",
+    "author": "dependabot[bot]",
+    "date": "2026-10-30T22:27:28Z",
+    "message": "chore(deps): bump fast-uri from 3.1.8 to 3.1.9",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/47b6023dc53f5470f98dfeba28299005799d266d"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5",
+    "sha_short": "8f2c545",
+    "author": "dependabot[bot]",
+    "date": "2026-10-13T17:38:42Z",
+    "message": "chore(deps): bump shell-quote and concurrently",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "416ff1d050cd4fe453d7a6b689423fb47ab08844",
+    "sha_short": "416ff1d",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-02T16:48:05Z",
+    "message": "Merge pull request #5 from havaianasdestruido/arena/01a0fd76-kaukamed",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/416ff1d050cd4fe453d7a6b689423fb47ab08844"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "f89552cf6560008cbd9dc30efb42b286f2c7a4db",
+    "sha_short": "f89552c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-02T16:42:44Z",
+    "message": "docs: add Docusaurus documentation portal",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/f89552cf6560008cbd9dc30efb42b286f2c7a4db"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "01dc0c53879891b6be124de8c184672615127f62",
+    "sha_short": "01dc0c5",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-29T17:53:30Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/01a0ee45-kaukamed",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/01dc0c53879891b6be124de8c184672615127f62"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "c8320cd3161acd133800fd3602d532d2e20e859a",
+    "sha_short": "c8320cd",
+    "author": "havaianasdestruido",
+    "date": "2026-09-29T17:49:15Z",
+    "message": "Entrega 4: quebra da SPEC em tarefas de programação (docs/tasks/*.md)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c8320cd3161acd133800fd3602d532d2e20e859a"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "15296a4334015ea132459b8ae2af1a698e1bf884",
+    "sha_short": "15296a4",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-29T17:43:29Z",
+    "message": "Revise TASKS.md to reflect completed tasks",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/15296a4334015ea132459b8ae2af1a698e1bf884"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "d8a45078c4de66223daaedf7256c92c487ef6bd5",
+    "sha_short": "d8a4507",
     "author": "morelloettore",
-    "date": "2026-09-24T17:13:42Z",
-    "message": "chore(setup): inicializa monorepo com npm workspaces e apps api/web",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/02ed2186405a5f5e5d56f01e8fd06e1504bc17d2"
+    "date": "2026-09-25T16:38:41Z",
+    "message": "Update LICENSE",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/d8a45078c4de66223daaedf7256c92c487ef6bd5"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "98e0ffccd655da69c2d62c1ecc1a9e8685d501c5",
-    "sha_short": "98e0ffc",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "25d92698b20351025e2e42e8ab2b26cb1e0c84bf",
+    "sha_short": "25d9269",
     "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T17:04:41Z",
-    "message": "tarefas quebradas",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/98e0ffccd655da69c2d62c1ecc1a9e8685d501c5"
+    "date": "2026-09-24T17:41:02Z",
+    "message": "fix with markdown",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/25d92698b20351025e2e42e8ab2b26cb1e0c84bf"
   },
   {
     "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "6633d88ad98e0bc6f2019896883adad7d0d97892",
-    "sha_short": "6633d88",
+    "branch": "dependabot/npm_and_yarn/http-cache-semantics-4.3.0",
+    "sha": "11b2cfac48230759b2f2fb3e38c357159dbd4b76",
+    "sha_short": "11b2cfa",
     "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T17:01:50Z",
-    "message": "Add files via upload",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/6633d88ad98e0bc6f2019896883adad7d0d97892"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "b089cd2bdc526123e496708bab972bcc13d51891",
-    "sha_short": "b089cd2",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T17:01:39Z",
-    "message": "Create readme.txt",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/b089cd2bdc526123e496708bab972bcc13d51891"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "3ce778addfc4928e230564c68e17df58597aa3c8",
-    "sha_short": "3ce778a",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T16:49:40Z",
-    "message": "Add technology stack documentation for OdontoAura",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/3ce778addfc4928e230564c68e17df58597aa3c8"
-  },
-  {
-    "repo": "KaukaMed",
-    "branch": "dependabot/npm_and_yarn/launch-editor-2.14.2",
-    "sha": "31865a117a6a1a16f412615b2e19e7aa5d09bb14",
-    "sha_short": "31865a1",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-24T16:39:53Z",
-    "message": "Initial commit",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/31865a117a6a1a16f412615b2e19e7aa5d09bb14"
+    "date": "2026-09-24T17:40:12Z",
+    "message": "Revise TODO.md with updated project plan and phases",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/11b2cfac48230759b2f2fb3e38c357159dbd4b76"
   },
   {
     "repo": "KaukaMed",
@@ -15188,6 +15188,206 @@
     "date": "2026-09-24T16:39:53Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/31865a117a6a1a16f412615b2e19e7aa5d09bb14"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "7bf5aae0cc804538622d5638b588bc6314230f28",
+    "sha_short": "7bf5aae",
+    "author": "dependabot[bot]",
+    "date": "2026-12-23T03:29:28Z",
+    "message": "chore(deps): bump es-toolkit and @nestjs/config",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7bf5aae0cc804538622d5638b588bc6314230f28"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "35d3b246c895d38b0719abf8d4a7d1c760336f1e",
+    "sha_short": "35d3b24",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:48Z",
+    "message": "chore(deps-dev): bump semver from 6.3.1 to 6.3.2 (#25)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/35d3b246c895d38b0719abf8d4a7d1c760336f1e"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "dcd497d396493f03c0d1e885edb9ed30924d03a6",
+    "sha_short": "dcd497d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:42Z",
+    "message": "chore(deps): bump multer and @nestjs/platform-express (#24)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/dcd497d396493f03c0d1e885edb9ed30924d03a6"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "7729b99d6a4a50274b76d3f498b45fedb7dd5f5b",
+    "sha_short": "7729b99",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:36Z",
+    "message": "chore(deps): bump launch-editor from 2.14.1 to 2.14.2 (#23)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7729b99d6a4a50274b76d3f498b45fedb7dd5f5b"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "ef2c82dee05ce3545d2a73568e18c8c5fc2a2ff3",
+    "sha_short": "ef2c82d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:31Z",
+    "message": "chore(deps): bump qs from 6.16.0 to 6.16.2 (#22)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ef2c82dee05ce3545d2a73568e18c8c5fc2a2ff3"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "ea4bd2d953bee6dd7e93da297795b2cb7d0ec24c",
+    "sha_short": "ea4bd2d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:19Z",
+    "message": "chore(deps): bump ws from 8.22.0 to 8.23.1 (#21)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ea4bd2d953bee6dd7e93da297795b2cb7d0ec24c"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "c1e65317c64b608b6a4df6dc1f00c4b208cbf177",
+    "sha_short": "c1e6531",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:13Z",
+    "message": "chore(deps): bump postcss-selector-parser from 6.1.4 to 6.1.6 (#20)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c1e65317c64b608b6a4df6dc1f00c4b208cbf177"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "8365323e05200df7badfcbb47f20887a5393e7ef",
+    "sha_short": "8365323",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:07Z",
+    "message": "chore(deps): bump source-map-js from 1.2.1 to 1.3.0 (#19)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8365323e05200df7badfcbb47f20887a5393e7ef"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "6d133a83282e5d5d551cf0b5c849cce8c72f1ff0",
+    "sha_short": "6d133a8",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:54:01Z",
+    "message": "chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 (#18)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/6d133a83282e5d5d551cf0b5c849cce8c72f1ff0"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "e1db8ff8135fe699b4a5a01add8a8dd27748d8f1",
+    "sha_short": "e1db8ff",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T14:53:55Z",
+    "message": "chore(deps): bump terser from 5.51.2 to 5.51.4 (#17)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/e1db8ff8135fe699b4a5a01add8a8dd27748d8f1"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "47b6023dc53f5470f98dfeba28299005799d266d",
+    "sha_short": "47b6023",
+    "author": "dependabot[bot]",
+    "date": "2026-10-30T22:27:28Z",
+    "message": "chore(deps): bump fast-uri from 3.1.8 to 3.1.9",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/47b6023dc53f5470f98dfeba28299005799d266d"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5",
+    "sha_short": "8f2c545",
+    "author": "dependabot[bot]",
+    "date": "2026-10-13T17:38:42Z",
+    "message": "chore(deps): bump shell-quote and concurrently",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "416ff1d050cd4fe453d7a6b689423fb47ab08844",
+    "sha_short": "416ff1d",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-02T16:48:05Z",
+    "message": "Merge pull request #5 from havaianasdestruido/arena/01a0fd76-kaukamed",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/416ff1d050cd4fe453d7a6b689423fb47ab08844"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "f89552cf6560008cbd9dc30efb42b286f2c7a4db",
+    "sha_short": "f89552c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-02T16:42:44Z",
+    "message": "docs: add Docusaurus documentation portal",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/f89552cf6560008cbd9dc30efb42b286f2c7a4db"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "01dc0c53879891b6be124de8c184672615127f62",
+    "sha_short": "01dc0c5",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-29T17:53:30Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/01a0ee45-kaukamed",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/01dc0c53879891b6be124de8c184672615127f62"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "c8320cd3161acd133800fd3602d532d2e20e859a",
+    "sha_short": "c8320cd",
+    "author": "havaianasdestruido",
+    "date": "2026-09-29T17:49:15Z",
+    "message": "Entrega 4: quebra da SPEC em tarefas de programação (docs/tasks/*.md)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/c8320cd3161acd133800fd3602d532d2e20e859a"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "15296a4334015ea132459b8ae2af1a698e1bf884",
+    "sha_short": "15296a4",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-29T17:43:29Z",
+    "message": "Revise TASKS.md to reflect completed tasks",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/15296a4334015ea132459b8ae2af1a698e1bf884"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "d8a45078c4de66223daaedf7256c92c487ef6bd5",
+    "sha_short": "d8a4507",
+    "author": "morelloettore",
+    "date": "2026-09-25T16:38:41Z",
+    "message": "Update LICENSE",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/d8a45078c4de66223daaedf7256c92c487ef6bd5"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "25d92698b20351025e2e42e8ab2b26cb1e0c84bf",
+    "sha_short": "25d9269",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-24T17:41:02Z",
+    "message": "fix with markdown",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/25d92698b20351025e2e42e8ab2b26cb1e0c84bf"
+  },
+  {
+    "repo": "KaukaMed",
+    "branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "sha": "11b2cfac48230759b2f2fb3e38c357159dbd4b76",
+    "sha_short": "11b2cfa",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-24T17:40:12Z",
+    "message": "Revise TODO.md with updated project plan and phases",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/11b2cfac48230759b2f2fb3e38c357159dbd4b76"
   },
   {
     "repo": "Kuack-1.8",
@@ -20301,6 +20501,136 @@
   },
   {
     "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "7b453ec7ca6972fc89791aad46704fd24ade7c4c",
+    "sha_short": "7b453ec",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:37:11Z",
+    "message": "fix(docs): point canonical URLs at pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/7b453ec7ca6972fc89791aad46704fd24ade7c4c"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "9e74cec15a563f287d3bcc5e9d77b319c5d285d0",
+    "sha_short": "9e74cec",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-03T00:52:34Z",
+    "message": "Merge pull request #10 from havaianasdestruido/arena/5c440531-personadb",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/9e74cec15a563f287d3bcc5e9d77b319c5d285d0"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "6c817f08ca5e4e564c8b38425e8409a777aa948a",
+    "sha_short": "6c817f0",
+    "author": "havaianasdestruido",
+    "date": "2026-12-03T00:51:23Z",
+    "message": "docs: require Conventional Commits for all git commits",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/6c817f08ca5e4e564c8b38425e8409a777aa948a"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "a91d5be880857241642a4c447f58fe3e2de5d809",
+    "sha_short": "a91d5be",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-28T23:13:08Z",
+    "message": "Merge pull request #6 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/a91d5be880857241642a4c447f58fe3e2de5d809"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "04a33d374967e578ccc314d38e0cbb341534dbf1",
+    "sha_short": "04a33d3",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-28T22:41:13Z",
+    "message": "Merge pull request #9 from havaianasdestruido/arena/294aee57-personadb",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/04a33d374967e578ccc314d38e0cbb341534dbf1"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "5436fa18938a1d10e6a5e9ca80f24c1b79fc5e1f",
+    "sha_short": "5436fa1",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T22:25:02Z",
+    "message": "fix(ci): sort _ParentWindow.__slots__ to satisfy ruff RUF023",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/5436fa18938a1d10e6a5e9ca80f24c1b79fc5e1f"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "6a1210c3dd89752536e4b682678dc71ad1d6583b",
+    "sha_short": "6a1210c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-28T22:04:16Z",
+    "message": "Merge pull request #8 from havaianasdestruido/arena/39f311e6-personadb",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/6a1210c3dd89752536e4b682678dc71ad1d6583b"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "e33127a99f319539fb917e035f64ab812e60c851",
+    "sha_short": "e33127a",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T21:54:28Z",
+    "message": "perf(validators): reuse domain validator results instead of running twice",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/e33127a99f319539fb917e035f64ab812e60c851"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "5301afc12e9d3b290d8a561899f3bf8cde4eb189",
+    "sha_short": "5301afc",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T21:54:11Z",
+    "message": "perf(gen_08): index female marriage candidates by birth date O(M*F) -> O(F log F + M*k)",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/5301afc12e9d3b290d8a561899f3bf8cde4eb189"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "a5b5c7f032742f4a209347f44ed130ec20600660",
+    "sha_short": "a5b5c7f",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T21:53:51Z",
+    "message": "perf(gen_11): index contracts and dependent rows once per generate O(k*R) -> O(R)",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/a5b5c7f032742f4a209347f44ed130ec20600660"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "513a5cc62d582862fdcd26417b3b9a3da878c876",
+    "sha_short": "513a5cc",
+    "author": "havaianasdestruido",
+    "date": "2026-09-18T00:38:10Z",
+    "message": "feat: PersonaDB v1 — esquema, engines, seeds e geradores 00-02",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/513a5cc62d582862fdcd26417b3b9a3da878c876"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "640236178468a9f7dffe17ae217888e6fd82989e",
+    "sha_short": "6402361",
+    "author": "Pato (new acc)",
+    "date": "2026-09-18T00:33:53Z",
+    "message": "Create LICENSE",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/640236178468a9f7dffe17ae217888e6fd82989e"
+  },
+  {
+    "repo": "PersonaDB",
+    "branch": "arena/f8880ffa-personadb",
+    "sha": "83eaa36709a1ef0454d10709686a002ea2b528c9",
+    "sha_short": "83eaa36",
+    "author": "havaianasdestruido",
+    "date": "2026-09-16T12:50:48Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/83eaa36709a1ef0454d10709686a002ea2b528c9"
+  },
+  {
+    "repo": "PersonaDB",
     "branch": "arena/01a0ee4c-personadb",
     "sha": "16a3ec6dc66c93c2e108b88e631e671e1d33b8e6",
     "sha_short": "16a3ec6",
@@ -21008,106 +21338,6 @@
     "date": "2026-10-02T19:52:19Z",
     "message": "docs: publicar o site em /PersonaDB/docs/ e aplicar correções da revisão",
     "url": "https://github.com/havaianasdestruido/PersonaDB/commit/ffab23380b07d3b39672b1214657a36481c87e90"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "5436fa18938a1d10e6a5e9ca80f24c1b79fc5e1f",
-    "sha_short": "5436fa1",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T22:25:02Z",
-    "message": "fix(ci): sort _ParentWindow.__slots__ to satisfy ruff RUF023",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/5436fa18938a1d10e6a5e9ca80f24c1b79fc5e1f"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "6a1210c3dd89752536e4b682678dc71ad1d6583b",
-    "sha_short": "6a1210c",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-28T22:04:16Z",
-    "message": "Merge pull request #8 from havaianasdestruido/arena/39f311e6-personadb",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/6a1210c3dd89752536e4b682678dc71ad1d6583b"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "e33127a99f319539fb917e035f64ab812e60c851",
-    "sha_short": "e33127a",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T21:54:28Z",
-    "message": "perf(validators): reuse domain validator results instead of running twice",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/e33127a99f319539fb917e035f64ab812e60c851"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "5301afc12e9d3b290d8a561899f3bf8cde4eb189",
-    "sha_short": "5301afc",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T21:54:11Z",
-    "message": "perf(gen_08): index female marriage candidates by birth date O(M*F) -> O(F log F + M*k)",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/5301afc12e9d3b290d8a561899f3bf8cde4eb189"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "a5b5c7f032742f4a209347f44ed130ec20600660",
-    "sha_short": "a5b5c7f",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T21:53:51Z",
-    "message": "perf(gen_11): index contracts and dependent rows once per generate O(k*R) -> O(R)",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/a5b5c7f032742f4a209347f44ed130ec20600660"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "e723fbd9ac1eef51a99e75622f79ed51c65797c4",
-    "sha_short": "e723fbd",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T21:53:08Z",
-    "message": "perf(gen_02): index parent lookup by sex and birth date O(n^2) -> O(n log n)",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/e723fbd9ac1eef51a99e75622f79ed51c65797c4"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "37c17475b55652ecfab58d29d1d8443e1b3c0a68",
-    "sha_short": "37c1747",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-03T01:07:32Z",
-    "message": "Merge pull request #7 from havaianasdestruido/arena/01a0ff48-personadb",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/37c17475b55652ecfab58d29d1d8443e1b3c0a68"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "8b2e1c4b9a0d40d1f4e97b41fa4c524bdaa52235",
-    "sha_short": "8b2e1c4",
-    "author": "havaianasdestruido",
-    "date": "2026-10-03T01:05:43Z",
-    "message": "docs: adicionar index.md para corrigir 404 da home do GitHub Pages",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/8b2e1c4b9a0d40d1f4e97b41fa4c524bdaa52235"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "684cd41312f7dca8be9a2b3acee02850b50df9aa",
-    "sha_short": "684cd41",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-02T23:42:36Z",
-    "message": "Merge pull request #5 from havaianasdestruido/arena/01a0fd74-personadb",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/684cd41312f7dca8be9a2b3acee02850b50df9aa"
-  },
-  {
-    "repo": "PersonaDB",
-    "branch": "arena/294aee57-personadb",
-    "sha": "be14fc2c9fdd5db7cb5962aa952059b26c3d5128",
-    "sha_short": "be14fc2",
-    "author": "havaianasdestruido",
-    "date": "2026-10-02T22:31:01Z",
-    "message": "docs: ajustes da segunda rodada de revisão",
-    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/be14fc2c9fdd5db7cb5962aa952059b26c3d5128"
   },
   {
     "repo": "pong-pop",
@@ -22422,6 +22652,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "2d37d927ee34d9830363b78d3e51155d65f8a2df",
+    "sha_short": "2d37d92",
+    "author": "GitHub Action Bot",
+    "date": "2026-12-22T04:58:12Z",
+    "message": "📊 [2026-12-22 04:58:12 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/2d37d927ee34d9830363b78d3e51155d65f8a2df"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "525ee40abe704bc5b5fe326c4e730e84f67edca0",
     "sha_short": "525ee40",
     "author": "GitHub Action Bot",
@@ -22512,12 +22752,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "704fe2249a25601d335700f71f68ed4476a38a92",
-    "sha_short": "704fe22",
+    "sha": "759c9a81858fc85930c7ca9c57db8f4a38c6893e",
+    "sha_short": "759c9a8",
     "author": "GitHub Action Bot",
-    "date": "2026-12-11T12:55:21Z",
-    "message": "📊 [2026-12-11 12:55:21 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/704fe2249a25601d335700f71f68ed4476a38a92"
+    "date": "2026-10-21T02:43:15Z",
+    "message": "📊 [2026-10-21 02:43:15 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/759c9a81858fc85930c7ca9c57db8f4a38c6893e"
   },
   {
     "repo": "sitemapping",
@@ -22612,12 +22852,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "3ff9652fb065bfd646aaff7a92e5a482f8183db3",
-    "sha_short": "3ff9652",
+    "sha": "46473dcd89e1e7c3438e929995673095c14ef3a8",
+    "sha_short": "46473dc",
     "author": "GitHub Action Bot",
-    "date": "2026-10-18T18:46:39Z",
-    "message": "📊 [2026-10-18 18:46:39 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/3ff9652fb065bfd646aaff7a92e5a482f8183db3"
+    "date": "2026-10-13T04:45:49Z",
+    "message": "📊 [2026-10-13 04:45:49 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/46473dcd89e1e7c3438e929995673095c14ef3a8"
   },
   {
     "repo": "sitemapping",
@@ -22712,12 +22952,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "5f82fb1cadf9f18b456db10fa73231d0346d72f0",
-    "sha_short": "5f82fb1",
+    "sha": "c43480b6349cc6953ea462d40a54a3a8e14e37fc",
+    "sha_short": "c43480b",
     "author": "GitHub Action Bot",
-    "date": "2026-10-10T10:22:38Z",
-    "message": "📊 [2026-10-10 10:22:38 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/5f82fb1cadf9f18b456db10fa73231d0346d72f0"
+    "date": "2026-10-03T15:29:20Z",
+    "message": "📊 [2026-10-03 15:29:20 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/c43480b6349cc6953ea462d40a54a3a8e14e37fc"
   },
   {
     "repo": "sitemapping",
@@ -22808,16 +23048,6 @@
     "date": "2026-10-01T10:41:26Z",
     "message": "📊 [2026-10-01 10:41:26 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/2e4df37ec2445a61595a4df939b7e0add5056f59"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "262cd526f9ec81c70e67dc924dc20f6cd98c1ff0",
-    "sha_short": "262cd52",
-    "author": "GitHub Action Bot",
-    "date": "2026-10-01T03:14:11Z",
-    "message": "📊 [2026-10-01 03:14:11 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/262cd526f9ec81c70e67dc924dc20f6cd98c1ff0"
   },
   {
     "repo": "WAL-skill",
@@ -37461,6 +37691,126 @@
   },
   {
     "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "525f6f20e49a9325f08fb0b94879b0b3ae5028e8",
+    "sha_short": "525f6f2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:30:05Z",
+    "message": "fix(seo): canonical e sitemap no domínio pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/525f6f20e49a9325f08fb0b94879b0b3ae5028e8"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "ac267f32e6fdc79249b9a549e71b1f9f0d0740b5",
+    "sha_short": "ac267f3",
+    "author": "github-actions[bot]",
+    "date": "2026-12-21T04:53:31Z",
+    "message": "data: coleta semanal 2026-12-21 (2413 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/ac267f32e6fdc79249b9a549e71b1f9f0d0740b5"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "0ea9dd966eebd25922a121b42aa1210c220b425b",
+    "sha_short": "0ea9dd9",
+    "author": "github-actions[bot]",
+    "date": "2026-12-14T13:22:03Z",
+    "message": "data: coleta semanal 2026-12-14 (2438 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/0ea9dd966eebd25922a121b42aa1210c220b425b"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "b503b3e4b1271aa000f19d858c8bcdaebc2dda10",
+    "sha_short": "b503b3e",
+    "author": "github-actions[bot]",
+    "date": "2026-12-07T07:18:22Z",
+    "message": "data: coleta semanal 2026-12-07 (2393 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/b503b3e4b1271aa000f19d858c8bcdaebc2dda10"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "6caa9583a77150d573b99a4ca95f056213895579",
+    "sha_short": "6caa958",
+    "author": "github-actions[bot]",
+    "date": "2026-11-30T07:22:50Z",
+    "message": "data: coleta semanal 2026-11-30 (2375 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/6caa9583a77150d573b99a4ca95f056213895579"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "df0464313b32fae430513e47efc4e07c9d89099c",
+    "sha_short": "df04643",
+    "author": "github-actions[bot]",
+    "date": "2026-11-23T06:49:49Z",
+    "message": "data: coleta semanal 2026-11-23 (2379 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/df0464313b32fae430513e47efc4e07c9d89099c"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "7106320a2153984138fc81db663b8b979e77a646",
+    "sha_short": "7106320",
+    "author": "github-actions[bot]",
+    "date": "2026-11-16T05:47:10Z",
+    "message": "data: coleta semanal 2026-11-16 (2396 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/7106320a2153984138fc81db663b8b979e77a646"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "c5d4de0f4a790b8a183ec8558413e7689c217568",
+    "sha_short": "c5d4de0",
+    "author": "github-actions[bot]",
+    "date": "2026-11-09T05:37:42Z",
+    "message": "data: coleta semanal 2026-11-09 (2400 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/c5d4de0f4a790b8a183ec8558413e7689c217568"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "fc44f1e32f8b4a861f86f739b4a0b726a400a9fe",
+    "sha_short": "fc44f1e",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-07T16:49:55Z",
+    "message": "Update weekly-news.yml",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/fc44f1e32f8b4a861f86f739b4a0b726a400a9fe"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "arena/62e63065-brnews-db",
+    "sha": "82c4c770761645f331c0e42b94e4e8b852c1829c",
+    "sha_short": "82c4c77",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-07T14:42:44Z",
+    "message": "Update weekly-news.yml",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/82c4c770761645f331c0e42b94e4e8b852c1829c"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "main",
+    "sha": "b15cfd0c598f20dd21729c108ac690b980f49d58",
+    "sha_short": "b15cfd0",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T15:31:43Z",
+    "message": "Merge pull request #4 from havaianasdestruido/arena/62e63065-brnews-db",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/b15cfd0c598f20dd21729c108ac690b980f49d58"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "main",
+    "sha": "525f6f20e49a9325f08fb0b94879b0b3ae5028e8",
+    "sha_short": "525f6f2",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:30:05Z",
+    "message": "fix(seo): canonical e sitemap no domínio pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/525f6f20e49a9325f08fb0b94879b0b3ae5028e8"
+  },
+  {
+    "repo": "brnews-db",
     "branch": "main",
     "sha": "ac267f32e6fdc79249b9a549e71b1f9f0d0740b5",
     "sha_short": "ac267f3",
@@ -37538,26 +37888,6 @@
     "date": "2026-11-07T16:49:55Z",
     "message": "Update weekly-news.yml",
     "url": "https://github.com/havaianasdestruido/brnews-db/commit/fc44f1e32f8b4a861f86f739b4a0b726a400a9fe"
-  },
-  {
-    "repo": "brnews-db",
-    "branch": "main",
-    "sha": "82c4c770761645f331c0e42b94e4e8b852c1829c",
-    "sha_short": "82c4c77",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-07T14:42:44Z",
-    "message": "Update weekly-news.yml",
-    "url": "https://github.com/havaianasdestruido/brnews-db/commit/82c4c770761645f331c0e42b94e4e8b852c1829c"
-  },
-  {
-    "repo": "brnews-db",
-    "branch": "main",
-    "sha": "d4088f226cb644657de984e36d9358a6af2b927b",
-    "sha_short": "d4088f2",
-    "author": "github-actions[bot]",
-    "date": "2026-10-31T22:07:51Z",
-    "message": "data: coleta semanal 2026-10-31 (2447 notícias, 79 feeds ok, 9 com erro)",
-    "url": "https://github.com/havaianasdestruido/brnews-db/commit/d4088f226cb644657de984e36d9358a6af2b927b"
   },
   {
     "repo": "BulkStarHistoryAdd",
@@ -43501,6 +43831,146 @@
   },
   {
     "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "e51fd30837c51362dc666445536d71d1ac507ee6",
+    "sha_short": "e51fd30",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:29:22Z",
+    "message": "Keep repository path in Pages canonicals",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/e51fd30837c51362dc666445536d71d1ac507ee6"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "8eeed61eeb074dff63a314432f6614b6eeee9c1c",
+    "sha_short": "8eeed61",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:25:49Z",
+    "message": "Fix GitHub Pages canonical domain",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/8eeed61eeb074dff63a314432f6614b6eeee9c1c"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "c8a4226e1aaf3e350c42f82532b8f5ea087d99a8",
+    "sha_short": "c8a4226",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T17:05:36Z",
+    "message": "Merge pull request #4 from havaianasdestruido/arena/01a101b9-ezinfiniteytlive",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/c8a4226e1aaf3e350c42f82532b8f5ea087d99a8"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "08dda34de8671b4494124d66135cae13855bc0d7",
+    "sha_short": "08dda34",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T16:49:39Z",
+    "message": "Address review feedback for streaming retries",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/08dda34de8671b4494124d66135cae13855bc0d7"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "7f4ff32dff6fd310ae26c733979d0e89008f0fd8",
+    "sha_short": "7f4ff32",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T12:30:44Z",
+    "message": "Fix video streaming limitations",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/7f4ff32dff6fd310ae26c733979d0e89008f0fd8"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "088c37c8d6c0d8a23c5d791f2521ae2693c14d50",
+    "sha_short": "088c37c",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T12:11:46Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/01a101a6-ezinfiniteytlive",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/088c37c8d6c0d8a23c5d791f2521ae2693c14d50"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "a57d0051bd3912c13b7474ba5648ed0450013c5f",
+    "sha_short": "a57d005",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T12:11:25Z",
+    "message": "Fix Pages deploy: restore ownership of root-owned _site before publishing /docs",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/a57d0051bd3912c13b7474ba5648ed0450013c5f"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "d3b4756813e3d58f6b5bb6bb9233e236ac24dd1f",
+    "sha_short": "d3b4756",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T11:59:24Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/01a0ff49-ezinfiniteytlive",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/d3b4756813e3d58f6b5bb6bb9233e236ac24dd1f"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "7a2a38902fcdabbe75a20ddf48196c9548d5cf5f",
+    "sha_short": "7a2a389",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T01:08:13Z",
+    "message": "Fix Pages deployment with Jekyll homepage and docs subsite",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/7a2a38902fcdabbe75a20ddf48196c9548d5cf5f"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "arena/52a11ad9-ezinfiniteytlive",
+    "sha": "2e815d72016104e11b9ee299c47d81429463d393",
+    "sha_short": "2e815d7",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-02T19:23:57Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/01a0fd78-ezinfiniteytlive",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/2e815d72016104e11b9ee299c47d81429463d393"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "main",
+    "sha": "0f1be3966ab0dd2399b68a77f2a07e5ba123c4d1",
+    "sha_short": "0f1be39",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T15:30:43Z",
+    "message": "Merge pull request #6 from havaianasdestruido/arena/52a11ad9-ezinfiniteytlive",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/0f1be3966ab0dd2399b68a77f2a07e5ba123c4d1"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "main",
+    "sha": "e51fd30837c51362dc666445536d71d1ac507ee6",
+    "sha_short": "e51fd30",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:29:22Z",
+    "message": "Keep repository path in Pages canonicals",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/e51fd30837c51362dc666445536d71d1ac507ee6"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "main",
+    "sha": "8396e1271f7e177ce370b7ef544bfbbf477c747c",
+    "sha_short": "8396e12",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T15:26:59Z",
+    "message": "Merge pull request #5 from havaianasdestruido/arena/52a11ad9-ezinfiniteytlive",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/8396e1271f7e177ce370b7ef544bfbbf477c747c"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
+    "branch": "main",
+    "sha": "8eeed61eeb074dff63a314432f6614b6eeee9c1c",
+    "sha_short": "8eeed61",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:25:49Z",
+    "message": "Fix GitHub Pages canonical domain",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/8eeed61eeb074dff63a314432f6614b6eeee9c1c"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
     "branch": "main",
     "sha": "c8a4226e1aaf3e350c42f82532b8f5ea087d99a8",
     "sha_short": "c8a4226",
@@ -43558,46 +44028,6 @@
     "date": "2026-10-03T11:59:24Z",
     "message": "Merge pull request #2 from havaianasdestruido/arena/01a0ff49-ezinfiniteytlive",
     "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/d3b4756813e3d58f6b5bb6bb9233e236ac24dd1f"
-  },
-  {
-    "repo": "EZInfiniteYTLive",
-    "branch": "main",
-    "sha": "7a2a38902fcdabbe75a20ddf48196c9548d5cf5f",
-    "sha_short": "7a2a389",
-    "author": "havaianasdestruido",
-    "date": "2026-10-03T01:08:13Z",
-    "message": "Fix Pages deployment with Jekyll homepage and docs subsite",
-    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/7a2a38902fcdabbe75a20ddf48196c9548d5cf5f"
-  },
-  {
-    "repo": "EZInfiniteYTLive",
-    "branch": "main",
-    "sha": "2e815d72016104e11b9ee299c47d81429463d393",
-    "sha_short": "2e815d7",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-02T19:23:57Z",
-    "message": "Merge pull request #1 from havaianasdestruido/arena/01a0fd78-ezinfiniteytlive",
-    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/2e815d72016104e11b9ee299c47d81429463d393"
-  },
-  {
-    "repo": "EZInfiniteYTLive",
-    "branch": "main",
-    "sha": "299b72a11732fe88043029d28ce3634c6be31bb3",
-    "sha_short": "299b72a",
-    "author": "havaianasdestruido",
-    "date": "2026-10-02T17:03:17Z",
-    "message": "Address review findings in docs",
-    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/299b72a11732fe88043029d28ce3634c6be31bb3"
-  },
-  {
-    "repo": "EZInfiniteYTLive",
-    "branch": "main",
-    "sha": "610a965139be1df89879c9dd57426585388eaa48",
-    "sha_short": "610a965",
-    "author": "havaianasdestruido",
-    "date": "2026-10-02T16:44:47Z",
-    "message": "Add full codebase documentation site with Docusaurus",
-    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/610a965139be1df89879c9dd57426585388eaa48"
   },
   {
     "repo": "face-tagger",
@@ -46842,6 +47272,16 @@
   {
     "repo": "ftping",
     "branch": "main",
+    "sha": "23de296bd8f670003030f7c003b7e1f16403b801",
+    "sha_short": "23de296",
+    "author": "github-actions[bot]",
+    "date": "2026-12-22T05:41:23Z",
+    "message": "Add daily FTP reachability report",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/23de296bd8f670003030f7c003b7e1f16403b801"
+  },
+  {
+    "repo": "ftping",
+    "branch": "main",
     "sha": "663ce4f71c9f043a5c808583abec41e030efbef2",
     "sha_short": "663ce4f",
     "author": "github-actions[bot]",
@@ -46932,12 +47372,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "4474cb75b18227503fe41e34ce999f2cbcd1a892",
-    "sha_short": "4474cb7",
+    "sha": "5b0a511bc1e76e4a3e403121e5610733de2dabcb",
+    "sha_short": "5b0a511",
     "author": "github-actions[bot]",
-    "date": "2026-12-12T13:48:33Z",
+    "date": "2026-11-17T06:40:38Z",
     "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/4474cb75b18227503fe41e34ce999f2cbcd1a892"
+    "url": "https://github.com/havaianasdestruido/ftping/commit/5b0a511bc1e76e4a3e403121e5610733de2dabcb"
   },
   {
     "repo": "ftping",
@@ -47032,12 +47472,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "ec540c0ad71cbaf96f64098ac6cb828cd753dade",
-    "sha_short": "ec540c0",
+    "sha": "142c8b05c030beb189df97ff43e858374df0fcfa",
+    "sha_short": "142c8b0",
     "author": "PatoFlamejanteTV",
-    "date": "2026-11-07T16:51:27Z",
-    "message": "Update daily-ftp-ping.yml",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/ec540c0ad71cbaf96f64098ac6cb828cd753dade"
+    "date": "2026-10-13T00:47:14Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/1b8691df-ftping",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/142c8b05c030beb189df97ff43e858374df0fcfa"
   },
   {
     "repo": "ftping",
@@ -47501,6 +47941,116 @@
   },
   {
     "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "4216605bef7f74a12773bfbdd4fe81ee4b47af6d",
+    "sha_short": "4216605",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:29:48Z",
+    "message": "Preserve project-prefix canonicals and sitemap coverage",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/4216605bef7f74a12773bfbdd4fe81ee4b47af6d"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "e1f89ed3889609aaa2fdae6b5e03c78670fe51f9",
+    "sha_short": "e1f89ed",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:25:11Z",
+    "message": "Fix Pages canonical URLs for custom domain",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/e1f89ed3889609aaa2fdae6b5e03c78670fe51f9"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "67f7f29bc26637bc731393b9a1222de6e3ae742d",
+    "sha_short": "67f7f29",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T20:35:46Z",
+    "message": "Merge pull request #4 from havaianasdestruido/arena/01a10361-giggles-shit",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/67f7f29bc26637bc731393b9a1222de6e3ae742d"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "c336456319ae6f50c5328456d1eddf5b4b71bf01",
+    "sha_short": "c336456",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T20:35:21Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/01a1035d-giggles-shit",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/c336456319ae6f50c5328456d1eddf5b4b71bf01"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "d2281d4062c82c2b5402e6ab106acc97100e54fb",
+    "sha_short": "d2281d4",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T20:12:32Z",
+    "message": "Add 84, boo and fire emoji to DEFAULT_GAS and docs",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/d2281d4062c82c2b5402e6ab106acc97100e54fb"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "be51c1a8d4ff992d1d49b93e4b2be24c5f3701db",
+    "sha_short": "be51c1a",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T20:12:03Z",
+    "message": "Merge main (new emoji uploads)",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/be51c1a8d4ff992d1d49b93e4b2be24c5f3701db"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "756d3fa14690ae96f505aa91f43831dfe0995d6a",
+    "sha_short": "756d3fa",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T20:10:35Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/756d3fa14690ae96f505aa91f43831dfe0995d6a"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "887802fa23e97cf9e2a5c530ccc983519a895e1f",
+    "sha_short": "887802f",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T20:09:22Z",
+    "message": "Add gist.github.com support",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/887802fa23e97cf9e2a5c530ccc983519a895e1f"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "548d50eddb3166d9c5c2ac8a3cd5164f0e5bdc21",
+    "sha_short": "548d50e",
+    "author": "havaianasdestruido",
+    "date": "2026-10-03T20:09:19Z",
+    "message": "Add hmm, wet, woah, yeah to DEFAULT_GAS and update docs",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/548d50eddb3166d9c5c2ac8a3cd5164f0e5bdc21"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "60ca23b287cff3445fe5863f6355c35e37808f32",
+    "sha_short": "60ca23b",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-03T20:08:17Z",
+    "message": "Add files via upload",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/60ca23b287cff3445fe5863f6355c35e37808f32"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "arena/d423161e-giggles-shit",
+    "sha": "d4e17c6cad51bc1053941937f15b055d1d68cea9",
+    "sha_short": "d4e17c6",
+    "author": "Pato (new acc)",
+    "date": "2026-08-12T14:24:22Z",
+    "message": "Create README.md",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/d4e17c6cad51bc1053941937f15b055d1d68cea9"
+  },
+  {
+    "repo": "Giggles-Shit",
     "branch": "arena/01a1035d-giggles-shit",
     "sha": "887802fa23e97cf9e2a5c530ccc983519a895e1f",
     "sha_short": "887802f",
@@ -47802,6 +48352,46 @@
   {
     "repo": "Giggles-Shit",
     "branch": "main",
+    "sha": "bf1a89453c572819ce2928ae97fdf08203a5a462",
+    "sha_short": "bf1a894",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T15:30:46Z",
+    "message": "Merge pull request #6 from havaianasdestruido/arena/d423161e-giggles-shit",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/bf1a89453c572819ce2928ae97fdf08203a5a462"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "main",
+    "sha": "4216605bef7f74a12773bfbdd4fe81ee4b47af6d",
+    "sha_short": "4216605",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:29:48Z",
+    "message": "Preserve project-prefix canonicals and sitemap coverage",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/4216605bef7f74a12773bfbdd4fe81ee4b47af6d"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "main",
+    "sha": "d7a2e5226643f1fade0181e74fb12d48556fce0f",
+    "sha_short": "d7a2e52",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T15:25:27Z",
+    "message": "Merge pull request #5 from havaianasdestruido/arena/d423161e-giggles-shit",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/d7a2e5226643f1fade0181e74fb12d48556fce0f"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "main",
+    "sha": "e1f89ed3889609aaa2fdae6b5e03c78670fe51f9",
+    "sha_short": "e1f89ed",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:25:11Z",
+    "message": "Fix Pages canonical URLs for custom domain",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/e1f89ed3889609aaa2fdae6b5e03c78670fe51f9"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "branch": "main",
     "sha": "67f7f29bc26637bc731393b9a1222de6e3ae742d",
     "sha_short": "67f7f29",
     "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
@@ -47862,42 +48452,32 @@
   {
     "repo": "Giggles-Shit",
     "branch": "main",
-    "sha": "548d50eddb3166d9c5c2ac8a3cd5164f0e5bdc21",
-    "sha_short": "548d50e",
-    "author": "havaianasdestruido",
-    "date": "2026-10-03T20:09:19Z",
-    "message": "Add hmm, wet, woah, yeah to DEFAULT_GAS and update docs",
-    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/548d50eddb3166d9c5c2ac8a3cd5164f0e5bdc21"
+    "sha": "6a837ab8f782908c5148f0bdc60022fc8510b368",
+    "sha_short": "6a837ab",
+    "author": "Pato (new acc)",
+    "date": "2026-08-12T14:28:36Z",
+    "message": "Create readme.txt",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/6a837ab8f782908c5148f0bdc60022fc8510b368"
   },
   {
     "repo": "Giggles-Shit",
     "branch": "main",
-    "sha": "60ca23b287cff3445fe5863f6355c35e37808f32",
-    "sha_short": "60ca23b",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-03T20:08:17Z",
-    "message": "Add files via upload",
-    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/60ca23b287cff3445fe5863f6355c35e37808f32"
+    "sha": "6a5c2e7669dc3aca0f210d0eba86281388703751",
+    "sha_short": "6a5c2e7",
+    "author": "Pato (new acc)",
+    "date": "2026-08-12T14:24:48Z",
+    "message": "Create gas.userscript.js",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/6a5c2e7669dc3aca0f210d0eba86281388703751"
   },
   {
     "repo": "Giggles-Shit",
     "branch": "main",
-    "sha": "2b219008d63bdf60b7812d83a4615d98a32db26c",
-    "sha_short": "2b21900",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-03T18:23:17Z",
-    "message": "Merge pull request #1 from havaianasdestruido/imgbot",
-    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/2b219008d63bdf60b7812d83a4615d98a32db26c"
-  },
-  {
-    "repo": "Giggles-Shit",
-    "branch": "main",
-    "sha": "ccdd71f80471da7db65a8fda07d2711c8a90b60f",
-    "sha_short": "ccdd71f",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-10-03T17:00:04Z",
-    "message": "Merge pull request #2 from havaianasdestruido/arena/01a10230-giggles-shit",
-    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/ccdd71f80471da7db65a8fda07d2711c8a90b60f"
+    "sha": "d4e17c6cad51bc1053941937f15b055d1d68cea9",
+    "sha_short": "d4e17c6",
+    "author": "Pato (new acc)",
+    "date": "2026-08-12T14:24:22Z",
+    "message": "Create README.md",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/d4e17c6cad51bc1053941937f15b055d1d68cea9"
   },
   {
     "repo": "girias",
@@ -83170,6 +83750,306 @@
     "url": "https://github.com/havaianasdestruido/quackdb/commit/e97f5b63597deb65f0a902742b4e231879c5ef50"
   },
   {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "d90b0d86103befaf31184b54cc1182d1d73409c6",
+    "sha_short": "d90b0d8",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T17:42:09Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/d90b0d86103befaf31184b54cc1182d1d73409c6"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "4708bae26cdda4efe69ae1033777054c299dac81",
+    "sha_short": "4708bae",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T17:39:40Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/4708bae26cdda4efe69ae1033777054c299dac81"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "f3aa70a136fc1cb578292a9cc1a30f981a75178c",
+    "sha_short": "f3aa70a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T17:16:21Z",
+    "message": "Add background notification checks and tray controls",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/f3aa70a136fc1cb578292a9cc1a30f981a75178c"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "7daae1c6cf5aeb5d1e5acf74364fed4f683bb57b",
+    "sha_short": "7daae1c",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T17:16:08Z",
+    "message": "Expose Notification API to page scripts",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/7daae1c6cf5aeb5d1e5acf74364fed4f683bb57b"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "cc7fa1b615171086d7f979faa79eaa39c56b2ddb",
+    "sha_short": "cc7fa1b",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T17:15:55Z",
+    "message": "Add notification delivery and permission plumbing",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/cc7fa1b615171086d7f979faa79eaa39c56b2ddb"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "6b5c5e022cc0d56d8924535cb5c6342ffeca88ba",
+    "sha_short": "6b5c5e0",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T16:56:29Z",
+    "message": "docs: images",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/6b5c5e022cc0d56d8924535cb5c6342ffeca88ba"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "efeefe93cb3fe641c513259f3c4c41a3f126478d",
+    "sha_short": "efeefe9",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T16:39:25Z",
+    "message": "Replace IE application icon with original QWeb planet",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/efeefe93cb3fe641c513259f3c4c41a3f126478d"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "981870bab9cbcae4a0f004f2d29a896eedba03ec",
+    "sha_short": "981870b",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T16:37:38Z",
+    "message": "Add selectable Win32-inspired dark theme",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/981870bab9cbcae4a0f004f2d29a896eedba03ec"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "9be0e166a084e6a3845395c9e222ce3c9814e0ba",
+    "sha_short": "9be0e16",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T16:32:10Z",
+    "message": "Make IE-like the default shell style",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/9be0e166a084e6a3845395c9e222ce3c9814e0ba"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "05ea1e045d8b52b212f7f7e7a9c453801fe3c175",
+    "sha_short": "05ea1e0",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-22T16:26:36Z",
+    "message": "Use IE toolbar icons with selectable QWeb fallback",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/05ea1e045d8b52b212f7f7e7a9c453801fe3c175"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "9cbe541a0f233ddd52ab357b5795f461a3beacbb",
+    "sha_short": "9cbe541",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T21:20:46Z",
+    "message": "Show classified native pages for navigation errors",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/9cbe541a0f233ddd52ab357b5795f461a3beacbb"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "5f12a3abede340f5b619fe4f6a06f17c801b6de2",
+    "sha_short": "5f12a3a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T21:05:14Z",
+    "message": "chore: code cleanup",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/5f12a3abede340f5b619fe4f6a06f17c801b6de2"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "c0cf9e8ac2d283644d3fa6108a623bf2873f8694",
+    "sha_short": "c0cf9e8",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T15:34:04Z",
+    "message": "Guard site smoke tests against UI thread hangs",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/c0cf9e8ac2d283644d3fa6108a623bf2873f8694"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "489d316723be14d3599e77d46a6f6dc77514535d",
+    "sha_short": "489d316",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T15:20:46Z",
+    "message": "Integrate shadow DOM with native layout",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/489d316723be14d3599e77d46a6f6dc77514535d"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "18551846730534cfe8a5b5b3bc776d29d022d20c",
+    "sha_short": "1855184",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T15:07:57Z",
+    "message": "Expose HTTP response metadata in native fetch results",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/18551846730534cfe8a5b5b3bc776d29d022d20c"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "3482761dc66f208946c0b95d6bc1a0f628598745",
+    "sha_short": "3482761",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T15:07:55Z",
+    "message": "Add native shadow root backing records",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/3482761dc66f208946c0b95d6bc1a0f628598745"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "816f942f4da5b4c85b105d8a250429800ef2aa29",
+    "sha_short": "816f942",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T15:07:46Z",
+    "message": "Improve event listener options and composed paths",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/816f942f4da5b4c85b105d8a250429800ef2aa29"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "f1817e2ba5a1ca79b3f281cbb541b1c2e1e1673d",
+    "sha_short": "f1817e2",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T15:06:06Z",
+    "message": "Add browser APIs and native canvas and SVG support",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/f1817e2ba5a1ca79b3f281cbb541b1c2e1e1673d"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "347315427a5eebc4b39455a1b9b4307886f6f09e",
+    "sha_short": "3473154",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-21T15:04:29Z",
+    "message": "Reset canvas bitmap when dimensions change",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/347315427a5eebc4b39455a1b9b4307886f6f09e"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "2c6156ef0a4d8b1de17e9281bbd608175a4d4cb1",
+    "sha_short": "2c6156e",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T20:46:01Z",
+    "message": "Test binary XHR and HTML entities and support longer site smoke tests",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/2c6156ef0a4d8b1de17e9281bbd608175a4d4cb1"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "61a0cae9768f63f65b6f5754f05391099968e1de",
+    "sha_short": "61a0cae",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T19:17:44Z",
+    "message": "Add Chromium site and frame rate check",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/61a0cae9768f63f65b6f5754f05391099968e1de"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "e979e934407c96008a5220d984ea0a14a73a9dd3",
+    "sha_short": "e979e93",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T19:17:44Z",
+    "message": "Render web pages with Chromium WebView2",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/e979e934407c96008a5220d984ea0a14a73a9dd3"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "12fa0fefea52242a1bd0d5b2a5545837c2457aba",
+    "sha_short": "12fa0fe",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T19:13:13Z",
+    "message": "Document JavaScript support and browser API limits",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/12fa0fefea52242a1bd0d5b2a5545837c2457aba"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "917eb013b2b0c3df6ecb83afff13c6b0bba754ae",
+    "sha_short": "917eb01",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T19:13:13Z",
+    "message": "Support ES modules, fetch promises and DOM styles",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/917eb013b2b0c3df6ecb83afff13c6b0bba754ae"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "a9dc563f5ddaa04feaa08b879416853883b808bd",
+    "sha_short": "a9dc563",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T19:08:44Z",
+    "message": "Run page scripts and dispatch native control events",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/a9dc563f5ddaa04feaa08b879416853883b808bd"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "86bb2639fcc8a24f96db14fcf3299bd70450bddb",
+    "sha_short": "86bb263",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T19:07:18Z",
+    "message": "Add JavaScript DOM bindings and page runtime",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/86bb2639fcc8a24f96db14fcf3299bd70450bddb"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "8771cbdeb434af40e3b468d2202d263c2f9ea821",
+    "sha_short": "8771cbd",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T19:05:13Z",
+    "message": "Add Jint JavaScript runtime dependency",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/8771cbdeb434af40e3b468d2202d263c2f9ea821"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "0a30d07e8ac5c5c798ee6795c3afeb39947bc600",
+    "sha_short": "0a30d07",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T18:57:46Z",
+    "message": "Refine compact browser chrome and fix menu lifetime",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/0a30d07e8ac5c5c798ee6795c3afeb39947bc600"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "64981175b177e0f2eeb19fd9299301c3b633b1bb",
+    "sha_short": "6498117",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T18:35:52Z",
+    "message": "Document Caveman and Ponytail preferences",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/64981175b177e0f2eeb19fd9299301c3b633b1bb"
+  },
+  {
+    "repo": "QWeb",
+    "branch": "main",
+    "sha": "cf7bb81d0b6bdd102f8162f85fb32237f2f98c4e",
+    "sha_short": "cf7bb81",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-20T18:35:52Z",
+    "message": "Align browser toolbar controls vertically",
+    "url": "https://github.com/havaianasdestruido/QWeb/commit/cf7bb81d0b6bdd102f8162f85fb32237f2f98c4e"
+  },
+  {
     "repo": "Rbx2Source-enhanced",
     "branch": "experimental",
     "sha": "59424a8234b5e3f51443c82b3f3242557fbdb30c",
@@ -86171,6 +87051,206 @@
   },
   {
     "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "65adaa6d532ba722f1a0b69831250ee0b53e4d92",
+    "sha_short": "65adaa6",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:35:59Z",
+    "message": "fix: canonical URLs and index all docs pages",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/65adaa6d532ba722f1a0b69831250ee0b53e4d92"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "22638e664ffd5239c5758f38e8f5b824d794ea2f",
+    "sha_short": "22638e6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-11T20:44:22Z",
+    "message": "Merge pull request #23 from havaianasdestruido/arena/20186845-steamlogger",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/22638e664ffd5239c5758f38e8f5b824d794ea2f"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "6730a0ff7a9c80f054b756c4eb6892a1d93fd6b5",
+    "sha_short": "6730a0f",
+    "author": "havaianasdestruido",
+    "date": "2026-11-11T20:43:10Z",
+    "message": "Add multi-platform build workflow for Linux, Windows, and Windows 7 x64",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/6730a0ff7a9c80f054b756c4eb6892a1d93fd6b5"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "27be24b35c5fbbea78efec3d3bac175fec0fe215",
+    "sha_short": "27be24b",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-11T14:16:28Z",
+    "message": "Merge pull request #22 from havaianasdestruido/bolt-summary-ownership-15422741638795557639",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/27be24b35c5fbbea78efec3d3bac175fec0fe215"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "511ce449ba61a24d255597b6fd2a1f38aa7aaa59",
+    "sha_short": "511ce44",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-11-10T20:24:55Z",
+    "message": "⚡ Bolt: Eliminate string cloning in summary_to_current_game",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/511ce449ba61a24d255597b6fd2a1f38aa7aaa59"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "c5950e2e890a9a10b1bd509872611583b162c264",
+    "sha_short": "c5950e2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-08T23:27:18Z",
+    "message": "Merge pull request #21 from havaianasdestruido/bolt-arc-friends-cache-16653184239331325986",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/c5950e2e890a9a10b1bd509872611583b162c264"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "57991852e89f86c025bec9e13465fb94f2481a21",
+    "sha_short": "5799185",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-11-08T19:02:36Z",
+    "message": "⚡ Bolt: Use `Arc<[u64]>` for friends cache to eliminate Vec cloning overhead",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/57991852e89f86c025bec9e13465fb94f2481a21"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "63db3211e1e46d85945bbfdf5fa1965ecf0a9cb2",
+    "sha_short": "63db321",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-07T16:58:09Z",
+    "message": "Merge pull request #20 from havaianasdestruido/bolt/cache-friends-list-1064948716952721634",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/63db3211e1e46d85945bbfdf5fa1965ecf0a9cb2"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "807bd77d477294b0eff92000b9eee9511f594897",
+    "sha_short": "807bd77",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-11-07T16:55:53Z",
+    "message": "feat: cache Steam friend list API requests",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/807bd77d477294b0eff92000b9eee9511f594897"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "82fb86ccd3b9ed0244bc84fdcc919a9757471f0c",
+    "sha_short": "82fb86c",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-03T14:35:52Z",
+    "message": "Merge pull request #19 from havaianasdestruido/arena/cccfc3c1-steamlogger",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/82fb86ccd3b9ed0244bc84fdcc919a9757471f0c"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "fd65516359620b51becb7dd9e2c4a28ce635c728",
+    "sha_short": "fd65516",
+    "author": "google-labs-jules[bot]",
+    "date": "2026-10-11T14:23:46Z",
+    "message": "Prevent unnecessary disk I/O and allocations",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/fd65516359620b51becb7dd9e2c4a28ce635c728"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "e3c708f8e083e804030d990e3f6569f4ea36556d",
+    "sha_short": "e3c708f",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-02T23:43:17Z",
+    "message": "Merge pull request #3 from havaianasdestruido/imgbot",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/e3c708f8e083e804030d990e3f6569f4ea36556d"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "d675d2e036341813334584f40cf43b5e50feea04",
+    "sha_short": "d675d2e",
+    "author": "ImgBotApp",
+    "date": "2026-10-02T19:40:17Z",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/d675d2e036341813334584f40cf43b5e50feea04"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "5f67195168a42c86a6114f030a77ed7851c33eae",
+    "sha_short": "5f67195",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-02T19:39:57Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/01a0fd79-steamlogger",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/5f67195168a42c86a6114f030a77ed7851c33eae"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "ed8f729bf205f73fd6ae9e02b7fcaebf9943d8d0",
+    "sha_short": "ed8f729",
+    "author": "havaianasdestruido",
+    "date": "2026-10-02T19:32:23Z",
+    "message": "docs: address review feedback on the documentation site",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/ed8f729bf205f73fd6ae9e02b7fcaebf9943d8d0"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "00a1d0df6adb9c3e0dc70cc165b7ec213b85aa8b",
+    "sha_short": "00a1d0d",
+    "author": "Arena Agent",
+    "date": "2026-10-02T17:05:54Z",
+    "message": "docs: add full Docusaurus documentation site",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/00a1d0df6adb9c3e0dc70cc165b7ec213b85aa8b"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "2060c881b6becea30e93f7829a0c710d593e5a4b",
+    "sha_short": "2060c88",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T01:10:24Z",
+    "message": "Set imgbot schedule to weekly",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/2060c881b6becea30e93f7829a0c710d593e5a4b"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "691928a661d6007cfed2a4e4e4ba95579315dbf3",
+    "sha_short": "691928a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T00:38:09Z",
+    "message": "Add .imgbotconfig for aggressive image compression",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/691928a661d6007cfed2a4e4e4ba95579315dbf3"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "9c8a57e96a64ec2d9bd9b70d7d6a823276c4d6fe",
+    "sha_short": "9c8a57e",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-20T20:14:06Z",
+    "message": "docs: add star history chart",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9c8a57e96a64ec2d9bd9b70d7d6a823276c4d6fe"
+  },
+  {
+    "repo": "steamlogger",
+    "branch": "arena/f783990a-steamlogger",
+    "sha": "c87f09b961df51f76c3d70ef350615b309fa1f6f",
+    "sha_short": "c87f09b",
+    "author": "Pato (new acc)",
+    "date": "2026-09-18T00:47:31Z",
+    "message": "Add MIT License",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/c87f09b961df51f76c3d70ef350615b309fa1f6f"
+  },
+  {
+    "repo": "steamlogger",
     "branch": "arena/01a0fd79-steamlogger",
     "sha": "ed8f729bf205f73fd6ae9e02b7fcaebf9943d8d0",
     "sha_short": "ed8f729",
@@ -86898,176 +87978,6 @@
     "date": "2026-10-02T23:43:17Z",
     "message": "Merge pull request #3 from havaianasdestruido/imgbot",
     "url": "https://github.com/havaianasdestruido/steamlogger/commit/e3c708f8e083e804030d990e3f6569f4ea36556d"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "57991852e89f86c025bec9e13465fb94f2481a21",
-    "sha_short": "5799185",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-11-08T19:02:36Z",
-    "message": "⚡ Bolt: Use `Arc<[u64]>` for friends cache to eliminate Vec cloning overhead",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/57991852e89f86c025bec9e13465fb94f2481a21"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "63db3211e1e46d85945bbfdf5fa1965ecf0a9cb2",
-    "sha_short": "63db321",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-07T16:58:09Z",
-    "message": "Merge pull request #20 from havaianasdestruido/bolt/cache-friends-list-1064948716952721634",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/63db3211e1e46d85945bbfdf5fa1965ecf0a9cb2"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "807bd77d477294b0eff92000b9eee9511f594897",
-    "sha_short": "807bd77",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-11-07T16:55:53Z",
-    "message": "feat: cache Steam friend list API requests",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/807bd77d477294b0eff92000b9eee9511f594897"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "82fb86ccd3b9ed0244bc84fdcc919a9757471f0c",
-    "sha_short": "82fb86c",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-03T14:35:52Z",
-    "message": "Merge pull request #19 from havaianasdestruido/arena/cccfc3c1-steamlogger",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/82fb86ccd3b9ed0244bc84fdcc919a9757471f0c"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "d1d7f94a1ad77a65e2496c499e3542ccad2dfe15",
-    "sha_short": "d1d7f94",
-    "author": "havaianasdestruido",
-    "date": "2026-11-03T14:34:38Z",
-    "message": "Document integration and add Rust regression checks",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/d1d7f94a1ad77a65e2496c499e3542ccad2dfe15"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "031a7ab2e03865885422ff3dcbba963088795ae4",
-    "sha_short": "031a7ab",
-    "author": "havaianasdestruido",
-    "date": "2026-11-03T14:32:47Z",
-    "message": "Merge commit 'a2ccf89a581e20c867688ece4d074db32bebd0fc' into arena/cccfc3c1-steamlogger",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/031a7ab2e03865885422ff3dcbba963088795ae4"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "80770e75dc9000b7ece501283054913947da9873",
-    "sha_short": "80770e7",
-    "author": "havaianasdestruido",
-    "date": "2026-11-03T14:32:37Z",
-    "message": "Merge commit 'da63afce1905635b901bc16af104022937168df1' into arena/cccfc3c1-steamlogger",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/80770e75dc9000b7ece501283054913947da9873"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "a2ccf89a581e20c867688ece4d074db32bebd0fc",
-    "sha_short": "a2ccf89",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-11-03T12:26:21Z",
-    "message": "⚡ Bolt: Avoid string allocations for irrelevant friends",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/a2ccf89a581e20c867688ece4d074db32bebd0fc"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "9d5564c92913d9e8f0fdd2f520037b15d383e7c1",
-    "sha_short": "9d5564c",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-02T19:43:11Z",
-    "message": "Merge pull request #17 from havaianasdestruido/bolt/a2s-heap-allocations-16986377213244292069",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9d5564c92913d9e8f0fdd2f520037b15d383e7c1"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "7925fe8f16945639350c50bee0ba71fe1734d539",
-    "sha_short": "7925fe8",
-    "author": "google-labs-jules[bot]",
-    "date": "2026-11-02T12:50:45Z",
-    "message": "Eliminate heap allocations in A2S server queries",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/7925fe8f16945639350c50bee0ba71fe1734d539"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "2060c881b6becea30e93f7829a0c710d593e5a4b",
-    "sha_short": "2060c88",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-21T01:10:24Z",
-    "message": "Set imgbot schedule to weekly",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/2060c881b6becea30e93f7829a0c710d593e5a4b"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "691928a661d6007cfed2a4e4e4ba95579315dbf3",
-    "sha_short": "691928a",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-21T00:38:09Z",
-    "message": "Add .imgbotconfig for aggressive image compression",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/691928a661d6007cfed2a4e4e4ba95579315dbf3"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "9c8a57e96a64ec2d9bd9b70d7d6a823276c4d6fe",
-    "sha_short": "9c8a57e",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-09-20T20:14:06Z",
-    "message": "docs: add star history chart",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/9c8a57e96a64ec2d9bd9b70d7d6a823276c4d6fe"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "c87f09b961df51f76c3d70ef350615b309fa1f6f",
-    "sha_short": "c87f09b",
-    "author": "Pato (new acc)",
-    "date": "2026-09-18T00:47:31Z",
-    "message": "Add MIT License",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/c87f09b961df51f76c3d70ef350615b309fa1f6f"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "da63afce1905635b901bc16af104022937168df1",
-    "sha_short": "da63afc",
-    "author": "Pato (new acc)",
-    "date": "2026-08-14T22:37:24Z",
-    "message": "Tolerate brief missing Steam game polls",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/da63afce1905635b901bc16af104022937168df1"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "a4e4ac867419af19c733597ae638403b6a773526",
-    "sha_short": "a4e4ac8",
-    "author": "havaianasdestruido",
-    "date": "2026-08-10T20:46:34Z",
-    "message": "feat: implement session tracking with friends, lobby and map enrichment",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/a4e4ac867419af19c733597ae638403b6a773526"
-  },
-  {
-    "repo": "steamlogger",
-    "branch": "bolt-arc-friends-cache-16653184239331325986",
-    "sha": "42a8dbd8c7833c1dfebaca6544170e41437a1686",
-    "sha_short": "42a8dbd",
-    "author": "havaianasdestruido",
-    "date": "2026-08-10T20:40:19Z",
-    "message": "chore: scaffold steamlogger crate with module contracts",
-    "url": "https://github.com/havaianasdestruido/steamlogger/commit/42a8dbd8c7833c1dfebaca6544170e41437a1686"
   },
   {
     "repo": "terminal-win7",
@@ -93941,6 +94851,206 @@
   },
   {
     "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "40536554ce95513ae364f27408e33ce3e339daed",
+    "sha_short": "4053655",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:32:48Z",
+    "message": "bench(browser): opt-in GPU/WebRTC launch flags per suite",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/40536554ce95513ae364f27408e33ce3e339daed"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "0acff027d44c8b05e062bc553efc9cbb9bd4a39f",
+    "sha_short": "0acff02",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:58:48Z",
+    "message": "ci: annotate the full browser-bench log tail on failure",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/0acff027d44c8b05e062bc553efc9cbb9bd4a39f"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "bd4cc0739ab5a6e970b19dbf2e4c2eb856c03371",
+    "sha_short": "bd4cc07",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:54:03Z",
+    "message": "ci: annotate browser bench failures like the test job",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/bd4cc0739ab5a6e970b19dbf2e4c2eb856c03371"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "49c4de10e17537652741178d01c25247c10e0172",
+    "sha_short": "49c4de1",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:48:01Z",
+    "message": "test: run vitest with pool 'forks' so process.cpuUsage() assertions are isolated",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/49c4de10e17537652741178d01c25247c10e0172"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "e856c6897bbca50abfb1b520614c68ef2181dea0",
+    "sha_short": "e856c68",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:43:05Z",
+    "message": "ci: surface npm test failures as ::error:: annotations",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/e856c6897bbca50abfb1b520614c68ef2181dea0"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "9e024cd14c98a3e213beda9f430b19d1aaf42841",
+    "sha_short": "9e024cd",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:36:06Z",
+    "message": "docs(phase0): accept ADR-0005-0009, close Spike B checkbox, refresh caveats",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/9e024cd14c98a3e213beda9f430b19d1aaf42841"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "c6a9cf33d74426688324696efc6af4336371cc6c",
+    "sha_short": "c6a9cf3",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:32:55Z",
+    "message": "docs(spikes): Spike F report; ADR-0009 Accepted with evidence",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c6a9cf33d74426688324696efc6af4336371cc6c"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "c8673f97c3cea7812235caff5c2411ab4c26f339",
+    "sha_short": "c8673f9",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:28:21Z",
+    "message": "bench(terminal): Spike F suite — WebGPU glyph atlas vs Canvas2D vs xterm.js",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c8673f97c3cea7812235caff5c2411ab4c26f339"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "4e5aab018db50efb8c1987abc8fe979ea1045830",
+    "sha_short": "4e5aab0",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:09:20Z",
+    "message": "bench(net): drop superseded 170500Z recording (171500Z is the clean-stamp run)",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/4e5aab018db50efb8c1987abc8fe979ea1045830"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "fe50fa73b141d13e2272586c8901dcfacb031a61",
+    "sha_short": "fe50fa7",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:09:08Z",
+    "message": "docs(spikes): Spike E report; ADR-0008 Accepted with evidence",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/fe50fa73b141d13e2272586c8901dcfacb031a61"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "fa170765fa7a2fddba59d8f63deb6c5964c1f288",
+    "sha_short": "fa17076",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-21T16:09:29Z",
+    "message": "Merge pull request #8 from havaianasdestruido/arena/d4e1e4cc-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/fa170765fa7a2fddba59d8f63deb6c5964c1f288"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "4109519f2e3ed3a40f99d4ab892c647d6f428994",
+    "sha_short": "4109519",
+    "author": "havaianasdestruido",
+    "date": "2026-11-21T16:07:07Z",
+    "message": "web: host the demo on GitHub Pages",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/4109519f2e3ed3a40f99d4ab892c647d6f428994"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "e5050ce57e40a0f7862726b23e46d6863847262d",
+    "sha_short": "e5050ce",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-21T16:03:08Z",
+    "message": "Merge pull request #7 from havaianasdestruido/arena/a4978d81-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/e5050ce57e40a0f7862726b23e46d6863847262d"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "bc4482086d70e69071ed162d4732f37409582710",
+    "sha_short": "bc44820",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T17:00:51Z",
+    "message": "Integrate browser SMP, transactional sector storage and MMU/loader hardening",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/bc4482086d70e69071ed162d4732f37409582710"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "27b89e622eb8c474629d4b8351529a4c32b16bd7",
+    "sha_short": "27b89e6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-20T16:27:40Z",
+    "message": "Merge pull request #6 from havaianasdestruido/arena/3e53c530-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/27b89e622eb8c474629d4b8351529a4c32b16bd7"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "82c0107b28460a9beff31b79ac05194d86f2ae33",
+    "sha_short": "82c0107",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T16:06:30Z",
+    "message": "fix: address CodeRabbit review findings",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/82c0107b28460a9beff31b79ac05194d86f2ae33"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "3fb142b81e6c9999ddea6402a8efb53c1e02649f",
+    "sha_short": "3fb142b",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "docs: describe current architecture and remaining risks",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/3fb142b81e6c9999ddea6402a8efb53c1e02649f"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "1bd1887b5c8b9c24f9805297708f3da905cf4730",
+    "sha_short": "1bd1887",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "fix(bench): suppress invalid comparisons and report dispersion",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/1bd1887b5c8b9c24f9805297708f3da905cf4730"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "b829177c8e88f07a71d215973ce3e5af111f41d9",
+    "sha_short": "b829177",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "test(jit): execute division edge cases in both JIT tiers",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/b829177c8e88f07a71d215973ce3e5af111f41d9"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c1b2613b-wasmnux-v2",
+    "sha": "65b29d009ad6871950ccaad99c62b1414fd2891f",
+    "sha_short": "65b29d0",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "fix(smp): bound worker execution and clean up on timeout",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/65b29d009ad6871950ccaad99c62b1414fd2891f"
+  },
+  {
+    "repo": "WasmNUX-v2",
     "branch": "arena/c8b03ef5-wasmnux-v2",
     "sha": "9afc28e4f175b452aa2e11dff3c2c222750f7fed",
     "sha_short": "9afc28e",
@@ -94038,6 +95148,206 @@
     "date": "2026-11-28T21:58:28Z",
     "message": "perf(jit): index region block targets in codegen O(B^2) -> O(B)",
     "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/8fd782983a15f50cda27feda25bdc8391669beff"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "702573b45550a312b8f15a1768c346e03e0b97a4",
+    "sha_short": "702573b",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:39:28Z",
+    "message": "docs: regenerate kpi/latest.md from a full Node-suite record",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/702573b45550a312b8f15a1768c346e03e0b97a4"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "d0bbe035c1cef6fd8a5f8ced0897baaa11e75a9e",
+    "sha_short": "d0bbe03",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:39:28Z",
+    "message": "docs: Phase 0 KPI status - a number or owning phase for every row",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/d0bbe035c1cef6fd8a5f8ced0897baaa11e75a9e"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "504a6475078729d128ab535a97f391c153621fc8",
+    "sha_short": "504a647",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:33:13Z",
+    "message": "style: prettier for workload build driver and README",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/504a6475078729d128ab535a97f391c153621fc8"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "890da94ab31d60d78366be7f1454953633f83657",
+    "sha_short": "890da94",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:28:58Z",
+    "message": "docs: spikes README environment caveats updated",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/890da94ab31d60d78366be7f1454953633f83657"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "bb80a3a3828e8d55c0a71c61b983462621285de2",
+    "sha_short": "bb80a3a",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:28:58Z",
+    "message": "docs: ROADMAP Phase 0 checkboxes - all spikes and harness",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/bb80a3a3828e8d55c0a71c61b983462621285de2"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "62386addfa45b92662aa7214f8542fff87bc8504",
+    "sha_short": "62386ad",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:28:57Z",
+    "message": "docs: ADR status flips on spike evidence",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/62386addfa45b92662aa7214f8542fff87bc8504"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "c60a3c62e1ade5a7ce5f84e753f4f43213f98916",
+    "sha_short": "c60a3c6",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:24:16Z",
+    "message": "harness: standard workload results",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c60a3c62e1ade5a7ce5f84e753f4f43213f98916"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "f6abf89f188608355ee81bfdd255af2ad189c7ff",
+    "sha_short": "f6abf89",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:24:16Z",
+    "message": "harness: standard benchmark suite (CoreMark/Dhrystone/boot)",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/f6abf89f188608355ee81bfdd255af2ad189c7ff"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "6e717ecf3b4e6d29940bb2acc7d3cd5bb593f39a",
+    "sha_short": "6e717ec",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:24:16Z",
+    "message": "harness: CoreMark, Dhrystone and boot-probe guest workloads",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/6e717ecf3b4e6d29940bb2acc7d3cd5bb593f39a"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "f47d14d51e69f4f2b14f3912ef212f4700776645",
+    "sha_short": "f47d14d",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T16:50:59Z",
+    "message": "spike e: report names the committed results file",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/f47d14d51e69f4f2b14f3912ef212f4700776645"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "e5050ce57e40a0f7862726b23e46d6863847262d",
+    "sha_short": "e5050ce",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-21T16:03:08Z",
+    "message": "Merge pull request #7 from havaianasdestruido/arena/a4978d81-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/e5050ce57e40a0f7862726b23e46d6863847262d"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "bc4482086d70e69071ed162d4732f37409582710",
+    "sha_short": "bc44820",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T17:00:51Z",
+    "message": "Integrate browser SMP, transactional sector storage and MMU/loader hardening",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/bc4482086d70e69071ed162d4732f37409582710"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "27b89e622eb8c474629d4b8351529a4c32b16bd7",
+    "sha_short": "27b89e6",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-20T16:27:40Z",
+    "message": "Merge pull request #6 from havaianasdestruido/arena/3e53c530-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/27b89e622eb8c474629d4b8351529a4c32b16bd7"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "82c0107b28460a9beff31b79ac05194d86f2ae33",
+    "sha_short": "82c0107",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T16:06:30Z",
+    "message": "fix: address CodeRabbit review findings",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/82c0107b28460a9beff31b79ac05194d86f2ae33"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "3fb142b81e6c9999ddea6402a8efb53c1e02649f",
+    "sha_short": "3fb142b",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "docs: describe current architecture and remaining risks",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/3fb142b81e6c9999ddea6402a8efb53c1e02649f"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "1bd1887b5c8b9c24f9805297708f3da905cf4730",
+    "sha_short": "1bd1887",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "fix(bench): suppress invalid comparisons and report dispersion",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/1bd1887b5c8b9c24f9805297708f3da905cf4730"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "b829177c8e88f07a71d215973ce3e5af111f41d9",
+    "sha_short": "b829177",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "test(jit): execute division edge cases in both JIT tiers",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/b829177c8e88f07a71d215973ce3e5af111f41d9"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "65b29d009ad6871950ccaad99c62b1414fd2891f",
+    "sha_short": "65b29d0",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "fix(smp): bound worker execution and clean up on timeout",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/65b29d009ad6871950ccaad99c62b1414fd2891f"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "212c12d952f8db7ac9cef608255c03d50342427b",
+    "sha_short": "212c12d",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T15:27:35Z",
+    "message": "fix(memory): reject address truncation and out-of-bounds access",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/212c12d952f8db7ac9cef608255c03d50342427b"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/c873613f-wasmnux-v2",
+    "sha": "5b4ab04b427ca58ceeb1dbf817ea57798cd26b6b",
+    "sha_short": "5b4ab04",
+    "author": "havaianasdestruido",
+    "date": "2026-11-20T13:44:04Z",
+    "message": "ci: use supported Ubuntu for Chromium tests",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/5b4ab04b427ca58ceeb1dbf817ea57798cd26b6b"
   },
   {
     "repo": "WasmNUX-v2",
@@ -94141,6 +95451,126 @@
   },
   {
     "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "1d1ca450ace389e2c5b15c56c4ccc1c84ff8af41",
+    "sha_short": "1d1ca45",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T17:04:51Z",
+    "message": "feat: add phase zero spike mechanisms and evidence",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/1d1ca450ace389e2c5b15c56c4ccc1c84ff8af41"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "935b43d14135e62ca36dd3342c034710aa9dcdf5",
+    "sha_short": "935b43d",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-03T00:58:45Z",
+    "message": "Merge pull request #12 from havaianasdestruido/arena/c8b03ef5-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/935b43d14135e62ca36dd3342c034710aa9dcdf5"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "9afc28e4f175b452aa2e11dff3c2c222750f7fed",
+    "sha_short": "9afc28e",
+    "author": "havaianasdestruido",
+    "date": "2026-12-03T00:58:33Z",
+    "message": "docs(roadmap): re-audit checkboxes and annotate partial progress",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/9afc28e4f175b452aa2e11dff3c2c222750f7fed"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "38292e2e4cfd2cf7c596f52d1a3970474fef66df",
+    "sha_short": "38292e2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-28T23:25:45Z",
+    "message": "Merge pull request #11 from havaianasdestruido/arena/b907bac7-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/38292e2e4cfd2cf7c596f52d1a3970474fef66df"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "c613393a4a35be5ac0df78fb7bc19e36da2ff9cf",
+    "sha_short": "c613393",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T23:19:54Z",
+    "message": "docs(roadmap): check completed Phase 0 steps and annotate partial items",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c613393a4a35be5ac0df78fb7bc19e36da2ff9cf"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "6c702cbfa7289180c7fe4391d7f3c1a0e9d04678",
+    "sha_short": "6c702cb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-28T22:30:05Z",
+    "message": "Merge pull request #10 from havaianasdestruido/arena/05fe9567-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/6c702cbfa7289180c7fe4391d7f3c1a0e9d04678"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "c33930f765c2a417aa22930b133162a5c03bbde8",
+    "sha_short": "c33930f",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T22:27:20Z",
+    "message": "ci: stop the Pages deploy from failing when Pages was never enabled",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c33930f765c2a417aa22930b133162a5c03bbde8"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "9661beb712d7d1883f24059d53d2519228a41788",
+    "sha_short": "9661beb",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-28T22:20:35Z",
+    "message": "Merge pull request #9 from havaianasdestruido/arena/12e2ba4e-wasmnux-v2",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/9661beb712d7d1883f24059d53d2519228a41788"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "c33383cfe3e2dc62f46a59227cd42019e0af08ca",
+    "sha_short": "c33383c",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T22:09:35Z",
+    "message": "perf(uart): replace O(n^2) shift queue with ring buffer in RX FIFO",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c33383cfe3e2dc62f46a59227cd42019e0af08ca"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "df804ec529e6c0874cf3daf5941e9cbf00d6f54c",
+    "sha_short": "df804ec",
+    "author": "havaianasdestruido",
+    "date": "2026-11-28T22:07:24Z",
+    "message": "perf(jit): track hot candidates and cache index in engine O(N*P) -> O(N)",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/df804ec529e6c0874cf3daf5941e9cbf00d6f54c"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "fee2d04f187c9048b1b1489dd6ee9ac6810f68f5",
+    "sha_short": "fee2d04",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-19T01:27:25Z",
+    "message": "add: ROADMAP.md",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/fee2d04f187c9048b1b1489dd6ee9ac6810f68f5"
+  },
+  {
+    "repo": "WasmNUX-v2",
+    "branch": "arena/f63f6c3e-wasmnux-v2",
+    "sha": "4bca3976a0229ebc55fd3450fc4d9d39208e426c",
+    "sha_short": "4bca397",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-19T01:26:29Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/4bca3976a0229ebc55fd3450fc4d9d39208e426c"
+  },
+  {
+    "repo": "WasmNUX-v2",
     "branch": "arena/f962c21e-wasmnux-v2",
     "sha": "01b2cb1310f94c2db59ddf8c110b78404ff3f2f5",
     "sha_short": "01b2cb1",
@@ -94178,266 +95608,6 @@
     "date": "2026-11-19T01:26:29Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/4bca3976a0229ebc55fd3450fc4d9d39208e426c"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3a448d51-wasmnux-v2",
-    "sha": "b6d7503b958dd8f06c69269b568c0713275641a5",
-    "sha_short": "b6d7503",
-    "author": "WasmNUX Dev",
-    "date": "2026-11-19T19:45:51Z",
-    "message": "review: address Codex findings (P1 lockfile, P1 COW crash consistency, 12 P2)",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/b6d7503b958dd8f06c69269b568c0713275641a5"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3a448d51-wasmnux-v2",
-    "sha": "e71a06b408c58956de176b4ed0e876993937ccc0",
-    "sha_short": "e71a06b",
-    "author": "WasmNUX Dev",
-    "date": "2026-11-19T02:12:04Z",
-    "message": "test(spike-b): remove flaky Atomics.wait handshake race from unit test",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/e71a06b408c58956de176b4ed0e876993937ccc0"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3a448d51-wasmnux-v2",
-    "sha": "f79c5c0c6e5b04179565f5dd5f4ff894ce2acbb4",
-    "sha_short": "f79c5c0",
-    "author": "WasmNUX Dev",
-    "date": "2026-11-19T02:10:17Z",
-    "message": "ci: sync package-lock.json (add @wasmnux/spike-f-terminal workspace entry)",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/f79c5c0c6e5b04179565f5dd5f4ff894ce2acbb4"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3a448d51-wasmnux-v2",
-    "sha": "864f17b2a81e7571cc39a3fec26a561906f58c0f",
-    "sha_short": "864f17b",
-    "author": "WasmNUX Dev",
-    "date": "2026-11-19T02:08:34Z",
-    "message": "Phase 0: spikes A-F, benchmark harness, ADR-0001..0012, CI, KPI calibration",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/864f17b2a81e7571cc39a3fec26a561906f58c0f"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3a448d51-wasmnux-v2",
-    "sha": "fee2d04f187c9048b1b1489dd6ee9ac6810f68f5",
-    "sha_short": "fee2d04",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-19T01:27:25Z",
-    "message": "add: ROADMAP.md",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/fee2d04f187c9048b1b1489dd6ee9ac6810f68f5"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3a448d51-wasmnux-v2",
-    "sha": "4bca3976a0229ebc55fd3450fc4d9d39208e426c",
-    "sha_short": "4bca397",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-19T01:26:29Z",
-    "message": "Initial commit",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/4bca3976a0229ebc55fd3450fc4d9d39208e426c"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "82c0107b28460a9beff31b79ac05194d86f2ae33",
-    "sha_short": "82c0107",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T16:06:30Z",
-    "message": "fix: address CodeRabbit review findings",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/82c0107b28460a9beff31b79ac05194d86f2ae33"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "3fb142b81e6c9999ddea6402a8efb53c1e02649f",
-    "sha_short": "3fb142b",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T15:27:35Z",
-    "message": "docs: describe current architecture and remaining risks",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/3fb142b81e6c9999ddea6402a8efb53c1e02649f"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "1bd1887b5c8b9c24f9805297708f3da905cf4730",
-    "sha_short": "1bd1887",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T15:27:35Z",
-    "message": "fix(bench): suppress invalid comparisons and report dispersion",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/1bd1887b5c8b9c24f9805297708f3da905cf4730"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "b829177c8e88f07a71d215973ce3e5af111f41d9",
-    "sha_short": "b829177",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T15:27:35Z",
-    "message": "test(jit): execute division edge cases in both JIT tiers",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/b829177c8e88f07a71d215973ce3e5af111f41d9"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "65b29d009ad6871950ccaad99c62b1414fd2891f",
-    "sha_short": "65b29d0",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T15:27:35Z",
-    "message": "fix(smp): bound worker execution and clean up on timeout",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/65b29d009ad6871950ccaad99c62b1414fd2891f"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "212c12d952f8db7ac9cef608255c03d50342427b",
-    "sha_short": "212c12d",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T15:27:35Z",
-    "message": "fix(memory): reject address truncation and out-of-bounds access",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/212c12d952f8db7ac9cef608255c03d50342427b"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "5b4ab04b427ca58ceeb1dbf817ea57798cd26b6b",
-    "sha_short": "5b4ab04",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T13:44:04Z",
-    "message": "ci: use supported Ubuntu for Chromium tests",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/5b4ab04b427ca58ceeb1dbf817ea57798cd26b6b"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "acbc4b8359fc0e8d18c4787ccedb4a3104c68bb9",
-    "sha_short": "acbc4b8",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T13:44:04Z",
-    "message": "fix(bench): run browser probes and serve query URLs",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/acbc4b8359fc0e8d18c4787ccedb4a3104c68bb9"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "00245eab2c9f486e43b903c288847ecbafa69386",
-    "sha_short": "00245ea",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T13:36:59Z",
-    "message": "ci: surface browser installation diagnostics",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/00245eab2c9f486e43b903c288847ecbafa69386"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/3e53c530-wasmnux-v2",
-    "sha": "bbd44618fcb3527a9c4741204e9f9bfc9cff315b",
-    "sha_short": "bbd4461",
-    "author": "havaianasdestruido",
-    "date": "2026-11-20T13:35:10Z",
-    "message": "test(web): build and smoke-test the demo in Chromium",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/bbd44618fcb3527a9c4741204e9f9bfc9cff315b"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "c33930f765c2a417aa22930b133162a5c03bbde8",
-    "sha_short": "c33930f",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T22:27:20Z",
-    "message": "ci: stop the Pages deploy from failing when Pages was never enabled",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c33930f765c2a417aa22930b133162a5c03bbde8"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "9661beb712d7d1883f24059d53d2519228a41788",
-    "sha_short": "9661beb",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-28T22:20:35Z",
-    "message": "Merge pull request #9 from havaianasdestruido/arena/12e2ba4e-wasmnux-v2",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/9661beb712d7d1883f24059d53d2519228a41788"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "c33383cfe3e2dc62f46a59227cd42019e0af08ca",
-    "sha_short": "c33383c",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T22:09:35Z",
-    "message": "perf(uart): replace O(n^2) shift queue with ring buffer in RX FIFO",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/c33383cfe3e2dc62f46a59227cd42019e0af08ca"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "df804ec529e6c0874cf3daf5941e9cbf00d6f54c",
-    "sha_short": "df804ec",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T22:07:24Z",
-    "message": "perf(jit): track hot candidates and cache index in engine O(N*P) -> O(N)",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/df804ec529e6c0874cf3daf5941e9cbf00d6f54c"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "44b73ea6cb10da649140c001798ae1c889a42fdc",
-    "sha_short": "44b73ea",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T22:01:56Z",
-    "message": "perf(wasm): index module imports, types, and functions O(n^2) -> O(n)",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/44b73ea6cb10da649140c001798ae1c889a42fdc"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "8fd782983a15f50cda27feda25bdc8391669beff",
-    "sha_short": "8fd7829",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T21:58:28Z",
-    "message": "perf(jit): index region block targets in codegen O(B^2) -> O(B)",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/8fd782983a15f50cda27feda25bdc8391669beff"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "0d31cb6bd5647ac18df2ad0ad9ab71568e3bd112",
-    "sha_short": "0d31cb6",
-    "author": "havaianasdestruido",
-    "date": "2026-11-28T21:54:41Z",
-    "message": "perf(jit): reduce CFG discovery and splitting O(B^2 + L^2) -> O(B log B + L)",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/0d31cb6bd5647ac18df2ad0ad9ab71568e3bd112"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "fa170765fa7a2fddba59d8f63deb6c5964c1f288",
-    "sha_short": "fa17076",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-21T16:09:29Z",
-    "message": "Merge pull request #8 from havaianasdestruido/arena/d4e1e4cc-wasmnux-v2",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/fa170765fa7a2fddba59d8f63deb6c5964c1f288"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "4109519f2e3ed3a40f99d4ab892c647d6f428994",
-    "sha_short": "4109519",
-    "author": "havaianasdestruido",
-    "date": "2026-11-21T16:07:07Z",
-    "message": "web: host the demo on GitHub Pages",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/4109519f2e3ed3a40f99d4ab892c647d6f428994"
-  },
-  {
-    "repo": "WasmNUX-v2",
-    "branch": "arena/05fe9567-wasmnux-v2",
-    "sha": "e5050ce57e40a0f7862726b23e46d6863847262d",
-    "sha_short": "e5050ce",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-21T16:03:08Z",
-    "message": "Merge pull request #7 from havaianasdestruido/arena/a4978d81-wasmnux-v2",
-    "url": "https://github.com/havaianasdestruido/WasmNUX-v2/commit/e5050ce57e40a0f7862726b23e46d6863847262d"
   },
   {
     "repo": "WebRadioFM",
@@ -94641,6 +95811,126 @@
   },
   {
     "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "10f0b22e8037265a18d0a2d3b17756d6c6867fa8",
+    "sha_short": "10f0b22",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:31:08Z",
+    "message": "fix(docs): point canonical URLs at pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/10f0b22e8037265a18d0a2d3b17756d6c6867fa8"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "b0e6ec28d095c210f1a62aeb8ebf39199723e12a",
+    "sha_short": "b0e6ec2",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-11-29T14:15:43Z",
+    "message": "Merge pull request #2 from havaianasdestruido/arena/bd441769-webradiofm",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/b0e6ec28d095c210f1a62aeb8ebf39199723e12a"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "730f4b4e11d715c1ac091b8195610d03ceb7e2ec",
+    "sha_short": "730f4b4",
+    "author": "Arena Agent",
+    "date": "2026-11-29T14:08:05Z",
+    "message": "perf(startup): remove discarded per-song album-art decode (O(n) -> O(1))",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/730f4b4e11d715c1ac091b8195610d03ceb7e2ec"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "b89161ac4c1bcaf43a4710ae987357bc0ad5f2ed",
+    "sha_short": "b89161a",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-10-02T19:27:18Z",
+    "message": "Merge pull request #1 from havaianasdestruido/arena/01a0fd79-webradiofm",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/b89161ac4c1bcaf43a4710ae987357bc0ad5f2ed"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "36681f09e25e00179a3c7f46e86312e4ffdfef51",
+    "sha_short": "36681f0",
+    "author": "havaianasdestruido",
+    "date": "2026-10-02T19:26:04Z",
+    "message": "fix: address documentation review feedback",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/36681f09e25e00179a3c7f46e86312e4ffdfef51"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "9f9470c45f869990df8e68862ebc8aa837d1e1ba",
+    "sha_short": "9f9470c",
+    "author": "havaianasdestruido",
+    "date": "2026-10-02T17:01:14Z",
+    "message": "docs: add comprehensive Docusaurus site",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/9f9470c45f869990df8e68862ebc8aa837d1e1ba"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "1e70f18caeda9c7a42e70c712a4bfa0cce8f7819",
+    "sha_short": "1e70f18",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T01:10:18Z",
+    "message": "Set imgbot schedule to weekly",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/1e70f18caeda9c7a42e70c712a4bfa0cce8f7819"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "ad06cb4619c7840b52a4cd1e355a58ecb0134b4b",
+    "sha_short": "ad06cb4",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-09-21T00:38:15Z",
+    "message": "Add .imgbotconfig for aggressive image compression",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/ad06cb4619c7840b52a4cd1e355a58ecb0134b4b"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "142be646fcd0a5650a0f2ee9b903151f4e3e0d87",
+    "sha_short": "142be64",
+    "author": "Pato (new acc)",
+    "date": "2026-09-18T00:48:45Z",
+    "message": "Add MIT License",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/142be646fcd0a5650a0f2ee9b903151f4e3e0d87"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "arena/045505fb-webradiofm",
+    "sha": "1ecebdac3ec475838a1827ac60e9d691f199e77e",
+    "sha_short": "1ecebda",
+    "author": "UltimateQuack",
+    "date": "2026-05-16T21:34:22Z",
+    "message": "wip: test",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/1ecebdac3ec475838a1827ac60e9d691f199e77e"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "main",
+    "sha": "4f1bad85a1107ebc66a356de8631409fe2b898ee",
+    "sha_short": "4f1bad8",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-22T15:33:06Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/045505fb-webradiofm",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/4f1bad85a1107ebc66a356de8631409fe2b898ee"
+  },
+  {
+    "repo": "WebRadioFM",
+    "branch": "main",
+    "sha": "10f0b22e8037265a18d0a2d3b17756d6c6867fa8",
+    "sha_short": "10f0b22",
+    "author": "havaianasdestruido",
+    "date": "2026-12-22T15:31:08Z",
+    "message": "fix(docs): point canonical URLs at pato.is-a.dev",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/10f0b22e8037265a18d0a2d3b17756d6c6867fa8"
+  },
+  {
+    "repo": "WebRadioFM",
     "branch": "main",
     "sha": "b0e6ec28d095c210f1a62aeb8ebf39199723e12a",
     "sha_short": "b0e6ec2",
@@ -94718,26 +96008,6 @@
     "date": "2026-09-18T00:48:45Z",
     "message": "Add MIT License",
     "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/142be646fcd0a5650a0f2ee9b903151f4e3e0d87"
-  },
-  {
-    "repo": "WebRadioFM",
-    "branch": "main",
-    "sha": "1ecebdac3ec475838a1827ac60e9d691f199e77e",
-    "sha_short": "1ecebda",
-    "author": "UltimateQuack",
-    "date": "2026-05-16T21:34:22Z",
-    "message": "wip: test",
-    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/1ecebdac3ec475838a1827ac60e9d691f199e77e"
-  },
-  {
-    "repo": "WebRadioFM",
-    "branch": "main",
-    "sha": "6fa149b2644f1ea838e81abe12cb247f76e91a48",
-    "sha_short": "6fa149b",
-    "author": "UltimateQuack",
-    "date": "2026-05-16T21:31:49Z",
-    "message": "Patch XAP to WP 8.0 format post-build for deploy compat",
-    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/6fa149b2644f1ea838e81abe12cb247f76e91a48"
   },
   {
     "repo": "webXash-gamepad",
