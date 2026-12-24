@@ -1,6 +1,14 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 427,
+    "sha": "5fde74843eaa6c6519c86c57cf826224527c2674",
+    "sha_short": "5fde748",
+    "message": "build(deps): bump es-toolkit from 1.52.0 to 1.54.0 in /website",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5fde74843eaa6c6519c86c57cf826224527c2674"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 425,
     "sha": "f037e613ca459861f884da2978e7fa1c008597a9",
     "sha_short": "f037e61",

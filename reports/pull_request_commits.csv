@@ -1,4 +1,5 @@
 repo,pr_number,sha,sha_short,message,url
+FNF-Phoenix-Engine,427,5fde74843eaa6c6519c86c57cf826224527c2674,5fde748,build(deps): bump es-toolkit from 1.52.0 to 1.54.0 in /website,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5fde74843eaa6c6519c86c57cf826224527c2674
 FNF-Phoenix-Engine,425,f037e613ca459861f884da2978e7fa1c008597a9,f037e61,build(deps): bump http-cache-semantics from 4.2.0 to 4.3.0 in /website,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f037e613ca459861f884da2978e7fa1c008597a9
 FNF-Phoenix-Engine,424,5a17f4738d4c9849f73cf1e4d5fa80579f69715b,5a17f47,build(deps): bump semver from 6.3.1 to 6.3.2 in /website,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5a17f4738d4c9849f73cf1e4d5fa80579f69715b
 FNF-Phoenix-Engine,426,f77b44e209f44f0eb7a31042aa844881dd57fe70,f77b44e,fix: keep every indexable page self-canonical and noindex the 404 shell,https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f77b44e209f44f0eb7a31042aa844881dd57fe70
