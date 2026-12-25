@@ -4,7 +4,7 @@
 
 > fka\. PatoFlamejantetv\/UltimateQuack average SNCA enjoyer programming nerd @PatoFlamejanteTV
 
-**Generated:** 2026-12-24 04:09:18 UTC
+**Generated:** 2026-12-25 03:53:21 UTC
 **Public Repositories:** 187
 
 ---
@@ -13,10 +13,10 @@
 
 - ## [FNF\-Phoenix\-Engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine>) `🍴 Fork | 🗃️ Template`
   > Phoenix Engine is an enhanced fork of JSE, which in turn is a fork of Psych but
-  > ⭐ 7 | 🍴 0 | 👀 7 | 🐛 3 open issues | 💻 Haxe | 📅 Created: 2026-04-23 | 🔄 Updated: 2026-12-16
+  > ⭐ 7 | 🍴 0 | 👀 7 | 🐛 0 open issues | 💻 Haxe | 📅 Created: 2026-04-23 | 🔄 Updated: 2026-12-16
 
   - 🔗 Forked from: [JordanSantiagoYT\/FNF\-JS\-Engine](<https://github.com/JordanSantiagoYT/FNF-JS-Engine>)
-    - ### 🌿 Branches (17)
+    - ### 🌿 Branches (14)
       - [arena\/b86b28ba\-fnf\-phoenix\-engine](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/tree/arena/b86b28ba-fnf-phoenix-engine>) — HEAD: `b55ef23`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b86b28ba-fnf-phoenix-engine>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commits/arena/b86b28ba-fnf-phoenix-engine>)
@@ -343,27 +343,33 @@
           - [b5d7f2a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b5d7f2a8a4ae625fb7f05508a22471024e7f0026>) Merge branch 'main' into arena\/fe7cb904\-fnf\-phoenix\-engine — PatoFlamejanteTV (2026\-11\-14)
           - [b47629c](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b47629ceeaaab60e579ef63b18709b2b610e9163>) feat\: window mode \/ fullscreen on start \(Windowed \/ Borderless \/ Fullscr — PatoFlamejanteTV (2026\-11\-14)
           - [1d21b57](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1d21b57a0c5d0e30b578cdd7235ec9d8876cae3e>) Merge origin\/main into arena\/8f8ddec5\-fnf\-phoenix\-engine — Arena Agent (2026\-11\-14)
-      - …and 9 more — [View all branches](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/branches>)
+      - …and 6 more — [View all branches](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
       - **Closed Issues** (0)
 
     - ### 🔀 Pull Requests
-      - **Open PRs** (3)
-        - 🟢 Open [\#427 build\(deps\)\: bump es\-toolkit from 1\.52\.0 to 1\.54\.0 in \/websi](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/427>) — dependabot (2026\-12\-23) `dependabot/npm_and_yarn/website/es-toolkit-1.54.0` → `main`
+      - **Open PRs** (0)
+      - **Closed PRs** (20)
+        - ✅ Merged [\#430 fix\(docs\)\: give every shipped page a pato\.is\-a\.dev canonical](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/430>) — havaianasdestruido (2026\-12\-24) `arena/a1568ccb-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [5058028](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50580282df4cd5a345cb40d634a81e874593214f>) fix\(docs\)\: give every shipped page a pato\.is\-a\.dev canonical
+        - ✅ Merged [\#429 fix\(deps\)\: patch website transitive vulnerabilities](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/429>) — havaianasdestruido (2026\-12\-24) `arena/f8dbdb54-fnf-phoenix-engine` → `main`
+          - 📝 1 commit(s) in this PR
+            - [0edcc1a](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0edcc1a57ca76e10cf59365582636505a99d7a3f>) fix\(deps\)\: patch website transitive vulnerabilities
+        - ✅ Merged [\#427 build\(deps\)\: bump es\-toolkit from 1\.52\.0 to 1\.54\.0 in \/websi](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/427>) — dependabot (2026\-12\-23) `dependabot/npm_and_yarn/website/es-toolkit-1.54.0` → `main`
           - 📝 1 commit(s) in this PR
             - [5fde748](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5fde74843eaa6c6519c86c57cf826224527c2674>) build\(deps\)\: bump es\-toolkit from 1\.52\.0 to 1\.54\.0 in \/websi
-        - 🟢 Open [\#425 build\(deps\)\: bump http\-cache\-semantics from 4\.2\.0 to 4\.3\.0 i](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/425>) — dependabot (2026\-12\-21) `dependabot/npm_and_yarn/website/http-cache-semantics-4.3.0` → `main`
-          - 📝 1 commit(s) in this PR
-            - [f037e61](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f037e613ca459861f884da2978e7fa1c008597a9>) build\(deps\)\: bump http\-cache\-semantics from 4\.2\.0 to 4\.3\.0 i
-        - 🟢 Open [\#424 build\(deps\)\: bump semver from 6\.3\.1 to 6\.3\.2 in \/website](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/424>) — dependabot (2026\-12\-21) `dependabot/npm_and_yarn/website/semver-6.3.2` → `main`
-          - 📝 1 commit(s) in this PR
-            - [5a17f47](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5a17f4738d4c9849f73cf1e4d5fa80579f69715b>) build\(deps\)\: bump semver from 6\.3\.1 to 6\.3\.2 in \/website
-      - **Closed PRs** (20)
         - ✅ Merged [\#426 fix\(docs\)\: keep every indexable page self\-canonical and stop](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/426>) — havaianasdestruido (2026\-12\-22) `arena/47195c82-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [f77b44e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f77b44e209f44f0eb7a31042aa844881dd57fe70>) fix\: keep every indexable page self\-canonical and noindex th
+        - ✅ Merged [\#425 build\(deps\)\: bump http\-cache\-semantics from 4\.2\.0 to 4\.3\.0 i](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/425>) — dependabot (2026\-12\-21) `dependabot/npm_and_yarn/website/http-cache-semantics-4.3.0` → `main`
+          - 📝 1 commit(s) in this PR
+            - [f037e61](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f037e613ca459861f884da2978e7fa1c008597a9>) build\(deps\)\: bump http\-cache\-semantics from 4\.2\.0 to 4\.3\.0 i
+        - ✅ Merged [\#424 build\(deps\)\: bump semver from 6\.3\.1 to 6\.3\.2 in \/website](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/424>) — dependabot (2026\-12\-21) `dependabot/npm_and_yarn/website/semver-6.3.2` → `main`
+          - 📝 1 commit(s) in this PR
+            - [5a17f47](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5a17f4738d4c9849f73cf1e4d5fa80579f69715b>) build\(deps\)\: bump semver from 6\.3\.1 to 6\.3\.2 in \/website
         - ✅ Merged [\#423 fix\(docs\)\: serve canonicals from pato\.is\-a\.dev so the docs g](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/423>) — havaianasdestruido (2026\-12\-13) `arena/8a64c3de-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [815165e](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/815165e963d33f29785a0792122d4c3562dcaf9a>) fix\(docs\)\: publish canonicals on the domain the site is serv
@@ -411,26 +417,6 @@
         - ✅ Merged [\#409 Docs\: fix stale repo tree and package counts](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/409>) — havaianasdestruido (2026\-11\-28) `arena/99405bac-fnf-phoenix-engine` → `main`
           - 📝 1 commit(s) in this PR
             - [b721f7b](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b721f7b146705ddfec3e2cdb8cec95a3a91edb72>) docs\: correct stale repo tree and package counts
-        - ✅ Merged [\#408 Automatically confirm Flash dependency installs](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/408>) — havaianasdestruido (2026\-11\-28) `arena/a08afd70-fnf-phoenix-engine` → `main`
-          - 📝 1 commit(s) in this PR
-            - [74c63e3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/74c63e38595635eee49695430a37e515e3ba92d5>) Automatically confirm Flash dependency installs
-        - ✅ Merged [\#407 Prepare Flash builds across platforms](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/407>) — havaianasdestruido (2026\-11\-28) `arena/a08afd70-fnf-phoenix-engine` → `main`
-          - 📝 1 commit(s) in this PR
-            - [ce489d3](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce489d3fe1ab7b167653beb4f3b7249481a1b357>) Prepare Flash builds across platforms
-        - ✅ Merged [\#406 Add screenshot gallery to README](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/406>) — havaianasdestruido (2026\-11\-28) `arena/f6a0b96e-fnf-phoenix-engine` → `main`
-          - 📝 1 commit(s) in this PR
-            - [f3a1e28](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f3a1e28d082ddc2e91178364d865f8c6b7f8d142>) Add screenshot gallery to README
-        - ✅ Merged [\#405 Fix Haxelib cache configuration in CI](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/405>) — havaianasdestruido (2026\-11\-28) `arena/f0866bd3-fnf-phoenix-engine` → `main`
-          - 📝 11 commit(s) in this PR
-            - [5d43d48](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d43d48e3c3b000a28f83b245b8240cfa7c7ec3f>) Fix Haxelib cache configuration in CI
-            - [666d779](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/666d7794b9d48db073520c99149cf00632e7df35>) Expose CI build diagnostics on failures
-            - [6d6e428](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6d6e4289bab7f7e211e70c689aec57d933d6bea6>) Expand CI compiler failure diagnostics
-            - [7a1c555](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7a1c555e590539ccf0c959b935a3a938b46cc9d7>) Surface complete CI failure context
-            - [1b1ea47](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1b1ea47174bd38c691ed312a297881c07c04c8f5>) Invalidate incomplete Haxelib cache entries
-        - ✅ Merged [\#404 Add WIN32MODCHART\: a GDI modchart test song with companion L](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/404>) — havaianasdestruido (2026\-11\-26) `arena/534d8b6b-fnf-phoenix-engine` → `main`
-          - 📝 2 commit(s) in this PR
-            - [281e7f8](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/281e7f8b7b4c6b53e432fe2344ed9b1947dc6083>) feat\(mods\)\: add WIN32MODCHART GDI modchart test song
-            - [161c539](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/161c539154847f0ae93221920d1d4dad35deec86>) win32modchart\: add five companion Lua scripts
 
     - ### 🍴 Forks (0)
 
@@ -442,7 +428,7 @@
 
     - ### 👥 Contributors (30)
       - [@JordanSantiagoYT](<https://github.com/JordanSantiagoYT>) — 1227 commit(s)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 1157 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 1164 commit(s)
       - [@moxie\-coder](<https://github.com/moxie-coder>) — 487 commit(s)
       - [@ShadowMario](<https://github.com/ShadowMario>) — 363 commit(s)
       - [@TheStinkern](<https://github.com/TheStinkern>) — 122 commit(s)
@@ -456,7 +442,7 @@
       - [@google\-labs\-jules\[bot\]](<https://github.com/apps/google-labs-jules>) — 21 commit(s)
       - [@nate902011](<https://github.com/nate902011>) — 21 commit(s)
       - [@SomeGuyWhoLovesCoding](<https://github.com/SomeGuyWhoLovesCoding>) — 19 commit(s)
-      - [@dependabot\[bot\]](<https://github.com/apps/dependabot>) — 15 commit(s)
+      - [@dependabot\[bot\]](<https://github.com/apps/dependabot>) — 18 commit(s)
       - [@nebulazorua](<https://github.com/nebulazorua>) — 15 commit(s)
       - [@arena\-ai\-coding\-agent\[bot\]](<https://github.com/apps/arena-ai-coding-agent>) — 12 commit(s)
       - [@miujoan6952](<https://github.com/miujoan6952>) — 11 commit(s)
@@ -472,10 +458,13 @@
       - [@libauror\-a](<https://github.com/libauror-a>) — 5 commit(s)
       - [@nahiassis](<https://github.com/nahiassis>) — 4 commit(s)
 
-    - ### 🏷️ Releases (12)
+    - ### 🏷️ Releases (13)
+      - [v0\.0\.2\-prerelease](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-prerelease>) — 2026\-12\-24 _(pre-release)_
+        - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-prerelease/FNF-Phoenix-Engine-android.apk>) — 278.19 MB, 0 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-prerelease/FNF-Phoenix-Engine-windows.zip>) — 294.31 MB, 0 downloads
       - [v0\.0\.2\-beta](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-beta>) — 2026\-12\-03 _(pre-release)_
-        - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk>) — 278.04 MB, 18 downloads
-        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip>) — 294.24 MB, 7 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-android.apk>) — 278.04 MB, 19 downloads
+        - 📦 [FNF\-Phoenix\-Engine\-windows\.zip](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-beta/FNF-Phoenix-Engine-windows.zip>) — 294.24 MB, 9 downloads
       - [v0\.0\.2\-prebeta](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-prebeta>) — 2026\-11\-25 _(pre-release)_
       - [v0\.0\.2\-alpha](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-alpha>) — 2026\-11\-21 _(pre-release)_
         - 📦 [FNF\-Phoenix\-Engine\-android\.apk](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/download/v0.0.2-alpha/FNF-Phoenix-Engine-android.apk>) — 275.93 MB, 5 downloads
@@ -495,12 +484,12 @@
       - [First release hell yeah](<https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/pre-pre-pre-alpha>) — 2026\-09\-15
 
     - ### 💻 Languages
-      - `Haxe` — 78.1% (6,469,692 bytes)
+      - `Haxe` — 78.0% (6,469,692 bytes)
       - `Shell` — 4.0% (334,657 bytes)
       - `C++` — 3.9% (322,838 bytes)
       - `Python` — 2.9% (242,764 bytes)
       - `Java` — 2.3% (189,431 bytes)
-      - `JavaScript` — 2.1% (174,990 bytes)
+      - `JavaScript` — 2.2% (181,691 bytes)
       - `Lua` — 2.0% (163,644 bytes)
       - `PowerShell` — 1.7% (140,053 bytes)
       - `C` — 1.3% (110,226 bytes)
@@ -508,13 +497,13 @@
       - `GLSL` — 0.3% (26,166 bytes)
       - `CSS` — 0.1% (8,799 bytes)
       - `Objective-C++` — 0.1% (4,906 bytes)
-      - `HTML` — 0.0% (1,629 bytes)
+      - `HTML` — 0.0% (1,869 bytes)
 
 ---
 
 - ## [CNLeaks](<https://github.com/havaianasdestruido/CNLeaks>) `🗃️ Template`
   > for those who dont want to use torrents\.\.\.
-  > ⭐ 4 | 🍴 17 | 👀 4 | 🐛 0 open issues | 💻 PostScript | 📅 Created: 2026-10-16 | 🔄 Updated: 2026-12-21
+  > ⭐ 4 | 🍴 18 | 👀 4 | 🐛 0 open issues | 💻 PostScript | 📅 Created: 2026-10-16 | 🔄 Updated: 2026-12-21
 
     - ### 🌿 Branches (4)
       - [arena\/a55878c5\-cnleaks](<https://github.com/havaianasdestruido/CNLeaks/tree/arena/a55878c5-cnleaks>) — HEAD: `84cca75`
@@ -585,7 +574,9 @@
           - 📝 1 commit(s) in this PR
             - [cf0e67a](<https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720>) Add TREE\.md\: project file tree with hyperlinks
 
-    - ### 🍴 Forks (17)
+    - ### 🍴 Forks (18)
+      - [malakyasmineiscoding\/CNLeaks](<https://github.com/malakyasmineiscoding/CNLeaks>) — forked on 2026\-12\-24 ⭐ 0
+        - 🌿 Branch: `main`
       - [amogus68plusminus1\/CNLeaks](<https://github.com/amogus68plusminus1/CNLeaks>) — forked on 2026\-12\-20 ⭐ 0
         - 🌿 Branch: `arena/a55878c5-cnleaks`
         - 🌿 Branch: `arena/ffb0bb02-cnleaks`
@@ -642,7 +633,53 @@
   > Full decompilation of Microsoft Windows Movie Maker, extracted from a 2012 Live
   > ⭐ 3 | 🍴 2 | 👀 3 | 🐛 0 open issues | 💻 C\+\+ | 📅 Created: 2026-07-15 | 🔄 Updated: 2026-12-09
 
-    - ### 🌿 Branches (32)
+    - ### 🌿 Branches (33)
+      - [arena\/a4b0d619\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/a4b0d619-windowsmoviemakerdecomp>) — HEAD: `9fbf1cb`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/a4b0d619-windowsmoviemakerdecomp>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/a4b0d619-windowsmoviemakerdecomp>)
+          - [9fbf1cb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9fbf1cb96a632a237a4fa906ba923260d12a05af>) fix\(docs\)\: enforce pato\.is\-a\.dev canonical URLs on every page — havaianasdestruido (2026\-12\-24)
+          - [9990239](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/99902397e1c1c2811a98861b241115cf93a1d6e3>) Merge pull request \#48 from havaianasdestruido\/arena\/32e011c8\-windowsmov — PatoFlamejanteTV (2026\-12\-22)
+          - [6150f6b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6150f6b89030a67c3ea5c0bc1ba87469c5c457fd>) fix\(docs\)\: point canonical URLs at pato\.is\-a\.dev — havaianasdestruido (2026\-12\-22)
+          - [0977681](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/09776817e8a756d4fcc57cdd54fc150b80f24d05>) test\(submodules\)\: update MP4 contract revision — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+          - [ba753ca](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ba753cae3054470def5146adc64e8879ef0df4e5>) test\(submodules\)\: pin MP4 parser edge\-case contracts — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+          - [564198f](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/564198fee25284c538ef451d98bf0d81163ee9a1>) ci\: build and verify x86 contracts on Windows — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+          - [bf3d947](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bf3d947b98f26a907d4f80c96509f5227e3dda74>) fix\: parse PE export directory fields correctly — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+          - [a4c78aa](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a4c78aa672532bbe2f2c4a63c36f272685905dfa>) feat\: render timeline frames during publishing — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+          - [3bc58d4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3bc58d4c89ce24c676c63bf796e00a66b2c2d6ea>) fix\: implement DirectShow media type enumeration — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+          - [55d49a3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/55d49a35d9441233cf37bf6fece9a32aad440a26>) fix\: bound Sundance add\-in loading and clarify host scope — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/a4b0d619-windowsmoviemakerdecomp/?after=f2ec1a3bee7b7b0f00f9469ee249289caeea9d4c+34>)
+          - [bbdcbc6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/bbdcbc69d67a95a76c78daa3edec41e5962b84fc>) ⚡ Bolt\: \[performance improvement\] Pre\-allocate TextVertex vector in Rebu — google\-labs\-jules\[bot\] (2026\-10\-20)
+          - [c595de0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c595de0d0ae2e001e01334a7d684ea3bbedb9c82>) Merge pull request \#35 from havaianasdestruido\/bolt\/optimize\-indexedface — PatoFlamejanteTV (2026\-10\-19)
+          - [cbc4239](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cbc42391fe06f19320ae8b735e68049b121afadb>) ⚡ Bolt\: \[performance improvement\] Vector pre\-allocation in IndexedFaceSe — google\-labs\-jules\[bot\] (2026\-10\-19)
+          - [692fd35](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/692fd350c410755f96a28e4095692230876fd168>) Merge pull request \#34 from havaianasdestruido\/arena\/40eb75d7\-windowsmov — PatoFlamejanteTV (2026\-10\-16)
+          - [faca9b8](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/faca9b8ae505e17b1f93afee0588aa16db856ed3>) docs\: reconcile all 18 issues after successful Windows matrix \(\#15, \#16, — havaianasdestruido (2026\-10\-16)
+          - [caa0b78](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/caa0b7895581b7db8cf3a46cff33d50eda74111c>) docs\: record automatic CI findings and final regression mapping \(\#18, \#2 — havaianasdestruido (2026\-10\-16)
+          - [e2b765a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e2b765aac28476b762ed75c3a03e0e9b79c617cd>) fix\: link existing drag\-drop implementation into core \(\#30\) — havaianasdestruido (2026\-10\-16)
+          - [c68faa7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/c68faa7cd1953283fd9a30af58e90441e0839ea2>) fix\: resolve metadata compile errors exposed by restored build gate \(\#30 — havaianasdestruido (2026\-10\-16)
+          - [b0a6f38](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b0a6f3857e2f727f9eb5150c6c42270eeb116f6a>) fix\: include system\_error explicitly across worker builds \(\#18, \#30\) — havaianasdestruido (2026\-10\-16)
+          - [1394bfc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1394bfcfe5d0bbdfc699df5e0a9572f01a6e184f>) test\: stress autosave lifecycle and retain actionable failure tails \(\#23 — havaianasdestruido (2026\-10\-16)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/a4b0d619-windowsmoviemakerdecomp/?after=c7b123d797cb40c86d9008a50dab6a44205d8ea8+34>)
+          - [8e6ee45](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8e6ee45c5d70754847175dada6f6d5e8f950ae6e>) feat\: complete remaining decomp gaps \+ 1\:1 UI shell reconstruction — havaianasdestruido (2026\-10\-10)
+          - [14d018a](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/14d018a6457044ea450a72d989de48e1a4034490>) Merge pull request \#8 from havaianasdestruido\/bolt\-x3dreader\-zero\-copy\-p — PatoFlamejanteTV (2026\-10\-10)
+          - [b955764](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b955764e7ba9ba8dcdcbadaa909b9a9bd799ff29>) Merge branch 'main' into bolt\-x3dreader\-zero\-copy\-parsing\-29826555327146 — PatoFlamejanteTV (2026\-10\-10)
+          - [797b47b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/797b47b8f4fe1b769423de2e08a447f2441d5ad7>) ⚡ Bolt\: Eliminate large string copies in X3DReader — google\-labs\-jules\[bot\] (2026\-10\-10)
+          - [b0f33e4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b0f33e472823362dea1217345e63442c79feaea6>) Merge pull request \#7 from havaianasdestruido\/arena\/3a45a1a0\-windowsmovi — PatoFlamejanteTV (2026\-10\-10)
+          - [d57aec6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57aec6abcdf206569dcbe76464e9982fcc667cf>) ⚡ Optimize homepage hero image transfer with WebP — havaianasdestruido (2026\-10\-10)
+          - [6eaae16](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6eaae163e87df91898f299b30278dd2c3cdb013c>) Merge pull request \#6 from havaianasdestruido\/arena\/b2afcea8\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-09)
+          - [06026d0](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/06026d0ee57fb99ba35f075d22ac782348ae92fe>) Resolve all 14 TODO\(reconstruction\) audit annotations — havaianasdestruido (2026\-10\-09)
+          - [2dfe0ab](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2dfe0abd115312f7b9e7c139136ddb0d5e3f4e59>) Merge pull request \#5 from havaianasdestruido\/arena\/01a101a4\-windowsmovi — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
+          - [43f5c57](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/43f5c57d5e3da1810664f846afa2630859a9a6e5>) fix\(website\)\: address review feedback on workflow permissions, reduced m — havaianasdestruido (2026\-10\-03)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/a4b0d619-windowsmoviemakerdecomp/?after=af63df74bc3392b91e07d059b93803b71ecde26f+34>)
+          - [2e60efc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2e60efc6b2b75b3fa99be04cef6e21b5a2223f0c>) feat\: implement MetadataSys \+ WLXFaceRecognition, fix compile errors acr — UltimateQuack (2026\-08\-05)
+          - [887e185](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/887e185e2952963b5e906d5a3fd19f90e15fe9cb>) feat\: real implementations for supporting DLLs \+ add\-in ABI \+ build fixe — UltimateQuack (2026\-08\-05)
+          - [cf53c53](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cf53c536a9d90275974f95798d389ee0d6665317>) chore\: add all new apps as submodules — UltimateQuack (2026\-08\-03)
+          - [93ba32c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/93ba32cddc7fdc5f3ec7c95b976527b1061ba8f2>) Change Dependabot update interval to daily — havaianasdestruido (2026\-08\-03)
+          - [16ebf55](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/16ebf55f1daa9427535345da4dcc42ac0fb65d65>) refactor\: move integration test submodules under tests\/ — UltimateQuack (2026\-08\-03)
+          - [cdb3136](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cdb313600bc88512993dabd6fc041a3d220c16f3>) chore\: point submodules at GitHub remotes — UltimateQuack (2026\-08\-03)
+          - [b7baaca](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/b7baaca3cf47e83c5debaa0755065ca6d1f5800b>) submodules\: bump mmr\-cli to 0def37a and mmr\-python to 0dfddee \(full 21\-D — UltimateQuack (2026\-08\-03)
+          - [3d63162](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3d6316222f68ce86e7163f39b301ed7b272c2c93>) submodules\: bump mmr\-gui to 86e9125 \(full 21\-DLL suite browser, CI, READ — UltimateQuack (2026\-08\-03)
+          - [9a9b90c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9a9b90c7b7533eab171d6259eecaccb782ca61e7>) submodules\: bump mmr\-gui to 2508d97 \(UxControlsCreateObject stdcall arit — UltimateQuack (2026\-08\-03)
+          - [063139b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/063139bafd0c471f6180a835cd7671bcb9802e13>) submodules\: add mmr\-cli, mmr\-gui, mmr\-python integration test harnesses — UltimateQuack (2026\-08\-03)
       - [arena\/b2afcea8\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/b2afcea8-windowsmoviemakerdecomp>) — HEAD: `06026d0`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/b2afcea8-windowsmoviemakerdecomp>)
@@ -965,65 +1002,21 @@
           - [cfddcdf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/cfddcdf0d036abbd5010ea85840386108ce4838a>) test\(WLXCodecHost\.exe\)\: dedicated test harness — UltimateQuack (2026\-07\-28)
           - [89a5077](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/89a507722810c7ab7933b4ba7048cccd0ee8e287>) test\(WLXPhotoLibraryDatabase\.dll\)\: dedicated test harness for 17 exports — UltimateQuack (2026\-07\-28)
           - [5e8de77](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c>) test\(WLXPhotoVoyager\.dll\)\: dedicated harness for 8 CLSIDs \+ 4 COM export — UltimateQuack (2026\-07\-28)
-      - [arena\/3e856fbd\-windowsmoviemakerdecomp](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/3e856fbd-windowsmoviemakerdecomp>) — HEAD: `90a48ce`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp>)
-          - [90a48ce](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/90a48ce1bdf99197d7e7c42c819e2072c2c471d4>) docs\: refine phased 1\:1 clean\-room TODO plan and cite phase table in REA — havaianasdestruido (2026\-10\-15)
-          - [4555f37](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4555f3712e2f6e59f823d3cc2ce411d738539d04>) Merge pull request \#13 from havaianasdestruido\/arena\/5d2e6e67\-windowsmov — PatoFlamejanteTV (2026\-10\-14)
-          - [400c50e](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/400c50e752e5d832ee9e94952396c886aab9e65a>) docs\: add phased 1\:1 clean\-room reconstruction plan \(TODO\.md\) — Arena Agent (2026\-10\-14)
-          - [9e95581](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9e955814f2ef8c34019b2d1980e491b5da8e5565>) Merge pull request \#12 from havaianasdestruido\/bolt\-mesh\-resource\-reserv — PatoFlamejanteTV (2026\-10\-13)
-          - [adedd88](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/adedd88f47de8b0b8f3b58fdaffbab3965eb9b65>) ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural mesh generatio — google\-labs\-jules\[bot\] (2026\-10\-13)
-          - [a7cdf95](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a7cdf9544047c00ee6efd632d9943e63e392ab58>) Merge pull request \#11 from havaianasdestruido\/optimize\-x3d\-parser\-16945 — PatoFlamejanteTV (2026\-10\-13)
-          - [2eb0281](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d>) Refactor X3D array parsing for zero\-allocation performance — google\-labs\-jules\[bot\] (2026\-10\-12)
-          - [388aa75](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/388aa75e00cf2c3b5aeafa914a973b105ac41a32>) Merge pull request \#10 from havaianasdestruido\/bolt\-perf\-x3dreader\-zeroc — PatoFlamejanteTV (2026\-10\-11)
-          - [5051b61](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5051b61da4e789f2a41dc2825cd80df273d97281>) ⚡ Bolt\: \[performance improvement\] — google\-labs\-jules\[bot\] (2026\-10\-11)
-          - [55cdc65](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/55cdc651b544996aba78ed692595cb20316b55a1>) Merge pull request \#9 from havaianasdestruido\/arena\/caeabdf4\-windowsmovi — PatoFlamejanteTV (2026\-10\-10)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=18892fc883f2e3d411384532a3baf6e95c2c06fd+34>)
-          - [d570944](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d57094460078a84b7616959b6c633dae90c07913>) docs\: add star history chart — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-20)
-          - [fb99b15](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/fb99b156973ee401023b9fd8d2d76efb02d0196f>) Create sync\.yml — Pato \(new acc\) (2026\-09\-20)
-          - [60d0425](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/60d0425bb8edbdc09cf17c69ae37ebb00ea6ce38>) Create LICENSE — Pato \(new acc\) (2026\-09\-18)
-          - [7afcd87](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7afcd87f0f18ed9195664e37e7193b124a2995d9>) docs\: add canonical AGENTS\.md agent instructions plus CLAUDE\.md\/AI\.md po — havaianasdestruido (2026\-09\-17)
-          - [a86ba27](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/a86ba2793d691bf6f04018fec0d88e2bf3d7af56>) feat\: harden untrusted input paths, DPAPI credential store, fix S\_FALSE — havaianasdestruido (2026\-09\-17)
-          - [e27f4f1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/e27f4f14a20c2ec81d68b393bdc23d90b6eae26e>) Add comprehensive labeler configuration for massive decompilation projec — Pato \(new acc\) (2026\-09\-13)
-          - [db14118](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/db141182d3e37357f670b63568257fba11624596>) Create label\.yml — Pato \(new acc\) (2026\-09\-13)
-          - [1e8baa6](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/1e8baa6e3283444e5d3e2951ae91cdd500f97580>) Delete \.github\/workflows\/native\-cmake\-ci\.yml — Pato \(new acc\) (2026\-09\-13)
-          - [62351dc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/62351dc50d5fbb5857bf520dad23d128ddf65b47>) Create README\.md — Pato \(new acc\) (2026\-09\-13)
-          - [5fa9f56](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5fa9f564cbfbe902bb9bd17f7b371ceeb0a63e1d>) feat\: implement UXCore resource\/layout\/element stubs, export 4 DLL API s — havaianasdestruido (2026\-09\-13)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=393567714da9f0c5d05ea0dca24535e178645e29+34>)
-          - [8a634b2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/8a634b2ee09e21921b19ebd744e66f5b01743a33>) fix\: WLXMediaPublishSubscribe — remove invalid WinInet cleanup — UltimateQuack (2026\-07\-31)
-          - [15d65d1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/15d65d18fd84a0f5e0bb8aa186863f9f2969893c>) fix\: WLXMP4Parser — proper box size handling and null check — UltimateQuack (2026\-07\-31)
-          - [be0ddbf](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/be0ddbf853811bd1c1578248619f456dc17bd2df>) fix\: WLXFaceRecognition — initialize GdiplusStartupInput, guard histogra — UltimateQuack (2026\-07\-31)
-          - [2838048](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/283804800f570ed8ffa589256d4c3362b2d41ffa>) fix\: WLXCodecHost — added exit\-event failure handling and cleanup label — UltimateQuack (2026\-07\-31)
-          - [dd51b80](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/dd51b804cd9dce6bc14f5515ac9345113450575f>) fix\: MovieMakerLang — resolve resource ID conflicts, add missing string — UltimateQuack (2026\-07\-31)
-          - [5ee02eb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5ee02eb5907eb00dc96a5995f7fc78c84d819cfe>) fix\: MovieMakerCore — remove duplicate AppCommandIds enum — UltimateQuack (2026\-07\-31)
-          - [11a2369](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/11a23691d1cbef7134033cf9a303b5a1828f06da>) fix\: GPURenderer — added missing m\_pContext null checks — UltimateQuack (2026\-07\-31)
-          - [0f5dccc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/0f5dccc479a8f73256e0ad9db18d6bfae55b552f>) fix\: DmxBici — clear resources on EndExperience — UltimateQuack (2026\-07\-31)
-          - [299cbbc](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/299cbbc6d8e1daeb8737a7ff145e47f30bf2493a>) fix\: WLXPhotoBase — eliminate Exception allocation leak in Throw — UltimateQuack (2026\-07\-31)
-          - [4b66717](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/4b66717c013872dd5ceddf4376d21e9bf96dd46f>) fix\: WLXCodecHost \- free argv in all paths, use nothrow new for bitmap — UltimateQuack (2026\-07\-31)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commits/arena/3e856fbd-windowsmoviemakerdecomp/?after=e24afc23991f2f6f810350d347bd84f8458b1d81+34>)
-          - [3cff752](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/3cff7529fa5c79cf66f2b29b3d76bc035960a484>) Add wlidcli\.dll stub \(7 ordinal exports for Live ID auth\) — UltimateQuack (2026\-07\-29)
-          - [6bf32c8](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6bf32c8c63edcbc6619139c9b8730e4a12a77646>) Add uxctl\.dll stub \(Windows Live UI Controls factory\) — UltimateQuack (2026\-07\-29)
-          - [7a6edee](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7a6edee567a39ea34eb95ea2ea0ff72749168632>) Add UXCore\.dll stub \(DirectUI framework init\/class factory\) — UltimateQuack (2026\-07\-29)
-          - [f923813](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/f9238135b10eac26d292a5ed3f3e9f0e53adb6eb>) Add MetadataSys\.dll stub \(WLXPSGetItemPropertyHandler \+ COM\) — UltimateQuack (2026\-07\-29)
-          - [96befe2](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/96befe268dd5f7909e0d8ce47878e661425a596d>) Add DmxBici\.dll stub \(19 BICI telemetry exports\) — UltimateQuack (2026\-07\-29)
-          - [ae840f7](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/ae840f7dba47969f0a8ef0318a485b7b487fb04b>) Fix \.def files and add delay\-load for UXCore\/uxctl — UltimateQuack (2026\-07\-29)
-          - [94fc8cb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/94fc8cbf8cd2f37dca1502583502d087b1b4ad0e>) wlsoxe\: add test harness — UltimateQuack (2026\-07\-29)
-          - [9f19df1](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9f19df165a6ae1eb177de8da076906694980fb3f>) wlsoxe\: add test harness — UltimateQuack (2026\-07\-28)
-          - [7a4e55b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/7a4e55bf28fe1039ef78adf3ecb6f2ee04d2e85b>) WLXPhotoBase\: add test harness — UltimateQuack (2026\-07\-28)
-          - [d5da6b4](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/d5da6b40025df1e0df9c715fca060e832607b1c2>) WLXDSPA\: add test harness — UltimateQuack (2026\-07\-28)
-      - …and 24 more — [View all branches](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/branches>)
+      - …and 25 more — [View all branches](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
-      - **Closed Issues** (4)
+      - **Closed Issues** (3)
         - [\#32 build\: website lockfile carries 49 npm audit findings \(16 cr](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/32>) — havaianasdestruido (2026\-10\-16)
         - [\#31 security\: sync\.yml embeds CODEBERG\_PAT in the remote URL \(pe](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/31>) — havaianasdestruido (2026\-10\-16)
         - [\#30 build\: build\-projects\.yml automatic triggers \(push\/PR\) are c](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/30>) — havaianasdestruido (2026\-10\-16)
-        - [\#29 build\: tools\/build\.ps1 resolves $ProjectRoot to the parent o](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/issues/29>) — havaianasdestruido (2026\-10\-16)
 
     - ### 🔀 Pull Requests
       - **Open PRs** (0)
       - **Closed PRs** (20)
+        - ✅ Merged [\#49 fix\(docs\)\: enforce pato\.is\-a\.dev canonical URLs on every pag](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/49>) — havaianasdestruido (2026\-12\-24) `arena/a4b0d619-windowsmoviemakerdecomp` → `main`
+          - 📝 1 commit(s) in this PR
+            - [9fbf1cb](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9fbf1cb96a632a237a4fa906ba923260d12a05af>) fix\(docs\)\: enforce pato\.is\-a\.dev canonical URLs on every pag
         - ✅ Merged [\#48 fix\(docs\)\: point canonical URLs at pato\.is\-a\.dev](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/48>) — havaianasdestruido (2026\-12\-22) `arena/32e011c8-windowsmoviemakerdecomp` → `main`
           - 📝 1 commit(s) in this PR
             - [6150f6b](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/6150f6b89030a67c3ea5c0bc1ba87469c5c457fd>) fix\(docs\)\: point canonical URLs at pato\.is\-a\.dev
@@ -1087,9 +1080,6 @@
         - ✅ Merged [\#12 ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural me](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/12>) — havaianasdestruido (2026\-10\-13) `bolt-mesh-resource-reserve-12858452736582120826` → `main`
           - 📝 1 commit(s) in this PR
             - [adedd88](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/adedd88f47de8b0b8f3b58fdaffbab3965eb9b65>) ⚡ Bolt\: Pre\-allocate std\:\:vector capacities in procedural me
-        - ✅ Merged [\#11 ⚡ Bolt\: \[performance improvement\] Optimize X3DReader array p](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/11>) — havaianasdestruido (2026\-10\-12) `optimize-x3d-parser-169458583323663978` → `main`
-          - 📝 1 commit(s) in this PR
-            - [2eb0281](<https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d>) Refactor X3D array parsing for zero\-allocation performance
 
     - ### 🍴 Forks (2)
       - [teknologvolkanozdemir\/WindowsMovieMakerDecomp](<https://github.com/teknologvolkanozdemir/WindowsMovieMakerDecomp>) — forked on 2026\-11\-03 ⭐ 0
@@ -1103,16 +1093,16 @@
       - [@moxie\-coder](<https://github.com/moxie-coder>)
 
     - ### 👥 Contributors (2)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 86 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 88 commit(s)
       - [@google\-labs\-jules\[bot\]](<https://github.com/apps/google-labs-jules>) — 15 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `C++` — 89.9% (6,426,246 bytes)
-      - `Python` — 5.0% (354,546 bytes)
+      - `C++` — 89.6% (6,426,246 bytes)
+      - `Python` — 5.3% (377,898 bytes)
       - `C` — 2.4% (174,187 bytes)
-      - `HTML` — 0.9% (62,443 bytes)
+      - `HTML` — 0.9% (62,730 bytes)
       - `CMake` — 0.6% (45,399 bytes)
       - `CSS` — 0.6% (42,602 bytes)
       - `Batchfile` — 0.2% (13,954 bytes)
@@ -1502,7 +1492,7 @@
   > TOP 100 GitHub repositories for each major programming language, listed by stars
   > ⭐ 2 | 🍴 0 | 👀 2 | 🐛 0 open issues | 💻 HTML | 📅 Created: 2026-09-20 | 🔄 Updated: 2026-11-25
 
-    - ### 🌿 Branches (6)
+    - ### 🌿 Branches (7)
       - [arena\/b4e571f1\-top100](<https://github.com/havaianasdestruido/top100/tree/arena/b4e571f1-top100>) — HEAD: `9334393`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/top100/commits/arena/b4e571f1-top100>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/top100/commits/arena/b4e571f1-top100>)
@@ -1549,6 +1539,52 @@
           - [296edc6](<https://github.com/havaianasdestruido/top100/commit/296edc69357106b670ab72faa65bd5e184eb0344>) data\: update top repos data \(2026\-10\-20 22\:00 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [c382e92](<https://github.com/havaianasdestruido/top100/commit/c382e92e054815128e24e856f439f72a23ff4da8>) data\: update top repos data \(2026\-10\-20 18\:16 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [ac4062c](<https://github.com/havaianasdestruido/top100/commit/ac4062c58a8d1d1c24a388af0a498fafafe7ad32>) data\: update top repos data \(2026\-10\-20 14\:00 UTC\) — github\-actions\[bot\] (2026\-10\-20)
+      - [arena\/c5f9e50e\-top100](<https://github.com/havaianasdestruido/top100/tree/arena/c5f9e50e-top100>) — HEAD: `82e15e1`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/top100/commits/arena/c5f9e50e-top100>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/top100/commits/arena/c5f9e50e-top100>)
+          - [82e15e1](<https://github.com/havaianasdestruido/top100/commit/82e15e1019ac0a63151510e78f98caa243fbec65>) fix\: point canonical URLs at pato\.is\-a\.dev\/top100 — havaianasdestruido (2026\-12\-24)
+          - [c3906b0](<https://github.com/havaianasdestruido/top100/commit/c3906b03bea6f13829cd2f88c64fd3b14d634167>) data\: update top repos data \(2026\-12\-24 03\:56 UTC\) — github\-actions\[bot\] (2026\-12\-24)
+          - [a261c39](<https://github.com/havaianasdestruido/top100/commit/a261c39bdbfaa3410319ebfd0597098c2590f118>) data\: update top repos data \(2026\-12\-23 03\:53 UTC\) — github\-actions\[bot\] (2026\-12\-23)
+          - [ff110cd](<https://github.com/havaianasdestruido/top100/commit/ff110cdeaf6e77e173855710d422ccb101d47667>) data\: update top repos data \(2026\-12\-22 04\:38 UTC\) — github\-actions\[bot\] (2026\-12\-22)
+          - [08303f1](<https://github.com/havaianasdestruido/top100/commit/08303f1547ff7aa8138bfd733c613b4496acc871>) data\: update top repos data \(2026\-12\-21 02\:56 UTC\) — github\-actions\[bot\] (2026\-12\-21)
+          - [f94a38d](<https://github.com/havaianasdestruido/top100/commit/f94a38d3c20a16dcb874d760304eb1ed2f514d5b>) data\: update top repos data \(2026\-12\-20 02\:38 UTC\) — github\-actions\[bot\] (2026\-12\-20)
+          - [38a9144](<https://github.com/havaianasdestruido/top100/commit/38a91447ca8871cc700de1e050887515e841ef16>) data\: update top repos data \(2026\-12\-19 02\:56 UTC\) — github\-actions\[bot\] (2026\-12\-19)
+          - [db25771](<https://github.com/havaianasdestruido/top100/commit/db25771f204a58ed1029fbec4b68c7eabe804584>) data\: update top repos data \(2026\-12\-18 03\:00 UTC\) — github\-actions\[bot\] (2026\-12\-18)
+          - [ee06710](<https://github.com/havaianasdestruido/top100/commit/ee0671042730f36c7927d70d44bcd2c1fa784b50>) data\: update top repos data \(2026\-12\-17 03\:45 UTC\) — github\-actions\[bot\] (2026\-12\-17)
+          - [16351c0](<https://github.com/havaianasdestruido/top100/commit/16351c0581040506ff4822ca8b287f8f61edac93>) data\: update top repos data \(2026\-12\-16 10\:32 UTC\) — github\-actions\[bot\] (2026\-12\-16)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/arena/c5f9e50e-top100/?after=0004b2aa6851aca8d85cc2fc76d0c9a81624d5d2+34>)
+          - [7742b52](<https://github.com/havaianasdestruido/top100/commit/7742b52c25d8b9934222de5fc130ccd76f4aa4b9>) data\: update top repos data \(2026\-12\-02 08\:47 UTC\) — github\-actions\[bot\] (2026\-12\-02)
+          - [529030d](<https://github.com/havaianasdestruido/top100/commit/529030d9655089ac6a052f2ee37bdb92d17f43cf>) data\: update top repos data \(2026\-12\-01 10\:41 UTC\) — github\-actions\[bot\] (2026\-12\-01)
+          - [d62434e](<https://github.com/havaianasdestruido/top100/commit/d62434e4f0719b8168b4d71e05c5148e1cd70df1>) data\: update top repos data \(2026\-11\-30 21\:13 UTC\) — github\-actions\[bot\] (2026\-11\-30)
+          - [1cbf3a5](<https://github.com/havaianasdestruido/top100/commit/1cbf3a564df3b9e927443d421f0d1fa0a6d5b8d3>) data\: update top repos data \(2026\-11\-30 07\:48 UTC\) — github\-actions\[bot\] (2026\-11\-30)
+          - [d6bb730](<https://github.com/havaianasdestruido/top100/commit/d6bb73050cc3267b4a10afada5dd3089f197b8a3>) data\: update top repos data \(2026\-11\-29 23\:59 UTC\) — github\-actions\[bot\] (2026\-11\-29)
+          - [85cce3e](<https://github.com/havaianasdestruido/top100/commit/85cce3eb8237d2d68d77c550632852e7bae4942d>) data\: update top repos data \(2026\-11\-29 17\:41 UTC\) — github\-actions\[bot\] (2026\-11\-29)
+          - [eacdff4](<https://github.com/havaianasdestruido/top100/commit/eacdff4910e2dcc0eb49f8b63974f68aabe9cec6>) data\: update top repos data \(2026\-11\-29 08\:36 UTC\) — github\-actions\[bot\] (2026\-11\-29)
+          - [de63f48](<https://github.com/havaianasdestruido/top100/commit/de63f48dfe8b0130cf924caf18d8c8daacee4e52>) data\: update top repos data \(2026\-11\-29 00\:27 UTC\) — github\-actions\[bot\] (2026\-11\-29)
+          - [31e3673](<https://github.com/havaianasdestruido/top100/commit/31e3673a8589f3c64956ab602f1386d20edbaad2>) data\: update top repos data \(2026\-11\-28 18\:51 UTC\) — github\-actions\[bot\] (2026\-11\-28)
+          - [840c063](<https://github.com/havaianasdestruido/top100/commit/840c06396ed89f48abb8d9856047bceadb9ba1ed>) data\: update top repos data \(2026\-11\-28 10\:10 UTC\) — github\-actions\[bot\] (2026\-11\-28)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/arena/c5f9e50e-top100/?after=7c326dfa3f4b0ae289aca61f92dd7e0077683bb9+34>)
+          - [859b271](<https://github.com/havaianasdestruido/top100/commit/859b271bb44fa6bda726d8ad63682a2050227145>) data\: update top repos data \(2026\-11\-20 11\:22 UTC\) — github\-actions\[bot\] (2026\-11\-20)
+          - [e6a7490](<https://github.com/havaianasdestruido/top100/commit/e6a7490701d98edc5260a722cb66f991f2729e59>) data\: update top repos data \(2026\-11\-20 02\:59 UTC\) — github\-actions\[bot\] (2026\-11\-20)
+          - [e5f8797](<https://github.com/havaianasdestruido/top100/commit/e5f8797da2867b4f8129aa641d2725454618c427>) data\: update top repos data \(2026\-11\-19 21\:22 UTC\) — github\-actions\[bot\] (2026\-11\-19)
+          - [d590ef8](<https://github.com/havaianasdestruido/top100/commit/d590ef8afb7cc79e6e0cfe3a0240fdd13d7f19c8>) data\: update top repos data \(2026\-11\-19 12\:49 UTC\) — github\-actions\[bot\] (2026\-11\-19)
+          - [d3667c6](<https://github.com/havaianasdestruido/top100/commit/d3667c6a4f40f86532aa127af9281a01c682fb18>) data\: update top repos data \(2026\-11\-19 03\:10 UTC\) — github\-actions\[bot\] (2026\-11\-19)
+          - [6423150](<https://github.com/havaianasdestruido/top100/commit/64231503f4ebd7f3098fd4d6e252f61b7d070b95>) data\: update top repos data \(2026\-11\-18 21\:49 UTC\) — github\-actions\[bot\] (2026\-11\-18)
+          - [5ec1bb4](<https://github.com/havaianasdestruido/top100/commit/5ec1bb4888d6f4fd271976091b20d2babd40d633>) data\: update top repos data \(2026\-11\-18 13\:50 UTC\) — github\-actions\[bot\] (2026\-11\-18)
+          - [800f6c2](<https://github.com/havaianasdestruido/top100/commit/800f6c27927ede0ece9370e765f16ee716518dd3>) data\: update top repos data \(2026\-11\-18 04\:10 UTC\) — github\-actions\[bot\] (2026\-11\-18)
+          - [1f73cdc](<https://github.com/havaianasdestruido/top100/commit/1f73cdc6eecc07715dbf1cc89197d0e7af00d85a>) data\: update top repos data \(2026\-11\-17 22\:12 UTC\) — github\-actions\[bot\] (2026\-11\-17)
+          - [1d7471b](<https://github.com/havaianasdestruido/top100/commit/1d7471b27cac0f3a4017444304bf52f97aee105b>) data\: update top repos data \(2026\-11\-17 17\:55 UTC\) — github\-actions\[bot\] (2026\-11\-17)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/arena/c5f9e50e-top100/?after=b137cd7d6bb057455b107b2a3abf047891afad2d+34>)
+          - [1a768e8](<https://github.com/havaianasdestruido/top100/commit/1a768e856cf6954b68d428e0bec5ceb578f71c9d>) data\: update top repos data \(2026\-11\-11 02\:43 UTC\) — github\-actions\[bot\] (2026\-11\-11)
+          - [77581d1](<https://github.com/havaianasdestruido/top100/commit/77581d11fa2c0b72289866e10b0c11d7b4a558ba>) data\: update top repos data \(2026\-11\-10 22\:19 UTC\) — github\-actions\[bot\] (2026\-11\-10)
+          - [da9f211](<https://github.com/havaianasdestruido/top100/commit/da9f211aed6581909541795f35b63d6b38cdb80d>) data\: update top repos data \(2026\-11\-10 17\:00 UTC\) — github\-actions\[bot\] (2026\-11\-10)
+          - [43665ac](<https://github.com/havaianasdestruido/top100/commit/43665acf8b03a34e35f689664950741cd983dee6>) data\: update top repos data \(2026\-11\-10 08\:14 UTC\) — github\-actions\[bot\] (2026\-11\-10)
+          - [08a4538](<https://github.com/havaianasdestruido/top100/commit/08a45381af37ecb9c93215213eba40744a006811>) data\: update top repos data \(2026\-11\-10 00\:09 UTC\) — github\-actions\[bot\] (2026\-11\-10)
+          - [a45951b](<https://github.com/havaianasdestruido/top100/commit/a45951b4e6c5fda3ce6162efb0948995c46fd14e>) data\: update top repos data \(2026\-11\-09 15\:58 UTC\) — github\-actions\[bot\] (2026\-11\-09)
+          - [8304b23](<https://github.com/havaianasdestruido/top100/commit/8304b23a523a4ffc2de9f35c2bd5cd878fa7af26>) data\: update top repos data \(2026\-11\-09 05\:54 UTC\) — github\-actions\[bot\] (2026\-11\-09)
+          - [3e6cfc1](<https://github.com/havaianasdestruido/top100/commit/3e6cfc1ab8d20ccefa94d40b101fd3c630bf9ef5>) data\: update top repos data \(2026\-11\-08 23\:37 UTC\) — github\-actions\[bot\] (2026\-11\-08)
+          - [dc4c197](<https://github.com/havaianasdestruido/top100/commit/dc4c197b676b1064b2dcc8cff78cb4f1121aae4b>) data\: update top repos data \(2026\-11\-08 19\:32 UTC\) — github\-actions\[bot\] (2026\-11\-08)
+          - [335824a](<https://github.com/havaianasdestruido/top100/commit/335824a658d33d8fc4926aad7f182873ec4127e5>) data\: update top repos data \(2026\-11\-08 14\:59 UTC\) — github\-actions\[bot\] (2026\-11\-08)
       - [arena\/eb58bd2f\-top100](<https://github.com/havaianasdestruido/top100/tree/arena/eb58bd2f-top100>) — HEAD: `b83e179`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/top100/commits/arena/eb58bd2f-top100>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/top100/commits/arena/eb58bd2f-top100>)
@@ -1733,52 +1769,52 @@
           - [ac4062c](<https://github.com/havaianasdestruido/top100/commit/ac4062c58a8d1d1c24a388af0a498fafafe7ad32>) data\: update top repos data \(2026\-10\-20 14\:00 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [4865078](<https://github.com/havaianasdestruido/top100/commit/48650789e6a0107421e3277b9bc95f9798605c17>) data\: update top repos data \(2026\-10\-20 08\:59 UTC\) — github\-actions\[bot\] (2026\-10\-20)
           - [2f99c1f](<https://github.com/havaianasdestruido/top100/commit/2f99c1f99f46fa18c33b5dd7020271e5c56e2b9e>) data\: update top repos data \(2026\-10\-20 03\:26 UTC\) — github\-actions\[bot\] (2026\-10\-20)
-      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `c3906b0`
+      - [main](<https://github.com/havaianasdestruido/top100/tree/main>) _(default)_ — HEAD: `f1b0900`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/top100/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/top100/commits/main>)
+          - [f1b0900](<https://github.com/havaianasdestruido/top100/commit/f1b09000cadbe88ad9f6c6186827af8707539cf8>) data\: update top repos data \(2026\-12\-25 03\:40 UTC\) — github\-actions\[bot\] (2026\-12\-25)
+          - [37e4ec0](<https://github.com/havaianasdestruido/top100/commit/37e4ec0b3c85e3117480f8159326fb0f0ef16b68>) data\: update top repos data \(2026\-12\-24 14\:09 UTC\) — github\-actions\[bot\] (2026\-12\-24)
+          - [921def6](<https://github.com/havaianasdestruido/top100/commit/921def669178b6c1519a1a8bafc37259f8edddd3>) Merge pull request \#7 from havaianasdestruido\/arena\/c5f9e50e\-top100 — PatoFlamejanteTV (2026\-12\-24)
+          - [82e15e1](<https://github.com/havaianasdestruido/top100/commit/82e15e1019ac0a63151510e78f98caa243fbec65>) fix\: point canonical URLs at pato\.is\-a\.dev\/top100 — havaianasdestruido (2026\-12\-24)
           - [c3906b0](<https://github.com/havaianasdestruido/top100/commit/c3906b03bea6f13829cd2f88c64fd3b14d634167>) data\: update top repos data \(2026\-12\-24 03\:56 UTC\) — github\-actions\[bot\] (2026\-12\-24)
           - [a261c39](<https://github.com/havaianasdestruido/top100/commit/a261c39bdbfaa3410319ebfd0597098c2590f118>) data\: update top repos data \(2026\-12\-23 03\:53 UTC\) — github\-actions\[bot\] (2026\-12\-23)
           - [ff110cd](<https://github.com/havaianasdestruido/top100/commit/ff110cdeaf6e77e173855710d422ccb101d47667>) data\: update top repos data \(2026\-12\-22 04\:38 UTC\) — github\-actions\[bot\] (2026\-12\-22)
           - [08303f1](<https://github.com/havaianasdestruido/top100/commit/08303f1547ff7aa8138bfd733c613b4496acc871>) data\: update top repos data \(2026\-12\-21 02\:56 UTC\) — github\-actions\[bot\] (2026\-12\-21)
           - [f94a38d](<https://github.com/havaianasdestruido/top100/commit/f94a38d3c20a16dcb874d760304eb1ed2f514d5b>) data\: update top repos data \(2026\-12\-20 02\:38 UTC\) — github\-actions\[bot\] (2026\-12\-20)
           - [38a9144](<https://github.com/havaianasdestruido/top100/commit/38a91447ca8871cc700de1e050887515e841ef16>) data\: update top repos data \(2026\-12\-19 02\:56 UTC\) — github\-actions\[bot\] (2026\-12\-19)
-          - [db25771](<https://github.com/havaianasdestruido/top100/commit/db25771f204a58ed1029fbec4b68c7eabe804584>) data\: update top repos data \(2026\-12\-18 03\:00 UTC\) — github\-actions\[bot\] (2026\-12\-18)
-          - [ee06710](<https://github.com/havaianasdestruido/top100/commit/ee0671042730f36c7927d70d44bcd2c1fa784b50>) data\: update top repos data \(2026\-12\-17 03\:45 UTC\) — github\-actions\[bot\] (2026\-12\-17)
-          - [16351c0](<https://github.com/havaianasdestruido/top100/commit/16351c0581040506ff4822ca8b287f8f61edac93>) data\: update top repos data \(2026\-12\-16 10\:32 UTC\) — github\-actions\[bot\] (2026\-12\-16)
-          - [0b62cd4](<https://github.com/havaianasdestruido/top100/commit/0b62cd49775204c2407e7387e9b79d5ba8ecd2fa>) data\: update top repos data \(2026\-12\-15 17\:19 UTC\) — github\-actions\[bot\] (2026\-12\-15)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=7742b52c25d8b9934222de5fc130ccd76f4aa4b9+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/top100/commits/main/?after=1322aaa9f9e80daf9a95a1b5dd58ddd1664c112c+34>)
+          - [6274f9f](<https://github.com/havaianasdestruido/top100/commit/6274f9fe4f7f5c860e1a69eddbebc0e2a5613646>) data\: update top repos data \(2026\-12\-04 16\:54 UTC\) — github\-actions\[bot\] (2026\-12\-04)
+          - [39dae7c](<https://github.com/havaianasdestruido/top100/commit/39dae7c1c6f4e56ac138ea9e2fccfdf213756a5b>) data\: update top repos data \(2026\-12\-04 07\:46 UTC\) — github\-actions\[bot\] (2026\-12\-04)
+          - [0004b2a](<https://github.com/havaianasdestruido/top100/commit/0004b2aa6851aca8d85cc2fc76d0c9a81624d5d2>) data\: update top repos data \(2026\-12\-03 11\:18 UTC\) — github\-actions\[bot\] (2026\-12\-03)
+          - [7742b52](<https://github.com/havaianasdestruido/top100/commit/7742b52c25d8b9934222de5fc130ccd76f4aa4b9>) data\: update top repos data \(2026\-12\-02 08\:47 UTC\) — github\-actions\[bot\] (2026\-12\-02)
           - [529030d](<https://github.com/havaianasdestruido/top100/commit/529030d9655089ac6a052f2ee37bdb92d17f43cf>) data\: update top repos data \(2026\-12\-01 10\:41 UTC\) — github\-actions\[bot\] (2026\-12\-01)
           - [d62434e](<https://github.com/havaianasdestruido/top100/commit/d62434e4f0719b8168b4d71e05c5148e1cd70df1>) data\: update top repos data \(2026\-11\-30 21\:13 UTC\) — github\-actions\[bot\] (2026\-11\-30)
           - [1cbf3a5](<https://github.com/havaianasdestruido/top100/commit/1cbf3a564df3b9e927443d421f0d1fa0a6d5b8d3>) data\: update top repos data \(2026\-11\-30 07\:48 UTC\) — github\-actions\[bot\] (2026\-11\-30)
           - [d6bb730](<https://github.com/havaianasdestruido/top100/commit/d6bb73050cc3267b4a10afada5dd3089f197b8a3>) data\: update top repos data \(2026\-11\-29 23\:59 UTC\) — github\-actions\[bot\] (2026\-11\-29)
           - [85cce3e](<https://github.com/havaianasdestruido/top100/commit/85cce3eb8237d2d68d77c550632852e7bae4942d>) data\: update top repos data \(2026\-11\-29 17\:41 UTC\) — github\-actions\[bot\] (2026\-11\-29)
           - [eacdff4](<https://github.com/havaianasdestruido/top100/commit/eacdff4910e2dcc0eb49f8b63974f68aabe9cec6>) data\: update top repos data \(2026\-11\-29 08\:36 UTC\) — github\-actions\[bot\] (2026\-11\-29)
-          - [de63f48](<https://github.com/havaianasdestruido/top100/commit/de63f48dfe8b0130cf924caf18d8c8daacee4e52>) data\: update top repos data \(2026\-11\-29 00\:27 UTC\) — github\-actions\[bot\] (2026\-11\-29)
-          - [31e3673](<https://github.com/havaianasdestruido/top100/commit/31e3673a8589f3c64956ab602f1386d20edbaad2>) data\: update top repos data \(2026\-11\-28 18\:51 UTC\) — github\-actions\[bot\] (2026\-11\-28)
-          - [840c063](<https://github.com/havaianasdestruido/top100/commit/840c06396ed89f48abb8d9856047bceadb9ba1ed>) data\: update top repos data \(2026\-11\-28 10\:10 UTC\) — github\-actions\[bot\] (2026\-11\-28)
-          - [c7ab2ed](<https://github.com/havaianasdestruido/top100/commit/c7ab2ed1e6f6b8e50286fef6d74aaec71903e361>) data\: update top repos data \(2026\-11\-28 01\:55 UTC\) — github\-actions\[bot\] (2026\-11\-28)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=859b271bb44fa6bda726d8ad63682a2050227145+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/top100/commits/main/?after=b83e179efa6edb11086764265e6187b084b7fd1a+34>)
+          - [cd458d5](<https://github.com/havaianasdestruido/top100/commit/cd458d53ee3a2e7f3a28ae7f373eaa1e62be1ce0>) data\: update top repos data \(2026\-11\-21 09\:35 UTC\) — github\-actions\[bot\] (2026\-11\-21)
+          - [812ac86](<https://github.com/havaianasdestruido/top100/commit/812ac8642bfe1c5761ab63c7f131e8f97294eae7>) data\: update top repos data \(2026\-11\-21 01\:22 UTC\) — github\-actions\[bot\] (2026\-11\-21)
+          - [7c326df](<https://github.com/havaianasdestruido/top100/commit/7c326dfa3f4b0ae289aca61f92dd7e0077683bb9>) data\: update top repos data \(2026\-11\-20 19\:58 UTC\) — github\-actions\[bot\] (2026\-11\-20)
+          - [859b271](<https://github.com/havaianasdestruido/top100/commit/859b271bb44fa6bda726d8ad63682a2050227145>) data\: update top repos data \(2026\-11\-20 11\:22 UTC\) — github\-actions\[bot\] (2026\-11\-20)
           - [e6a7490](<https://github.com/havaianasdestruido/top100/commit/e6a7490701d98edc5260a722cb66f991f2729e59>) data\: update top repos data \(2026\-11\-20 02\:59 UTC\) — github\-actions\[bot\] (2026\-11\-20)
           - [e5f8797](<https://github.com/havaianasdestruido/top100/commit/e5f8797da2867b4f8129aa641d2725454618c427>) data\: update top repos data \(2026\-11\-19 21\:22 UTC\) — github\-actions\[bot\] (2026\-11\-19)
           - [d590ef8](<https://github.com/havaianasdestruido/top100/commit/d590ef8afb7cc79e6e0cfe3a0240fdd13d7f19c8>) data\: update top repos data \(2026\-11\-19 12\:49 UTC\) — github\-actions\[bot\] (2026\-11\-19)
           - [d3667c6](<https://github.com/havaianasdestruido/top100/commit/d3667c6a4f40f86532aa127af9281a01c682fb18>) data\: update top repos data \(2026\-11\-19 03\:10 UTC\) — github\-actions\[bot\] (2026\-11\-19)
           - [6423150](<https://github.com/havaianasdestruido/top100/commit/64231503f4ebd7f3098fd4d6e252f61b7d070b95>) data\: update top repos data \(2026\-11\-18 21\:49 UTC\) — github\-actions\[bot\] (2026\-11\-18)
           - [5ec1bb4](<https://github.com/havaianasdestruido/top100/commit/5ec1bb4888d6f4fd271976091b20d2babd40d633>) data\: update top repos data \(2026\-11\-18 13\:50 UTC\) — github\-actions\[bot\] (2026\-11\-18)
-          - [800f6c2](<https://github.com/havaianasdestruido/top100/commit/800f6c27927ede0ece9370e765f16ee716518dd3>) data\: update top repos data \(2026\-11\-18 04\:10 UTC\) — github\-actions\[bot\] (2026\-11\-18)
-          - [1f73cdc](<https://github.com/havaianasdestruido/top100/commit/1f73cdc6eecc07715dbf1cc89197d0e7af00d85a>) data\: update top repos data \(2026\-11\-17 22\:12 UTC\) — github\-actions\[bot\] (2026\-11\-17)
-          - [1d7471b](<https://github.com/havaianasdestruido/top100/commit/1d7471b27cac0f3a4017444304bf52f97aee105b>) data\: update top repos data \(2026\-11\-17 17\:55 UTC\) — github\-actions\[bot\] (2026\-11\-17)
-          - [529ab1b](<https://github.com/havaianasdestruido/top100/commit/529ab1ba1d0fe1e2e803b3dd2f8941edfdae6647>) Merge pull request \#3 from havaianasdestruido\/arena\/135d0a81\-top100 — PatoFlamejanteTV (2026\-11\-17)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=1a768e856cf6954b68d428e0bec5ceb578f71c9d+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/top100/commits/main/?after=d43271f62558d2ef1988c9b94ebffe92df8c2876+34>)
+          - [f3b81fe](<https://github.com/havaianasdestruido/top100/commit/f3b81feacda279edab57188b560cd82d7fd5171f>) data\: update top repos data \(2026\-11\-12 01\:29 UTC\) — github\-actions\[bot\] (2026\-11\-12)
+          - [9c76d9c](<https://github.com/havaianasdestruido/top100/commit/9c76d9cbe20275e42baecc217c942068e449fcbc>) data\: update top repos data \(2026\-11\-11 18\:35 UTC\) — github\-actions\[bot\] (2026\-11\-11)
+          - [b137cd7](<https://github.com/havaianasdestruido/top100/commit/b137cd7d6bb057455b107b2a3abf047891afad2d>) data\: update top repos data \(2026\-11\-11 10\:41 UTC\) — github\-actions\[bot\] (2026\-11\-11)
+          - [1a768e8](<https://github.com/havaianasdestruido/top100/commit/1a768e856cf6954b68d428e0bec5ceb578f71c9d>) data\: update top repos data \(2026\-11\-11 02\:43 UTC\) — github\-actions\[bot\] (2026\-11\-11)
           - [77581d1](<https://github.com/havaianasdestruido/top100/commit/77581d11fa2c0b72289866e10b0c11d7b4a558ba>) data\: update top repos data \(2026\-11\-10 22\:19 UTC\) — github\-actions\[bot\] (2026\-11\-10)
           - [da9f211](<https://github.com/havaianasdestruido/top100/commit/da9f211aed6581909541795f35b63d6b38cdb80d>) data\: update top repos data \(2026\-11\-10 17\:00 UTC\) — github\-actions\[bot\] (2026\-11\-10)
           - [43665ac](<https://github.com/havaianasdestruido/top100/commit/43665acf8b03a34e35f689664950741cd983dee6>) data\: update top repos data \(2026\-11\-10 08\:14 UTC\) — github\-actions\[bot\] (2026\-11\-10)
           - [08a4538](<https://github.com/havaianasdestruido/top100/commit/08a45381af37ecb9c93215213eba40744a006811>) data\: update top repos data \(2026\-11\-10 00\:09 UTC\) — github\-actions\[bot\] (2026\-11\-10)
           - [a45951b](<https://github.com/havaianasdestruido/top100/commit/a45951b4e6c5fda3ce6162efb0948995c46fd14e>) data\: update top repos data \(2026\-11\-09 15\:58 UTC\) — github\-actions\[bot\] (2026\-11\-09)
           - [8304b23](<https://github.com/havaianasdestruido/top100/commit/8304b23a523a4ffc2de9f35c2bd5cd878fa7af26>) data\: update top repos data \(2026\-11\-09 05\:54 UTC\) — github\-actions\[bot\] (2026\-11\-09)
-          - [3e6cfc1](<https://github.com/havaianasdestruido/top100/commit/3e6cfc1ab8d20ccefa94d40b101fd3c630bf9ef5>) data\: update top repos data \(2026\-11\-08 23\:37 UTC\) — github\-actions\[bot\] (2026\-11\-08)
-          - [dc4c197](<https://github.com/havaianasdestruido/top100/commit/dc4c197b676b1064b2dcc8cff78cb4f1121aae4b>) data\: update top repos data \(2026\-11\-08 19\:32 UTC\) — github\-actions\[bot\] (2026\-11\-08)
-          - [335824a](<https://github.com/havaianasdestruido/top100/commit/335824a658d33d8fc4926aad7f182873ec4127e5>) data\: update top repos data \(2026\-11\-08 14\:59 UTC\) — github\-actions\[bot\] (2026\-11\-08)
-          - [b15975e](<https://github.com/havaianasdestruido/top100/commit/b15975ed17edbe0fe980b91365bfd7f2156d4468>) data\: update top repos data \(2026\-11\-08 07\:10 UTC\) — github\-actions\[bot\] (2026\-11\-08)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -1786,7 +1822,10 @@
 
     - ### 🔀 Pull Requests
       - **Open PRs** (0)
-      - **Closed PRs** (6)
+      - **Closed PRs** (7)
+        - ✅ Merged [\#7 fix\: point canonical URLs at pato\.is\-a\.dev\/top100](<https://github.com/havaianasdestruido/top100/pull/7>) — havaianasdestruido (2026\-12\-24) `arena/c5f9e50e-top100` → `main`
+          - 📝 1 commit(s) in this PR
+            - [82e15e1](<https://github.com/havaianasdestruido/top100/commit/82e15e1019ac0a63151510e78f98caa243fbec65>) fix\: point canonical URLs at pato\.is\-a\.dev\/top100
         - ✅ Merged [\#6 fix\(ci\)\: stop the data workflow crashing on PL\/I and empty l](<https://github.com/havaianasdestruido/top100/pull/6>) — havaianasdestruido (2026\-12\-07) `arena/b4e571f1-top100` → `main`
           - 📝 1 commit(s) in this PR
             - [9334393](<https://github.com/havaianasdestruido/top100/commit/9334393b3bb5120f33b9c80d49fc3654c6b48720>) fix\(ci\)\: stop the data workflow crashing on PL\/I and empty l
@@ -1816,15 +1855,15 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 287 commit(s)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 36 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 289 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 38 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `HTML` — 98.2% (19,416,399 bytes)
-      - `Python` — 0.9% (178,872 bytes)
-      - `JavaScript` — 0.8% (164,019 bytes)
+      - `HTML` — 98.2% (19,396,455 bytes)
+      - `Python` — 0.9% (179,122 bytes)
+      - `JavaScript` — 0.8% (163,974 bytes)
       - `CSS` — 0.0% (6,452 bytes)
 
 ---
@@ -2100,7 +2139,7 @@
   > Código fonte por trás do BASICGOL; Uma linguagem que mistura Portugol com C\.
   > ⭐ 1 | 🍴 0 | 👀 1 | 🐛 0 open issues | 💻 C | 📅 Created: 2026-11-05 | 🔄 Updated: 2026-11-18
 
-    - ### 🌿 Branches (26)
+    - ### 🌿 Branches (27)
       - [arena\/a835ec67\-basicgol](<https://github.com/havaianasdestruido/BASICGOL/tree/arena/a835ec67-basicgol>) — HEAD: `69067d4`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/BASICGOL/commits/arena/a835ec67-basicgol>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/BASICGOL/commits/arena/a835ec67-basicgol>)
@@ -2276,7 +2315,7 @@
           - [a7fc5f9](<https://github.com/havaianasdestruido/BASICGOL/commit/a7fc5f9b54997fc2a8438146858ce3e41e602110>) Add MinGW\-w64 Windows build workflow — havaianasdestruido (2026\-11\-06)
           - [3a9d4bb](<https://github.com/havaianasdestruido/BASICGOL/commit/3a9d4bb1e0716acb7ccb638f3e3eac0f1f92c0d0>) Adiciona workflow de MSVC \(cl\.exe\) ao CI — havaianasdestruido (2026\-11\-06)
           - [dab0d0e](<https://github.com/havaianasdestruido/BASICGOL/commit/dab0d0ede88339d60977879a53e6822428f0cd23>) Update README\.md — PatoFlamejanteTV (2026\-11\-06)
-      - …and 18 more — [View all branches](<https://github.com/havaianasdestruido/BASICGOL/branches>)
+      - …and 19 more — [View all branches](<https://github.com/havaianasdestruido/BASICGOL/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -2285,6 +2324,9 @@
     - ### 🔀 Pull Requests
       - **Open PRs** (0)
       - **Closed PRs** (20)
+        - ✅ Merged [\#28 Fixar domínio canônico em pato\.is\-a\.dev\/BASICGOL](<https://github.com/havaianasdestruido/BASICGOL/pull/28>) — havaianasdestruido (2026\-12\-24) `arena/5861f0ce-basicgol` → `main`
+          - 📝 1 commit(s) in this PR
+            - [64797b4](<https://github.com/havaianasdestruido/BASICGOL/commit/64797b48e8b26449f04aef8c51dc6af5ea54d582>) Fixar domínio canônico em pato\.is\-a\.dev\/BASICGOL
         - ✅ Merged [\#27 fix\(docs\)\: aponta canonical, sitemap e metadados para pato\.i](<https://github.com/havaianasdestruido/BASICGOL/pull/27>) — havaianasdestruido (2026\-12\-22) `arena/faec2e6c-basicgol` → `main`
           - 📝 1 commit(s) in this PR
             - [77c250c](<https://github.com/havaianasdestruido/BASICGOL/commit/77c250c0534b429a0638a61c744db176f1621ca1>) fix\(docs\)\: aponta canonical, sitemap e metadados para pato\.i
@@ -2352,13 +2394,6 @@
         - ✅ Merged [\#8 Fase 6 — portabilidade, dois frontends, sanitizers e endurec](<https://github.com/havaianasdestruido/BASICGOL/pull/8>) — havaianasdestruido (2026\-11\-06) `arena/acdde06a-basicgol` → `main`
           - 📝 1 commit(s) in this PR
             - [843a1ba](<https://github.com/havaianasdestruido/BASICGOL/commit/843a1babee32d530c494e3e806a8d62f3de7caad>) Fase 6\: portabilidade, dois frontends, sanitizers e endureci
-        - ✅ Merged [\#7 Adiciona workflow de MSVC \(cl\.exe\) ao CI](<https://github.com/havaianasdestruido/BASICGOL/pull/7>) — havaianasdestruido (2026\-11\-06) `arena/b72bbc2b-basicgol` → `main`
-          - 📝 12 commit(s) in this PR
-            - [3a9d4bb](<https://github.com/havaianasdestruido/BASICGOL/commit/3a9d4bb1e0716acb7ccb638f3e3eac0f1f92c0d0>) Adiciona workflow de MSVC \(cl\.exe\) ao CI
-            - [7e355ee](<https://github.com/havaianasdestruido/BASICGOL/commit/7e355eeb841cbca28e458124e8fa2d425886ab57>) Corrige compatibilidade do cabecalho com MSVC
-            - [c7d441b](<https://github.com/havaianasdestruido/BASICGOL/commit/c7d441b69abcd4fc7fb878b5253c8b8d3c6c9613>) Workflow MSVC\: reporta diagnosticos do cl como annotations
-            - [7bf7aec](<https://github.com/havaianasdestruido/BASICGOL/commit/7bf7aec8a8dc704aab513207d68d0f3150fcb6b3>) MSVC \/W4 \/WX\: remove codigo inalancavel e constantes em cond
-            - [c6c6afe](<https://github.com/havaianasdestruido/BASICGOL/commit/c6c6afe7f3958c39083aa7917bd78943aea4746a>) MSVC\: \/link para a biblioteca estatica e ajuste C4295
 
     - ### 🍴 Forks (0)
 
@@ -2367,17 +2402,17 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 100 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 102 commit(s)
       - [@ImgBotApp](<https://github.com/ImgBotApp>) — 1 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `C` — 33.4% (272,751 bytes)
-      - `Python` — 23.6% (192,969 bytes)
-      - `JavaScript` — 20.3% (166,052 bytes)
+      - `C` — 33.2% (272,751 bytes)
+      - `Python` — 23.8% (195,718 bytes)
+      - `JavaScript` — 20.2% (166,052 bytes)
       - `Shell` — 10.2% (83,778 bytes)
-      - `MDX` — 6.7% (54,466 bytes)
+      - `MDX` — 6.7% (54,978 bytes)
       - `CSS` — 3.0% (24,754 bytes)
       - `HTML` — 1.2% (9,978 bytes)
       - `Makefile` — 0.8% (6,444 bytes)
@@ -2728,9 +2763,9 @@
 
 - ## [KaukaMed](<https://github.com/havaianasdestruido/KaukaMed>)
   > No description
-  > ⭐ 1 | 🍴 0 | 👀 1 | 🐛 4 open issues | 💻 TypeScript | 📅 Created: 2026-09-24 | 🔄 Updated: 2026-10-05
+  > ⭐ 1 | 🍴 0 | 👀 1 | 🐛 3 open issues | 💻 TypeScript | 📅 Created: 2026-09-24 | 🔄 Updated: 2026-10-05
 
-    - ### 🌿 Branches (15)
+    - ### 🌿 Branches (14)
       - [arena\/01a0d488\-kaukamed](<https://github.com/havaianasdestruido/KaukaMed/tree/arena/01a0d488-kaukamed>) — HEAD: `0d76031`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/KaukaMed/commits/arena/01a0d488-kaukamed>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/KaukaMed/commits/arena/01a0d488-kaukamed>)
@@ -2842,21 +2877,9 @@
           - [b089cd2](<https://github.com/havaianasdestruido/KaukaMed/commit/b089cd2bdc526123e496708bab972bcc13d51891>) Create readme\.txt — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-24)
           - [3ce778a](<https://github.com/havaianasdestruido/KaukaMed/commit/3ce778addfc4928e230564c68e17df58597aa3c8>) Add technology stack documentation for OdontoAura — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-24)
           - [31865a1](<https://github.com/havaianasdestruido/KaukaMed/commit/31865a117a6a1a16f412615b2e19e7aa5d09bb14>) Initial commit — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-24)
-      - [dependabot\/npm\_and\_yarn\/multi\-c01295e118](<https://github.com/havaianasdestruido/KaukaMed/tree/dependabot/npm_and_yarn/multi-c01295e118>) — HEAD: `7bf5aae`
-        - 📋 [All Commits](<https://github.com/havaianasdestruido/KaukaMed/commits/dependabot/npm_and_yarn/multi-c01295e118>)
-        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/KaukaMed/commits/dependabot/npm_and_yarn/multi-c01295e118>)
-          - [7bf5aae](<https://github.com/havaianasdestruido/KaukaMed/commit/7bf5aae0cc804538622d5638b588bc6314230f28>) chore\(deps\)\: bump es\-toolkit and @nestjs\/config — dependabot\[bot\] (2026\-12\-23)
-          - [35d3b24](<https://github.com/havaianasdestruido/KaukaMed/commit/35d3b246c895d38b0719abf8d4a7d1c760336f1e>) chore\(deps\-dev\)\: bump semver from 6\.3\.1 to 6\.3\.2 \(\#25\) — PatoFlamejanteTV (2026\-12\-22)
-          - [dcd497d](<https://github.com/havaianasdestruido/KaukaMed/commit/dcd497d396493f03c0d1e885edb9ed30924d03a6>) chore\(deps\)\: bump multer and @nestjs\/platform\-express \(\#24\) — PatoFlamejanteTV (2026\-12\-22)
-          - [7729b99](<https://github.com/havaianasdestruido/KaukaMed/commit/7729b99d6a4a50274b76d3f498b45fedb7dd5f5b>) chore\(deps\)\: bump launch\-editor from 2\.14\.1 to 2\.14\.2 \(\#23\) — PatoFlamejanteTV (2026\-12\-22)
-          - [ef2c82d](<https://github.com/havaianasdestruido/KaukaMed/commit/ef2c82dee05ce3545d2a73568e18c8c5fc2a2ff3>) chore\(deps\)\: bump qs from 6\.16\.0 to 6\.16\.2 \(\#22\) — PatoFlamejanteTV (2026\-12\-22)
-          - [ea4bd2d](<https://github.com/havaianasdestruido/KaukaMed/commit/ea4bd2d953bee6dd7e93da297795b2cb7d0ec24c>) chore\(deps\)\: bump ws from 8\.22\.0 to 8\.23\.1 \(\#21\) — PatoFlamejanteTV (2026\-12\-22)
-          - [c1e6531](<https://github.com/havaianasdestruido/KaukaMed/commit/c1e65317c64b608b6a4df6dc1f00c4b208cbf177>) chore\(deps\)\: bump postcss\-selector\-parser from 6\.1\.4 to 6\.1\.6 \(\#20\) — PatoFlamejanteTV (2026\-12\-22)
-          - [8365323](<https://github.com/havaianasdestruido/KaukaMed/commit/8365323e05200df7badfcbb47f20887a5393e7ef>) chore\(deps\)\: bump source\-map\-js from 1\.2\.1 to 1\.3\.0 \(\#19\) — PatoFlamejanteTV (2026\-12\-22)
-          - [6d133a8](<https://github.com/havaianasdestruido/KaukaMed/commit/6d133a83282e5d5d551cf0b5c849cce8c72f1ff0>) chore\(deps\)\: bump cross\-spawn from 7\.0\.6 to 7\.1\.2 \(\#18\) — PatoFlamejanteTV (2026\-12\-22)
-          - [e1db8ff](<https://github.com/havaianasdestruido/KaukaMed/commit/e1db8ff8135fe699b4a5a01add8a8dd27748d8f1>) chore\(deps\)\: bump terser from 5\.51\.2 to 5\.51\.4 \(\#17\) — PatoFlamejanteTV (2026\-12\-22)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/KaukaMed/commits/dependabot/npm_and_yarn/multi-c01295e118/?after=74db569b415154c936332339d24028d686846af4+34>)
-          - [47b6023](<https://github.com/havaianasdestruido/KaukaMed/commit/47b6023dc53f5470f98dfeba28299005799d266d>) chore\(deps\)\: bump fast\-uri from 3\.1\.8 to 3\.1\.9 — dependabot\[bot\] (2026\-10\-30)
+      - [dependabot\/npm\_and\_yarn\/multi\-ccb330a867](<https://github.com/havaianasdestruido/KaukaMed/tree/dependabot/npm_and_yarn/multi-ccb330a867>) — HEAD: `8f2c545`
+        - 📋 [All Commits](<https://github.com/havaianasdestruido/KaukaMed/commits/dependabot/npm_and_yarn/multi-ccb330a867>)
+        - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/KaukaMed/commits/dependabot/npm_and_yarn/multi-ccb330a867>)
           - [8f2c545](<https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5>) chore\(deps\)\: bump shell\-quote and concurrently — dependabot\[bot\] (2026\-10\-13)
           - [416ff1d](<https://github.com/havaianasdestruido/KaukaMed/commit/416ff1d050cd4fe453d7a6b689423fb47ab08844>) Merge pull request \#5 from havaianasdestruido\/arena\/01a0fd76\-kaukamed — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-02)
           - [f89552c](<https://github.com/havaianasdestruido/KaukaMed/commit/f89552cf6560008cbd9dc30efb42b286f2c7a4db>) docs\: add Docusaurus documentation portal — havaianasdestruido (2026\-10\-02)
@@ -2866,17 +2889,15 @@
           - [d8a4507](<https://github.com/havaianasdestruido/KaukaMed/commit/d8a45078c4de66223daaedf7256c92c487ef6bd5>) Update LICENSE — morelloettore (2026\-09\-25)
           - [25d9269](<https://github.com/havaianasdestruido/KaukaMed/commit/25d92698b20351025e2e42e8ab2b26cb1e0c84bf>) fix with markdown — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-24)
           - [11b2cfa](<https://github.com/havaianasdestruido/KaukaMed/commit/11b2cfac48230759b2f2fb3e38c357159dbd4b76>) Revise TODO\.md with updated project plan and phases — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-24)
-      - …and 7 more — [View all branches](<https://github.com/havaianasdestruido/KaukaMed/branches>)
+          - [ca96545](<https://github.com/havaianasdestruido/KaukaMed/commit/ca965453727c2c815e700d2c11d2c0eb752687fb>) Create TASKS\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-09\-24)
+      - …and 6 more — [View all branches](<https://github.com/havaianasdestruido/KaukaMed/branches>)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
       - **Closed Issues** (0)
 
     - ### 🔀 Pull Requests
-      - **Open PRs** (4)
-        - 🟢 Open [\#27 chore\(deps\)\: bump es\-toolkit and @nestjs\/config](<https://github.com/havaianasdestruido/KaukaMed/pull/27>) — dependabot (2026\-12\-23) `dependabot/npm_and_yarn/multi-c01295e118` → `main`
-          - 📝 1 commit(s) in this PR
-            - [7bf5aae](<https://github.com/havaianasdestruido/KaukaMed/commit/7bf5aae0cc804538622d5638b588bc6314230f28>) chore\(deps\)\: bump es\-toolkit and @nestjs\/config
+      - **Open PRs** (3)
         - 🟢 Open [\#26 chore\(deps\)\: bump http\-cache\-semantics from 4\.2\.0 to 4\.3\.0](<https://github.com/havaianasdestruido/KaukaMed/pull/26>) — dependabot (2026\-12\-22) `dependabot/npm_and_yarn/http-cache-semantics-4.3.0` → `main`
           - 📝 1 commit(s) in this PR
             - [348fdfe](<https://github.com/havaianasdestruido/KaukaMed/commit/348fdfe24d9404107dacffbe38e9aaaa60a05abd>) chore\(deps\)\: bump http\-cache\-semantics from 4\.2\.0 to 4\.3\.0
@@ -2892,6 +2913,9 @@
             - [aaa20a9](<https://github.com/havaianasdestruido/KaukaMed/commit/aaa20a96d1582ff11508d38f6f2ccc14670e01a7>) feat\(web\)\: substitui esqueleto Next\.js pelo front\-end Odonto
             - [0d76031](<https://github.com/havaianasdestruido/KaukaMed/commit/0d7603161b8e5104d1d6779f7a3145e10bb10b29>) Fix CodeRabbit issues in PR \#2
       - **Closed PRs** (20)
+        - ✅ Merged [\#27 chore\(deps\)\: bump es\-toolkit and @nestjs\/config](<https://github.com/havaianasdestruido/KaukaMed/pull/27>) — dependabot (2026\-12\-23) `dependabot/npm_and_yarn/multi-c01295e118` → `main`
+          - 📝 1 commit(s) in this PR
+            - [7bf5aae](<https://github.com/havaianasdestruido/KaukaMed/commit/7bf5aae0cc804538622d5638b588bc6314230f28>) chore\(deps\)\: bump es\-toolkit and @nestjs\/config
         - ✅ Merged [\#25 chore\(deps\-dev\)\: bump semver from 6\.3\.1 to 6\.3\.2](<https://github.com/havaianasdestruido/KaukaMed/pull/25>) — dependabot (2026\-12\-22) `dependabot/npm_and_yarn/semver-6.3.2` → `main`
           - 📝 1 commit(s) in this PR
             - [ac37a0b](<https://github.com/havaianasdestruido/KaukaMed/commit/ac37a0b469fadf0db56e05a2416eca7c2f3f1210>) chore\(deps\-dev\)\: bump semver from 6\.3\.1 to 6\.3\.2
@@ -2949,9 +2973,6 @@
         - 🔴 Closed [\#7 chore\(deps\)\: bump next from 16\.3\.6 to 16\.3\.8](<https://github.com/havaianasdestruido/KaukaMed/pull/7>) — dependabot (2026\-10\-16) `dependabot/npm_and_yarn/next-16.3.8` → `main`
           - 📝 1 commit(s) in this PR
             - [a636500](<https://github.com/havaianasdestruido/KaukaMed/commit/a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a>) chore\(deps\)\: bump next from 16\.3\.6 to 16\.3\.8
-        - ✅ Merged [\#6 chore\(deps\)\: bump shell\-quote and concurrently](<https://github.com/havaianasdestruido/KaukaMed/pull/6>) — dependabot (2026\-10\-13) `dependabot/npm_and_yarn/multi-ccb330a867` → `main`
-          - 📝 1 commit(s) in this PR
-            - [8f2c545](<https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5>) chore\(deps\)\: bump shell\-quote and concurrently
 
     - ### 🍴 Forks (0)
 
@@ -2960,8 +2981,8 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (4)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 32 commit(s)
-      - [@dependabot\[bot\]](<https://github.com/apps/dependabot>) — 17 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 33 commit(s)
+      - [@dependabot\[bot\]](<https://github.com/apps/dependabot>) — 18 commit(s)
       - [@morelloettore](<https://github.com/morelloettore>) — 8 commit(s)
       - [@arena\-ai\-coding\-agent\[bot\]](<https://github.com/apps/arena-ai-coding-agent>) — 1 commit(s)
 
@@ -4402,9 +4423,10 @@
           - [783b78a](<https://github.com/havaianasdestruido/sitemapping/commit/783b78ae71506c097fc8ad65e981819917b7abda>) 📊 \[2026\-09\-25 09\:19\:05 UTC\] — GitHub Action Bot (2026\-09\-25)
           - [cc16745](<https://github.com/havaianasdestruido/sitemapping/commit/cc16745125e692db6671d90fd9388171dcffa0aa>) 📊 \[2026\-09\-25 02\:35\:41 UTC\] — GitHub Action Bot (2026\-09\-25)
           - [4b5856c](<https://github.com/havaianasdestruido/sitemapping/commit/4b5856ca80911a4343ef9f62e444dcc7dbdd49c6>) 📊 \[2026\-09\-24 22\:54\:09 UTC\] — GitHub Action Bot (2026\-09\-24)
-      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `d300e94`
+      - [main](<https://github.com/havaianasdestruido/sitemapping/tree/main>) _(default)_ — HEAD: `c5c31c6`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/sitemapping/commits/main>)
+          - [c5c31c6](<https://github.com/havaianasdestruido/sitemapping/commit/c5c31c6e224c244855e06a3567dcf8d2916018e6>) 📊 \[2026\-12\-24 04\:14\:18 UTC\] — GitHub Action Bot (2026\-12\-24)
           - [d300e94](<https://github.com/havaianasdestruido/sitemapping/commit/d300e9461ac2cf3368403d9ae36468eb25cedc08>) 📊 \[2026\-12\-23 04\:07\:06 UTC\] — GitHub Action Bot (2026\-12\-23)
           - [2d37d92](<https://github.com/havaianasdestruido/sitemapping/commit/2d37d927ee34d9830363b78d3e51155d65f8a2df>) 📊 \[2026\-12\-22 04\:58\:12 UTC\] — GitHub Action Bot (2026\-12\-22)
           - [525ee40](<https://github.com/havaianasdestruido/sitemapping/commit/525ee40abe704bc5b5fe326c4e730e84f67edca0>) 📊 \[2026\-12\-21 03\:14\:13 UTC\] — GitHub Action Bot (2026\-12\-21)
@@ -4414,8 +4436,8 @@
           - [5b9fe70](<https://github.com/havaianasdestruido/sitemapping/commit/5b9fe708b817fb622f66188d63519d44611703c4>) 📊 \[2026\-12\-16 10\:41\:25 UTC\] — GitHub Action Bot (2026\-12\-16)
           - [019df01](<https://github.com/havaianasdestruido/sitemapping/commit/019df01a0fccc30b78567fcb13fdc5ae3d9b4179>) 📊 \[2026\-12\-15 17\:45\:32 UTC\] — GitHub Action Bot (2026\-12\-15)
           - [cdc586d](<https://github.com/havaianasdestruido/sitemapping/commit/cdc586d6d083d0a1fc53ca3c95968402160c09ef>) 📊 \[2026\-12\-14 11\:41\:25 UTC\] — GitHub Action Bot (2026\-12\-14)
-          - [0f2ffab](<https://github.com/havaianasdestruido/sitemapping/commit/0f2ffabc16239b85276d2fa13d5ec5d4a9f6fab3>) 📊 \[2026\-12\-13 10\:55\:28 UTC\] — GitHub Action Bot (2026\-12\-13)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=bb3f0b4454339ea293b1c6fcd6b476edffc614a6+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=12cc33bc3fef116d4632c3583040b471948a7ef6+34>)
+          - [bb3f0b4](<https://github.com/havaianasdestruido/sitemapping/commit/bb3f0b4454339ea293b1c6fcd6b476edffc614a6>) 📊 \[2026\-10\-21 16\:28\:41 UTC\] — GitHub Action Bot (2026\-10\-21)
           - [ce6dcd6](<https://github.com/havaianasdestruido/sitemapping/commit/ce6dcd666a7ef7f92def6393d2ab5754a578f25d>) 📊 \[2026\-10\-21 09\:12\:10 UTC\] — GitHub Action Bot (2026\-10\-21)
           - [759c9a8](<https://github.com/havaianasdestruido/sitemapping/commit/759c9a81858fc85930c7ca9c57db8f4a38c6893e>) 📊 \[2026\-10\-21 02\:43\:15 UTC\] — GitHub Action Bot (2026\-10\-21)
           - [09a1b7f](<https://github.com/havaianasdestruido/sitemapping/commit/09a1b7f67381bea2b6561b4a0cf2456db23301e2>) 📊 \[2026\-10\-20 23\:03\:56 UTC\] — GitHub Action Bot (2026\-10\-20)
@@ -4425,8 +4447,8 @@
           - [4ad3e85](<https://github.com/havaianasdestruido/sitemapping/commit/4ad3e85faea5c8ad54af53d9a634954303aa5dee>) 📊 \[2026\-10\-19 23\:21\:17 UTC\] — GitHub Action Bot (2026\-10\-19)
           - [6b7c7a8](<https://github.com/havaianasdestruido/sitemapping/commit/6b7c7a8520fc26b0e92fe3705b18d96a38e8f282>) 📊 \[2026\-10\-19 18\:10\:31 UTC\] — GitHub Action Bot (2026\-10\-19)
           - [8cb0444](<https://github.com/havaianasdestruido/sitemapping/commit/8cb04447ae157480379ba8f6d28710cb898dc170>) 📊 \[2026\-10\-19 09\:40\:26 UTC\] — GitHub Action Bot (2026\-10\-19)
-          - [28937c1](<https://github.com/havaianasdestruido/sitemapping/commit/28937c1615592519d5d830284939ef4b3cef3259>) 📊 \[2026\-10\-19 02\:36\:36 UTC\] — GitHub Action Bot (2026\-10\-19)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=082e7f4178b6ce7e4e6892458b2220141db77212+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=4ab5595d85a635e49617f6bb75e5ae3c4dcafd3a+34>)
+          - [082e7f4](<https://github.com/havaianasdestruido/sitemapping/commit/082e7f4178b6ce7e4e6892458b2220141db77212>) 📊 \[2026\-10\-13 21\:03\:42 UTC\] — GitHub Action Bot (2026\-10\-13)
           - [a20ee7d](<https://github.com/havaianasdestruido/sitemapping/commit/a20ee7da799cb990b84618570bd71b65d01e4d4e>) 📊 \[2026\-10\-13 15\:36\:56 UTC\] — GitHub Action Bot (2026\-10\-13)
           - [46473dc](<https://github.com/havaianasdestruido/sitemapping/commit/46473dcd89e1e7c3438e929995673095c14ef3a8>) 📊 \[2026\-10\-13 04\:45\:49 UTC\] — GitHub Action Bot (2026\-10\-13)
           - [c470fe3](<https://github.com/havaianasdestruido/sitemapping/commit/c470fe39d4bcfe833538e4efecd0140e08929d37>) 📊 \[2026\-10\-12 20\:45\:38 UTC\] — GitHub Action Bot (2026\-10\-12)
@@ -4436,8 +4458,8 @@
           - [38ffbd5](<https://github.com/havaianasdestruido/sitemapping/commit/38ffbd51b017e1fdd8f26eda0d40b3fc3a533dd0>) 📊 \[2026\-10\-11 17\:12\:18 UTC\] — GitHub Action Bot (2026\-10\-11)
           - [8e0fc05](<https://github.com/havaianasdestruido/sitemapping/commit/8e0fc05ea9afcb8b98d993a45ff213a717927ffb>) 📊 \[2026\-10\-11 10\:37\:20 UTC\] — GitHub Action Bot (2026\-10\-11)
           - [5fe383f](<https://github.com/havaianasdestruido/sitemapping/commit/5fe383f2257c66b53deae7a39c079c1b6d266d03>) 📊 \[2026\-10\-11 03\:04\:35 UTC\] — GitHub Action Bot (2026\-10\-11)
-          - [93a5d27](<https://github.com/havaianasdestruido/sitemapping/commit/93a5d27536524c51aeec046436ec6e65e4c0eb59>) 📊 \[2026\-10\-10 23\:17\:01 UTC\] — GitHub Action Bot (2026\-10\-10)
-        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=36632a86d4a008794ffb526e264670ba9392a474+34>)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/sitemapping/commits/main/?after=fca0f329087fa60d2d9be5b1ebc84c580027095c+34>)
+          - [36632a8](<https://github.com/havaianasdestruido/sitemapping/commit/36632a86d4a008794ffb526e264670ba9392a474>) 📊 \[2026\-10\-03 22\:38\:25 UTC\] — GitHub Action Bot (2026\-10\-03)
           - [b171b18](<https://github.com/havaianasdestruido/sitemapping/commit/b171b18f36151970d3a95d811592cc707eb0b56d>) 📊 \[2026\-10\-03 18\:59\:19 UTC\] — GitHub Action Bot (2026\-10\-03)
           - [c43480b](<https://github.com/havaianasdestruido/sitemapping/commit/c43480b6349cc6953ea462d40a54a3a8e14e37fc>) 📊 \[2026\-10\-03 15\:29\:20 UTC\] — GitHub Action Bot (2026\-10\-03)
           - [e09bd92](<https://github.com/havaianasdestruido/sitemapping/commit/e09bd92a141e18ef9ee87622e1d9fb1d26c45c8d>) 📊 \[2026\-10\-03 09\:37\:47 UTC\] — GitHub Action Bot (2026\-10\-03)
@@ -4447,7 +4469,6 @@
           - [7c8d1ad](<https://github.com/havaianasdestruido/sitemapping/commit/7c8d1ada05a9e84ce720cf68f85926a4b09d0596>) 📊 \[2026\-10\-02 10\:14\:11 UTC\] — GitHub Action Bot (2026\-10\-02)
           - [1f7881d](<https://github.com/havaianasdestruido/sitemapping/commit/1f7881d85853fdc7352fc01a4eeff35b49deb63f>) 📊 \[2026\-10\-02 03\:13\:01 UTC\] — GitHub Action Bot (2026\-10\-02)
           - [a7b9547](<https://github.com/havaianasdestruido/sitemapping/commit/a7b95471b7cdf2d5070a27bb3fb7d802f67c071d>) 📊 \[2026\-10\-01 23\:39\:16 UTC\] — GitHub Action Bot (2026\-10\-01)
-          - [cdafb22](<https://github.com/havaianasdestruido/sitemapping/commit/cdafb22ef58c520c4db42ac5b0332684e3aea10d>) 📊 \[2026\-10\-01 17\:49\:52 UTC\] — GitHub Action Bot (2026\-10\-01)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -4471,7 +4492,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@actions\-user](<https://github.com/actions-user>) — 171 commit(s)
+      - [@actions\-user](<https://github.com/actions-user>) — 172 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 28 commit(s)
 
     - ### 🏷️ Releases (2)
@@ -9517,9 +9538,10 @@
           - [142c8b0](<https://github.com/havaianasdestruido/ftping/commit/142c8b05c030beb189df97ff43e858374df0fcfa>) Merge pull request \#1 from havaianasdestruido\/arena\/1b8691df\-ftping — PatoFlamejanteTV (2026\-10\-13)
           - [52a3b2e](<https://github.com/havaianasdestruido/ftping/commit/52a3b2ed292a9c8c3d57a64b8610fe3e9153c5b1>) Add daily FTP reachability reports — havaianasdestruido (2026\-10\-13)
           - [2db46a8](<https://github.com/havaianasdestruido/ftping/commit/2db46a8d9c1651feaa71d4d2eabcba9a27d374fb>) Initial commit — PatoFlamejanteTV (2026\-10\-13)
-      - [main](<https://github.com/havaianasdestruido/ftping/tree/main>) _(default)_ — HEAD: `c2f6ade`
+      - [main](<https://github.com/havaianasdestruido/ftping/tree/main>) _(default)_ — HEAD: `b63c7cf`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/ftping/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/ftping/commits/main>)
+          - [b63c7cf](<https://github.com/havaianasdestruido/ftping/commit/b63c7cfa7a9f1590b9eda31a7bd107c4dca2e670>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-24)
           - [c2f6ade](<https://github.com/havaianasdestruido/ftping/commit/c2f6adedf410d27589681f5edf2708d90c3680dd>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-23)
           - [23de296](<https://github.com/havaianasdestruido/ftping/commit/23de296bd8f670003030f7c003b7e1f16403b801>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-22)
           - [663ce4f](<https://github.com/havaianasdestruido/ftping/commit/663ce4f71c9f043a5c808583abec41e030efbef2>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-21)
@@ -9529,8 +9551,8 @@
           - [86f0f44](<https://github.com/havaianasdestruido/ftping/commit/86f0f44b30773a05008d9f885772c990360dc4dc>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-17)
           - [1fb2fd3](<https://github.com/havaianasdestruido/ftping/commit/1fb2fd369cbcdb2c8900de8e2dda23758ee90fca>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-16)
           - [cd2f2c8](<https://github.com/havaianasdestruido/ftping/commit/cd2f2c81a7a8043cfb713a436b6443c8cea8032c>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-15)
-          - [f1067fa](<https://github.com/havaianasdestruido/ftping/commit/f1067fa010c9a1fc25c062e1ca29d06d2a348d9e>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-12\-14)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/ftping/commits/main/?after=0efe3bfbfc8d9055fd739542670ce4e89d2b8fe2+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/ftping/commits/main/?after=323d34e293f08ab17cf58bd024be70f5f924633e+34>)
+          - [0efe3bf](<https://github.com/havaianasdestruido/ftping/commit/0efe3bfbfc8d9055fd739542670ce4e89d2b8fe2>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-19)
           - [c7bf3e7](<https://github.com/havaianasdestruido/ftping/commit/c7bf3e7b252d7f562b829d035e88ff198f9a4cef>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-18)
           - [5b0a511](<https://github.com/havaianasdestruido/ftping/commit/5b0a511bc1e76e4a3e403121e5610733de2dabcb>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-17)
           - [e571793](<https://github.com/havaianasdestruido/ftping/commit/e5717939c95e9e57b2b67d7a9f853c9016d59926>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-16)
@@ -9540,8 +9562,8 @@
           - [c14f72f](<https://github.com/havaianasdestruido/ftping/commit/c14f72f6e6c46ef012c7c00d250d3cc710563a72>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-12)
           - [8f7df3f](<https://github.com/havaianasdestruido/ftping/commit/8f7df3f91088cbf870783301ea5d600294190e6e>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-11)
           - [01e8d6f](<https://github.com/havaianasdestruido/ftping/commit/01e8d6f8a8d7e88979ca8293785177011f023f2b>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-10)
-          - [0f0eb4a](<https://github.com/havaianasdestruido/ftping/commit/0f0eb4aa4bc7841f65e6a16b1f0271ee78910fc5>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-11\-09)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/ftping/commits/main/?after=68af0ec1ada320fe0f6fd5e729862895d7c1402b+34>)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/ftping/commits/main/?after=5485102ffbafd414058edec049f6a211e4c37401+34>)
+          - [68af0ec](<https://github.com/havaianasdestruido/ftping/commit/68af0ec1ada320fe0f6fd5e729862895d7c1402b>) Add daily FTP reachability report — github\-actions\[bot\] (2026\-10\-13)
           - [5b6b1e6](<https://github.com/havaianasdestruido/ftping/commit/5b6b1e6279d75073f18924c71e7f765260c29529>) Update daily\-ftp\-ping\.yml — PatoFlamejanteTV (2026\-10\-13)
           - [142c8b0](<https://github.com/havaianasdestruido/ftping/commit/142c8b05c030beb189df97ff43e858374df0fcfa>) Merge pull request \#1 from havaianasdestruido\/arena\/1b8691df\-ftping — PatoFlamejanteTV (2026\-10\-13)
           - [52a3b2e](<https://github.com/havaianasdestruido/ftping/commit/52a3b2ed292a9c8c3d57a64b8610fe3e9153c5b1>) Add daily FTP reachability reports — havaianasdestruido (2026\-10\-13)
@@ -9580,7 +9602,7 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 58 commit(s)
+      - [@github\-actions\[bot\]](<https://github.com/apps/github-actions>) — 59 commit(s)
       - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 15 commit(s)
 
     - ### 🏷️ Releases (0)
@@ -10300,9 +10322,10 @@
           - [c1bb0e2](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/c1bb0e2ee7387d6d92a91eab6022b25a9e8bcafb>) Update static\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
           - [1ca9f63](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/1ca9f63173471c4b17b2811b06bc393850693179>) Update static\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
           - [d2751f0](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/d2751f07e0dddd0f16b06ea47cd3f82313e5584a>) added dynamic stuff that github adds on deploy — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
-      - [main](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/tree/main>) _(default)_ — HEAD: `265ec70`
+      - [main](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/tree/main>) _(default)_ — HEAD: `f7a84db`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commits/main>)
+          - [f7a84db](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/f7a84db26a4e145afd187a52b6a7486573e65351>) Update index\.html — PatoFlamejanteTV (2026\-12\-24)
           - [265ec70](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/265ec709114487cfe69bb8b0c714abeefe0d6dd7>) Update title\-ticker\.js — PatoFlamejanteTV (2026\-12\-16)
           - [241802c](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/241802c7fc212c981c91658b65bab5bc083c28f1>) Merge pull request \#10 from havaianasdestruido\/arena\/6825903e\-havaianasd — PatoFlamejanteTV (2026\-12\-16)
           - [f6aa1f0](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/f6aa1f0bdd8e94e64d394f75dbcb34b349069992>) Center page horizontally — havaianasdestruido (2026\-12\-16)
@@ -10312,8 +10335,8 @@
           - [2f6f59b](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/2f6f59b288bbd084ea1045a52cff7ef007a27674>) Merge pull request \#8 from havaianasdestruido\/arena\/06ca0e0d\-havaianasde — PatoFlamejanteTV (2026\-12\-13)
           - [1ef068b](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/1ef068bc5732e376512a677f74e34cfe5e925a0d>) List only the 5 most\-starred repos, refreshed from sitemapping on every — havaianasdestruido (2026\-12\-13)
           - [d6ad7f1](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/d6ad7f1710875c4169376b35a6bb1d08797e1b6f>) Create discord — PatoFlamejanteTV (2026\-11\-12)
-          - [dce3cf8](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/dce3cf84593c030161e5a373265655bda9845b2f>) &lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt;&lt;br&gt; — PatoFlamejanteTV (2026\-11\-10)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commits/main/?after=f434ca98c5ae1a15248582033516bea30a687ed2+34>)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commits/main/?after=691c10b27fcb34dfcf6bd425bca197734f895383+34>)
+          - [f434ca9](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/f434ca98c5ae1a15248582033516bea30a687ed2>) Update index\.html — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
           - [8864a2f](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/8864a2f35f3551cc1209fd96151b8373df01160a>) Update and rename readme\.md to readme\.txt — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
           - [cf1ab5e](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/cf1ab5e97fc466011d0dd266cf2651fb683aaa83>) Add files via upload — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
           - [4eb3552](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/4eb3552133c76ac14cefab8d5faea53f1a5c1ca5>) Delete fs\-tahoma\-8px\.otf\.woff2 — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
@@ -10323,7 +10346,6 @@
           - [bdeebdc](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/bdeebdc360780800cdcf75f4bcf41daa5b22e90a>) Update index\.html — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
           - [e4677d8](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/e4677d87190bb24a5b1a12f38ec94ef4bfe582ba>) Add files via upload — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
           - [7557eb6](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/7557eb67914df78bfd4551867092d7b92c878850>) Update readme\.md — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
-          - [c1bb0e2](<https://github.com/havaianasdestruido/havaianasdestruido.github.io/commit/c1bb0e2ee7387d6d92a91eab6022b25a9e8bcafb>) Update static\.yml — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-10\-03)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -10373,14 +10395,14 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (2)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 64 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 65 commit(s)
       - [@ImgBotApp](<https://github.com/ImgBotApp>) — 1 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
       - `Python` — 53.3% (27,862 bytes)
-      - `HTML` — 31.2% (16,327 bytes)
+      - `HTML` — 31.2% (16,336 bytes)
       - `CSS` — 9.2% (4,792 bytes)
       - `JavaScript` — 6.3% (3,320 bytes)
 
@@ -17470,14 +17492,24 @@
 ---
 
 - ## [QWeb](<https://github.com/havaianasdestruido/QWeb>)
-  > Quack's WebBrowser, inspired by IE\.
-  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 0 open issues | 💻 C\# | 📅 Created: 2026-12-22 | 🔄 Updated: 2026-12-22
+  > Quack's WebBrowser, a new Internet Browser with its engine written from scratch,
+  > ⭐ 0 | 🍴 0 | 👀 0 | 🐛 0 open issues | 💻 C\# | 📅 Created: 2026-12-22 | 🔄 Updated: 2026-12-24
 
     - ### 🌿 Branches (1)
-      - [main](<https://github.com/havaianasdestruido/QWeb/tree/main>) _(default)_ — HEAD: `d90b0d8`
+      - [main](<https://github.com/havaianasdestruido/QWeb/tree/main>) _(default)_ — HEAD: `374c278`
         - 📋 [All Commits](<https://github.com/havaianasdestruido/QWeb/commits/main>)
         - 📄 [Commits Page 1](<https://github.com/havaianasdestruido/QWeb/commits/main>)
-          - [d90b0d8](<https://github.com/havaianasdestruido/QWeb/commit/d90b0d86103befaf31184b54cc1182d1d73409c6>) Update README\.md — PatoFlamejanteTV (2026\-12\-22)
+          - [374c278](<https://github.com/havaianasdestruido/QWeb/commit/374c278a3d79a8e1d60e03d4eca93065b7ae5d1b>) chore\: code cleanup — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [f482142](<https://github.com/havaianasdestruido/QWeb/commit/f482142e24a082593dfcfa95dccf8e5632e959c8>) Merge branch 'main' of https\:\/\/github\.com\/havaianasdestruido\/QWeb — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [b1eb803](<https://github.com/havaianasdestruido/QWeb/commit/b1eb8033d25e5e074b1a5829e074dca1827ca31e>) Add experimental renderer compatibility warning — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [f746958](<https://github.com/havaianasdestruido/QWeb/commit/f7469581c60d93b9368da00a3f077e626773d1d9>) Make experimental C\+\+ renderer default — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [de00412](<https://github.com/havaianasdestruido/QWeb/commit/de004123066a203309ff62b5b554273daf9c6224>) Move test scripts and document renderer benchmark — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [a4fff72](<https://github.com/havaianasdestruido/QWeb/commit/a4fff724e54c1ed3e153e23a9f3d7c723f238577>) Add experimental C\+\+ text renderer backend — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [adcc1bf](<https://github.com/havaianasdestruido/QWeb/commit/adcc1bf5c0d883d017654f675cda868d5979bd85>) Document reusable test script location — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [32cb9e7](<https://github.com/havaianasdestruido/QWeb/commit/32cb9e731b7d554a468ee6cca08860572c44017b>) Update README\.md — PatoFlamejanteTV (2026\-12\-24)
+          - [5c0fe4b](<https://github.com/havaianasdestruido/QWeb/commit/5c0fe4b8f08730c8fdd29cf64e121f672d168f0f>) Add public pages to QWeb test roadmap — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+          - [866d66e](<https://github.com/havaianasdestruido/QWeb/commit/866d66e196d1a93f9b8267d8e779c170458ee473>) Clarify README capabilities and limits — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-24)
+        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/QWeb/commits/main/?after=d90b0d86103befaf31184b54cc1182d1d73409c6+34>)
           - [4708bae](<https://github.com/havaianasdestruido/QWeb/commit/4708bae26cdda4efe69ae1033777054c299dac81>) Update README\.md — PatoFlamejanteTV (2026\-12\-22)
           - [f3aa70a](<https://github.com/havaianasdestruido/QWeb/commit/f3aa70a136fc1cb578292a9cc1a30f981a75178c>) Add background notification checks and tray controls — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-22)
           - [7daae1c](<https://github.com/havaianasdestruido/QWeb/commit/7daae1c6cf5aeb5d1e5acf74364fed4f683bb57b>) Expose Notification API to page scripts — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-22)
@@ -17487,8 +17519,8 @@
           - [981870b](<https://github.com/havaianasdestruido/QWeb/commit/981870bab9cbcae4a0f004f2d29a896eedba03ec>) Add selectable Win32\-inspired dark theme — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-22)
           - [9be0e16](<https://github.com/havaianasdestruido/QWeb/commit/9be0e166a084e6a3845395c9e222ce3c9814e0ba>) Make IE\-like the default shell style — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-22)
           - [05ea1e0](<https://github.com/havaianasdestruido/QWeb/commit/05ea1e045d8b52b212f7f7e7a9c453801fe3c175>) Use IE toolbar icons with selectable QWeb fallback — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-22)
-        - 📄 [Commits Page 2](<https://github.com/havaianasdestruido/QWeb/commits/main/?after=a42d7066fd978f418979b4bdad81c3eea76f85f9+34>)
-          - [9cbe541](<https://github.com/havaianasdestruido/QWeb/commit/9cbe541a0f233ddd52ab357b5795f461a3beacbb>) Show classified native pages for navigation errors — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
+          - [9139d7d](<https://github.com/havaianasdestruido/QWeb/commit/9139d7d6cfbf40a095ef085a27b98a602a057d32>) Embed Internet Explorer application icon — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-22)
+        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/QWeb/commits/main/?after=9cbe541a0f233ddd52ab357b5795f461a3beacbb+34>)
           - [5f12a3a](<https://github.com/havaianasdestruido/QWeb/commit/5f12a3abede340f5b619fe4f6a06f17c801b6de2>) chore\: code cleanup — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
           - [c0cf9e8](<https://github.com/havaianasdestruido/QWeb/commit/c0cf9e8ac2d283644d3fa6108a623bf2873f8694>) Guard site smoke tests against UI thread hangs — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
           - [489d316](<https://github.com/havaianasdestruido/QWeb/commit/489d316723be14d3599e77d46a6f6dc77514535d>) Integrate shadow DOM with native layout — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
@@ -17498,8 +17530,8 @@
           - [f1817e2](<https://github.com/havaianasdestruido/QWeb/commit/f1817e2ba5a1ca79b3f281cbb541b1c2e1e1673d>) Add browser APIs and native canvas and SVG support — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
           - [3473154](<https://github.com/havaianasdestruido/QWeb/commit/347315427a5eebc4b39455a1b9b4307886f6f09e>) Reset canvas bitmap when dimensions change — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-21)
           - [2c6156e](<https://github.com/havaianasdestruido/QWeb/commit/2c6156ef0a4d8b1de17e9281bbd608175a4d4cb1>) Test binary XHR and HTML entities and support longer site smoke tests — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
-        - 📄 [Commits Page 3](<https://github.com/havaianasdestruido/QWeb/commits/main/?after=aaf6ea7844c3ba37bcd8a6d191657377d90da0e7+34>)
-          - [61a0cae](<https://github.com/havaianasdestruido/QWeb/commit/61a0cae9768f63f65b6f5754f05391099968e1de>) Add Chromium site and frame rate check — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
+          - [e6a7e9a](<https://github.com/havaianasdestruido/QWeb/commit/e6a7e9a9dce7a4c28ad78d680bca10543f8a7ce9>) Implement native XMLHttpRequest with binary streaming progress — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
+        - 📄 [Commits Page 4](<https://github.com/havaianasdestruido/QWeb/commits/main/?after=61a0cae9768f63f65b6f5754f05391099968e1de+34>)
           - [e979e93](<https://github.com/havaianasdestruido/QWeb/commit/e979e934407c96008a5220d984ea0a14a73a9dd3>) Render web pages with Chromium WebView2 — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
           - [12fa0fe](<https://github.com/havaianasdestruido/QWeb/commit/12fa0fefea52242a1bd0d5b2a5545837c2457aba>) Document JavaScript support and browser API limits — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
           - [917eb01](<https://github.com/havaianasdestruido/QWeb/commit/917eb013b2b0c3df6ecb83afff13c6b0bba754ae>) Support ES modules, fetch promises and DOM styles — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
@@ -17509,6 +17541,7 @@
           - [0a30d07](<https://github.com/havaianasdestruido/QWeb/commit/0a30d07e8ac5c5c798ee6795c3afeb39947bc600>) Refine compact browser chrome and fix menu lifetime — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
           - [6498117](<https://github.com/havaianasdestruido/QWeb/commit/64981175b177e0f2eeb19fd9299301c3b633b1bb>) Document Caveman and Ponytail preferences — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
           - [cf7bb81](<https://github.com/havaianasdestruido/QWeb/commit/cf7bb81d0b6bdd102f8162f85fb32237f2f98c4e>) Align browser toolbar controls vertically — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
+          - [e3260dc](<https://github.com/havaianasdestruido/QWeb/commit/e3260dcce2ee1d200cc7a31885a900a74152d1ac>) Animate tab loading indicator — PatoFlamejanteTV \(aka\. UltimateQuack\/HavaianasDestruido\) (2026\-12\-20)
 
     - ### 🐛 Issues
       - **Open Issues** (0)
@@ -17525,15 +17558,17 @@
     - ### 👀 Watchers / Subscribers (0)
 
     - ### 👥 Contributors (1)
-      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 85 commit(s)
+      - [@havaianasdestruido](<https://github.com/havaianasdestruido>) — 119 commit(s)
 
     - ### 🏷️ Releases (0)
 
     - ### 💻 Languages
-      - `C#` — 87.5% (497,911 bytes)
-      - `JavaScript` — 10.6% (60,470 bytes)
-      - `PowerShell` — 1.1% (6,366 bytes)
-      - `C++` — 0.7% (3,887 bytes)
+      - `C#` — 86.3% (584,180 bytes)
+      - `JavaScript` — 9.4% (63,599 bytes)
+      - `PowerShell` — 1.5% (10,127 bytes)
+      - `C++` — 1.1% (7,259 bytes)
+      - `Lua` — 1.0% (6,651 bytes)
+      - `Python` — 0.6% (4,395 bytes)
       - `Batchfile` — 0.1% (557 bytes)
 
 ---
@@ -22072,8 +22107,10 @@
 - [@Gustavorodriguesse](<https://github.com/Gustavorodriguesse>)
 - [@SANTCC](<https://github.com/SANTCC>)
 
-### ⭐ Repos Starred by @havaianasdestruido (238)
+### ⭐ Repos Starred by @havaianasdestruido (240)
 
+- [trcrsired\/windows\-msvc\-sysroot](<https://github.com/trcrsired/windows-msvc-sysroot>) — MSVC headers and libraries in POSIX sysroot style
+- [namgyaaal\/avoxelgame](<https://github.com/namgyaaal/avoxelgame>) — Voxel Game written in Dyalog APL and SDL3
 - [chelovek\-jpeg\/goldsrc\-dsp](<https://github.com/chelovek-jpeg/goldsrc-dsp>) — Half\-Life room\_type \(env\_sound\) reverb\/delay as a VST3 effec
 - [aardappel\/goose](<https://github.com/aardappel/goose>) — The Goose Programming Language
 - [ross\-shk\/Ut](<https://github.com/ross-shk/Ut>) — 
@@ -22314,4 +22351,4 @@
 - [opa334\/darksword\-kexploit](<https://github.com/opa334/darksword-kexploit>) — iOS &lt;\=26\.0\.1 DarkSword Kernel Exploit reimplemented in Objec
 
 ---
-Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-12\-24 04\:09\:18 UTC
+Report auto-generated by [GitHub Actions](<https://github.com/features/actions>) on 2026\-12\-25 03\:53\:21 UTC

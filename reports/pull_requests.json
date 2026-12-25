@@ -1,8 +1,34 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
-    "state": "open",
-    "status": "open",
+    "state": "closed",
+    "status": "merged",
+    "number": 430,
+    "title": "fix(docs): give every shipped page a pato.is-a.dev canonical",
+    "user": "havaianasdestruido",
+    "created_at": "2026-12-24T14:41:27Z",
+    "base_branch": "main",
+    "head_branch": "arena/a1568ccb-fnf-phoenix-engine",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/430"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "state": "closed",
+    "status": "merged",
+    "number": 429,
+    "title": "fix(deps): patch website transitive vulnerabilities",
+    "user": "havaianasdestruido",
+    "created_at": "2026-12-24T14:34:59Z",
+    "base_branch": "main",
+    "head_branch": "arena/f8dbdb54-fnf-phoenix-engine",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/429"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "state": "closed",
+    "status": "merged",
     "number": 427,
     "title": "build(deps): bump es-toolkit from 1.52.0 to 1.54.0 in /website",
     "user": "dependabot",
@@ -11,32 +37,6 @@
     "head_branch": "dependabot/npm_and_yarn/website/es-toolkit-1.54.0",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/427"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "open",
-    "status": "open",
-    "number": 425,
-    "title": "build(deps): bump http-cache-semantics from 4.2.0 to 4.3.0 in /website",
-    "user": "dependabot",
-    "created_at": "2026-12-21T21:42:10Z",
-    "base_branch": "main",
-    "head_branch": "dependabot/npm_and_yarn/website/http-cache-semantics-4.3.0",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/425"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "open",
-    "status": "open",
-    "number": 424,
-    "title": "build(deps): bump semver from 6.3.1 to 6.3.2 in /website",
-    "user": "dependabot",
-    "created_at": "2026-12-21T12:39:28Z",
-    "base_branch": "main",
-    "head_branch": "dependabot/npm_and_yarn/website/semver-6.3.2",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/424"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -50,6 +50,32 @@
     "head_branch": "arena/47195c82-fnf-phoenix-engine",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/426"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "state": "closed",
+    "status": "merged",
+    "number": 425,
+    "title": "build(deps): bump http-cache-semantics from 4.2.0 to 4.3.0 in /website",
+    "user": "dependabot",
+    "created_at": "2026-12-21T21:42:10Z",
+    "base_branch": "main",
+    "head_branch": "dependabot/npm_and_yarn/website/http-cache-semantics-4.3.0",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/425"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "state": "closed",
+    "status": "merged",
+    "number": 424,
+    "title": "build(deps): bump semver from 6.3.1 to 6.3.2 in /website",
+    "user": "dependabot",
+    "created_at": "2026-12-21T12:39:28Z",
+    "base_branch": "main",
+    "head_branch": "dependabot/npm_and_yarn/website/semver-6.3.2",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/424"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -234,71 +260,6 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/409"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "closed",
-    "status": "merged",
-    "number": 408,
-    "title": "Automatically confirm Flash dependency installs",
-    "user": "havaianasdestruido",
-    "created_at": "2026-11-28T17:56:38Z",
-    "base_branch": "main",
-    "head_branch": "arena/a08afd70-fnf-phoenix-engine",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/408"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "closed",
-    "status": "merged",
-    "number": 407,
-    "title": "Prepare Flash builds across platforms",
-    "user": "havaianasdestruido",
-    "created_at": "2026-11-28T17:46:41Z",
-    "base_branch": "main",
-    "head_branch": "arena/a08afd70-fnf-phoenix-engine",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/407"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "closed",
-    "status": "merged",
-    "number": 406,
-    "title": "Add screenshot gallery to README",
-    "user": "havaianasdestruido",
-    "created_at": "2026-11-28T15:08:13Z",
-    "base_branch": "main",
-    "head_branch": "arena/f6a0b96e-fnf-phoenix-engine",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/406"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "closed",
-    "status": "merged",
-    "number": 405,
-    "title": "Fix Haxelib cache configuration in CI",
-    "user": "havaianasdestruido",
-    "created_at": "2026-11-28T15:05:57Z",
-    "base_branch": "main",
-    "head_branch": "arena/f0866bd3-fnf-phoenix-engine",
-    "commit_count": 11,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/405"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "state": "closed",
-    "status": "merged",
-    "number": 404,
-    "title": "Add WIN32MODCHART: a GDI modchart test song with companion Lua scripts",
-    "user": "havaianasdestruido",
-    "created_at": "2026-11-26T01:04:37Z",
-    "base_branch": "main",
-    "head_branch": "arena/534d8b6b-fnf-phoenix-engine",
-    "commit_count": 2,
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/pull/404"
-  },
-  {
     "repo": "CNLeaks",
     "state": "closed",
     "status": "merged",
@@ -336,6 +297,19 @@
     "head_branch": "arena/ffb0bb02-cnleaks",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/CNLeaks/pull/1"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "state": "closed",
+    "status": "merged",
+    "number": 49,
+    "title": "fix(docs): enforce pato.is-a.dev canonical URLs on every page",
+    "user": "havaianasdestruido",
+    "created_at": "2026-12-24T14:06:35Z",
+    "base_branch": "main",
+    "head_branch": "arena/a4b0d619-windowsmoviemakerdecomp",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/49"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -583,19 +557,6 @@
     "head_branch": "bolt-mesh-resource-reserve-12858452736582120826",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/12"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "state": "closed",
-    "status": "merged",
-    "number": 11,
-    "title": "⚡ Bolt: [performance improvement] Optimize X3DReader array parsing with zero allocations",
-    "user": "havaianasdestruido",
-    "created_at": "2026-10-12T15:26:25Z",
-    "base_branch": "main",
-    "head_branch": "optimize-x3d-parser-169458583323663978",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/pull/11"
   },
   {
     "repo": "R2K16",
@@ -861,6 +822,19 @@
     "repo": "top100",
     "state": "closed",
     "status": "merged",
+    "number": 7,
+    "title": "fix: point canonical URLs at pato.is-a.dev/top100",
+    "user": "havaianasdestruido",
+    "created_at": "2026-12-24T13:59:40Z",
+    "base_branch": "main",
+    "head_branch": "arena/c5f9e50e-top100",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/top100/pull/7"
+  },
+  {
+    "repo": "top100",
+    "state": "closed",
+    "status": "merged",
     "number": 6,
     "title": "fix(ci): stop the data workflow crashing on PL/I and empty languages",
     "user": "havaianasdestruido",
@@ -1051,6 +1025,19 @@
     "head_branch": "arena/c27f81cb-arduino-roadmap",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/arduino-roadmap/pull/1"
+  },
+  {
+    "repo": "BASICGOL",
+    "state": "closed",
+    "status": "merged",
+    "number": 28,
+    "title": "Fixar domínio canônico em pato.is-a.dev/BASICGOL",
+    "user": "havaianasdestruido",
+    "created_at": "2026-12-24T14:05:19Z",
+    "base_branch": "main",
+    "head_branch": "arena/5861f0ce-basicgol",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/BASICGOL/pull/28"
   },
   {
     "repo": "BASICGOL",
@@ -1300,19 +1287,6 @@
     "url": "https://github.com/havaianasdestruido/BASICGOL/pull/8"
   },
   {
-    "repo": "BASICGOL",
-    "state": "closed",
-    "status": "merged",
-    "number": 7,
-    "title": "Adiciona workflow de MSVC (cl.exe) ao CI",
-    "user": "havaianasdestruido",
-    "created_at": "2026-11-06T13:51:24Z",
-    "base_branch": "main",
-    "head_branch": "arena/b72bbc2b-basicgol",
-    "commit_count": 12,
-    "url": "https://github.com/havaianasdestruido/BASICGOL/pull/7"
-  },
-  {
     "repo": "hemorroidabot",
     "state": "open",
     "status": "open",
@@ -1433,19 +1407,6 @@
     "repo": "KaukaMed",
     "state": "open",
     "status": "open",
-    "number": 27,
-    "title": "chore(deps): bump es-toolkit and @nestjs/config",
-    "user": "dependabot",
-    "created_at": "2026-12-23T03:29:30Z",
-    "base_branch": "main",
-    "head_branch": "dependabot/npm_and_yarn/multi-c01295e118",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/KaukaMed/pull/27"
-  },
-  {
-    "repo": "KaukaMed",
-    "state": "open",
-    "status": "open",
     "number": 26,
     "title": "chore(deps): bump http-cache-semantics from 4.2.0 to 4.3.0",
     "user": "dependabot",
@@ -1480,6 +1441,19 @@
     "head_branch": "arena/01a0d488-kaukamed",
     "commit_count": 2,
     "url": "https://github.com/havaianasdestruido/KaukaMed/pull/2"
+  },
+  {
+    "repo": "KaukaMed",
+    "state": "closed",
+    "status": "merged",
+    "number": 27,
+    "title": "chore(deps): bump es-toolkit and @nestjs/config",
+    "user": "dependabot",
+    "created_at": "2026-12-23T03:29:30Z",
+    "base_branch": "main",
+    "head_branch": "dependabot/npm_and_yarn/multi-c01295e118",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/KaukaMed/pull/27"
   },
   {
     "repo": "KaukaMed",
@@ -1727,19 +1701,6 @@
     "head_branch": "dependabot/npm_and_yarn/next-16.3.8",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/KaukaMed/pull/7"
-  },
-  {
-    "repo": "KaukaMed",
-    "state": "closed",
-    "status": "merged",
-    "number": 6,
-    "title": "chore(deps): bump shell-quote and concurrently",
-    "user": "dependabot",
-    "created_at": "2026-10-13T17:38:45Z",
-    "base_branch": "main",
-    "head_branch": "dependabot/npm_and_yarn/multi-ccb330a867",
-    "commit_count": 1,
-    "url": "https://github.com/havaianasdestruido/KaukaMed/pull/6"
   },
   {
     "repo": "Kuack-1.8",

@@ -1,11 +1,35 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "pr_number": 430,
+    "sha": "50580282df4cd5a345cb40d634a81e874593214f",
+    "sha_short": "5058028",
+    "message": "fix(docs): give every shipped page a pato.is-a.dev canonical",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/50580282df4cd5a345cb40d634a81e874593214f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 429,
+    "sha": "0edcc1a57ca76e10cf59365582636505a99d7a3f",
+    "sha_short": "0edcc1a",
+    "message": "fix(deps): patch website transitive vulnerabilities",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/0edcc1a57ca76e10cf59365582636505a99d7a3f"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "pr_number": 427,
     "sha": "5fde74843eaa6c6519c86c57cf826224527c2674",
     "sha_short": "5fde748",
     "message": "build(deps): bump es-toolkit from 1.52.0 to 1.54.0 in /website",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5fde74843eaa6c6519c86c57cf826224527c2674"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
+    "pr_number": 426,
+    "sha": "f77b44e209f44f0eb7a31042aa844881dd57fe70",
+    "sha_short": "f77b44e",
+    "message": "fix: keep every indexable page self-canonical and noindex the 404 shell",
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f77b44e209f44f0eb7a31042aa844881dd57fe70"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -22,14 +46,6 @@
     "sha_short": "5a17f47",
     "message": "build(deps): bump semver from 6.3.1 to 6.3.2 in /website",
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5a17f4738d4c9849f73cf1e4d5fa80579f69715b"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 426,
-    "sha": "f77b44e209f44f0eb7a31042aa844881dd57fe70",
-    "sha_short": "f77b44e",
-    "message": "fix: keep every indexable page self-canonical and noindex the 404 shell",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f77b44e209f44f0eb7a31042aa844881dd57fe70"
   },
   {
     "repo": "FNF-Phoenix-Engine",
@@ -184,86 +200,6 @@
     "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/b721f7b146705ddfec3e2cdb8cec95a3a91edb72"
   },
   {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 408,
-    "sha": "74c63e38595635eee49695430a37e515e3ba92d5",
-    "sha_short": "74c63e3",
-    "message": "Automatically confirm Flash dependency installs",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/74c63e38595635eee49695430a37e515e3ba92d5"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 407,
-    "sha": "ce489d3fe1ab7b167653beb4f3b7249481a1b357",
-    "sha_short": "ce489d3",
-    "message": "Prepare Flash builds across platforms",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/ce489d3fe1ab7b167653beb4f3b7249481a1b357"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 406,
-    "sha": "f3a1e28d082ddc2e91178364d865f8c6b7f8d142",
-    "sha_short": "f3a1e28",
-    "message": "Add screenshot gallery to README",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/f3a1e28d082ddc2e91178364d865f8c6b7f8d142"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 405,
-    "sha": "5d43d48e3c3b000a28f83b245b8240cfa7c7ec3f",
-    "sha_short": "5d43d48",
-    "message": "Fix Haxelib cache configuration in CI",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/5d43d48e3c3b000a28f83b245b8240cfa7c7ec3f"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 405,
-    "sha": "666d7794b9d48db073520c99149cf00632e7df35",
-    "sha_short": "666d779",
-    "message": "Expose CI build diagnostics on failures",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/666d7794b9d48db073520c99149cf00632e7df35"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 405,
-    "sha": "6d6e4289bab7f7e211e70c689aec57d933d6bea6",
-    "sha_short": "6d6e428",
-    "message": "Expand CI compiler failure diagnostics",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/6d6e4289bab7f7e211e70c689aec57d933d6bea6"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 405,
-    "sha": "7a1c555e590539ccf0c959b935a3a938b46cc9d7",
-    "sha_short": "7a1c555",
-    "message": "Surface complete CI failure context",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/7a1c555e590539ccf0c959b935a3a938b46cc9d7"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 405,
-    "sha": "1b1ea47174bd38c691ed312a297881c07c04c8f5",
-    "sha_short": "1b1ea47",
-    "message": "Invalidate incomplete Haxelib cache entries",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/1b1ea47174bd38c691ed312a297881c07c04c8f5"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 404,
-    "sha": "281e7f8b7b4c6b53e432fe2344ed9b1947dc6083",
-    "sha_short": "281e7f8",
-    "message": "feat(mods): add WIN32MODCHART GDI modchart test song",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/281e7f8b7b4c6b53e432fe2344ed9b1947dc6083"
-  },
-  {
-    "repo": "FNF-Phoenix-Engine",
-    "pr_number": 404,
-    "sha": "161c539154847f0ae93221920d1d4dad35deec86",
-    "sha_short": "161c539",
-    "message": "win32modchart: add five companion Lua scripts",
-    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/commit/161c539154847f0ae93221920d1d4dad35deec86"
-  },
-  {
     "repo": "CNLeaks",
     "pr_number": 3,
     "sha": "84cca7554244bf01102228187388a234ab0f8dd1",
@@ -286,6 +222,14 @@
     "sha_short": "cf0e67a",
     "message": "Add TREE.md: project file tree with hyperlinks",
     "url": "https://github.com/havaianasdestruido/CNLeaks/commit/cf0e67a5fa557d1991382c5917beaac2fb10e720"
+  },
+  {
+    "repo": "WindowsMovieMakerDecomp",
+    "pr_number": 49,
+    "sha": "9fbf1cb96a632a237a4fa906ba923260d12a05af",
+    "sha_short": "9fbf1cb",
+    "message": "fix(docs): enforce pato.is-a.dev canonical URLs on every page",
+    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/9fbf1cb96a632a237a4fa906ba923260d12a05af"
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -486,14 +430,6 @@
     "sha_short": "adedd88",
     "message": "⚡ Bolt: Pre-allocate std::vector capacities in procedural mesh generation",
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/adedd88f47de8b0b8f3b58fdaffbab3965eb9b65"
-  },
-  {
-    "repo": "WindowsMovieMakerDecomp",
-    "pr_number": 11,
-    "sha": "2eb028123e26922112bc95e99cead58f2efafb1d",
-    "sha_short": "2eb0281",
-    "message": "Refactor X3D array parsing for zero-allocation performance",
-    "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/2eb028123e26922112bc95e99cead58f2efafb1d"
   },
   {
     "repo": "R2K16",
@@ -753,6 +689,14 @@
   },
   {
     "repo": "top100",
+    "pr_number": 7,
+    "sha": "82e15e1019ac0a63151510e78f98caa243fbec65",
+    "sha_short": "82e15e1",
+    "message": "fix: point canonical URLs at pato.is-a.dev/top100",
+    "url": "https://github.com/havaianasdestruido/top100/commit/82e15e1019ac0a63151510e78f98caa243fbec65"
+  },
+  {
+    "repo": "top100",
     "pr_number": 6,
     "sha": "9334393b3bb5120f33b9c80d49fc3654c6b48720",
     "sha_short": "9334393",
@@ -966,6 +910,14 @@
     "sha_short": "ad2234f",
     "message": "Add GitHub Pages deployment workflow",
     "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/ad2234fa766c12d8997cd38dc08aa49bb571fab6"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 28,
+    "sha": "64797b48e8b26449f04aef8c51dc6af5ea54d582",
+    "sha_short": "64797b4",
+    "message": "Fixar domínio canônico em pato.is-a.dev/BASICGOL",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/64797b48e8b26449f04aef8c51dc6af5ea54d582"
   },
   {
     "repo": "BASICGOL",
@@ -1200,46 +1152,6 @@
     "url": "https://github.com/havaianasdestruido/BASICGOL/commit/843a1babee32d530c494e3e806a8d62f3de7caad"
   },
   {
-    "repo": "BASICGOL",
-    "pr_number": 7,
-    "sha": "3a9d4bb1e0716acb7ccb638f3e3eac0f1f92c0d0",
-    "sha_short": "3a9d4bb",
-    "message": "Adiciona workflow de MSVC (cl.exe) ao CI",
-    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/3a9d4bb1e0716acb7ccb638f3e3eac0f1f92c0d0"
-  },
-  {
-    "repo": "BASICGOL",
-    "pr_number": 7,
-    "sha": "7e355eeb841cbca28e458124e8fa2d425886ab57",
-    "sha_short": "7e355ee",
-    "message": "Corrige compatibilidade do cabecalho com MSVC",
-    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/7e355eeb841cbca28e458124e8fa2d425886ab57"
-  },
-  {
-    "repo": "BASICGOL",
-    "pr_number": 7,
-    "sha": "c7d441b69abcd4fc7fb878b5253c8b8d3c6c9613",
-    "sha_short": "c7d441b",
-    "message": "Workflow MSVC: reporta diagnosticos do cl como annotations",
-    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/c7d441b69abcd4fc7fb878b5253c8b8d3c6c9613"
-  },
-  {
-    "repo": "BASICGOL",
-    "pr_number": 7,
-    "sha": "7bf7aec8a8dc704aab513207d68d0f3150fcb6b3",
-    "sha_short": "7bf7aec",
-    "message": "MSVC /W4 /WX: remove codigo inalancavel e constantes em condicoes",
-    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/7bf7aec8a8dc704aab513207d68d0f3150fcb6b3"
-  },
-  {
-    "repo": "BASICGOL",
-    "pr_number": 7,
-    "sha": "c6c6afe7f3958c39083aa7917bd78943aea4746a",
-    "sha_short": "c6c6afe",
-    "message": "MSVC: /link para a biblioteca estatica e ajuste C4295",
-    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/c6c6afe7f3958c39083aa7917bd78943aea4746a"
-  },
-  {
     "repo": "hemorroidabot",
     "pr_number": 7,
     "sha": "c247cf3290e497e6c38d38ae1b1267687828aeac",
@@ -1369,14 +1281,6 @@
   },
   {
     "repo": "KaukaMed",
-    "pr_number": 27,
-    "sha": "7bf5aae0cc804538622d5638b588bc6314230f28",
-    "sha_short": "7bf5aae",
-    "message": "chore(deps): bump es-toolkit and @nestjs/config",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7bf5aae0cc804538622d5638b588bc6314230f28"
-  },
-  {
-    "repo": "KaukaMed",
     "pr_number": 26,
     "sha": "348fdfe24d9404107dacffbe38e9aaaa60a05abd",
     "sha_short": "348fdfe",
@@ -1438,6 +1342,14 @@
     "sha_short": "0d76031",
     "message": "Fix CodeRabbit issues in PR #2",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/0d7603161b8e5104d1d6779f7a3145e10bb10b29"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 27,
+    "sha": "7bf5aae0cc804538622d5638b588bc6314230f28",
+    "sha_short": "7bf5aae",
+    "message": "chore(deps): bump es-toolkit and @nestjs/config",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/7bf5aae0cc804538622d5638b588bc6314230f28"
   },
   {
     "repo": "KaukaMed",
@@ -1590,14 +1502,6 @@
     "sha_short": "a636500",
     "message": "chore(deps): bump next from 16.3.6 to 16.3.8",
     "url": "https://github.com/havaianasdestruido/KaukaMed/commit/a63650083275cbf2aeb6c62e0d0ef9e0b333ea5a"
-  },
-  {
-    "repo": "KaukaMed",
-    "pr_number": 6,
-    "sha": "8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5",
-    "sha_short": "8f2c545",
-    "message": "chore(deps): bump shell-quote and concurrently",
-    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/8f2c5456bf9ebd6bb4adeb881d5e5a5254ec65e5"
   },
   {
     "repo": "Kuack-1.8",

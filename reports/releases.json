@@ -1,6 +1,14 @@
 [
   {
     "repo": "FNF-Phoenix-Engine",
+    "name": "v0.0.2-prerelease",
+    "published_at": "2026-12-24T14:15:55Z",
+    "prerelease": true,
+    "draft": false,
+    "url": "https://github.com/havaianasdestruido/FNF-Phoenix-Engine/releases/tag/v0.0.2-prerelease"
+  },
+  {
+    "repo": "FNF-Phoenix-Engine",
     "name": "v0.0.2-beta",
     "published_at": "2026-12-03T16:46:53Z",
     "prerelease": true,
