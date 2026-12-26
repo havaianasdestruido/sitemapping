@@ -3576,6 +3576,14 @@
     "url": "https://github.com/havaianasdestruido/ClassHub/commit/2666af7097e22a05cf6d8772dd71ad44ee2b6c1b"
   },
   {
+    "repo": "claude-animation-skills-pt-br",
+    "pr_number": 1,
+    "sha": "e0264a525dbfbde01e84919e9525db6ba42fd187",
+    "sha_short": "e0264a5",
+    "message": "[ImgBot] Optimize images",
+    "url": "https://github.com/havaianasdestruido/claude-animation-skills-pt-br/commit/e0264a525dbfbde01e84919e9525db6ba42fd187"
+  },
+  {
     "repo": "dadosabertos",
     "pr_number": 2,
     "sha": "f414d83bed8f82ab8b4bf08e958da0918cc53ed9",
@@ -8398,6 +8406,54 @@
     "sha_short": "3204b2d",
     "message": "perf(game): reduce spawned-object lookup O(S) to O(log S)",
     "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/3204b2d4198f8bd1c021ef3c78219bab70654aa4"
+  },
+  {
+    "repo": "WIN31-docs",
+    "pr_number": 4,
+    "sha": "78002c68353b1cdeaacc94727fc89895f4968a8e",
+    "sha_short": "78002c6",
+    "message": "docs: automated C/assembly documentation pipeline and Docusaurus site",
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/commit/78002c68353b1cdeaacc94727fc89895f4968a8e"
+  },
+  {
+    "repo": "WIN31-docs",
+    "pr_number": 4,
+    "sha": "eea486a687df0cccb8ecd7f4a36faca35736a28f",
+    "sha_short": "eea486a",
+    "message": "docs: commit-independent source links, compact titles, measured build notes",
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/commit/eea486a687df0cccb8ecd7f4a36faca35736a28f"
+  },
+  {
+    "repo": "WIN31-docs",
+    "pr_number": 3,
+    "sha": "f39affe97f1ce3caecd60411ed1b27f11ee4543a",
+    "sha_short": "f39affe",
+    "message": "Add function-level documentation pipeline and Docusaurus reference site",
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/commit/f39affe97f1ce3caecd60411ed1b27f11ee4543a"
+  },
+  {
+    "repo": "WIN31-docs",
+    "pr_number": 2,
+    "sha": "26d773ee14967f026cdc22ed714a219618363455",
+    "sha_short": "26d773e",
+    "message": "Add WIN31 source documentation pipeline",
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/commit/26d773ee14967f026cdc22ed714a219618363455"
+  },
+  {
+    "repo": "WIN31-docs",
+    "pr_number": 1,
+    "sha": "b6044bcb233a909a34f368968b04031f0c504ed2",
+    "sha_short": "b6044bc",
+    "message": "Add automated C/C++/ASM to Docusaurus documentation pipeline",
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/commit/b6044bcb233a909a34f368968b04031f0c504ed2"
+  },
+  {
+    "repo": "WIN31-docs",
+    "pr_number": 1,
+    "sha": "f6ee6a95560d0bfa8423584534c2adfd69c94eee",
+    "sha_short": "f6ee6a9",
+    "message": "CI: don't attach github-pages environment to the job (blocks PR runs)",
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/commit/f6ee6a95560d0bfa8423584534c2adfd69c94eee"
   },
   {
     "repo": "Win7Defender-Decomp",

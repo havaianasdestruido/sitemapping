@@ -89,10 +89,35 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,19396455,98.2
+top100,HTML,19397619,98.2
 top100,Python,179122,0.9
 top100,JavaScript,163974,0.8
 top100,CSS,6452,0.0
+WIN31,Assembly,54373598,58.5
+WIN31,C,35149045,37.8
+WIN31,Rich Text Format,1535476,1.7
+WIN31,C++,743186,0.8
+WIN31,Batchfile,179589,0.2
+WIN31,Roff,166192,0.2
+WIN31,Pascal,152011,0.2
+WIN31,Makefile,149917,0.2
+WIN31,D,133576,0.1
+WIN31,Rez,129195,0.1
+WIN31,HLASM,73655,0.1
+WIN31,PostScript,55717,0.1
+WIN31,PHP,38789,0.0
+WIN31,Scala,28831,0.0
+WIN31,Pawn,28544,0.0
+WIN31,HTML,12063,0.0
+WIN31,DTrace,11883,0.0
+WIN31,DIGITAL Command Language,9263,0.0
+WIN31,Awk,5383,0.0
+WIN31,BitBake,4408,0.0
+WIN31,TeX,3847,0.0
+WIN31,COBOL,2251,0.0
+WIN31,sed,1285,0.0
+WIN31,SourcePawn,410,0.0
+WIN31,SWIG,322,0.0
 abnt-skill,Python,14862,100.0
 apkdecomp-skill,CSS,17732,53.3
 apkdecomp-skill,HTML,12467,37.5
@@ -332,6 +357,11 @@ ClassHub,Shell,1267,0.2
 ClassHub,Python,1148,0.2
 ClassHub,Dockerfile,932,0.2
 ClassHub,HTML,889,0.2
+claude-animation-skills-pt-br,HTML,565449,71.5
+claude-animation-skills-pt-br,JavaScript,160841,20.3
+claude-animation-skills-pt-br,Python,49953,6.3
+claude-animation-skills-pt-br,Shell,10417,1.3
+claude-animation-skills-pt-br,PowerShell,3751,0.5
 dadosabertos,Jupyter Notebook,2666989,90.9
 dadosabertos,Python,202690,6.9
 dadosabertos,HTML,63794,2.2
@@ -818,6 +848,31 @@ Whisk3D-Examples,CMake,3207,0.9
 Whisk3D-Examples,HTML,889,0.2
 Whisk3D-Examples,C,232,0.1
 Win-AmIOnline,PowerShell,2074,100.0
+WIN31-docs,Assembly,54373598,58.5
+WIN31-docs,C,35149045,37.8
+WIN31-docs,Rich Text Format,1535476,1.7
+WIN31-docs,C++,743186,0.8
+WIN31-docs,Batchfile,179589,0.2
+WIN31-docs,Roff,166192,0.2
+WIN31-docs,Pascal,152011,0.2
+WIN31-docs,Makefile,149917,0.2
+WIN31-docs,D,133576,0.1
+WIN31-docs,Rez,129195,0.1
+WIN31-docs,HLASM,73655,0.1
+WIN31-docs,PostScript,55717,0.1
+WIN31-docs,PHP,38789,0.0
+WIN31-docs,Scala,28831,0.0
+WIN31-docs,Pawn,28544,0.0
+WIN31-docs,HTML,12063,0.0
+WIN31-docs,DTrace,11883,0.0
+WIN31-docs,DIGITAL Command Language,9263,0.0
+WIN31-docs,Awk,5383,0.0
+WIN31-docs,BitBake,4408,0.0
+WIN31-docs,TeX,3847,0.0
+WIN31-docs,COBOL,2251,0.0
+WIN31-docs,sed,1285,0.0
+WIN31-docs,SourcePawn,410,0.0
+WIN31-docs,SWIG,322,0.0
 Win7Defender-Decomp,C,8430854,98.5
 Win7Defender-Decomp,Python,125674,1.5
 Win7Defender-Decomp,CMake,633,0.0

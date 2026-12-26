@@ -224,13 +224,19 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 289,
+    "contributions": 290,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
     "repo": "top100",
     "login": "havaianasdestruido",
     "contributions": 38,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "WIN31",
+    "login": "havaianasdestruido",
+    "contributions": 1,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -404,7 +410,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 172,
+    "contributions": 173,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -1476,6 +1482,42 @@
     "profile_url": "https://github.com/luizmoraes-dev"
   },
   {
+    "repo": "claude-animation-skills-pt-br",
+    "login": "artemnovitckii",
+    "contributions": 11,
+    "profile_url": "https://github.com/artemnovitckii"
+  },
+  {
+    "repo": "claude-animation-skills-pt-br",
+    "login": "ImgBotApp",
+    "contributions": 1,
+    "profile_url": "https://github.com/ImgBotApp"
+  },
+  {
+    "repo": "claude-animation-skills-pt-br",
+    "login": "lazaak7-arch",
+    "contributions": 1,
+    "profile_url": "https://github.com/lazaak7-arch"
+  },
+  {
+    "repo": "claude-animation-skills-pt-br",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "claude-animation-skills-pt-br",
+    "login": "guilinleolee",
+    "contributions": 1,
+    "profile_url": "https://github.com/guilinleolee"
+  },
+  {
+    "repo": "claude-animation-skills-pt-br",
+    "login": "lukedale7776-web",
+    "contributions": 1,
+    "profile_url": "https://github.com/lukedale7776-web"
+  },
+  {
     "repo": "dadosabertos",
     "login": "havaianasdestruido",
     "contributions": 9,
@@ -1784,7 +1826,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 59,
+    "contributions": 60,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -4791,6 +4833,12 @@
     "repo": "Win-AmIOnline",
     "login": "havaianasdestruido",
     "contributions": 2,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "WIN31-docs",
+    "login": "havaianasdestruido",
+    "contributions": 1,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {

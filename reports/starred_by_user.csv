@@ -1,4 +1,7 @@
 full_name,url,description
+heygen-com/skills,https://github.com/heygen-com/skills,HeyGen AI agent skills — avatar creation and video production via the v3 Video Agent pipeline
+heygen-com/hyperframes,https://github.com/heygen-com/hyperframes,"Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
+artemnovitckii/claude-animation-skills,https://github.com/artemnovitckii/claude-animation-skills,"Sixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Type a skill name and your idea."
 trcrsired/windows-msvc-sysroot,https://github.com/trcrsired/windows-msvc-sysroot,MSVC headers and libraries in POSIX sysroot style
 namgyaaal/avoxelgame,https://github.com/namgyaaal/avoxelgame,Voxel Game written in Dyalog APL and SDL3
 chelovek-jpeg/goldsrc-dsp,https://github.com/chelovek-jpeg/goldsrc-dsp,Half-Life room_type (env_sound) reverb/delay as a VST3 effect
