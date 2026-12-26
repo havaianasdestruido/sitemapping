@@ -1,6 +1,6 @@
 title: "GitHub Profile Explorer"
 description: "A searchable, read-only explorer for public GitHub profile and repository reports."
-url: "https://havaianasdestruido.github.io"
+url: "https://pato.is-a.dev"
 baseurl: "/sitemapping"
 markdown: kramdown
 kramdown:
@@ -16,6 +16,7 @@ defaults:
       type: pages
     values:
       layout: default
+      description: "Full generated report of public GitHub profile, repository, contributor, release, and activity data for the Sitemapping explorer."
 exclude:
   - .github
   - scripts
