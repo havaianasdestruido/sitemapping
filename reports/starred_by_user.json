@@ -1,5 +1,10 @@
 [
   {
+    "full_name": "HKUDS/CLI-Anything",
+    "url": "https://github.com/HKUDS/CLI-Anything",
+    "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"
+  },
+  {
     "full_name": "heygen-com/skills",
     "url": "https://github.com/heygen-com/skills",
     "description": "HeyGen AI agent skills — avatar creation and video production via the v3 Video Agent pipeline"
