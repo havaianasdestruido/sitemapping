@@ -186,12 +186,6 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
-    "repo": "WIN31",
-    "login": "havaianasdestruido",
-    "contributions": 1,
-    "profile_url": "https://github.com/havaianasdestruido"
-  },
-  {
     "repo": "WindowsMovieMakerDecomp",
     "login": "havaianasdestruido",
     "contributions": 94,
@@ -202,6 +196,12 @@
     "login": "google-labs-jules[bot]",
     "contributions": 15,
     "profile_url": "https://github.com/apps/google-labs-jules"
+  },
+  {
+    "repo": "WIN31",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "R2K16",
@@ -230,7 +230,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 293,
+    "contributions": 294,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -410,7 +410,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 174,
+    "contributions": 175,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -463,15 +463,15 @@
   },
   {
     "repo": "aero",
-    "login": "wilson-anysphere",
-    "contributions": 4,
-    "profile_url": "https://github.com/wilson-anysphere"
+    "login": "havaianasdestruido",
+    "contributions": 23,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "aero",
-    "login": "havaianasdestruido",
-    "contributions": 2,
-    "profile_url": "https://github.com/havaianasdestruido"
+    "login": "wilson-anysphere",
+    "contributions": 4,
+    "profile_url": "https://github.com/wilson-anysphere"
   },
   {
     "repo": "ai-less.h",
@@ -1530,6 +1530,12 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "compat-list",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "dadosabertos",
     "login": "havaianasdestruido",
     "contributions": 9,
@@ -1838,7 +1844,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 61,
+    "contributions": 62,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1868,7 +1874,7 @@
   {
     "repo": "gh-pages",
     "login": "github-actions[bot]",
-    "contributions": 16,
+    "contributions": 18,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1916,7 +1922,7 @@
   {
     "repo": "global-sitemap",
     "login": "havaianasdestruido",
-    "contributions": 24,
+    "contributions": 25,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -4660,6 +4666,12 @@
     "login": "UnforeseenOcean",
     "contributions": 1,
     "profile_url": "https://github.com/UnforeseenOcean"
+  },
+  {
+    "repo": "VolantePotenciomentro",
+    "login": "havaianasdestruido",
+    "contributions": 3,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "vscode",
