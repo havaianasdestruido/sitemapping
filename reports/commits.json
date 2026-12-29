@@ -3390,6 +3390,16 @@
     "url": "https://github.com/havaianasdestruido/CNLeaks/commit/76d4d4cbe86bd1c908c42c09450b86687714baa2"
   },
   {
+    "repo": "WIN31",
+    "branch": "main",
+    "sha": "8a4590185ab3731117ecd97ac55b1313891b807c",
+    "sha_short": "8a45901",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-25T13:32:21Z",
+    "message": "init",
+    "url": "https://github.com/havaianasdestruido/WIN31/commit/8a4590185ab3731117ecd97ac55b1313891b807c"
+  },
+  {
     "repo": "WindowsMovieMakerDecomp",
     "branch": "arena/a4b0d619-windowsmoviemakerdecomp",
     "sha": "9fbf1cb96a632a237a4fa906ba923260d12a05af",
@@ -6588,16 +6598,6 @@
     "date": "2026-07-28T18:14:44Z",
     "message": "test(WLXPhotoVoyager.dll): dedicated harness for 8 CLSIDs + 4 COM exports",
     "url": "https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/commit/5e8de77078afba4337fa32ee440799c56594935c"
-  },
-  {
-    "repo": "WIN31",
-    "branch": "main",
-    "sha": "8a4590185ab3731117ecd97ac55b1313891b807c",
-    "sha_short": "8a45901",
-    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
-    "date": "2026-12-25T13:32:21Z",
-    "message": "init",
-    "url": "https://github.com/havaianasdestruido/WIN31/commit/8a4590185ab3731117ecd97ac55b1313891b807c"
   },
   {
     "repo": "R2K16",
@@ -11062,6 +11062,16 @@
   {
     "repo": "top100",
     "branch": "main",
+    "sha": "5b68a072517931d097e4e54590a0e7d34fae939c",
+    "sha_short": "5b68a07",
+    "author": "github-actions[bot]",
+    "date": "2026-12-29T05:10:26Z",
+    "message": "data: update top repos data (2026-12-29 05:10 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/5b68a072517931d097e4e54590a0e7d34fae939c"
+  },
+  {
+    "repo": "top100",
+    "branch": "main",
     "sha": "df3d745868fe8c1cfb74c1c699d5331a8191e9fc",
     "sha_short": "df3d745",
     "author": "github-actions[bot]",
@@ -11152,12 +11162,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "f1b09000cadbe88ad9f6c6186827af8707539cf8",
-    "sha_short": "f1b0900",
-    "author": "github-actions[bot]",
-    "date": "2026-12-25T03:40:35Z",
-    "message": "data: update top repos data (2026-12-25 03:40 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/f1b09000cadbe88ad9f6c6186827af8707539cf8"
+    "sha": "3e4592840a951b6c3ea3b5f8cbb07392550eeea0",
+    "sha_short": "3e45928",
+    "author": "havaianasdestruido",
+    "date": "2026-12-07T20:03:50Z",
+    "message": "Support publishing newly fetched languages",
+    "url": "https://github.com/havaianasdestruido/top100/commit/3e4592840a951b6c3ea3b5f8cbb07392550eeea0"
   },
   {
     "repo": "top100",
@@ -11252,12 +11262,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "6274f9fe4f7f5c860e1a69eddbebc0e2a5613646",
-    "sha_short": "6274f9f",
+    "sha": "ca72c17fd635ec634d773d096d6c68e8b64f4fd0",
+    "sha_short": "ca72c17",
     "author": "github-actions[bot]",
-    "date": "2026-12-04T16:54:12Z",
-    "message": "data: update top repos data (2026-12-04 16:54 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/6274f9fe4f7f5c860e1a69eddbebc0e2a5613646"
+    "date": "2026-11-23T08:55:27Z",
+    "message": "data: update top repos data (2026-11-23 08:55 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/ca72c17fd635ec634d773d096d6c68e8b64f4fd0"
   },
   {
     "repo": "top100",
@@ -11352,12 +11362,12 @@
   {
     "repo": "top100",
     "branch": "main",
-    "sha": "cd458d53ee3a2e7f3a28ae7f373eaa1e62be1ce0",
-    "sha_short": "cd458d5",
+    "sha": "45f19b0a9099b3a8c83ec6c57cfbd2ac9fc2eb65",
+    "sha_short": "45f19b0",
     "author": "github-actions[bot]",
-    "date": "2026-11-21T09:35:12Z",
-    "message": "data: update top repos data (2026-11-21 09:35 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/cd458d53ee3a2e7f3a28ae7f373eaa1e62be1ce0"
+    "date": "2026-11-14T21:22:01Z",
+    "message": "data: update top repos data (2026-11-14 21:22 UTC)",
+    "url": "https://github.com/havaianasdestruido/top100/commit/45f19b0a9099b3a8c83ec6c57cfbd2ac9fc2eb65"
   },
   {
     "repo": "top100",
@@ -11448,16 +11458,6 @@
     "date": "2026-11-12T09:40:56Z",
     "message": "data: update top repos data (2026-11-12 09:40 UTC)",
     "url": "https://github.com/havaianasdestruido/top100/commit/d43271f62558d2ef1988c9b94ebffe92df8c2876"
-  },
-  {
-    "repo": "top100",
-    "branch": "main",
-    "sha": "f3b81feacda279edab57188b560cd82d7fd5171f",
-    "sha_short": "f3b81fe",
-    "author": "github-actions[bot]",
-    "date": "2026-11-12T01:29:09Z",
-    "message": "data: update top repos data (2026-11-12 01:29 UTC)",
-    "url": "https://github.com/havaianasdestruido/top100/commit/f3b81feacda279edab57188b560cd82d7fd5171f"
   },
   {
     "repo": "abnt-skill",
@@ -24072,6 +24072,16 @@
   {
     "repo": "sitemapping",
     "branch": "main",
+    "sha": "e1934e11754f7a4b15243ae7ad23718c1b11bf2e",
+    "sha_short": "e1934e1",
+    "author": "GitHub Action Bot",
+    "date": "2026-12-28T03:59:42Z",
+    "message": "📊 [2026-12-28 03:59:42 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/e1934e11754f7a4b15243ae7ad23718c1b11bf2e"
+  },
+  {
+    "repo": "sitemapping",
+    "branch": "main",
     "sha": "ac682effd2a55fbb6574b11f60fb379f6404f171",
     "sha_short": "ac682ef",
     "author": "GitHub Action Bot",
@@ -24162,12 +24172,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "525ee40abe704bc5b5fe326c4e730e84f67edca0",
-    "sha_short": "525ee40",
+    "sha": "7520bbe7343b83c1ec41e92e146a87825c8c03ed",
+    "sha_short": "7520bbe",
     "author": "GitHub Action Bot",
-    "date": "2026-12-21T03:14:13Z",
-    "message": "📊 [2026-12-21 03:14:13 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/525ee40abe704bc5b5fe326c4e730e84f67edca0"
+    "date": "2026-11-28T19:18:26Z",
+    "message": "📊 [2026-11-28 19:18:26 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/7520bbe7343b83c1ec41e92e146a87825c8c03ed"
   },
   {
     "repo": "sitemapping",
@@ -24262,12 +24272,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "09a1b7f67381bea2b6561b4a0cf2456db23301e2",
-    "sha_short": "09a1b7f",
+    "sha": "17d6ad9b2a0c9b61118731f59f487143e8ba2398",
+    "sha_short": "17d6ad9",
     "author": "GitHub Action Bot",
-    "date": "2026-10-20T23:03:56Z",
-    "message": "📊 [2026-10-20 23:03:56 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/09a1b7f67381bea2b6561b4a0cf2456db23301e2"
+    "date": "2026-10-15T16:10:48Z",
+    "message": "📊 [2026-10-15 16:10:48 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/17d6ad9b2a0c9b61118731f59f487143e8ba2398"
   },
   {
     "repo": "sitemapping",
@@ -24362,12 +24372,12 @@
   {
     "repo": "sitemapping",
     "branch": "main",
-    "sha": "c470fe39d4bcfe833538e4efecd0140e08929d37",
-    "sha_short": "c470fe3",
+    "sha": "bb9bc20417d496535ecaecb4322a5466d6f969e4",
+    "sha_short": "bb9bc20",
     "author": "GitHub Action Bot",
-    "date": "2026-10-12T20:45:38Z",
-    "message": "📊 [2026-10-12 20:45:38 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/c470fe39d4bcfe833538e4efecd0140e08929d37"
+    "date": "2026-10-06T01:12:56Z",
+    "message": "📊 [2026-10-06 01:12:56 UTC]",
+    "url": "https://github.com/havaianasdestruido/sitemapping/commit/bb9bc20417d496535ecaecb4322a5466d6f969e4"
   },
   {
     "repo": "sitemapping",
@@ -24458,16 +24468,6 @@
     "date": "2026-10-03T15:29:20Z",
     "message": "📊 [2026-10-03 15:29:20 UTC]",
     "url": "https://github.com/havaianasdestruido/sitemapping/commit/c43480b6349cc6953ea462d40a54a3a8e14e37fc"
-  },
-  {
-    "repo": "sitemapping",
-    "branch": "main",
-    "sha": "e09bd92a141e18ef9ee87622e1d9fb1d26c45c8d",
-    "sha_short": "e09bd92",
-    "author": "GitHub Action Bot",
-    "date": "2026-10-03T09:37:47Z",
-    "message": "📊 [2026-10-03 09:37:47 UTC]",
-    "url": "https://github.com/havaianasdestruido/sitemapping/commit/e09bd92a141e18ef9ee87622e1d9fb1d26c45c8d"
   },
   {
     "repo": "WAL-skill",
@@ -24762,6 +24762,16 @@
   {
     "repo": ".github",
     "branch": "main",
+    "sha": "d4aed34172835f19a3c8e198e41acd937147f6c0",
+    "sha_short": "d4aed34",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-28T23:53:29Z",
+    "message": "Update README.md",
+    "url": "https://github.com/havaianasdestruido/.github/commit/d4aed34172835f19a3c8e198e41acd937147f6c0"
+  },
+  {
+    "repo": ".github",
+    "branch": "main",
     "sha": "cf8a5bda6151145cbc566333b30ee07b6e839e86",
     "sha_short": "cf8a5bd",
     "author": "PatoFlamejanteTV",
@@ -24852,12 +24862,12 @@
   {
     "repo": ".github",
     "branch": "main",
-    "sha": "f8d0c6db8a21de677860b28c7655783ae15b84ce",
-    "sha_short": "f8d0c6d",
-    "author": "PatoFlamejanteTV",
-    "date": "2026-11-07T16:14:19Z",
-    "message": "Revert \"fix: broken img\"",
-    "url": "https://github.com/havaianasdestruido/.github/commit/f8d0c6db8a21de677860b28c7655783ae15b84ce"
+    "sha": "3968e20ae78b8963b35a51f75112d8e0e83ee15b",
+    "sha_short": "3968e20",
+    "author": "Pato (new acc)",
+    "date": "2026-08-09T19:49:52Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/.github/commit/3968e20ae78b8963b35a51f75112d8e0e83ee15b"
   },
   {
     "repo": ".github",
@@ -39542,6 +39552,16 @@
   {
     "repo": "brnews-db",
     "branch": "main",
+    "sha": "1178307bde6cca65184f784bacbe3d158c307c25",
+    "sha_short": "1178307",
+    "author": "github-actions[bot]",
+    "date": "2026-12-28T05:38:06Z",
+    "message": "data: coleta semanal 2026-12-28 (2381 notícias, 80 feeds ok, 8 com erro)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/1178307bde6cca65184f784bacbe3d158c307c25"
+  },
+  {
+    "repo": "brnews-db",
+    "branch": "main",
     "sha": "828b1768079c75cd6fc465f4557e1b4388dca31e",
     "sha_short": "828b176",
     "author": "PatoFlamejanteTV",
@@ -39632,12 +39652,12 @@
   {
     "repo": "brnews-db",
     "branch": "main",
-    "sha": "6caa9583a77150d573b99a4ca95f056213895579",
-    "sha_short": "6caa958",
-    "author": "github-actions[bot]",
-    "date": "2026-11-30T07:22:50Z",
-    "message": "data: coleta semanal 2026-11-30 (2375 notícias, 80 feeds ok, 8 com erro)",
-    "url": "https://github.com/havaianasdestruido/brnews-db/commit/6caa9583a77150d573b99a4ca95f056213895579"
+    "sha": "39821601cdbeb7c864ade8e7d5ed5dfe62813fb8",
+    "sha_short": "3982160",
+    "author": "Arena Agent",
+    "date": "2026-10-03T12:53:03Z",
+    "message": "Coletor: anotações (::notice/::warning) com o resultado da coleta no Actions",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/39821601cdbeb7c864ade8e7d5ed5dfe62813fb8"
   },
   {
     "repo": "brnews-db",
@@ -43362,6 +43382,26 @@
   {
     "repo": "compat-list",
     "branch": "arena/7d4ced83-compat-list",
+    "sha": "a523535357fba998fffeadbbd9d748dfc5234d17",
+    "sha_short": "a523535",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-27T15:40:07Z",
+    "message": "Initial commit",
+    "url": "https://github.com/havaianasdestruido/compat-list/commit/a523535357fba998fffeadbbd9d748dfc5234d17"
+  },
+  {
+    "repo": "compat-list",
+    "branch": "arena/96dea64a-compat-list",
+    "sha": "79b70ddf8bf92a76e3f99d72326efd28cf22ca68",
+    "sha_short": "79b70dd",
+    "author": "havaianasdestruido",
+    "date": "2026-12-28T13:42:36Z",
+    "message": "Generate a Docusaurus reference for every browser-compat-data entry",
+    "url": "https://github.com/havaianasdestruido/compat-list/commit/79b70ddf8bf92a76e3f99d72326efd28cf22ca68"
+  },
+  {
+    "repo": "compat-list",
+    "branch": "arena/96dea64a-compat-list",
     "sha": "a523535357fba998fffeadbbd9d748dfc5234d17",
     "sha_short": "a523535",
     "author": "PatoFlamejanteTV",
@@ -49372,6 +49412,16 @@
   {
     "repo": "ftping",
     "branch": "main",
+    "sha": "f178e4e37c2000eec0fc5b9e10f00473283508df",
+    "sha_short": "f178e4e",
+    "author": "github-actions[bot]",
+    "date": "2026-12-28T04:55:20Z",
+    "message": "Add daily FTP reachability report",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/f178e4e37c2000eec0fc5b9e10f00473283508df"
+  },
+  {
+    "repo": "ftping",
+    "branch": "main",
     "sha": "222f7ccb2e4009e870a6cfb247e74ed9ddc7c8ca",
     "sha_short": "222f7cc",
     "author": "github-actions[bot]",
@@ -49462,12 +49512,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "c7300ede03c3b2d41057e5246f8c1fd03479980f",
-    "sha_short": "c7300ed",
+    "sha": "ae26efaea61e8533bbb51c6b496bf2079fd4f4d3",
+    "sha_short": "ae26efa",
     "author": "github-actions[bot]",
-    "date": "2026-12-18T04:02:21Z",
+    "date": "2026-11-23T05:55:27Z",
     "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/c7300ede03c3b2d41057e5246f8c1fd03479980f"
+    "url": "https://github.com/havaianasdestruido/ftping/commit/ae26efaea61e8533bbb51c6b496bf2079fd4f4d3"
   },
   {
     "repo": "ftping",
@@ -49562,12 +49612,12 @@
   {
     "repo": "ftping",
     "branch": "main",
-    "sha": "2e1eaf56f17d6cc1f9f80f4d7375c3b4e6c955f1",
-    "sha_short": "2e1eaf5",
-    "author": "github-actions[bot]",
-    "date": "2026-11-13T05:12:55Z",
-    "message": "Add daily FTP reachability report",
-    "url": "https://github.com/havaianasdestruido/ftping/commit/2e1eaf56f17d6cc1f9f80f4d7375c3b4e6c955f1"
+    "sha": "e73fb729ff6c5bd5a931ab37805e1e24061415fd",
+    "sha_short": "e73fb72",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-10-13T01:26:33Z",
+    "message": "Merge pull request #3 from havaianasdestruido/arena/d5b11fbd-ftping",
+    "url": "https://github.com/havaianasdestruido/ftping/commit/e73fb729ff6c5bd5a931ab37805e1e24061415fd"
   },
   {
     "repo": "ftping",
@@ -65772,6 +65822,36 @@
   {
     "repo": "mcplive",
     "branch": "master",
+    "sha": "669371896e574709c5c89e6ffe73a7e13d0154b4",
+    "sha_short": "6693718",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-28T18:50:44Z",
+    "message": "Phase 5: perception (preview/contact/waveform/QC/monitor), media_analyze, edit_workflow, prompts",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/669371896e574709c5c89e6ffe73a7e13d0154b4"
+  },
+  {
+    "repo": "mcplive",
+    "branch": "master",
+    "sha": "f0ed1b5d10ddba7d6d4ded66d08775d8ee3aa61e",
+    "sha_short": "f0ed1b5",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-28T13:25:48Z",
+    "message": "Phase 4 follow-up: title producer-load wait, harness captures",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/f0ed1b5d10ddba7d6d4ded66d08775d8ee3aa61e"
+  },
+  {
+    "repo": "mcplive",
+    "branch": "master",
+    "sha": "9ccc60f54e2d5f8e8f4a395204247c9e03fd8aa0",
+    "sha_short": "9ccc60f",
+    "author": "PatoFlamejanteTV",
+    "date": "2026-12-28T12:32:14Z",
+    "message": "Phase 4: effects, transitions, keyframes, titles, subtitles, audio, relink/proxy",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/9ccc60f54e2d5f8e8f4a395204247c9e03fd8aa0"
+  },
+  {
+    "repo": "mcplive",
+    "branch": "master",
     "sha": "062e43010885811076246c1b377e10ef632c8dc6",
     "sha_short": "062e430",
     "author": "PatoFlamejanteTV",
@@ -65842,32 +65922,32 @@
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "c859946224937567dd7ea0af387e99f41d3e0bc0",
-    "sha_short": "c859946",
-    "author": "Ankit  Kumar",
-    "date": "2026-12-25T14:30:05Z",
-    "message": "Give the two Box Blur effects distinct names",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/c859946224937567dd7ea0af387e99f41d3e0bc0"
+    "sha": "43337e281cfda2b3abf43bf85da31555018a8c08",
+    "sha_short": "43337e2",
+    "author": "l10n daemon script",
+    "date": "2026-12-20T07:49:01Z",
+    "message": "GIT_SILENT Sync po/docbooks with svn",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/43337e281cfda2b3abf43bf85da31555018a8c08"
   },
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "b0854ef70d6ddad04e0fa8891fd969ebe0003c3a",
-    "sha_short": "b0854ef",
+    "sha": "f132cb7ed3f5970c6bf6f84154634db0c507b01c",
+    "sha_short": "f132cb7",
     "author": "l10n daemon script",
-    "date": "2026-12-25T02:19:56Z",
+    "date": "2026-12-20T02:12:26Z",
     "message": "GIT_SILENT Sync po/docbooks with svn",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/b0854ef70d6ddad04e0fa8891fd969ebe0003c3a"
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/f132cb7ed3f5970c6bf6f84154634db0c507b01c"
   },
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "910b36245a2a2cc37c77730ecb4f5d1e8a8ed819",
-    "sha_short": "910b362",
-    "author": "l10n daemon script",
-    "date": "2026-12-24T02:10:25Z",
-    "message": "GIT_SILENT Sync po/docbooks with svn",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/910b36245a2a2cc37c77730ecb4f5d1e8a8ed819"
+    "sha": "260dc529950cf86ebaccf15b25477baaaa43c8e0",
+    "sha_short": "260dc52",
+    "author": "Jean-Baptiste Mardelle",
+    "date": "2026-12-06T11:27:19Z",
+    "message": "Detect Windows App Store version and use separate config file",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/260dc529950cf86ebaccf15b25477baaaa43c8e0"
   },
   {
     "repo": "mcplive",
@@ -65942,32 +66022,32 @@
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "82dd6970e7398377c8b8bca4b6a7579a377b474f",
-    "sha_short": "82dd697",
-    "author": "Jean-Baptiste Mardelle",
-    "date": "2026-12-18T07:55:21Z",
-    "message": "Fix razor tool remains active when opening another document",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/82dd6970e7398377c8b8bca4b6a7579a377b474f"
+    "sha": "ebb2db9a9e467e866e6c23fd9c554e723b3d7560",
+    "sha_short": "ebb2db9",
+    "author": "Ankit Kumar",
+    "date": "2026-12-12T07:43:30Z",
+    "message": "Make WAV writer error messages translatable",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/ebb2db9a9e467e866e6c23fd9c554e723b3d7560"
   },
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "34c79c89b1a11a3183aa0b89a3e866183b534f88",
-    "sha_short": "34c79c8",
+    "sha": "12bf77c4b9a2f56d4feadde40a0a271048aede61",
+    "sha_short": "12bf77c",
+    "author": "Ankit Kumar",
+    "date": "2026-12-07T09:24:09Z",
+    "message": "Record audio from the monitoring stream instead of QMediaRecorder",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/12bf77c4b9a2f56d4feadde40a0a271048aede61"
+  },
+  {
+    "repo": "mcplive",
+    "branch": "master",
+    "sha": "5845faac53a1161b1c8bfba7223b4dacf33ff9f9",
+    "sha_short": "5845faa",
     "author": "l10n daemon script",
-    "date": "2026-12-18T02:18:51Z",
+    "date": "2026-12-12T02:08:19Z",
     "message": "GIT_SILENT Sync po/docbooks with svn",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/34c79c89b1a11a3183aa0b89a3e866183b534f88"
-  },
-  {
-    "repo": "mcplive",
-    "branch": "master",
-    "sha": "2503d2152ce2d8b354792ed6a7984c9a1dbab317",
-    "sha_short": "2503d21",
-    "author": "Jaimukund Bhan",
-    "date": "2026-12-17T17:47:56Z",
-    "message": "Fix mask edit command ignoring updated color/border and not refreshing preview",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/2503d2152ce2d8b354792ed6a7984c9a1dbab317"
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/5845faac53a1161b1c8bfba7223b4dacf33ff9f9"
   },
   {
     "repo": "mcplive",
@@ -66042,32 +66122,32 @@
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "973febe97e7fdbcf0a7318f8d0a3d300cc96e01b",
-    "sha_short": "973febe",
-    "author": "Jean-Baptiste Mardelle",
-    "date": "2026-12-10T08:08:04Z",
-    "message": "Fix filename field not focused in add clip dialog",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/973febe97e7fdbcf0a7318f8d0a3d300cc96e01b"
+    "sha": "5bd32799e7db38e40271f313523c8b0ab2964cfa",
+    "sha_short": "5bd3279",
+    "author": "Jaimukund Bhan",
+    "date": "2026-12-05T15:19:12Z",
+    "message": "Fix crash when activating video track with no video tracks",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/5bd32799e7db38e40271f313523c8b0ab2964cfa"
   },
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "d2f3dd0ee263e1f17adf5e052f8264040f3a5dc1",
-    "sha_short": "d2f3dd0",
+    "sha": "660675d884225692d94273ca134a47ef954b8027",
+    "sha_short": "660675d",
     "author": "l10n daemon script",
-    "date": "2026-12-10T03:46:47Z",
+    "date": "2026-12-05T03:51:00Z",
     "message": "GIT_SILENT Sync po/docbooks with svn",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/d2f3dd0ee263e1f17adf5e052f8264040f3a5dc1"
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/660675d884225692d94273ca134a47ef954b8027"
   },
   {
     "repo": "mcplive",
     "branch": "master",
-    "sha": "44d4a963c9e5d2339e41d9893251a5e732a98641",
-    "sha_short": "44d4a96",
+    "sha": "db79bc71c6a7a82f3a8ffe08269abf9be1170190",
+    "sha_short": "db79bc7",
     "author": "l10n daemon script",
-    "date": "2026-12-10T03:41:56Z",
-    "message": "SVN_SILENT made messages (.desktop file) - always resolve ours",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/44d4a963c9e5d2339e41d9893251a5e732a98641"
+    "date": "2026-12-05T02:10:09Z",
+    "message": "GIT_SILENT Sync po/docbooks with svn",
+    "url": "https://github.com/havaianasdestruido/mcplive/commit/db79bc71c6a7a82f3a8ffe08269abf9be1170190"
   },
   {
     "repo": "mcplive",
@@ -66138,36 +66218,6 @@
     "date": "2026-12-03T17:21:34Z",
     "message": "Fix audio levels only displayed the first 2 channels in 5.1 projects, and timeline incorrectly downmixed to stereo",
     "url": "https://github.com/havaianasdestruido/mcplive/commit/88410995aa20691c3d205df480654f7f040f74d1"
-  },
-  {
-    "repo": "mcplive",
-    "branch": "master",
-    "sha": "0f4c020d6a9ff2713acb03b0823a788eb77984f2",
-    "sha_short": "0f4c020",
-    "author": "Heiko Becker",
-    "date": "2026-12-03T16:54:37Z",
-    "message": "GIT_SILENT Update Appstream for new release",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/0f4c020d6a9ff2713acb03b0823a788eb77984f2"
-  },
-  {
-    "repo": "mcplive",
-    "branch": "master",
-    "sha": "fcca371ed3bb22958045bb235d7e4ce5fb4da8e6",
-    "sha_short": "fcca371",
-    "author": "Heiko Becker",
-    "date": "2026-12-03T16:54:37Z",
-    "message": "GIT_SILENT Update Appstream for new release",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/fcca371ed3bb22958045bb235d7e4ce5fb4da8e6"
-  },
-  {
-    "repo": "mcplive",
-    "branch": "master",
-    "sha": "aa2524aa0c938542e1ab17516ba9c621124d6106",
-    "sha_short": "aa2524a",
-    "author": "Heiko Becker",
-    "date": "2026-12-03T16:22:29Z",
-    "message": "GIT_SILENT Upgrade release service version to 26.12.0.",
-    "url": "https://github.com/havaianasdestruido/mcplive/commit/aa2524aa0c938542e1ab17516ba9c621124d6106"
   },
   {
     "repo": "MeatyMod",
@@ -76548,6 +76598,106 @@
     "date": "2026-09-30T14:45:57Z",
     "message": "Initial commit",
     "url": "https://github.com/havaianasdestruido/plainhtml-me/commit/d10834f44673c4873244aae5c7fd7468e1d94f85"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "6a1d1d9121610fea9ea0e3a3bfe9f4ea46a4eb8c",
+    "sha_short": "6a1d1d9",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T23:46:04Z",
+    "message": "idk final protype version whatever",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/6a1d1d9121610fea9ea0e3a3bfe9f4ea46a4eb8c"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "a6bfb30e8255115ad10d6c0920a31772bf913117",
+    "sha_short": "a6bfb30",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T23:28:42Z",
+    "message": "wip animations",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/a6bfb30e8255115ad10d6c0920a31772bf913117"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "5b34378ce9526065bf54edb195e1bb67c63182a1",
+    "sha_short": "5b34378",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T22:31:33Z",
+    "message": "new stuff yay!",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/5b34378ce9526065bf54edb195e1bb67c63182a1"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "709d1cc2f9a7a2f97484cbe96de443749ec22b2f",
+    "sha_short": "709d1cc",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T22:20:10Z",
+    "message": "fix: varios bugs de movimentação",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/709d1cc2f9a7a2f97484cbe96de443749ec22b2f"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "25eccd29eb11bc33ca0322e2d11f1246af847060",
+    "sha_short": "25eccd2",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T22:18:45Z",
+    "message": "add: walljump (wip)",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/25eccd29eb11bc33ca0322e2d11f1246af847060"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "0d53d46b56fc252b40c0480c53406a696a4a0662",
+    "sha_short": "0d53d46",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T22:14:23Z",
+    "message": "gjhjhg",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/0d53d46b56fc252b40c0480c53406a696a4a0662"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "8055450a7c53235098fc2e9bb557810049e0f042",
+    "sha_short": "8055450",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T22:12:14Z",
+    "message": "add: gravidade wip",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/8055450a7c53235098fc2e9bb557810049e0f042"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "a4e46d61a4225dd8efdaee53417643ec388d73de",
+    "sha_short": "a4e46d6",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T21:22:10Z",
+    "message": "fix: colisão não ta mais bugado (gg)",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/a4e46d61a4225dd8efdaee53417643ec388d73de"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "f2194bf3603d843c022acdeb73efe00196638711",
+    "sha_short": "f2194bf",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T21:14:20Z",
+    "message": "coiso no readme",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/f2194bf3603d843c022acdeb73efe00196638711"
+  },
+  {
+    "repo": "Platormer32",
+    "branch": "master",
+    "sha": "3d27de04e5ed08b47d92bea565c14e1d0566b4d5",
+    "sha_short": "3d27de0",
+    "author": "PatoFlamejanteTV (aka. UltimateQuack/HavaianasDestruido)",
+    "date": "2026-12-28T21:09:24Z",
+    "message": "lint",
+    "url": "https://github.com/havaianasdestruido/Platormer32/commit/3d27de04e5ed08b47d92bea565c14e1d0566b4d5"
   },
   {
     "repo": "PlayPhoenix",

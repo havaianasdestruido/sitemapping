@@ -13,6 +13,7 @@ CNLeaks,arena/2d835c0e-cnleaks,7406c7323355740d3cab8948a0726dc987db4651,7406c73,
 CNLeaks,fix/canonical-pato-is-a-dev,915e34bd75ac0761eeca063804c47216c67ee08d,915e34b,False,https://github.com/havaianasdestruido/CNLeaks/tree/fix/canonical-pato-is-a-dev
 CNLeaks,fix/seo-canonical-description,2dfb20e01df9fba5cd7f599a58117251f2a3350e,2dfb20e,False,https://github.com/havaianasdestruido/CNLeaks/tree/fix/seo-canonical-description
 CNLeaks,main,939cd32e5cd849b1b3931955a09d3f10a5726a5f,939cd32,True,https://github.com/havaianasdestruido/CNLeaks/tree/main
+WIN31,main,8a4590185ab3731117ecd97ac55b1313891b807c,8a45901,True,https://github.com/havaianasdestruido/WIN31/tree/main
 WindowsMovieMakerDecomp,arena/a4b0d619-windowsmoviemakerdecomp,9fbf1cb96a632a237a4fa906ba923260d12a05af,9fbf1cb,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/a4b0d619-windowsmoviemakerdecomp
 WindowsMovieMakerDecomp,arena/b2afcea8-windowsmoviemakerdecomp,06026d0ee57fb99ba35f075d22ac782348ae92fe,06026d0,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/b2afcea8-windowsmoviemakerdecomp
 WindowsMovieMakerDecomp,arena/caeabdf4-windowsmoviemakerdecomp,c7b123d797cb40c86d9008a50dab6a44205d8ea8,c7b123d,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/caeabdf4-windowsmoviemakerdecomp
@@ -21,7 +22,6 @@ WindowsMovieMakerDecomp,arena/01a0fd75-windowsmoviemakerdecomp,4a2ece5e92fa5b08a
 WindowsMovieMakerDecomp,arena/01a0fe24-windowsmoviemakerdecomp,b575d5a7e88392d7228b9c33bc7a17caf3d63eb5,b575d5a,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a0fe24-windowsmoviemakerdecomp
 WindowsMovieMakerDecomp,arena/01a101a4-windowsmoviemakerdecomp,43f5c57d5e3da1810664f846afa2630859a9a6e5,43f5c57,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/01a101a4-windowsmoviemakerdecomp
 WindowsMovieMakerDecomp,arena/3a45a1a0-windowsmoviemakerdecomp,d57aec6abcdf206569dcbe76464e9982fcc667cf,d57aec6,False,https://github.com/havaianasdestruido/WindowsMovieMakerDecomp/tree/arena/3a45a1a0-windowsmoviemakerdecomp
-WIN31,main,8a4590185ab3731117ecd97ac55b1313891b807c,8a45901,True,https://github.com/havaianasdestruido/WIN31/tree/main
 R2K16,arena/cedd079c-r2k16,07ce2b03871d8d1647b7527bebfa5e25c9ab1e5b,07ce2b0,False,https://github.com/havaianasdestruido/R2K16/tree/arena/cedd079c-r2k16
 R2K16,arena/d5730ba0-r2k16,df08e1dd76700026d1472129f742fbe0d054ef12,df08e1d,False,https://github.com/havaianasdestruido/R2K16/tree/arena/d5730ba0-r2k16
 R2K16,arena/e4dee4c4-r2k16,64ca4e80f2015ed5f85e7bc7534782e4930dc12b,64ca4e8,False,https://github.com/havaianasdestruido/R2K16/tree/arena/e4dee4c4-r2k16
@@ -37,7 +37,7 @@ top100,arena/51c06a64-top100,19e156e42924dc25ea65de55606908d117b2b18c,19e156e,Fa
 top100,arena/135d0a81-top100,3488fb427acb9589d424b7936efc8fe92406642b,3488fb4,False,https://github.com/havaianasdestruido/top100/tree/arena/135d0a81-top100
 top100,arena/516cf40e-top100,3e4592840a951b6c3ea3b5f8cbb07392550eeea0,3e45928,False,https://github.com/havaianasdestruido/top100/tree/arena/516cf40e-top100
 top100,fix/seo-canonical-description,b78f9cc64d81f2a39e0abfe9c8856a5ce63f2ed1,b78f9cc,False,https://github.com/havaianasdestruido/top100/tree/fix/seo-canonical-description
-top100,main,df3d745868fe8c1cfb74c1c699d5331a8191e9fc,df3d745,True,https://github.com/havaianasdestruido/top100/tree/main
+top100,main,5b68a072517931d097e4e54590a0e7d34fae939c,5b68a07,True,https://github.com/havaianasdestruido/top100/tree/main
 abnt-skill,arena/01a0ef9a-abnt-skill,a4d0723375c0d8d8c6b871f3a13f6ea507cf6752,a4d0723,False,https://github.com/havaianasdestruido/abnt-skill/tree/arena/01a0ef9a-abnt-skill
 abnt-skill,main,2f892f87aedde9d15e0e3b79e8061a3c6d9a6157,2f892f8,True,https://github.com/havaianasdestruido/abnt-skill/tree/main
 apkdecomp-skill,arena/01a10231-apkdecomp-skill,6757f18b5d4c377ac52072b9a53b046fcde14c6f,6757f18,False,https://github.com/havaianasdestruido/apkdecomp-skill/tree/arena/01a10231-apkdecomp-skill
@@ -112,14 +112,14 @@ PrintSpoolerAutoRun,main,2c118e7fe1cbbbc466ae66b77302e6c53458554b,2c118e7,True,h
 sitemapping,arena/6a1ac155-sitemapping,a63fb24f0350fb2099eaa99501410f1c43c9e5b2,a63fb24,False,https://github.com/havaianasdestruido/sitemapping/tree/arena/6a1ac155-sitemapping
 sitemapping,arena/28fbdcc4-sitemapping,12feefe28f2dc695ce1910e82a44475ef50710b5,12feefe,False,https://github.com/havaianasdestruido/sitemapping/tree/arena/28fbdcc4-sitemapping
 sitemapping,fix/seo-canonical-description,3990f7fafee241de3908a32546e88bd3c5992188,3990f7f,False,https://github.com/havaianasdestruido/sitemapping/tree/fix/seo-canonical-description
-sitemapping,main,ac682effd2a55fbb6574b11f60fb379f6404f171,ac682ef,True,https://github.com/havaianasdestruido/sitemapping/tree/main
+sitemapping,main,e1934e11754f7a4b15243ae7ad23718c1b11bf2e,e1934e1,True,https://github.com/havaianasdestruido/sitemapping/tree/main
 WAL-skill,arena/01a0fd83-wal-skill,905afbb4c2b065838bbad033a19c448c9733b7d8,905afbb,False,https://github.com/havaianasdestruido/WAL-skill/tree/arena/01a0fd83-wal-skill
 WAL-skill,fix/canonical-pato-is-a-dev,7af627f9db336c154d2bb60f25081f04b2e2c473,7af627f,False,https://github.com/havaianasdestruido/WAL-skill/tree/fix/canonical-pato-is-a-dev
 WAL-skill,fix/seo-canonical-description,925734e601c284341bb73cb2a1d5a38c4c093345,925734e,False,https://github.com/havaianasdestruido/WAL-skill/tree/fix/seo-canonical-description
 WAL-skill,main,4ec42f50e68e5c6f3ae14d44203243715a9a1621,4ec42f5,True,https://github.com/havaianasdestruido/WAL-skill/tree/main
 Win7APIs,main,231896442cb7537a08cf5c7f23864854ac7a9247,2318964,True,https://github.com/havaianasdestruido/Win7APIs/tree/main
 Win7MSUs,main,b8409aa6b70082385f7c91377292daa2bdbdd0e7,b8409aa,True,https://github.com/havaianasdestruido/Win7MSUs/tree/main
-.github,main,cf8a5bda6151145cbc566333b30ee07b6e839e86,cf8a5bd,True,https://github.com/havaianasdestruido/.github/tree/main
+.github,main,d4aed34172835f19a3c8e198e41acd937147f6c0,d4aed34,True,https://github.com/havaianasdestruido/.github/tree/main
 .github,revert-1-test,f8d0c6db8a21de677860b28c7655783ae15b84ce,f8d0c6d,False,https://github.com/havaianasdestruido/.github/tree/revert-1-test
 .github,revert-2-revert-1-test,193312d7c2e85107301610a2434081f24e5416f7,193312d,False,https://github.com/havaianasdestruido/.github/tree/revert-2-revert-1-test
 .github,test,43c84d6fbfbea07ec707b13d191f859bef6dd680,43c84d6,False,https://github.com/havaianasdestruido/.github/tree/test
@@ -187,7 +187,7 @@ brnews-db,arena/01a1022f-brnews-db,51485cf2eff188b7518c3d37419d7ce15ea8daa2,5148
 brnews-db,arena/01a10309-brnews-db,f0679c269c1308750472defa44ff93a254796234,f0679c2,False,https://github.com/havaianasdestruido/brnews-db/tree/arena/01a10309-brnews-db
 brnews-db,arena/62e63065-brnews-db,525f6f20e49a9325f08fb0b94879b0b3ae5028e8,525f6f2,False,https://github.com/havaianasdestruido/brnews-db/tree/arena/62e63065-brnews-db
 brnews-db,fix/seo-canonical-description,904dcbe7f90bb86716ccad4cf175cd5b6de7cd4c,904dcbe,False,https://github.com/havaianasdestruido/brnews-db/tree/fix/seo-canonical-description
-brnews-db,main,828b1768079c75cd6fc465f4557e1b4388dca31e,828b176,True,https://github.com/havaianasdestruido/brnews-db/tree/main
+brnews-db,main,1178307bde6cca65184f784bacbe3d158c307c25,1178307,True,https://github.com/havaianasdestruido/brnews-db/tree/main
 BulkStarHistoryAdd,imgbot,0cdc36dad5cb32be088ac6afa40f2c6e8cb4ae01,0cdc36d,False,https://github.com/havaianasdestruido/BulkStarHistoryAdd/tree/imgbot
 BulkStarHistoryAdd,main,2c24aec3fb09c2d9f950b99a10ecb93a5140a85a,2c24aec,True,https://github.com/havaianasdestruido/BulkStarHistoryAdd/tree/main
 calculator,uno,8283b45e91c9415c51f56954807a8bb4d488c0cb,8283b45,True,https://github.com/havaianasdestruido/calculator/tree/uno
@@ -219,6 +219,7 @@ claude-animation-skills-pt-br,main,d051e5145abcf69f83ba1b8377e798288f6576ac,d051
 CMDWrap,master,8d074d6f0d486a8b265f3db51f81a3850934591c,8d074d6,True,https://github.com/havaianasdestruido/CMDWrap/tree/master
 compat-list,arena/e726efb0-compat-list,77c7dcc26ed326d2fc1859725327ada3150c06cc,77c7dcc,False,https://github.com/havaianasdestruido/compat-list/tree/arena/e726efb0-compat-list
 compat-list,arena/7d4ced83-compat-list,2095101935dcf16919e887ac1b2640876429d381,2095101,False,https://github.com/havaianasdestruido/compat-list/tree/arena/7d4ced83-compat-list
+compat-list,arena/96dea64a-compat-list,79b70ddf8bf92a76e3f99d72326efd28cf22ca68,79b70dd,False,https://github.com/havaianasdestruido/compat-list/tree/arena/96dea64a-compat-list
 compat-list,arena/2351b320-compat-list,1f2bb591cb4f9a064340a3df84d777902a1aa40c,1f2bb59,False,https://github.com/havaianasdestruido/compat-list/tree/arena/2351b320-compat-list
 compat-list,arena/8448b3db-compat-list,0bfc6d071e8dda0a09176c9cfe64777a1af8a6a9,0bfc6d0,False,https://github.com/havaianasdestruido/compat-list/tree/arena/8448b3db-compat-list
 compat-list,main,a523535357fba998fffeadbbd9d748dfc5234d17,a523535,True,https://github.com/havaianasdestruido/compat-list/tree/main
@@ -269,7 +270,7 @@ ftping,arena/1b8691df-ftping,52a3b2ed292a9c8c3d57a64b8610fe3e9153c5b1,52a3b2e,Fa
 ftping,arena/3e89e2c3-ftping,7b35c04a10a9d1e23cb5523cb64ad350bc6cc820,7b35c04,False,https://github.com/havaianasdestruido/ftping/tree/arena/3e89e2c3-ftping
 ftping,arena/48d75177-ftping,5485102ffbafd414058edec049f6a211e4c37401,5485102,False,https://github.com/havaianasdestruido/ftping/tree/arena/48d75177-ftping
 ftping,arena/9105ecaa-ftping,e7171b6a5e35722af1bca916ba39dc13556d69d3,e7171b6,False,https://github.com/havaianasdestruido/ftping/tree/arena/9105ecaa-ftping
-ftping,main,222f7ccb2e4009e870a6cfb247e74ed9ddc7c8ca,222f7cc,True,https://github.com/havaianasdestruido/ftping/tree/main
+ftping,main,f178e4e37c2000eec0fc5b9e10f00473283508df,f178e4e,True,https://github.com/havaianasdestruido/ftping/tree/main
 g1,arena/d9e38148-g1,cbc7cbfe9365acf671466643ca4cd9b8cea8af7c,cbc7cbf,False,https://github.com/havaianasdestruido/g1/tree/arena/d9e38148-g1
 g1,arena/01a0e805-g1,32dafde694e374755166647d12f8882665b8b2cc,32dafde,False,https://github.com/havaianasdestruido/g1/tree/arena/01a0e805-g1
 g1,main,120a6ac5cec29d96474a35903309146bad2f2b4c,120a6ac,True,https://github.com/havaianasdestruido/g1/tree/main
@@ -362,7 +363,7 @@ MC-Client-26.4-rc-1,arena/d22e8273-mc-client-26-4-rc-1,b932493bafa658628af9d4035
 MC-Client-26.4-rc-1,arena/f08fffe0-mc-client-26-4-rc-1,a7c300da609edc4d0f0da9ecbfc212265b2bd6f4,a7c300d,False,https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/tree/arena/f08fffe0-mc-client-26-4-rc-1
 MC-Client-26.4-rc-1,arena/4fb88049-mc-client-26-4-rc-1,a5f770f563a807433c4103a8b223f9ce1111427c,a5f770f,False,https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/tree/arena/4fb88049-mc-client-26-4-rc-1
 MC-Client-26.4-rc-1,main,a427d9a9dd15585a01e72b42bace4d46147c11c4,a427d9a,True,https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/tree/main
-mcplive,master,062e43010885811076246c1b377e10ef632c8dc6,062e430,True,https://github.com/havaianasdestruido/mcplive/tree/master
+mcplive,master,669371896e574709c5c89e6ffe73a7e13d0154b4,6693718,True,https://github.com/havaianasdestruido/mcplive/tree/master
 MeatyMod,arena/a82e9cb5-meatymod,ceb21f66602af306629c057e3ef476ac03325cb6,ceb21f6,False,https://github.com/havaianasdestruido/MeatyMod/tree/arena/a82e9cb5-meatymod
 MeatyMod,arena/01a10230-meatymod,e740676d5cfbfb3a6fad85438501e527be91cffc,e740676,False,https://github.com/havaianasdestruido/MeatyMod/tree/arena/01a10230-meatymod
 MeatyMod,main,03652d402dc53e91e7d9ed43f4f850385c4c746b,03652d4,True,https://github.com/havaianasdestruido/MeatyMod/tree/main
@@ -438,6 +439,7 @@ photoviewer,master,de5d141239f86aa5c4d2f65a2a643a8fcd940eac,de5d141,True,https:/
 pipeline-graph,master,33298cb808e80ce361979ede101ebd104eee73fe,33298cb,True,https://github.com/havaianasdestruido/pipeline-graph/tree/master
 plainhtml-me,arena/01a0f391-plainhtml-me,c16e8d89d729bb2af68759765f5ad5a4c57214ef,c16e8d8,False,https://github.com/havaianasdestruido/plainhtml-me/tree/arena/01a0f391-plainhtml-me
 plainhtml-me,main,fa1528f19283c4effc5de803f755d52b5e49bf5d,fa1528f,True,https://github.com/havaianasdestruido/plainhtml-me/tree/main
+Platormer32,master,6a1d1d9121610fea9ea0e3a3bfe9f4ea46a4eb8c,6a1d1d9,True,https://github.com/havaianasdestruido/Platormer32/tree/master
 PlayPhoenix,arena/b524287d-playphoenix,0bd2255adb80ca78a6b9466faed4e0e0d5a52365,0bd2255,False,https://github.com/havaianasdestruido/PlayPhoenix/tree/arena/b524287d-playphoenix
 PlayPhoenix,arena/cd8539de-playphoenix,5ca65154dfa41cf873a602aec4b1da80e3670f94,5ca6515,False,https://github.com/havaianasdestruido/PlayPhoenix/tree/arena/cd8539de-playphoenix
 PlayPhoenix,arena/0fc1a118-playphoenix,4335749491bc6240c1abca97223a97254d6355f6,4335749,False,https://github.com/havaianasdestruido/PlayPhoenix/tree/arena/0fc1a118-playphoenix

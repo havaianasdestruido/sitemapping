@@ -3785,6 +3785,14 @@
   },
   {
     "repo": "compat-list",
+    "pr_number": 5,
+    "sha": "79b70ddf8bf92a76e3f99d72326efd28cf22ca68",
+    "sha_short": "79b70dd",
+    "message": "Generate a Docusaurus reference for every browser-compat-data entry",
+    "url": "https://github.com/havaianasdestruido/compat-list/commit/79b70ddf8bf92a76e3f99d72326efd28cf22ca68"
+  },
+  {
+    "repo": "compat-list",
     "pr_number": 4,
     "sha": "beff8d7444991e4e7c3faabfabcd4fa10242ca20",
     "sha_short": "beff8d7",

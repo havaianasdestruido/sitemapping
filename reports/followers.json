@@ -1,5 +1,11 @@
 [
   {
+    "login": "jauming",
+    "profile_url": "https://github.com/jauming",
+    "public_repos": 14,
+    "following_count": 159
+  },
+  {
     "login": "moxie-coder",
     "profile_url": "https://github.com/moxie-coder",
     "public_repos": 222,
