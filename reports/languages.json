@@ -692,7 +692,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 19389992,
+    "bytes": 19392027,
     "percent": 98.2
   },
   {
@@ -2936,25 +2936,25 @@
   {
     "repo": "mcplive",
     "language": "C++",
-    "bytes": 12072293,
-    "percent": 91.6
+    "bytes": 12326789,
+    "percent": 91.4
   },
   {
     "repo": "mcplive",
     "language": "QML",
     "bytes": 779480,
-    "percent": 5.9
+    "percent": 5.8
   },
   {
     "repo": "mcplive",
     "language": "Python",
-    "bytes": 167371,
-    "percent": 1.3
+    "bytes": 220942,
+    "percent": 1.6
   },
   {
     "repo": "mcplive",
     "language": "CMake",
-    "bytes": 83027,
+    "bytes": 83265,
     "percent": 0.6
   },
   {
@@ -2966,7 +2966,7 @@
   {
     "repo": "mcplive",
     "language": "Shell",
-    "bytes": 20413,
+    "bytes": 26531,
     "percent": 0.2
   },
   {
@@ -2991,6 +2991,12 @@
     "repo": "mcplive",
     "language": "Objective-C",
     "bytes": 2062,
+    "percent": 0.0
+  },
+  {
+    "repo": "mcplive",
+    "language": "PowerShell",
+    "bytes": 1239,
     "percent": 0.0
   },
   {
@@ -3662,7 +3668,7 @@
   {
     "repo": "Platormer32",
     "language": "Visual Basic .NET",
-    "bytes": 14081,
+    "bytes": 19946,
     "percent": 100.0
   },
   {
