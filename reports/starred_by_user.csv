@@ -1,4 +1,9 @@
 full_name,url,description
+Electroid/SportPaper,https://github.com/Electroid/SportPaper,Performance-tuned Minecraft 1.8 server
+hpfxd/PandaSpigot,https://github.com/hpfxd/PandaSpigot,Fork of Paper for 1.8.8 focused on improved performance and stability.
+cuberite/cuberite,https://github.com/cuberite/cuberite,"A lightweight, fast and extensible game server for Minecraft"
+StruggleYang/krillion-dataset,https://github.com/StruggleYang/krillion-dataset,"Open dataset of every Krillion daily trivia dive — prompts & rarity-tiered answers, updated daily. 70+ dives, 100k+ accepted answers."
+Renan-G-projec/Termformer,https://github.com/Renan-G-projec/Termformer,A platformer game where you control the scenario with the terminal. AMDG
 HKUDS/CLI-Anything,https://github.com/HKUDS/CLI-Anything,"""CLI-Anything: Making ALL Software Agent-Native"" -- CLI-Hub: https://clianything.cc/"
 heygen-com/skills,https://github.com/heygen-com/skills,HeyGen AI agent skills — avatar creation and video production via the v3 Video Agent pipeline
 heygen-com/hyperframes,https://github.com/heygen-com/hyperframes,"Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
@@ -208,7 +213,7 @@ FunkinCrew/polymod,https://github.com/FunkinCrew/polymod,Atomic modding framewor
 timschneeb/RootlessJamesDSP,https://github.com/timschneeb/RootlessJamesDSP,An implementation of the system-wide JamesDSP audio processing engine for non-rooted Android devices
 juce-framework/JUCE,https://github.com/juce-framework/JUCE,"JUCE is an open-source cross-platform C++ application framework for desktop and mobile applications, including VST, VST3, AU, AUv3, LV2 and AAX audio plug-ins."
 JannisX11/blockbench,https://github.com/JannisX11/blockbench,Blockbench - A low poly 3D model editor
-AlejandroAkbal/Paste-Image-to-Download,https://github.com/AlejandroAkbal/Paste-Image-to-Download,Paste Image to Download (https://paste.photos) is a utility website for downloading images in your clipboard.
+AlejandroAkbal/Paste-Image-to-Download,https://github.com/AlejandroAkbal/Paste-Image-to-Download,Free browser utility (paste.photos) to save clipboard images and screenshots directly to disk with Ctrl+V or Cmd+V. Runs locally with zero uploads and offline PWA support.
 nephacks/BloodAndBacon,https://github.com/nephacks/BloodAndBacon,"Decompile of Blood and Bacon, a gorey XNA game"
 Asaduji/BloodAndBaconSaveEditor,https://github.com/Asaduji/BloodAndBaconSaveEditor,A save editor for the game Blood and Bacon
 PrimeIntellect-ai/prime-agent,https://github.com/PrimeIntellect-ai/prime-agent,A self-improving RLM agent for coding workflows and long-running autonomous tasks.

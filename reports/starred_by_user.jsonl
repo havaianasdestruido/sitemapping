@@ -1,3 +1,8 @@
+{"full_name": "Electroid/SportPaper", "url": "https://github.com/Electroid/SportPaper", "description": "Performance-tuned Minecraft 1.8 server"}
+{"full_name": "hpfxd/PandaSpigot", "url": "https://github.com/hpfxd/PandaSpigot", "description": "Fork of Paper for 1.8.8 focused on improved performance and stability."}
+{"full_name": "cuberite/cuberite", "url": "https://github.com/cuberite/cuberite", "description": "A lightweight, fast and extensible game server for Minecraft"}
+{"full_name": "StruggleYang/krillion-dataset", "url": "https://github.com/StruggleYang/krillion-dataset", "description": "Open dataset of every Krillion daily trivia dive — prompts & rarity-tiered answers, updated daily. 70+ dives, 100k+ accepted answers."}
+{"full_name": "Renan-G-projec/Termformer", "url": "https://github.com/Renan-G-projec/Termformer", "description": "A platformer game where you control the scenario with the terminal. AMDG"}
 {"full_name": "HKUDS/CLI-Anything", "url": "https://github.com/HKUDS/CLI-Anything", "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/"}
 {"full_name": "heygen-com/skills", "url": "https://github.com/heygen-com/skills", "description": "HeyGen AI agent skills — avatar creation and video production via the v3 Video Agent pipeline"}
 {"full_name": "heygen-com/hyperframes", "url": "https://github.com/heygen-com/hyperframes", "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."}
@@ -207,7 +212,7 @@
 {"full_name": "timschneeb/RootlessJamesDSP", "url": "https://github.com/timschneeb/RootlessJamesDSP", "description": "An implementation of the system-wide JamesDSP audio processing engine for non-rooted Android devices"}
 {"full_name": "juce-framework/JUCE", "url": "https://github.com/juce-framework/JUCE", "description": "JUCE is an open-source cross-platform C++ application framework for desktop and mobile applications, including VST, VST3, AU, AUv3, LV2 and AAX audio plug-ins."}
 {"full_name": "JannisX11/blockbench", "url": "https://github.com/JannisX11/blockbench", "description": "Blockbench - A low poly 3D model editor"}
-{"full_name": "AlejandroAkbal/Paste-Image-to-Download", "url": "https://github.com/AlejandroAkbal/Paste-Image-to-Download", "description": "Paste Image to Download (https://paste.photos) is a utility website for downloading images in your clipboard."}
+{"full_name": "AlejandroAkbal/Paste-Image-to-Download", "url": "https://github.com/AlejandroAkbal/Paste-Image-to-Download", "description": "Free browser utility (paste.photos) to save clipboard images and screenshots directly to disk with Ctrl+V or Cmd+V. Runs locally with zero uploads and offline PWA support."}
 {"full_name": "nephacks/BloodAndBacon", "url": "https://github.com/nephacks/BloodAndBacon", "description": "Decompile of Blood and Bacon, a gorey XNA game"}
 {"full_name": "Asaduji/BloodAndBaconSaveEditor", "url": "https://github.com/Asaduji/BloodAndBaconSaveEditor", "description": "A save editor for the game Blood and Bacon"}
 {"full_name": "PrimeIntellect-ai/prime-agent", "url": "https://github.com/PrimeIntellect-ai/prime-agent", "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks."}

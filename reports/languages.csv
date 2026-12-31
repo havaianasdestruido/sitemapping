@@ -13,7 +13,6 @@ FNF-Phoenix-Engine,GLSL,26166,0.3
 FNF-Phoenix-Engine,CSS,8799,0.1
 FNF-Phoenix-Engine,Objective-C++,4906,0.1
 FNF-Phoenix-Engine,HTML,1869,0.0
-CNLeaks,PostScript,17586113,100.0
 WIN31,Assembly,54373598,58.5
 WIN31,C,35149045,37.8
 WIN31,Rich Text Format,1535476,1.7
@@ -39,6 +38,7 @@ WIN31,COBOL,2251,0.0
 WIN31,sed,1285,0.0
 WIN31,SourcePawn,410,0.0
 WIN31,SWIG,322,0.0
+CNLeaks,PostScript,17586113,100.0
 WindowsMovieMakerDecomp,C++,6426246,89.6
 WindowsMovieMakerDecomp,Python,377898,5.3
 WindowsMovieMakerDecomp,C,174187,2.4
@@ -114,7 +114,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,19392027,98.2
+top100,HTML,19391567,98.2
 top100,Python,178931,0.9
 top100,JavaScript,163974,0.8
 top100,CSS,6452,0.0

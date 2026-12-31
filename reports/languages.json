@@ -84,12 +84,6 @@
     "percent": 0.0
   },
   {
-    "repo": "CNLeaks",
-    "language": "PostScript",
-    "bytes": 17586113,
-    "percent": 100.0
-  },
-  {
     "repo": "WIN31",
     "language": "Assembly",
     "bytes": 54373598,
@@ -238,6 +232,12 @@
     "language": "SWIG",
     "bytes": 322,
     "percent": 0.0
+  },
+  {
+    "repo": "CNLeaks",
+    "language": "PostScript",
+    "bytes": 17586113,
+    "percent": 100.0
   },
   {
     "repo": "WindowsMovieMakerDecomp",
@@ -692,7 +692,7 @@
   {
     "repo": "top100",
     "language": "HTML",
-    "bytes": 19392027,
+    "bytes": 19391567,
     "percent": 98.2
   },
   {
