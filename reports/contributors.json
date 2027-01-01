@@ -206,7 +206,7 @@
   {
     "repo": "R2K16",
     "login": "havaianasdestruido",
-    "contributions": 70,
+    "contributions": 71,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -230,7 +230,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 297,
+    "contributions": 298,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -410,7 +410,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 178,
+    "contributions": 179,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -754,6 +754,12 @@
     "login": "siddharth15627",
     "contributions": 1,
     "profile_url": "https://github.com/siddharth15627"
+  },
+  {
+    "repo": "Bassify",
+    "login": "havaianasdestruido",
+    "contributions": 12,
+    "profile_url": "https://github.com/havaianasdestruido"
   },
   {
     "repo": "beginners-basicgol-program-examples",
@@ -1176,6 +1182,12 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "bytehair",
+    "login": "havaianasdestruido",
+    "contributions": 1,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "calculator",
     "login": "jeromelaban",
     "contributions": 729,
@@ -1572,6 +1584,12 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "EvilLawyer",
+    "login": "havaianasdestruido",
+    "contributions": 33,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "EZInfiniteYTLive",
     "login": "havaianasdestruido",
     "contributions": 21,
@@ -1844,7 +1862,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 65,
+    "contributions": 66,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -3578,8 +3596,14 @@
   {
     "repo": "Platormer32",
     "login": "havaianasdestruido",
-    "contributions": 29,
+    "contributions": 92,
     "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "Platormer32",
+    "login": "ImgBotApp",
+    "contributions": 1,
+    "profile_url": "https://github.com/ImgBotApp"
   },
   {
     "repo": "PlayPhoenix",
@@ -4393,12 +4417,6 @@
   },
   {
     "repo": "terminal-win7",
-    "login": "DHowett",
-    "contributions": 1065,
-    "profile_url": "https://github.com/DHowett"
-  },
-  {
-    "repo": "terminal-win7",
     "login": "zadjii-msft",
     "contributions": 807,
     "profile_url": "https://github.com/zadjii-msft"
@@ -4462,6 +4480,12 @@
     "login": "ianjoneill",
     "contributions": 30,
     "profile_url": "https://github.com/ianjoneill"
+  },
+  {
+    "repo": "terminal-win7",
+    "login": "DHowett",
+    "contributions": 26,
+    "profile_url": "https://github.com/DHowett"
   },
   {
     "repo": "terminal-win7",

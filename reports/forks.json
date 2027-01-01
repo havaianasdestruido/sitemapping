@@ -1,6 +1,14 @@
 [
   {
     "repo": "CNLeaks",
+    "fork_owner": "Prometheus-adi",
+    "fork_name": "CNLeaks",
+    "created_at": "2026-12-31T07:11:09Z",
+    "stars": 0,
+    "url": "https://github.com/Prometheus-adi/CNLeaks"
+  },
+  {
+    "repo": "CNLeaks",
     "fork_owner": "hyunishyun",
     "fork_name": "CNLeaks",
     "created_at": "2026-12-27T19:59:12Z",

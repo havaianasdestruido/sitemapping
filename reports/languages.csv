@@ -114,7 +114,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,19391567,98.2
+top100,HTML,19392750,98.2
 top100,Python,178931,0.9
 top100,JavaScript,163974,0.8
 top100,CSS,6452,0.0
@@ -308,6 +308,7 @@ AudioTaste,HTML,7933,6.7
 basicgol-examples,C,67254,97.9
 basicgol-examples,Shell,731,1.1
 basicgol-examples,Makefile,697,1.0
+Bassify,C++,16173,100.0
 beginners-basicgol-program-examples,C,163632,96.1
 beginners-basicgol-program-examples,Python,5850,3.4
 beginners-basicgol-program-examples,Makefile,741,0.4
@@ -373,6 +374,8 @@ eleicoes-data,Python,18494,0.3
 estudos,Jupyter Notebook,4455491,98.3
 estudos,Python,63635,1.4
 estudos,HTML,13749,0.3
+EvilLawyer,C++,11504,96.4
+EvilLawyer,C,435,3.6
 EZInfiniteYTLive,C#,24776,67.6
 EZInfiniteYTLive,TypeScript,5313,14.5
 EZInfiniteYTLive,CSS,5241,14.3
@@ -488,15 +491,17 @@ MC-Client-26.4-rc-1,Java,62036661,99.8
 MC-Client-26.4-rc-1,GLSL,82297,0.1
 MC-Client-26.4-rc-1,Python,18704,0.0
 MC-Client-26.4-rc-1,Shell,1173,0.0
-mcplive,C++,12326789,91.4
-mcplive,QML,779480,5.8
-mcplive,Python,220942,1.6
-mcplive,CMake,83265,0.6
-mcplive,JavaScript,29564,0.2
-mcplive,Shell,26531,0.2
-mcplive,Objective-C++,13467,0.1
+mcplive,C++,15678102,84.3
+mcplive,Python,1882170,10.1
+mcplive,QML,818797,4.4
+mcplive,CMake,100046,0.5
+mcplive,Shell,31541,0.2
+mcplive,JavaScript,30038,0.2
+mcplive,C,19839,0.1
+mcplive,Objective-C++,13974,0.1
+mcplive,HTML,7221,0.0
 mcplive,Roff,5132,0.0
-mcplive,C,3909,0.0
+mcplive,CSS,2140,0.0
 mcplive,Objective-C,2062,0.0
 mcplive,PowerShell,1239,0.0
 MeatyMod,C#,228404,82.6
@@ -610,7 +615,7 @@ PhonkHub,Python,785,0.2
 photoviewer,C#,54276,100.0
 pipeline-graph,C#,46926,100.0
 plainhtml-me,HTML,24884,100.0
-Platormer32,Visual Basic .NET,19946,100.0
+Platormer32,Visual Basic .NET,51899,100.0
 PlayPhoenix,Java,46038838,99.6
 PlayPhoenix,Python,148909,0.3
 PlayPhoenix,JavaScript,17995,0.0
