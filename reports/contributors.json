@@ -206,7 +206,7 @@
   {
     "repo": "R2K16",
     "login": "havaianasdestruido",
-    "contributions": 71,
+    "contributions": 289,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -230,7 +230,7 @@
   {
     "repo": "top100",
     "login": "github-actions[bot]",
-    "contributions": 298,
+    "contributions": 299,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -332,7 +332,7 @@
   {
     "repo": "Kuack-1.8",
     "login": "havaianasdestruido",
-    "contributions": 201,
+    "contributions": 211,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -410,7 +410,7 @@
   {
     "repo": "sitemapping",
     "login": "actions-user",
-    "contributions": 179,
+    "contributions": 180,
     "profile_url": "https://github.com/actions-user"
   },
   {
@@ -440,7 +440,7 @@
   {
     "repo": ".github",
     "login": "havaianasdestruido",
-    "contributions": 36,
+    "contributions": 37,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -1164,6 +1164,12 @@
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
+    "repo": "brainlab",
+    "login": "havaianasdestruido",
+    "contributions": 95,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
     "repo": "brnews-db",
     "login": "havaianasdestruido",
     "contributions": 15,
@@ -1862,7 +1868,7 @@
   {
     "repo": "ftping",
     "login": "github-actions[bot]",
-    "contributions": 66,
+    "contributions": 67,
     "profile_url": "https://github.com/apps/github-actions"
   },
   {
@@ -1960,6 +1966,186 @@
     "login": "ImgBotApp",
     "contributions": 1,
     "profile_url": "https://github.com/ImgBotApp"
+  },
+  {
+    "repo": "heretic",
+    "login": "p-e-w",
+    "contributions": 129,
+    "profile_url": "https://github.com/p-e-w"
+  },
+  {
+    "repo": "heretic",
+    "login": "dependabot[bot]",
+    "contributions": 24,
+    "profile_url": "https://github.com/apps/dependabot"
+  },
+  {
+    "repo": "heretic",
+    "login": "Vinay-Umrethe",
+    "contributions": 14,
+    "profile_url": "https://github.com/Vinay-Umrethe"
+  },
+  {
+    "repo": "heretic",
+    "login": "anrp",
+    "contributions": 8,
+    "profile_url": "https://github.com/anrp"
+  },
+  {
+    "repo": "heretic",
+    "login": "havaianasdestruido",
+    "contributions": 7,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "heretic",
+    "login": "spikymoth",
+    "contributions": 6,
+    "profile_url": "https://github.com/spikymoth"
+  },
+  {
+    "repo": "heretic",
+    "login": "umran666",
+    "contributions": 5,
+    "profile_url": "https://github.com/umran666"
+  },
+  {
+    "repo": "heretic",
+    "login": "red40maxxer",
+    "contributions": 5,
+    "profile_url": "https://github.com/red40maxxer"
+  },
+  {
+    "repo": "heretic",
+    "login": "kldzj",
+    "contributions": 3,
+    "profile_url": "https://github.com/kldzj"
+  },
+  {
+    "repo": "heretic",
+    "login": "rocker-zhang",
+    "contributions": 3,
+    "profile_url": "https://github.com/rocker-zhang"
+  },
+  {
+    "repo": "heretic",
+    "login": "benthecarman",
+    "contributions": 3,
+    "profile_url": "https://github.com/benthecarman"
+  },
+  {
+    "repo": "heretic",
+    "login": "varunbln",
+    "contributions": 2,
+    "profile_url": "https://github.com/varunbln"
+  },
+  {
+    "repo": "heretic",
+    "login": "accemlcc",
+    "contributions": 2,
+    "profile_url": "https://github.com/accemlcc"
+  },
+  {
+    "repo": "heretic",
+    "login": "cpagac",
+    "contributions": 2,
+    "profile_url": "https://github.com/cpagac"
+  },
+  {
+    "repo": "heretic",
+    "login": "UnstableLlama",
+    "contributions": 2,
+    "profile_url": "https://github.com/UnstableLlama"
+  },
+  {
+    "repo": "heretic",
+    "login": "salmanmkc",
+    "contributions": 2,
+    "profile_url": "https://github.com/salmanmkc"
+  },
+  {
+    "repo": "heretic",
+    "login": "MoonRide303",
+    "contributions": 2,
+    "profile_url": "https://github.com/MoonRide303"
+  },
+  {
+    "repo": "heretic",
+    "login": "jayhemnani9910",
+    "contributions": 2,
+    "profile_url": "https://github.com/jayhemnani9910"
+  },
+  {
+    "repo": "heretic",
+    "login": "HamedShams",
+    "contributions": 2,
+    "profile_url": "https://github.com/HamedShams"
+  },
+  {
+    "repo": "heretic",
+    "login": "zaakirio",
+    "contributions": 1,
+    "profile_url": "https://github.com/zaakirio"
+  },
+  {
+    "repo": "heretic",
+    "login": "nyxst4ck",
+    "contributions": 1,
+    "profile_url": "https://github.com/nyxst4ck"
+  },
+  {
+    "repo": "heretic",
+    "login": "jovial-liu",
+    "contributions": 1,
+    "profile_url": "https://github.com/jovial-liu"
+  },
+  {
+    "repo": "heretic",
+    "login": "kabachuha",
+    "contributions": 1,
+    "profile_url": "https://github.com/kabachuha"
+  },
+  {
+    "repo": "heretic",
+    "login": "iuyua9",
+    "contributions": 1,
+    "profile_url": "https://github.com/iuyua9"
+  },
+  {
+    "repo": "heretic",
+    "login": "erm14254",
+    "contributions": 1,
+    "profile_url": "https://github.com/erm14254"
+  },
+  {
+    "repo": "heretic",
+    "login": "ricyoung",
+    "contributions": 1,
+    "profile_url": "https://github.com/ricyoung"
+  },
+  {
+    "repo": "heretic",
+    "login": "kali113",
+    "contributions": 1,
+    "profile_url": "https://github.com/kali113"
+  },
+  {
+    "repo": "heretic",
+    "login": "Ooooze",
+    "contributions": 1,
+    "profile_url": "https://github.com/Ooooze"
+  },
+  {
+    "repo": "heretic",
+    "login": "olekssy",
+    "contributions": 1,
+    "profile_url": "https://github.com/olekssy"
+  },
+  {
+    "repo": "heretic",
+    "login": "dreamfast",
+    "contributions": 1,
+    "profile_url": "https://github.com/dreamfast"
   },
   {
     "repo": "Hiphenatus",
@@ -3596,7 +3782,7 @@
   {
     "repo": "Platormer32",
     "login": "havaianasdestruido",
-    "contributions": 92,
+    "contributions": 136,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {
@@ -5175,6 +5361,12 @@
     "repo": "Win7WordPad-ReUp",
     "login": "havaianasdestruido",
     "contributions": 2,
+    "profile_url": "https://github.com/havaianasdestruido"
+  },
+  {
+    "repo": "winderson",
+    "login": "havaianasdestruido",
+    "contributions": 1,
     "profile_url": "https://github.com/havaianasdestruido"
   },
   {

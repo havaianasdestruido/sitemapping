@@ -306,8 +306,8 @@
   {
     "repo": "top100",
     "name": "main",
-    "head_sha": "ab0052158ec7ceb21356e7ee389ad86f5b4639fa",
-    "head_sha_short": "ab00521",
+    "head_sha": "8a1a3635b2a6bda1027a5be3ac503f5b90401a16",
+    "head_sha_short": "8a1a363",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/top100/tree/main"
   },
@@ -350,6 +350,14 @@
     "head_sha_short": "b53de26",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/apkdecomp-skill/tree/main"
+  },
+  {
+    "repo": "apkdecomp-skill",
+    "name": "socket/patch/main",
+    "head_sha": "a1075a0139d7b05a3c7f51cffce92eaf4ae4d4ec",
+    "head_sha_short": "a1075a0",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/tree/socket/patch/main"
   },
   {
     "repo": "arduino-roadmap",
@@ -906,8 +914,8 @@
   {
     "repo": "sitemapping",
     "name": "main",
-    "head_sha": "4a5d830429145707494727923664629fda64eb86",
-    "head_sha_short": "4a5d830",
+    "head_sha": "71e301c5dd9fa64a038d81d177cfcb5e0f3f0c87",
+    "head_sha_short": "71e301c",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/sitemapping/tree/main"
   },
@@ -962,8 +970,8 @@
   {
     "repo": ".github",
     "name": "main",
-    "head_sha": "d4aed34172835f19a3c8e198e41acd937147f6c0",
-    "head_sha_short": "d4aed34",
+    "head_sha": "c6f1f0a8a6c477660bb0cdb9a8c4a3a30995bc47",
+    "head_sha_short": "c6f1f0a",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/.github/tree/main"
   },
@@ -1480,6 +1488,14 @@
     "url": "https://github.com/havaianasdestruido/BR-AI-Dataset-NonCode/tree/arena/ccfadf4e-br-ai-dataset-noncode"
   },
   {
+    "repo": "brainlab",
+    "name": "main",
+    "head_sha": "726def88bae93cca034e12eba6b0fbb3b931357d",
+    "head_sha_short": "726def8",
+    "is_default": true,
+    "url": "https://github.com/havaianasdestruido/brainlab/tree/main"
+  },
+  {
     "repo": "brnews-db",
     "name": "arena/01a1022f-brnews-db",
     "head_sha": "51485cf2eff188b7518c3d37419d7ce15ea8daa2",
@@ -1518,6 +1534,14 @@
     "head_sha_short": "1178307",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/brnews-db/tree/main"
+  },
+  {
+    "repo": "brnews-db",
+    "name": "socket/patch/main",
+    "head_sha": "4cb82c06923fdb575569f504e8b71441916093eb",
+    "head_sha_short": "4cb82c0",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/brnews-db/tree/socket/patch/main"
   },
   {
     "repo": "BulkStarHistoryAdd",
@@ -1686,6 +1710,14 @@
     "head_sha_short": "21ce467",
     "is_default": false,
     "url": "https://github.com/havaianasdestruido/CivilConection/tree/feature/init-springboot-backend-6483368769379451831"
+  },
+  {
+    "repo": "CivilConection",
+    "name": "socket/patch/CivilConectionV1",
+    "head_sha": "76339666956ec961e156c213dc2f10ecd3456b42",
+    "head_sha_short": "7633966",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/CivilConection/tree/socket/patch/CivilConectionV1"
   },
   {
     "repo": "CivilConection-Fernando",
@@ -1992,6 +2024,14 @@
     "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/tree/main"
   },
   {
+    "repo": "EZInfiniteYTLive",
+    "name": "socket/patch/main",
+    "head_sha": "3102f023e973a74ce7998fc854bce8a097012e1a",
+    "head_sha_short": "3102f02",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/tree/socket/patch/main"
+  },
+  {
     "repo": "face-tagger",
     "name": "arena/7f97a896-face-tagger",
     "head_sha": "9edb295437c6055e03f519daf8f8c040369091eb",
@@ -2144,6 +2184,14 @@
     "url": "https://github.com/havaianasdestruido/freellmapi/tree/revert-1-fix-readme-grammar-18253037270662955219"
   },
   {
+    "repo": "freellmapi",
+    "name": "socket/patch/main",
+    "head_sha": "833ac54ebbdc2854563bb1701f04ceed2b6e245c",
+    "head_sha_short": "833ac54",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/freellmapi/tree/socket/patch/main"
+  },
+  {
     "repo": "ftping",
     "name": "arena/bf661f11-ftping",
     "head_sha": "240c3ceb1b199f82c1ad91510c89167cf5574f26",
@@ -2194,8 +2242,8 @@
   {
     "repo": "ftping",
     "name": "main",
-    "head_sha": "80f3b7b9fc9c88589743a000c609d31f675e5275",
-    "head_sha_short": "80f3b7b",
+    "head_sha": "e0ce2e1f8aaf4a4ab22b500976f533e21fbd0312",
+    "head_sha_short": "e0ce2e1",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/ftping/tree/main"
   },
@@ -2302,6 +2350,14 @@
     "head_sha_short": "91b66f8",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/Giggles-Shit/tree/main"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "name": "socket/patch/main",
+    "head_sha": "022671900400570449923ffafd630c19fbd1cc71",
+    "head_sha_short": "0226719",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/tree/socket/patch/main"
   },
   {
     "repo": "girias",
@@ -2470,6 +2526,14 @@
     "head_sha_short": "aaac426",
     "is_default": false,
     "url": "https://github.com/havaianasdestruido/havaianasdestruido.github.io/tree/mobile-friendly"
+  },
+  {
+    "repo": "heretic",
+    "name": "master",
+    "head_sha": "42f7cc6ece5b61b7c9c55e2dfe6eba3812f6294e",
+    "head_sha_short": "42f7cc6",
+    "is_default": true,
+    "url": "https://github.com/havaianasdestruido/heretic/tree/master"
   },
   {
     "repo": "Hiphenatus",
@@ -2776,6 +2840,14 @@
     "url": "https://github.com/havaianasdestruido/js-bot-detector/tree/main"
   },
   {
+    "repo": "js-bot-detector",
+    "name": "socket/patch/main",
+    "head_sha": "48d1cc69b82987f6dcac10d5e7bce96c0c4b814e",
+    "head_sha_short": "48d1cc6",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/js-bot-detector/tree/socket/patch/main"
+  },
+  {
     "repo": "Kuack-Multi",
     "name": "arena/a08a6025-kuack-multi",
     "head_sha": "fb7759af5bf21d6fb49b9016cca0a7af61ecf873",
@@ -2904,6 +2976,14 @@
     "url": "https://github.com/havaianasdestruido/manimce-claude/tree/main"
   },
   {
+    "repo": "manimce-claude",
+    "name": "socket/patch/main",
+    "head_sha": "7e287e6300ecd4547ff5bae769ab16029bf86eed",
+    "head_sha_short": "7e287e6",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/manimce-claude/tree/socket/patch/main"
+  },
+  {
     "repo": "MC-Client-26.4-rc-1",
     "name": "arena/d22e8273-mc-client-26-4-rc-1",
     "head_sha": "b932493bafa658628af9d403586c5baabfa43091",
@@ -2938,8 +3018,8 @@
   {
     "repo": "mcplive",
     "name": "master",
-    "head_sha": "40ce21d58e03dbf2fadc3012309d1e11efb68a6a",
-    "head_sha_short": "40ce21d",
+    "head_sha": "1c1fe82aa9d6655df131f2cc1849a6f56a9434ce",
+    "head_sha_short": "1c1fe82",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/mcplive/tree/master"
   },
@@ -2966,6 +3046,14 @@
     "head_sha_short": "03652d4",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/MeatyMod/tree/main"
+  },
+  {
+    "repo": "MeatyMod",
+    "name": "socket/patch/main",
+    "head_sha": "91e857b4f524a6758cd85086c2a138adec3b6d7a",
+    "head_sha_short": "91e857b",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/MeatyMod/tree/socket/patch/main"
   },
   {
     "repo": "mediapublisher",
@@ -3554,8 +3642,8 @@
   {
     "repo": "Platormer32",
     "name": "master",
-    "head_sha": "db44a072a6e77e69e8a39218607b7af96a6304cb",
-    "head_sha_short": "db44a07",
+    "head_sha": "36e3789715b7100ecfeb06a32139db0eea2ec77b",
+    "head_sha_short": "36e3789",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/Platormer32/tree/master"
   },
@@ -4240,6 +4328,14 @@
     "url": "https://github.com/havaianasdestruido/Sonic4Episode1/tree/master"
   },
   {
+    "repo": "Sonic4Episode1",
+    "name": "socket/patch/master",
+    "head_sha": "cbcde2d9bcfc867780e2401130a504da7c8e751b",
+    "head_sha_short": "cbcde2d",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/Sonic4Episode1/tree/socket/patch/master"
+  },
+  {
     "repo": "steamlogger",
     "name": "arena/cccfc3c1-steamlogger",
     "head_sha": "d1d7f94a1ad77a65e2496c499e3542ccad2dfe15",
@@ -4608,6 +4704,14 @@
     "url": "https://github.com/havaianasdestruido/vscode/tree/main"
   },
   {
+    "repo": "vscode",
+    "name": "socket/patch/main",
+    "head_sha": "fbd01ed36990115eef05762166095c22c8689d21",
+    "head_sha_short": "fbd01ed",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/vscode/tree/socket/patch/main"
+  },
+  {
     "repo": "VsDave",
     "name": "main",
     "head_sha": "afbed891070e98512a60bd9645fcb6fdaa821f1a",
@@ -4646,6 +4750,14 @@
     "head_sha_short": "e2e68d1",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/wasmboy/tree/master"
+  },
+  {
+    "repo": "wasmboy",
+    "name": "socket/patch/master",
+    "head_sha": "bdb8858315c0e07afb7499be7bdc38d8b5a2cbf2",
+    "head_sha_short": "bdb8858",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/wasmboy/tree/socket/patch/master"
   },
   {
     "repo": "WASMNux",
@@ -4808,6 +4920,14 @@
     "url": "https://github.com/havaianasdestruido/WebRadioFM/tree/main"
   },
   {
+    "repo": "WebRadioFM",
+    "name": "socket/patch/main",
+    "head_sha": "b5cd271391cea7b5b329a35263049076e718fcdf",
+    "head_sha_short": "b5cd271",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/tree/socket/patch/main"
+  },
+  {
     "repo": "webXash-gamepad",
     "name": "arena/7fe746bc-webxash-gamepad",
     "head_sha": "e459b7d1f24f9b87972ed69deaf30c3e93ccc1b2",
@@ -4902,6 +5022,14 @@
     "head_sha_short": "00cd478",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/WIN31-docs/tree/main"
+  },
+  {
+    "repo": "WIN31-docs",
+    "name": "socket/patch/main",
+    "head_sha": "2a577898630be62f0d7bf7e79d037dda8149ba96",
+    "head_sha_short": "2a57789",
+    "is_default": false,
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/tree/socket/patch/main"
   },
   {
     "repo": "Win7Defender",
@@ -5078,6 +5206,14 @@
     "head_sha_short": "9bc9f4d",
     "is_default": true,
     "url": "https://github.com/havaianasdestruido/Win7WordPad-ReUp/tree/main"
+  },
+  {
+    "repo": "winderson",
+    "name": "main",
+    "head_sha": "c5685e9fba4dee6e0c0736f5119a9be3b0fee5ba",
+    "head_sha_short": "c5685e9",
+    "is_default": true,
+    "url": "https://github.com/havaianasdestruido/winderson/tree/main"
   },
   {
     "repo": "wpf",

@@ -963,6 +963,19 @@
   },
   {
     "repo": "apkdecomp-skill",
+    "state": "open",
+    "status": "open",
+    "number": 3,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:23:23Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/pull/3"
+  },
+  {
+    "repo": "apkdecomp-skill",
     "state": "closed",
     "status": "merged",
     "number": 2,
@@ -1064,6 +1077,19 @@
     "head_branch": "arena/c27f81cb-arduino-roadmap",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/arduino-roadmap/pull/1"
+  },
+  {
+    "repo": "BASICGOL",
+    "state": "open",
+    "status": "open",
+    "number": 30,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:27:48Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/BASICGOL/pull/30"
   },
   {
     "repo": "BASICGOL",
@@ -1454,6 +1480,19 @@
     "head_branch": "imgbot",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/hemorroidabot/pull/1"
+  },
+  {
+    "repo": "KaukaMed",
+    "state": "open",
+    "status": "open",
+    "number": 28,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:28:44Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/KaukaMed/pull/28"
   },
   {
     "repo": "KaukaMed",
@@ -2276,6 +2315,19 @@
   },
   {
     "repo": "PersonaDB",
+    "state": "open",
+    "status": "open",
+    "number": 13,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:25:05Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/PersonaDB/pull/13"
+  },
+  {
+    "repo": "PersonaDB",
     "state": "closed",
     "status": "merged",
     "number": 12,
@@ -2689,6 +2741,19 @@
     "head_branch": "arena/a3bbfc0b-3dpinball-ps2",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/3dpinball-ps2/pull/1"
+  },
+  {
+    "repo": "aero",
+    "state": "open",
+    "status": "open",
+    "number": 12,
+    "title": "Socket: patch 4 vulnerable packages (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:41:10Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/aero/pull/12"
   },
   {
     "repo": "aero",
@@ -3901,6 +3966,19 @@
   },
   {
     "repo": "brnews-db",
+    "state": "open",
+    "status": "open",
+    "number": 6,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:25:49Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/brnews-db/pull/6"
+  },
+  {
+    "repo": "brnews-db",
     "state": "closed",
     "status": "merged",
     "number": 5,
@@ -4106,6 +4184,19 @@
     "head_branch": "arena/d089b206-churrazmaster",
     "commit_count": 4,
     "url": "https://github.com/havaianasdestruido/ChurrazMaster/pull/3"
+  },
+  {
+    "repo": "CivilConection",
+    "state": "open",
+    "status": "open",
+    "number": 2,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:24:38Z",
+    "base_branch": "CivilConectionV1",
+    "head_branch": "socket/patch/CivilConectionV1",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/CivilConection/pull/2"
   },
   {
     "repo": "CivilConection",
@@ -4473,6 +4564,19 @@
   },
   {
     "repo": "EZInfiniteYTLive",
+    "state": "open",
+    "status": "open",
+    "number": 7,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:26:18Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/pull/7"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
     "state": "closed",
     "status": "merged",
     "number": 6,
@@ -4694,6 +4798,19 @@
   },
   {
     "repo": "freellmapi",
+    "state": "open",
+    "status": "open",
+    "number": 3,
+    "title": "Socket: patch 4 vulnerable packages (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:38:43Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/freellmapi/pull/3"
+  },
+  {
+    "repo": "freellmapi",
     "state": "closed",
     "status": "merged",
     "number": 2,
@@ -4847,6 +4964,19 @@
     "head_branch": "arena/eab4bc15-gh7zmagnet",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/GH7zMAGNET/pull/1"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "state": "open",
+    "status": "open",
+    "number": 8,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:28:14Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/pull/8"
   },
   {
     "repo": "Giggles-Shit",
@@ -5786,6 +5916,19 @@
   },
   {
     "repo": "js-bot-detector",
+    "state": "open",
+    "status": "open",
+    "number": 2,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:41:36Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/js-bot-detector/pull/2"
+  },
+  {
+    "repo": "js-bot-detector",
     "state": "closed",
     "status": "merged",
     "number": 1,
@@ -6072,6 +6215,19 @@
   },
   {
     "repo": "manimce-claude",
+    "state": "open",
+    "status": "open",
+    "number": 3,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:32:19Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/manimce-claude/pull/3"
+  },
+  {
+    "repo": "manimce-claude",
     "state": "closed",
     "status": "merged",
     "number": 2,
@@ -6108,6 +6264,19 @@
     "head_branch": "arena/4fb88049-mc-client-26-4-rc-1",
     "commit_count": 34,
     "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/pull/3"
+  },
+  {
+    "repo": "MeatyMod",
+    "state": "open",
+    "status": "open",
+    "number": 3,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:27:09Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/MeatyMod/pull/3"
   },
   {
     "repo": "MeatyMod",
@@ -7450,6 +7619,19 @@
   },
   {
     "repo": "PWSV",
+    "state": "open",
+    "status": "open",
+    "number": 27,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:29:10Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/PWSV/pull/27"
+  },
+  {
+    "repo": "PWSV",
     "state": "closed",
     "status": "merged",
     "number": 26,
@@ -8162,6 +8344,32 @@
     "head_branch": "imgbot",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/Sonic4/pull/1"
+  },
+  {
+    "repo": "Sonic4Episode1",
+    "state": "open",
+    "status": "open",
+    "number": 1,
+    "title": "Socket: patch 3 vulnerable packages (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:18:48Z",
+    "base_branch": "master",
+    "head_branch": "socket/patch/master",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/Sonic4Episode1/pull/1"
+  },
+  {
+    "repo": "steamlogger",
+    "state": "open",
+    "status": "open",
+    "number": 25,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:24:07Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/steamlogger/pull/25"
   },
   {
     "repo": "steamlogger",
@@ -8880,6 +9088,19 @@
   },
   {
     "repo": "vscode",
+    "state": "open",
+    "status": "open",
+    "number": 3,
+    "title": "Socket: patch 2 vulnerable packages (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:40:26Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/vscode/pull/3"
+  },
+  {
+    "repo": "vscode",
     "state": "closed",
     "status": "merged",
     "number": 2,
@@ -8903,6 +9124,19 @@
     "head_branch": "arena/3ef2aa27-vscode",
     "commit_count": 105,
     "url": "https://github.com/havaianasdestruido/vscode/pull/1"
+  },
+  {
+    "repo": "wasmboy",
+    "state": "open",
+    "status": "open",
+    "number": 4,
+    "title": "Socket: patch 14 vulnerable packages (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:18:12Z",
+    "base_branch": "master",
+    "head_branch": "socket/patch/master",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/wasmboy/pull/4"
   },
   {
     "repo": "wasmboy",
@@ -9231,6 +9465,19 @@
   },
   {
     "repo": "WebRadioFM",
+    "state": "open",
+    "status": "open",
+    "number": 4,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:26:43Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/pull/4"
+  },
+  {
+    "repo": "WebRadioFM",
     "state": "closed",
     "status": "merged",
     "number": 3,
@@ -9345,6 +9592,19 @@
     "head_branch": "arena/046692b3-whisk3d-examples",
     "commit_count": 1,
     "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/pull/1"
+  },
+  {
+    "repo": "WIN31-docs",
+    "state": "open",
+    "status": "open",
+    "number": 8,
+    "title": "Socket: patch 1 vulnerable package (no version changes)",
+    "user": "socket-security",
+    "created_at": "2027-01-01T22:33:11Z",
+    "base_branch": "main",
+    "head_branch": "socket/patch/main",
+    "commit_count": 1,
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/pull/8"
   },
   {
     "repo": "WIN31-docs",

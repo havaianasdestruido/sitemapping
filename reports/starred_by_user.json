@@ -1,5 +1,30 @@
 [
   {
+    "full_name": "hackclub/hackathons-backend",
+    "url": "https://github.com/hackclub/hackathons-backend",
+    "description": "Powering https://hackathons.hackclub.com"
+  },
+  {
+    "full_name": "hackclub/kairos",
+    "url": "https://github.com/hackclub/kairos",
+    "description": "Track your coding time in the AI era."
+  },
+  {
+    "full_name": "hackclub/unc",
+    "url": "https://github.com/hackclub/unc",
+    "description": "we're running out of names for tools"
+  },
+  {
+    "full_name": "lyramakesmusic/neuron-explorer",
+    "url": "https://github.com/lyramakesmusic/neuron-explorer",
+    "description": "Steering-first neuron explorer for Qwen3.5-4B: push every MLP neuron, keep every rollout, browse the results"
+  },
+  {
+    "full_name": "makefunstuff/qwen-neurons",
+    "url": "https://github.com/makefunstuff/qwen-neurons",
+    "description": ""
+  },
+  {
     "full_name": "hackclub/hackatime",
     "url": "https://github.com/hackclub/hackatime",
     "description": "Free, open source, WakaTime-compatible coding time tracker"

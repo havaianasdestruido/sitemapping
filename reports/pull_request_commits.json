@@ -841,6 +841,14 @@
   },
   {
     "repo": "apkdecomp-skill",
+    "pr_number": 3,
+    "sha": "a1075a0139d7b05a3c7f51cffce92eaf4ae4d4ec",
+    "sha_short": "a1075a0",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/apkdecomp-skill/commit/a1075a0139d7b05a3c7f51cffce92eaf4ae4d4ec"
+  },
+  {
+    "repo": "apkdecomp-skill",
     "pr_number": 2,
     "sha": "89afe4ec3b013c02dc398d80295e73e4579b37c2",
     "sha_short": "89afe4e",
@@ -966,6 +974,14 @@
     "sha_short": "ad2234f",
     "message": "Add GitHub Pages deployment workflow",
     "url": "https://github.com/havaianasdestruido/arduino-roadmap/commit/ad2234fa766c12d8997cd38dc08aa49bb571fab6"
+  },
+  {
+    "repo": "BASICGOL",
+    "pr_number": 30,
+    "sha": "ed9ec26a3e767cf0fae9fc93e75034a4983f75b2",
+    "sha_short": "ed9ec26",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/BASICGOL/commit/ed9ec26a3e767cf0fae9fc93e75034a4983f75b2"
   },
   {
     "repo": "BASICGOL",
@@ -1366,6 +1382,14 @@
     "sha_short": "01192ec",
     "message": "[ImgBot] Optimize images",
     "url": "https://github.com/havaianasdestruido/hemorroidabot/commit/01192ecb6b21eab290172910a228fdfde0c1321a"
+  },
+  {
+    "repo": "KaukaMed",
+    "pr_number": 28,
+    "sha": "ebc8952f67f01c68eaee857b5a400f07f175dbfb",
+    "sha_short": "ebc8952",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/KaukaMed/commit/ebc8952f67f01c68eaee857b5a400f07f175dbfb"
   },
   {
     "repo": "KaukaMed",
@@ -1993,6 +2017,14 @@
   },
   {
     "repo": "PersonaDB",
+    "pr_number": 13,
+    "sha": "e6f553015062ac33d57f07fe681ab1fd5b50ba47",
+    "sha_short": "e6f5530",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/PersonaDB/commit/e6f553015062ac33d57f07fe681ab1fd5b50ba47"
+  },
+  {
+    "repo": "PersonaDB",
     "pr_number": 12,
     "sha": "7edccf3b72c2deddcb1eee769353c0df0c863543",
     "sha_short": "7edccf3",
@@ -2334,6 +2366,14 @@
     "sha_short": "c350f34",
     "message": "Reduce Full Tilt table memory usage on PS2",
     "url": "https://github.com/havaianasdestruido/3dpinball-ps2/commit/c350f34ce14911f963a8d26a5a265020120ef467"
+  },
+  {
+    "repo": "aero",
+    "pr_number": 12,
+    "sha": "dfb090177fe8e1a61495ea0f442ba6ac52e3883f",
+    "sha_short": "dfb0901",
+    "message": "Socket: patch 4 vulnerable packages (no version changes)",
+    "url": "https://github.com/havaianasdestruido/aero/commit/dfb090177fe8e1a61495ea0f442ba6ac52e3883f"
   },
   {
     "repo": "aero",
@@ -3345,6 +3385,14 @@
   },
   {
     "repo": "brnews-db",
+    "pr_number": 6,
+    "sha": "4cb82c06923fdb575569f504e8b71441916093eb",
+    "sha_short": "4cb82c0",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/brnews-db/commit/4cb82c06923fdb575569f504e8b71441916093eb"
+  },
+  {
+    "repo": "brnews-db",
     "pr_number": 5,
     "sha": "20610d60131a678d20b42b44b3169ab102e09499",
     "sha_short": "20610d6",
@@ -3630,6 +3678,14 @@
     "sha_short": "b5567ef",
     "message": "docs: vincula pull request em rascunho ao plano da missão",
     "url": "https://github.com/havaianasdestruido/ChurrazMaster/commit/b5567efbe7ca660b98687a9305cdd43fef82a889"
+  },
+  {
+    "repo": "CivilConection",
+    "pr_number": 2,
+    "sha": "76339666956ec961e156c213dc2f10ecd3456b42",
+    "sha_short": "7633966",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/CivilConection/commit/76339666956ec961e156c213dc2f10ecd3456b42"
   },
   {
     "repo": "CivilConection",
@@ -3993,6 +4049,14 @@
   },
   {
     "repo": "EZInfiniteYTLive",
+    "pr_number": 7,
+    "sha": "3102f023e973a74ce7998fc854bce8a097012e1a",
+    "sha_short": "3102f02",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/EZInfiniteYTLive/commit/3102f023e973a74ce7998fc854bce8a097012e1a"
+  },
+  {
+    "repo": "EZInfiniteYTLive",
     "pr_number": 6,
     "sha": "e51fd30837c51362dc666445536d71d1ac507ee6",
     "sha_short": "e51fd30",
@@ -4201,6 +4265,14 @@
   },
   {
     "repo": "freellmapi",
+    "pr_number": 3,
+    "sha": "833ac54ebbdc2854563bb1701f04ceed2b6e245c",
+    "sha_short": "833ac54",
+    "message": "Socket: patch 4 vulnerable packages (no version changes)",
+    "url": "https://github.com/havaianasdestruido/freellmapi/commit/833ac54ebbdc2854563bb1701f04ceed2b6e245c"
+  },
+  {
+    "repo": "freellmapi",
     "pr_number": 2,
     "sha": "3b9aa4cb201af8cb2a35e2236d59d62d7b7181a0",
     "sha_short": "3b9aa4c",
@@ -4318,6 +4390,14 @@
     "sha_short": "c34e7fa",
     "message": "Make torrent optional and upload backup artifact",
     "url": "https://github.com/havaianasdestruido/GH7zMAGNET/commit/c34e7fa839e5dddb5eef416f5cd3a5614a9317ac"
+  },
+  {
+    "repo": "Giggles-Shit",
+    "pr_number": 8,
+    "sha": "022671900400570449923ffafd630c19fbd1cc71",
+    "sha_short": "0226719",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/Giggles-Shit/commit/022671900400570449923ffafd630c19fbd1cc71"
   },
   {
     "repo": "Giggles-Shit",
@@ -5009,6 +5089,14 @@
   },
   {
     "repo": "js-bot-detector",
+    "pr_number": 2,
+    "sha": "48d1cc69b82987f6dcac10d5e7bce96c0c4b814e",
+    "sha_short": "48d1cc6",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/js-bot-detector/commit/48d1cc69b82987f6dcac10d5e7bce96c0c4b814e"
+  },
+  {
+    "repo": "js-bot-detector",
     "pr_number": 1,
     "sha": "c79cfd2c3b42f7d1ca174ae4e70f4c642fa15291",
     "sha_short": "c79cfd2",
@@ -5289,6 +5377,14 @@
   },
   {
     "repo": "manimce-claude",
+    "pr_number": 3,
+    "sha": "7e287e6300ecd4547ff5bae769ab16029bf86eed",
+    "sha_short": "7e287e6",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/manimce-claude/commit/7e287e6300ecd4547ff5bae769ab16029bf86eed"
+  },
+  {
+    "repo": "manimce-claude",
     "pr_number": 2,
     "sha": "1b416e2175d0e867448c2cb5c12bfda654ea3b8b",
     "sha_short": "1b416e2",
@@ -5350,6 +5446,14 @@
     "sha_short": "fa2e707",
     "message": "ci: add Gradle diagnostics step with stacktraces",
     "url": "https://github.com/havaianasdestruido/MC-Client-26.4-rc-1/commit/fa2e7074b91260c915bac432bd75338d032e10e9"
+  },
+  {
+    "repo": "MeatyMod",
+    "pr_number": 3,
+    "sha": "91e857b4f524a6758cd85086c2a138adec3b6d7a",
+    "sha_short": "91e857b",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/MeatyMod/commit/91e857b4f524a6758cd85086c2a138adec3b6d7a"
   },
   {
     "repo": "MeatyMod",
@@ -6745,6 +6849,14 @@
   },
   {
     "repo": "PWSV",
+    "pr_number": 27,
+    "sha": "01a068901dfcbbfa8eb877ffe6a873eb8c8c68a1",
+    "sha_short": "01a0689",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/PWSV/commit/01a068901dfcbbfa8eb877ffe6a873eb8c8c68a1"
+  },
+  {
+    "repo": "PWSV",
     "pr_number": 26,
     "sha": "595798150a385266e115b1be551332f946acf5c7",
     "sha_short": "5957981",
@@ -7390,6 +7502,22 @@
     "sha_short": "b876165",
     "message": "[ImgBot] Optimize images",
     "url": "https://github.com/havaianasdestruido/Sonic4/commit/b8761650af88efeb084aa64d23a411cbb9d30987"
+  },
+  {
+    "repo": "Sonic4Episode1",
+    "pr_number": 1,
+    "sha": "cbcde2d9bcfc867780e2401130a504da7c8e751b",
+    "sha_short": "cbcde2d",
+    "message": "Socket: patch 3 vulnerable packages (no version changes)",
+    "url": "https://github.com/havaianasdestruido/Sonic4Episode1/commit/cbcde2d9bcfc867780e2401130a504da7c8e751b"
+  },
+  {
+    "repo": "steamlogger",
+    "pr_number": 25,
+    "sha": "b9e7b033bcf51a393bbc680e88dd9a3b58a61492",
+    "sha_short": "b9e7b03",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/steamlogger/commit/b9e7b033bcf51a393bbc680e88dd9a3b58a61492"
   },
   {
     "repo": "steamlogger",
@@ -8345,6 +8473,14 @@
   },
   {
     "repo": "vscode",
+    "pr_number": 3,
+    "sha": "fbd01ed36990115eef05762166095c22c8689d21",
+    "sha_short": "fbd01ed",
+    "message": "Socket: patch 2 vulnerable packages (no version changes)",
+    "url": "https://github.com/havaianasdestruido/vscode/commit/fbd01ed36990115eef05762166095c22c8689d21"
+  },
+  {
+    "repo": "vscode",
     "pr_number": 2,
     "sha": "79cede638c4a4716665205b9ba8a830e1ff57812",
     "sha_short": "79cede6",
@@ -8390,6 +8526,14 @@
     "sha_short": "843fb80",
     "message": "Don't offer \"Add to .gitignore\" on .gitignore file (fix #187354)",
     "url": "https://github.com/havaianasdestruido/vscode/commit/843fb805da1f8e778b66b5d5375eabf82785849c"
+  },
+  {
+    "repo": "wasmboy",
+    "pr_number": 4,
+    "sha": "bdb8858315c0e07afb7499be7bdc38d8b5a2cbf2",
+    "sha_short": "bdb8858",
+    "message": "Socket: patch 14 vulnerable packages (no version changes)",
+    "url": "https://github.com/havaianasdestruido/wasmboy/commit/bdb8858315c0e07afb7499be7bdc38d8b5a2cbf2"
   },
   {
     "repo": "wasmboy",
@@ -8889,6 +9033,14 @@
   },
   {
     "repo": "WebRadioFM",
+    "pr_number": 4,
+    "sha": "b5cd271391cea7b5b329a35263049076e718fcdf",
+    "sha_short": "b5cd271",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/WebRadioFM/commit/b5cd271391cea7b5b329a35263049076e718fcdf"
+  },
+  {
+    "repo": "WebRadioFM",
     "pr_number": 3,
     "sha": "10f0b22e8037265a18d0a2d3b17756d6c6867fa8",
     "sha_short": "10f0b22",
@@ -8966,6 +9118,14 @@
     "sha_short": "3204b2d",
     "message": "perf(game): reduce spawned-object lookup O(S) to O(log S)",
     "url": "https://github.com/havaianasdestruido/Whisk3D-Examples/commit/3204b2d4198f8bd1c021ef3c78219bab70654aa4"
+  },
+  {
+    "repo": "WIN31-docs",
+    "pr_number": 8,
+    "sha": "2a577898630be62f0d7bf7e79d037dda8149ba96",
+    "sha_short": "2a57789",
+    "message": "Socket: patch 1 vulnerable package (no version changes)",
+    "url": "https://github.com/havaianasdestruido/WIN31-docs/commit/2a577898630be62f0d7bf7e79d037dda8149ba96"
   },
   {
     "repo": "WIN31-docs",

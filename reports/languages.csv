@@ -50,11 +50,11 @@ WindowsMovieMakerDecomp,C#,12507,0.2
 WindowsMovieMakerDecomp,JavaScript,10239,0.1
 WindowsMovieMakerDecomp,PowerShell,3807,0.1
 WindowsMovieMakerDecomp,Ruby,102,0.0
-R2K16,C++,557278637,51.8
+R2K16,C++,557751409,51.8
 R2K16,HTML,348770862,32.4
-R2K16,C,139875024,13.0
+R2K16,C,139885426,13.0
 R2K16,JavaScript,4022408,0.4
-R2K16,Python,3462387,0.3
+R2K16,Python,3506092,0.3
 R2K16,Objective-C++,2675524,0.2
 R2K16,Objective-C,2223658,0.2
 R2K16,IDL,2200374,0.2
@@ -65,8 +65,8 @@ R2K16,Java,1416758,0.1
 R2K16,CSS,1224441,0.1
 R2K16,C#,911755,0.1
 R2K16,XSLT,875007,0.1
-R2K16,CMake,769260,0.1
-R2K16,Shell,730710,0.1
+R2K16,CMake,862141,0.1
+R2K16,Shell,745758,0.1
 R2K16,QMake,634379,0.1
 R2K16,Makefile,518535,0.0
 R2K16,GAP,385184,0.0
@@ -98,6 +98,7 @@ R2K16,BitBake,15622,0.0
 R2K16,XQuery,12547,0.0
 R2K16,AIDL,8443,0.0
 R2K16,Less,8428,0.0
+R2K16,PowerShell,5452,0.0
 R2K16,POV-Ray SDL,4063,0.0
 R2K16,Visual Basic .NET,3795,0.0
 R2K16,NASL,2832,0.0
@@ -114,7 +115,7 @@ R2K16,Rez,354,0.0
 R2K16,SCSS,259,0.0
 R2K16,GDB,227,0.0
 R2K16,Sass,167,0.0
-top100,HTML,19392750,98.2
+top100,HTML,19394061,98.2
 top100,Python,178931,0.9
 top100,JavaScript,163974,0.8
 top100,CSS,6452,0.0
@@ -145,10 +146,10 @@ KaukaMed,TypeScript,22175,41.1
 KaukaMed,PLpgSQL,21380,39.6
 KaukaMed,JavaScript,6363,11.8
 KaukaMed,CSS,4067,7.5
-Kuack-1.8,Java,20421311,95.0
-Kuack-1.8,Python,608046,2.8
+Kuack-1.8,Java,20560571,94.4
+Kuack-1.8,Python,699127,3.2
 Kuack-1.8,GLSL,281104,1.3
-Kuack-1.8,JavaScript,70860,0.3
+Kuack-1.8,JavaScript,131349,0.6
 Kuack-1.8,C,62920,0.3
 Kuack-1.8,Shell,29155,0.1
 Kuack-1.8,HTML,13324,0.1
@@ -319,6 +320,8 @@ bootgpt-cpp,Python,91187,80.6
 bootgpt-cpp,Assembly,20956,18.5
 bootgpt-cpp,Shell,1015,0.9
 BR-AI-Dataset-NonCode,Python,51304,100.0
+brainlab,Jupyter Notebook,23290643,96.6
+brainlab,Python,816266,3.4
 brnews-db,Python,80372,84.2
 brnews-db,HTML,5680,5.9
 brnews-db,JavaScript,4857,5.1
@@ -421,6 +424,7 @@ havaianasdestruido.github.io,HTML,32752,45.6
 havaianasdestruido.github.io,Python,28255,39.3
 havaianasdestruido.github.io,JavaScript,6055,8.4
 havaianasdestruido.github.io,CSS,4792,6.7
+heretic,Python,309306,100.0
 Hiphenatus,C#,106120,93.6
 Hiphenatus,Visual Basic .NET,7278,6.4
 hl-engine-js,JavaScript,5497,77.0
@@ -491,11 +495,11 @@ MC-Client-26.4-rc-1,Java,62036661,99.8
 MC-Client-26.4-rc-1,GLSL,82297,0.1
 MC-Client-26.4-rc-1,Python,18704,0.0
 MC-Client-26.4-rc-1,Shell,1173,0.0
-mcplive,C++,15678102,84.3
-mcplive,Python,1882170,10.1
+mcplive,C++,15738242,84.3
+mcplive,Python,1899934,10.2
 mcplive,QML,818797,4.4
-mcplive,CMake,100046,0.5
-mcplive,Shell,31541,0.2
+mcplive,CMake,100379,0.5
+mcplive,Shell,32837,0.2
 mcplive,JavaScript,30038,0.2
 mcplive,C,19839,0.1
 mcplive,Objective-C++,13974,0.1
@@ -503,7 +507,7 @@ mcplive,HTML,7221,0.0
 mcplive,Roff,5132,0.0
 mcplive,CSS,2140,0.0
 mcplive,Objective-C,2062,0.0
-mcplive,PowerShell,1239,0.0
+mcplive,PowerShell,1238,0.0
 MeatyMod,C#,228404,82.6
 MeatyMod,HTML,16492,6.0
 MeatyMod,CSS,14140,5.1
@@ -615,7 +619,8 @@ PhonkHub,Python,785,0.2
 photoviewer,C#,54276,100.0
 pipeline-graph,C#,46926,100.0
 plainhtml-me,HTML,24884,100.0
-Platormer32,Visual Basic .NET,51899,100.0
+Platormer32,Visual Basic .NET,80352,97.7
+Platormer32,Batchfile,1909,2.3
 PlayPhoenix,Java,46038838,99.6
 PlayPhoenix,Python,148909,0.3
 PlayPhoenix,JavaScript,17995,0.0
